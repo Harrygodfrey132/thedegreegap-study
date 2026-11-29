@@ -9,6 +9,8 @@
 {{ $resultsPage := .Site.GetPage "/gcse-results-day-webinar" }}
 
 <style>
+  @font-face { font-family: "Newsreader"; src: url("{{ "fonts/webinar/newsreader-latin-wght-normal.woff2" | relURL }}") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Newsreader"; src: url("{{ "fonts/webinar/newsreader-latin-wght-italic.woff2" | relURL }}") format("woff2"); font-weight: 200 800; font-style: italic; font-display: swap; }
   .wb-page {
     font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     color: #171717;
@@ -47,43 +49,52 @@
   @media (min-width: 760px) { .wb-hero h1 { font-size: clamp(2.6rem, 4.4vw, 3.4rem); max-width: 18ch; text-wrap: balance; } }
   .wb-hero__lead { font-size: clamp(1.08rem, 1.3vw, 1.2rem); line-height: 1.6; color: var(--muted); max-width: 580px; margin: 0 auto; }
 
-  .wb-list { padding: 34px 16px 80px; }
-  @media (min-width: 760px) { .wb-list { padding: 44px 24px 96px; } }
-  .wb-grid {
-    max-width: 900px; margin: 0 auto;
-    display: grid; grid-template-columns: 1fr; gap: 18px;
-  }
+  .wb-list { padding: 30px 16px 80px; }
+  @media (min-width: 760px) { .wb-list { padding: 40px 24px 96px; } }
+  .wb-wrap { max-width: 1040px; margin: 0 auto; }
+  .wb-h2 { display: flex; align-items: center; gap: 14px; font-size: .78rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--burgundy); margin: 0 0 18px; }
+  .wb-h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .wb-h2--past { margin-top: 64px; }
+
+  /* the flagship: one wide card with a photo */
+  .wb-feat { display: grid; grid-template-columns: 1fr; background: #fff; border: 1px solid #e7d6b4; border-top: 4px solid var(--burgundy); border-radius: 18px; overflow: hidden; text-decoration: none; color: inherit; box-shadow: 0 22px 54px rgba(60,40,10,.10); margin: 0 0 22px; transition: transform .18s ease, box-shadow .18s ease; }
+  .wb-feat:hover { transform: translateY(-2px); box-shadow: 0 28px 60px rgba(60,40,10,.14); }
+  @media (min-width: 820px) { .wb-feat { grid-template-columns: 1.05fr 1fr; } }
+  .wb-feat__img { position: relative; min-height: 220px; background: #f3ece0; }
+  .wb-feat__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .wb-feat__body { padding: 28px 26px 30px; display: flex; flex-direction: column; align-items: flex-start; }
+  @media (min-width: 820px) { .wb-feat__body { padding: 40px 40px 38px; } }
+  .wb-feat__flag { font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8a6420; background: #f6ead0; border-radius: 999px; padding: 5px 12px; margin: 0 0 14px; }
+  .wb-feat__title { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.02; letter-spacing: -.02em; color: var(--ink); margin: 0 0 8px; }
+  .wb-feat__sub { font-family: "Newsreader", Georgia, serif; font-style: italic; font-size: 1.15rem; color: var(--burgundy); margin: 0 0 16px; line-height: 1.35; }
+  .wb-feat__summary { font-size: 1rem; line-height: 1.6; color: #57514a; margin: 0 0 20px; }
+  .wb-feat__when { font-size: .95rem; font-weight: 700; color: var(--ink); margin: 0 0 22px; }
+  .wb-btn { margin-top: auto; display: inline-flex; align-items: center; gap: 8px; background: var(--burgundy); color: #fff; font-weight: 700; font-size: .98rem; padding: 13px 22px; border-radius: 8px; box-shadow: 0 8px 20px rgba(128,0,32,.2); }
+
+  .wb-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
   @media (min-width: 720px) { .wb-grid { grid-template-columns: 1fr 1fr; gap: 22px; } }
+  @media (min-width: 1000px) { .wb-grid--3 { grid-template-columns: repeat(3, 1fr); } }
 
-  .wb-card {
-    display: flex; flex-direction: column; align-items: flex-start;
-    background: #ffffff; border: 1px solid var(--line); border-radius: 16px;
-    padding: 26px 26px 24px; text-decoration: none; color: inherit;
-    box-shadow: 0 12px 36px rgba(35,23,17,0.06);
-    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
-  }
+  .wb-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 22px 22px; text-decoration: none; color: inherit; box-shadow: 0 12px 36px rgba(35,23,17,0.06); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
   .wb-card:hover { transform: translateY(-2px); box-shadow: 0 18px 44px rgba(35,23,17,0.10); border-color: #e2d6c2; }
-  .wb-card__badge {
-    display: inline-flex; align-items: center; gap: 7px;
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.01em;
-    color: var(--burgundy); background: #fbf2ee; border: 1px solid #f1d9d9;
-    padding: 5px 12px; border-radius: 999px; margin: 0 0 15px;
-  }
-  .wb-card__badge svg { flex: 0 0 auto; }
-  .wb-card__title {
-    font-size: 1.3rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em;
-    color: var(--ink); margin: 0 0 10px;
-  }
-  .wb-card__summary { font-size: 0.98rem; line-height: 1.55; color: #57514a; margin: 0 0 20px; }
-  .wb-card__cta {
-    margin-top: auto; display: inline-flex; align-items: center; gap: 7px;
-    font-size: 0.95rem; font-weight: 700; color: var(--burgundy);
-  }
+  .wb-card__top { display: flex; align-items: center; gap: 14px; margin: 0 0 16px; }
+  .wb-date { flex: 0 0 auto; width: 58px; text-align: center; border: 1px solid #ecd9cf; border-radius: 10px; overflow: hidden; background: #fff; }
+  .wb-date__m { display: block; background: var(--burgundy); color: #fff; font-size: .68rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: 3px 0; }
+  .wb-date__d { display: block; font-family: "Newsreader", Georgia, serif; font-size: 1.7rem; line-height: 1.25; color: var(--ink); }
+  .wb-card__when { font-size: .86rem; line-height: 1.4; color: var(--muted); }
+  .wb-card__when b { display: block; color: var(--ink); font-size: .92rem; }
+  .wb-card__face { margin-left: auto; width: 46px; height: 46px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--line); }
+  .wb-card__title { font-size: 1.22rem; font-weight: 700; line-height: 1.22; letter-spacing: -0.015em; color: var(--ink); margin: 0 0 10px; }
+  .wb-card__summary { font-size: .96rem; line-height: 1.55; color: #57514a; margin: 0 0 20px; }
+  .wb-card__cta { margin-top: auto; display: inline-flex; align-items: center; gap: 7px; font-size: .95rem; font-weight: 700; color: var(--burgundy); }
   .wb-card__cta svg { transition: transform 0.18s ease; }
-  .wb-card:hover .wb-card__cta svg { transform: translateX(3px); }
-  .wb-card--featured { border-color: #e7c9a0; background: linear-gradient(180deg, #fffdf8, #ffffff); }
+  .wb-card:hover .wb-card__cta svg, .wb-feat:hover .wb-btn svg { transform: translateX(3px); }
 
-  .wb-foot { max-width: 760px; margin: 42px auto 0; text-align: center; }
+  .wb-card--past { background: #fffdf9; box-shadow: none; }
+  .wb-replay { display: inline-flex; align-items: center; gap: 7px; font-size: .74rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #5f5a54; background: #f3eee6; border-radius: 999px; padding: 5px 11px; }
+  .wb-replay svg { color: var(--burgundy); }
+
+  .wb-foot { max-width: 760px; margin: 52px auto 0; text-align: center; }
   .wb-foot p { color: var(--muted); font-size: 1rem; line-height: 1.6; margin: 0; }
   .wb-foot a { color: var(--burgundy); font-weight: 700; text-decoration: underline; }
 </style>
@@ -101,33 +112,85 @@
     </div>
   </section>
 
+  {{/* Upcoming sessions first (the flagship, hub_featured: true, as a wide
+       card), then everything that has run, newest first, as replays. "Has
+       run" is worked out at build time from webinar_end_date, so a session
+       moves to the replays on the first deploy after its evening. The GCSE
+       results webinar lives outside this section but is listed here too. */}}
+  {{ $all := slice }}
+  {{ range .Pages }}{{ $all = $all | append . }}{{ end }}
+  {{ with $resultsPage }}{{ $all = $all | append . }}{{ end }}
+  {{ $up := slice }}{{ $past := slice }}
+  {{ range $all }}
+    {{ $end := .Params.webinar_end_date | default .Params.webinar_date }}
+    {{ if or .Params.replay_youtube_id .Params.replay_video_id (and $end (lt (time $end) now)) }}{{ $past = $past | append . }}{{ else }}{{ $up = $up | append . }}{{ end }}
+  {{ end }}
+  {{ $up = sort $up "Params.webinar_date" }}
+  {{ $past = sort $past "Params.webinar_date" "desc" }}
+  {{ $feat := where $up "Params.hub_featured" true }}
+  {{ $rest := complement $feat $up }}
+  {{ $rest = sort $rest "Params.webinar_date" }}
+
   <section class="wb-list">
-    <div class="wb-grid">
+    <div class="wb-wrap">
 
-      {{/* Featured: GCSE results webinar (kept on its own page, own Lead Source) */}}
-      {{ if $resultsPage }}
-      <a class="wb-card wb-card--featured" href="{{ $resultsPage.RelPermalink }}">
-        <span class="wb-card__badge">{{ $calSvg | safeHTML }} {{ $resultsPage.Params.webinar_date_display | default "Monday 17 August 2026" }}</span>
-        <h2 class="wb-card__title">{{ $resultsPage.Params.card_title | default "GCSE Results Day Webinar" }}</h2>
-        <p class="wb-card__summary">A free live session for parents: what happens on results day, what the grades actually mean, and how to handle whatever the envelope says. Plus live Q&amp;A.</p>
-        <span class="wb-card__cta">Save my place {{ $arrowSvg | safeHTML }}</span>
+      {{ if $up }}<h2 class="wb-h2">Coming up</h2>{{ end }}
+
+      {{ range $feat }}
+      <a class="wb-feat" href="{{ .RelPermalink }}">
+        <div class="wb-feat__img">
+          {{ with .Params.hero_photo | default .Params.hero_portrait }}
+          {{ partial "responsive-image.html" (dict "src" . "alt" ($.Params.hero_photo_alt | default "") "loading" "eager" "widths" (slice 560 840 1120) "fallbackWidth" 840 "sizes" "(min-width: 820px) 540px, 100vw" "quality" 78) }}
+          {{ end }}
+        </div>
+        <div class="wb-feat__body">
+          <span class="wb-feat__flag">Our biggest parent evening of the year</span>
+          <h3 class="wb-feat__title">{{ .Params.hero_h1 | default .Title }}</h3>
+          {{ with .Params.hero_subtitle }}<p class="wb-feat__sub">{{ . }}</p>{{ end }}
+          <p class="wb-feat__summary">{{ .Params.card_summary | default .Description }}</p>
+          <p class="wb-feat__when">{{ .Params.webinar_date_display }}{{ with .Params.webinar_time_display }} · {{ . }}{{ end }}</p>
+          <span class="wb-btn">{{ .Params.cta_label | default "Save my place" }} {{ $arrowSvg | safeHTML }}</span>
+        </div>
       </a>
       {{ end }}
 
-      {{/* Webinars in this section, in date order */}}
-      {{ range sort .Pages "Params.webinar_date" }}
-      <a class="wb-card" href="{{ .RelPermalink }}">
-        <span class="wb-card__badge">{{ $calSvg | safeHTML }} {{ .Params.webinar_date_display | default "Date coming soon" }}</span>
-        <h2 class="wb-card__title">{{ .Params.card_title | default .Params.hero_h1 | default .Title }}</h2>
-        <p class="wb-card__summary">{{ .Params.card_summary | default .Params.hero_lead | default .Description }}</p>
-        <span class="wb-card__cta">{{ .Params.cta_label | default "Register" }} {{ $arrowSvg | safeHTML }}</span>
-      </a>
+      {{ with $rest }}
+      <div class="wb-grid">
+        {{ range . }}
+        <a class="wb-card" href="{{ .RelPermalink }}">
+          <div class="wb-card__top">
+            {{ if findRE `^[A-Z][a-z]+day [0-9]` (.Params.webinar_date_display | default "") }}{{ $t := time .Params.webinar_date }}<span class="wb-date" aria-hidden="true"><span class="wb-date__m">{{ $t.Format "Jan" }}</span><span class="wb-date__d">{{ $t.Format "2" }}</span></span>{{ end }}
+            <span class="wb-card__when"><b>{{ .Params.webinar_date_display | default "Date coming soon" }}</b>{{ .Params.webinar_time_display }}</span>
+            {{ with .Params.speaker_photo }}<img class="wb-card__face" src="{{ (strings.TrimPrefix "/" .) | relURL }}" alt="" width="46" height="46" loading="lazy" decoding="async">{{ end }}
+          </div>
+          <h3 class="wb-card__title">{{ .Params.card_title | default .Params.hero_h1 | default .Title }}</h3>
+          <p class="wb-card__summary">{{ .Params.card_summary | default .Params.hero_lead | default .Description }}</p>
+          <span class="wb-card__cta">{{ .Params.cta_label | default "Save my place" }} {{ $arrowSvg | safeHTML }}</span>
+        </a>
+        {{ end }}
+      </div>
       {{ end }}
 
-    </div>
+      {{ with $past }}
+      <h2 class="wb-h2 wb-h2--past">Watch the replays</h2>
+      <div class="wb-grid wb-grid--3">
+        {{ range . }}
+        <a class="wb-card wb-card--past" href="{{ .RelPermalink }}">
+          <div class="wb-card__top">
+            <span class="wb-replay"><svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Replay</span>
+            {{ with .Params.speaker_photo }}<img class="wb-card__face" src="{{ (strings.TrimPrefix "/" .) | relURL }}" alt="" width="46" height="46" loading="lazy" decoding="async">{{ end }}
+          </div>
+          <h3 class="wb-card__title">{{ .Params.card_title | default .Params.hero_h1 | default (replace .Title ": Parent Webinar Replay" "") }}</h3>
+          <p class="wb-card__summary">{{ .Params.replay_summary | default .Params.card_summary | default .Description }}</p>
+          <span class="wb-card__cta">Watch the replay {{ $arrowSvg | safeHTML }}</span>
+        </a>
+        {{ end }}
+      </div>
+      {{ end }}
 
-    <div class="wb-foot">
-      <p>Not sure which one fits? <a href="{{ "book-a-call/" | relURL }}">Book a free consultation call</a> and we'll point you to the right session, or talk through what your child needs before any tutor is suggested.</p>
+      <div class="wb-foot">
+        <p>Not sure which one fits? <a href="{{ "book-a-call/" | relURL }}">Book a free consultation call</a> and we'll point you to the right session, or talk through what your child needs before any tutor is suggested.</p>
+      </div>
     </div>
   </section>
 

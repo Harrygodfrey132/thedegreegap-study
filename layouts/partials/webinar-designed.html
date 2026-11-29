@@ -3,6 +3,8 @@
   the standard template. Chosen with design: in the page's front matter:
 
     portrait    a framed photo of the speaker, light paper, serif
+    summit      a flagship evening: big serif title, a ticket of facts, a
+                wide photo of the speakers and a row of proof under the hero
 
   static/css/webinar-designs.css styles it (.wd--<design>), so another design
   can reuse this markup. The form is the standard partial, so registration
@@ -12,12 +14,21 @@
     hero_facts      "Label|Value" rows (When, Where, Cost)
     hero_portrait   tall photo of the speaker (4:5)
     speaker_url     link under the speaker's background
+    speaker_short   how the about section names them ("Harry and Joe");
+                    defaults to the first word of speaker_name
+    hero_subtitle   a line under the title, in italic
+    hero_photo      a wide photo shown under the facts, with
+                    hero_photo_alt and hero_photo_caption
+    hero_proof      "Big|small" rows in a band under the hero
+    schools_*       the ready-made school email and website text
+                    (partials/webinar-schools.html), straight after the hero
+    mid_cta_1, mid_cta_1_label   a route back to the form after the reviews
     note_*          see partials/webinar-note.html
 */}}
 {{ $p := .page }}
 {{ $d := $p.Params.design }}
 {{ $name := $p.Params.speaker_name }}
-{{ $first := index (split $name " ") 0 }}
+{{ $first := $p.Params.speaker_short | default (index (split $name " ") 0) }}
 
 <div class="wd wd--{{ $d }}">
 
@@ -32,6 +43,7 @@
       <div class="wd-copy">
         <p class="wd-eyebrow">{{ .eyebrow }}</p>
         <h1 class="wd-title">{{ .h1 }}</h1>
+        {{ with $p.Params.hero_subtitle }}<p class="wd-subtitle">{{ . }}</p>{{ end }}
         <p class="wd-lead">{{ .lead }}</p>
         {{ with $p.Params.hero_facts }}
         <dl class="wd-facts">
@@ -39,6 +51,12 @@
         </dl>
         {{ end }}
         {{ with $p.Params.hero_replay_note }}<p class="wd-small">{{ . | safeHTML }}</p>{{ end }}
+        {{ with $p.Params.hero_photo }}
+        <figure class="wd-photo">
+          {{ partial "responsive-image.html" (dict "src" . "alt" ($p.Params.hero_photo_alt | default $name) "loading" "eager" "widths" (slice 480 720 960 1200) "fallbackWidth" 960 "sizes" "(min-width: 1000px) 560px, 100vw" "quality" 80) }}
+          {{ with $p.Params.hero_photo_caption }}<figcaption>{{ . | safeHTML }}</figcaption>{{ end }}
+        </figure>
+        {{ end }}
       </div>
     </header>
 
@@ -62,7 +80,15 @@
     </div>
   </div>
 
+  {{ with $p.Params.hero_proof }}
+  <ul class="wd-proof">
+    {{ range . }}{{ $b := split . "|" }}<li><b>{{ index $b 0 }}</b>{{ if gt (len $b) 1 }}<span>{{ index $b 1 }}</span>{{ end }}</li>{{ end }}
+  </ul>
+  {{ end }}
+
   <div class="wd-rest">
+
+    {{ if eq $p.Params.schools_position "top" }}<div class="wd-schools">{{ partial "webinar-schools.html" $p }}</div>{{ end }}
 
     {{ with $p.Params.note_paragraphs }}
     <section class="wd-sec wd-note">
@@ -90,6 +116,13 @@
         {{ with $p.Params.takeaway }}<p class="wd-takeaway">{{ . }}</p>{{ end }}
       </div>
     </section>
+
+    {{/* Any markdown body (a panel of speakers, say) sits after the agenda. */}}
+    {{ with $p.Content }}
+    <section class="wd-sec wd-body">
+      <div class="wd-in">{{ . }}</div>
+    </section>
+    {{ end }}
 
     {{ with $p.Params.speaker_lead }}
     <section class="wd-sec wd-about">
@@ -122,6 +155,13 @@
         </div>
       </div>
     </section>
+    {{ end }}
+
+    {{ with $p.Params.mid_cta_1 }}
+    <div class="wd-jump">
+      <p>{{ . }}</p>
+      <a href="#register" class="wd-btn">{{ $p.Params.mid_cta_1_label | default "Save my place" }}</a>
+    </div>
     {{ end }}
 
     {{ if or $p.Params.included_families $p.Params.included_schools }}
