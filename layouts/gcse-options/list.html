@@ -36,6 +36,8 @@
         <p class="go-hero__lead">{{ $p.hero_lead }}</p>
         <p class="go-hero__links">
           <a href="#how-options-work">How options usually work</a>
+          {{ if $p.list_groups }}<a href="#options-list">The GCSE options list</a>{{ end }}
+          {{ if $p.choose_steps }}<a href="#how-to-choose">How to choose</a>{{ end }}
           {{ if $answered }}<a href="#subjects">Jump to a subject</a>{{ end }}
         </p>
       </div>
@@ -59,6 +61,49 @@
       </ul>
     </div>
   </section>
+
+  {{/* The list of subjects schools usually offer, and how to choose between
+       them. Both are optional. Each line is "Bold opening|the rest", and the
+       rest is markdown, so it can link to a subject's answers or a guide. */}}
+  {{ with $p.list_groups }}
+  <section class="go-primer go-primer--ruled" id="options-list">
+    <div class="go-wrap">
+      <h2>{{ $p.list_heading }}</h2>
+      {{ with $p.list_sub }}<p class="go-sub">{{ $.RenderString . }}</p>{{ end }}
+      <ul class="go-primer__list">
+        {{ range . }}{{ $b := split . "|" }}
+        <li><b>{{ index $b 0 }}</b> {{ if gt (len $b) 1 }}{{ $.RenderString (index $b 1) }}{{ end }}</li>
+        {{ end }}
+      </ul>
+      {{ with $p.list_note }}<p class="go-note">{{ $.RenderString . }}</p>{{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with $p.choose_steps }}
+  <section class="go-primer go-primer--ruled" id="how-to-choose">
+    <div class="go-wrap">
+      <h2>{{ $p.choose_heading }}</h2>
+      {{ with $p.choose_sub }}<p class="go-sub">{{ $.RenderString . }}</p>{{ end }}
+      <ol class="go-steps">
+        {{ range . }}{{ $b := split . "|" }}
+        <li><b>{{ index $b 0 }}</b> {{ if gt (len $b) 1 }}{{ $.RenderString (index $b 1) }}{{ end }}</li>
+        {{ end }}
+      </ol>
+      {{ with $p.tools }}
+      {{/* Two free next steps: "Link text|/url/|one line about it". */}}
+      <div class="go-tools">
+        {{ range . }}{{ $t := split . "|" }}
+        <div class="go-tools__item">
+          <a href="{{ partial "url.html" (index $t 1) }}">{{ index $t 0 }} <span aria-hidden="true">&rarr;</span></a>
+          {{ if gt (len $t) 2 }}<p>{{ index $t 2 }}</p>{{ end }}
+        </div>
+        {{ end }}
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
 
   <section class="go-subjects" id="subjects">
     <div class="go-wrap">

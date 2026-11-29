@@ -25,6 +25,9 @@
       {{ with .Params.author_role }}<span class="post-header__role">, {{ . }}</span>{{ end }}
       {{ if and .Params.author (not .Date.IsZero) }}<span class="post-header__byline-sep" aria-hidden="true">&middot;</span>{{ end }}
       {{ if not .Date.IsZero }}{{ .Date.Format "2 January 2006" }}{{ end }}
+      {{/* updated: in the front matter, for a post that has been rewritten
+           since it was published. The publish date stays as it was. */}}
+      {{ with .Params.updated }}<span class="post-header__byline-sep" aria-hidden="true">&middot;</span>Updated {{ (time.AsTime .).Format "2 January 2006" }}{{ end }}
       <span class="post-header__byline-sep" aria-hidden="true">&middot;</span>
       <span class="post-header__reading-time">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
@@ -63,7 +66,12 @@
        Meta tags (Partnerships, Announcements, News) intentionally have no mapping
        so a partnership post doesn't get unrelated location pages tacked on.
        ================================================= */}}
-  {{ $manual := .Params.related_links | default slice }}
+  {{/* A hand-picked link to a blog post that is scheduled but not live yet
+       is left out until it is (see _markup/render-link.html). */}}
+  {{ $manual := slice }}
+  {{ range (.Params.related_links | default slice) }}
+    {{ if or (not (strings.HasPrefix .url "/blog/")) (site.GetPage (strings.TrimSuffix "/" .url)) }}{{ $manual = $manual | append . }}{{ end }}
+  {{ end }}
   {{ $manualUrls := slice }}
   {{ range $manual }}{{ $manualUrls = $manualUrls | append .url }}{{ end }}
 

@@ -1,5 +1,21 @@
 {{- /* Route markdown links through the shared URL resolver so site-root paths
-       survive being served from a subdirectory. See partials/url.html. */ -}}
-<a href="{{ partial "url.html" .Destination }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix .Destination "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+       survive being served from a subdirectory. See partials/url.html.
+
+       A link to a blog post that is not in the build yet is written as plain
+       text. Posts are scheduled by giving them a future date, and Hugo leaves
+       them out until then, so a link to one from a page that is already live
+       would be a 404. It turns into a link by itself on the first deploy
+       after the post's date. Only /blog/ paths are checked. */ -}}
+{{- $dest := .Destination -}}
+{{- $live := true -}}
+{{- if strings.HasPrefix $dest "/blog/" -}}
+  {{- $path := strings.TrimSuffix "/" (index (split (index (split $dest "#") 0) "?") 0) -}}
+  {{- if not (site.GetPage $path) -}}{{- $live = false -}}{{- end -}}
+{{- end -}}
+{{- if $live -}}
+<a href="{{ partial "url.html" $dest }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix $dest "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- else -}}
+{{ .Text | safeHTML }}
+{{- end -}}
 {{- /* Nothing may follow the link, not even the file's last newline: it came
        out as a space before any comma or full stop after a link. */ -}}
