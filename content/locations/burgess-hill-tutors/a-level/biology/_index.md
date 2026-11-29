@@ -1,0 +1,53 @@
+---
+title: "Burgess Hill A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Year 12 Biology forgotten by the Year 13 mocks? Online A-Level Biology tutoring for Burgess Hill sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Burgess Hill"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Burgess Hill Students"
+hero_lead: "Your child learnt Year 12 Biology properly, then the Year 13 mock asks about the immune system or gas exchange and it's half gone. Our A-Level Biology tutors for Burgess Hill students keep the whole course alive, not just this term's topic."
+angle_eyebrow: "THE TOPICS FROM YEAR 12"
+angle_heading: "Why Forgotten Year 12 Topics Cost Burgess Hill Students A-Level Biology Marks"
+angle_body_1: "A-Level Biology is examined at the end of Year 13, and the papers draw on everything from the first week of Year 12. That's a lot of content to hold at once. Students tend to revise what they've just been taught, so by the mocks the early topics have faded: biological molecules, cells, transport. Synoptic questions that link several topics make it worse, because they need the old material to be ready to use, not just recognisable."
+angle_body_2: "The tutor builds short, regular recall into every lesson: ten minutes of questions on a Year 12 topic before the new work starts, rotating through the course. Then it's application and data questions from your child's board, where the old content has to be used in a new context. For a Burgess Hill student thinking about medicine, nursing, vet science or biomedical courses, the grade in Biology is often the one universities look at hardest."
+angle_image: "/images/human-anatomy-model.jpg"
+angle_image_alt: "A human anatomy model, as used to revise A-Level Biology physiology"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, a Parent, posted on Google: “Degree Gap helped my kid go from Cs to As”. Which subjects isn't said."
+schools:
+  - "St Paul's Catholic College"
+  - "Burgess Hill Girls"
+  - "Hurstpierpoint College"
+  - "Haywards Heath College"
+  - "BHASVIC"
+steps_heading: "How a Burgess Hill sixth former gets going with A-Level Biology"
+steps_lead: "Applying for medicine, nursing or vet science? Mention the deadlines on the call. Tutor profiles normally land the next day."
+steps:
+  - title: "Talk it through with us"
+    body: "Thirty minutes or so with Harry or Joe, free. We'll want the board, the year group, the Year 12 topics that feel furthest away, and what your child wants to study after."
+  - title: "Meet two or three tutors"
+    body: "Each profile is a Biology tutor who teaches your child's specification. A free 15-minute video call with the one you like happens before you pay anything."
+  - title: "An hour every week"
+    body: "On Lessonspace, with pathways and diagrams sketched on the shared whiteboard and ten minutes of old-topic recall to start. Every session is recorded. From £37 an hour, no contract."
+faqs:
+  - q: "How should my child revise so much Biology content?"
+    a: "Little and often, across the whole course, rather than one topic at a time in a rush before the exam. Short recall questions spread over weeks work far better than rereading notes. A tutor builds that into every lesson so it happens without a fight."
+  - q: "Will this help with a medicine, nursing or vet application?"
+    a: "With the Biology grade, yes, and that's usually the first thing these courses check. Each university sets its own subject, grade and test requirements, so look those up first and tell us what they are."
+  - q: "What makes a good Biology tutor?"
+    a: "Patience with a big syllabus, and the ability to explain something like the immune response simply. Harry or Joe interview every applicant, about 3% are taken on, and all have two or more years of tutoring."
+  - q: "What does an A-Level Biology lesson cost?"
+    a: "From £37 an hour, with the rate fixed before the first session. Recall questions in between and the recording are included, and you can pause with a day or two's notice."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

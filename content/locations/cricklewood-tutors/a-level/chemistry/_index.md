@@ -1,0 +1,53 @@
+---
+title: "Cricklewood A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Is organic chemistry turning into a list of reactions to memorise? Online A-Level Chemistry tutoring for Cricklewood sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Cricklewood"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Cricklewood Students"
+hero_lead: "There's a flashcard for every organic reaction, and then a question asks how to turn one compound into another in three steps and the cards are no help at all. We find A-Level Chemistry tutors for Cricklewood students who teach organic as patterns that link up."
+angle_eyebrow: "THE SYNTHESIS ROUTES"
+angle_heading: "Organic Chemistry: Where Cricklewood Sixth Formers Often Come Unstuck"
+angle_body_1: "Organic chemistry is where lots of sixth formers start to struggle, usually towards the end of Year 12. There are dozens of reactions, each with its own conditions and reagents, and the instinct is to learn them as one long list. That works for a while. Then the exam asks for a mechanism with every curly arrow in the right place, or a synthesis route linking three reactions, and a pile of separate facts doesn't show your child the path."
+angle_body_2: "The reactions get sorted by what's happening underneath, so your child learns a few mechanism types properly and sees the rest as variations on them. Curly arrows are drawn on the shared whiteboard until they're second nature, and every reaction goes on one map, which turns a synthesis question into finding a route. Physical chemistry calculations are kept going alongside, with questions from your child's board each week. Medicine, dentistry and pharmacy usually want Chemistry, so for plenty of Cricklewood families this grade matters well beyond the subject."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware on a lab bench for an A-Level Chemistry practical"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "“Degree Gap helped my kid go from Cs to As”, wrote Alexander, a Parent, on Google. Which subjects isn't stated."
+schools:
+  - "Hampstead School"
+  - "Clarion School"
+  - "Hendon School"
+  - "Queens Park Community School"
+  - "The Henrietta Barnett School"
+steps_heading: "How Chemistry lessons begin for a Cricklewood sixth former"
+steps_lead: "Have the last test paper to hand when we talk, if you can. We aim to have profiles with you the following day."
+steps:
+  - title: "Ring us first"
+    body: "Harry or Joe will talk it through with you for around half an hour, free. We'll ask about the board, the year group, which of organic, physical and inorganic is weakest, and what your child wants to do afterwards."
+  - title: "Meet a couple of tutors on paper"
+    body: "You'll get two or three Chemistry profiles, all from tutors who've taught that specification. A free 15-minute video call with your first choice comes next, and you pay nothing until after it."
+  - title: "Lessons on a set evening"
+    body: "One hour a week on Lessonspace, with mechanisms and reaction maps built up on a shared whiteboard and a recording of every lesson. Prices start at £37 an hour, and there's nothing to sign."
+faqs:
+  - q: "What's the best way to revise organic chemistry?"
+    a: "Learn a few mechanism types really well instead of memorising each reaction on its own. Once your child can see why a reaction happens, the conditions and products make sense and stick. One big map of how the functional groups connect is the best help for synthesis questions."
+  - q: "Do lessons cover the required practicals?"
+    a: "The written side of them, yes. Papers ask about methods, results and sources of error, so those questions come up in lessons regularly and the details stay fresh."
+  - q: "What sort of person teaches Chemistry for you?"
+    a: "Graduates and university students with two or more years' tutoring behind them, each spoken to by Harry or Joe. Only about 3 in every 100 applicants get through. We want people who can make a mechanism clear to a sixth former who's lost."
+  - q: "What do A-Level Chemistry lessons cost?"
+    a: "Prices start at £37 an hour, agreed before you book. You're paying for the lesson, practice in between and the recording, and you can stop when you like."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

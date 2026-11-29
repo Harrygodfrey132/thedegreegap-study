@@ -1,0 +1,53 @@
+---
+title: "Burgess Hill A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Are organic mechanisms and synthesis routes the sticking point? Online A-Level Chemistry tutoring for Burgess Hill sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Burgess Hill"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Burgess Hill Students"
+hero_lead: "Your child can draw each mechanism from the textbook, then a question asks how to turn one compound into another in three steps and nothing connects. Our A-Level Chemistry tutors for Burgess Hill students teach organic chemistry as a map, not a list."
+angle_eyebrow: "FROM A LIST TO A MAP"
+angle_heading: "Why Organic Chemistry Costs Burgess Hill Students A-Level Chemistry Marks"
+angle_body_1: "Organic chemistry is where a lot of A-Level Chemistry students hit a wall. Each reaction makes sense on its own, but there are dozens of them, with conditions, reagents and curly arrows that all have to be exact. Then the exam asks for a synthesis route, or the product of a reaction your child has never seen, and a memorised list doesn't help. Students who did well at GCSE by learning facts carefully find this a real change in Year 12 and 13."
+angle_body_2: "The tutor groups the reactions by mechanism type, so your child sees that most of organic chemistry is a few patterns repeated. They draw a reaction map together on the shared whiteboard, linking functional groups with reagents and conditions, and practise route questions from your child's board until working backwards from the product feels natural. The calculations in physical chemistry get regular practice too. Chemistry is usually required for medicine, pharmacy and dentistry, so for many Burgess Hill students the grade matters well beyond the subject."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware on a lab bench for an A-Level Chemistry organic practical"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna, Parent of A-Level Student, said on Google that the lessons helped “turn E and U grades into 3 C grades”. Which subjects isn't stated."
+schools:
+  - "St Paul's Catholic College"
+  - "Burgess Hill Girls"
+  - "Hurstpierpoint College"
+  - "Haywards Heath College"
+  - "BHASVIC"
+steps_heading: "How a Burgess Hill sixth former gets going with A-Level Chemistry"
+steps_lead: "Let us know the board, and which part of the last test went worst. Tutor profiles normally land the next day."
+steps:
+  - title: "Talk it through with us"
+    body: "Half an hour on the phone with Harry or Joe, free. We'll want the board, the year group, whether organic, physical or inorganic is the weak spot, and what your child hopes to study next."
+  - title: "Meet two or three tutors"
+    body: "Each profile is a Chemistry tutor who teaches your child's specification. A free 15-minute video call with the favourite comes before you pay a thing."
+  - title: "An hour every week"
+    body: "On Lessonspace, building a reaction map on the shared whiteboard a little more each week. Every session is recorded. From £37 an hour, with nothing to sign."
+faqs:
+  - q: "How can my child remember all the organic reactions?"
+    a: "By seeing the patterns. Most reactions fall into a handful of mechanism types, and once those are clear, the details hang off them. A reaction map, practised from memory each week, does more than pages of notes."
+  - q: "What about the questions on practicals?"
+    a: "They come up on the written papers, asking about apparatus, results and what could go wrong. A tutor slips a few into most lessons so your child doesn't have to relearn them all in May."
+  - q: "What makes a good Chemistry tutor?"
+    a: "Someone who can explain a mechanism to a confused student without just drawing it again. Harry or Joe interview every applicant, about 3% are taken on, and all have two or more years of tutoring."
+  - q: "What does an A-Level Chemistry lesson cost?"
+    a: "From £37 an hour, with the rate fixed before the first session. Practice questions in between and the recording are included, and you can stop whenever you want."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

@@ -1,0 +1,53 @@
+---
+title: "West Byfleet A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Losing the thread halfway through long Chemistry calculations? Online A-Level Chemistry tutoring for West Byfleet sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "West Byfleet"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for West Byfleet Students"
+hero_lead: "Your child can follow each step of a pH calculation in class, then a Year 13 question strings four steps together and they lose the thread at the second. Our A-Level Chemistry tutors for West Byfleet students slow the calculations down until every step makes sense."
+angle_eyebrow: "FOUR STEPS, ONE SLIP"
+angle_heading: "Why Long Calculations Trip Up West Byfleet Students in A-Level Chemistry"
+angle_body_1: "Physical chemistry is where a lot of A-Level students start to struggle. Buffer pH, equilibrium constants and enthalpy cycles all ask for several calculations in a row, each depending on the one before. A unit slip or a misread mole ratio early on can cost the marks that follow. Students who did well at GCSE by learning one method per question type can find these hard, because the questions no longer arrive in a familiar shape."
+angle_body_2: "The tutor teaches a written routine: what you're given, what you're finding, and each step on its own line with units. They practise it on past questions from your child's board until it's automatic, and go back to the GCSE basics underneath, moles and rearranging, when those turn out to be the real problem. Organic mechanisms get the same patient treatment if they're a worry too. We match the specification first, whether your child is at Fullbrook 6, St John the Baptist or an independent sixth form."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "A burette and flask set up for an A-Level Chemistry titration"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "From Cs to As: Alexander, a Parent, wrote on Google that “Degree Gap helped my kid go from Cs to As”. The review doesn't say which subjects."
+schools:
+  - "Fullbrook School"
+  - "St John the Baptist School"
+  - "Woking College"
+  - "St George's College"
+  - "Sir William Perkins's School"
+steps_heading: "A-Level Chemistry lessons for a West Byfleet student, step by step"
+steps_lead: "If there's a test paper with the calculations marked, that's the most useful thing to send."
+steps:
+  - title: "A free call about your child"
+    body: "A free call with Harry or Joe, around half an hour. We'll ask which board, which year, and whether it's physical, organic or inorganic chemistry that's slipping."
+  - title: "Choose your tutor"
+    body: "Two or three Chemistry tutor profiles within 24 hours, matched to your child's board. Your child has a free 15-minute video call with the one you choose before anything's paid."
+  - title: "Weekly lessons"
+    body: "An hour a week on Lessonspace, with calculations worked line by line on a shared whiteboard and a replay to look back on. From £37 an hour, no contract."
+faqs:
+  - q: "Why is A-Level Chemistry so much harder than GCSE?"
+    a: "Mostly because the questions join ideas together. At GCSE a calculation usually had one or two steps; at A-Level it can have five, and the explanation questions expect precise language. Small GCSE gaps, often with moles, start costing marks everywhere. A tutor finds and closes them early."
+  - q: "Which exam board do West Byfleet's nearby sixth forms use for A-Level Chemistry?"
+    a: "It varies. Fullbrook 6 uses Edexcel, while others use AQA or OCR, and the three are organised quite differently. We confirm the specification on the call and match a tutor to it."
+  - q: "Can a tutor help with organic mechanisms?"
+    a: "Yes. Mechanisms look like a lot to memorise, but they follow a small number of patterns, and once your child sees those, new ones make sense. A tutor draws them out together on the whiteboard until the curly arrows feel logical, not random."
+  - q: "How much do A-Level Chemistry lessons cost?"
+    a: "From £37 an hour, with the rate agreed before you book. Every lesson is recorded. There's no contract, and you can stop at any point."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

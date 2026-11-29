@@ -1,0 +1,53 @@
+---
+title: "West Byfleet A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Good theory, but the answers ignore the extract? Online A-Level Economics tutoring for West Byfleet sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "West Byfleet"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for West Byfleet Students"
+hero_lead: "Your child knows the theory, then writes an answer that could be about any economy in any year, and the marks for using the extract never come. Our A-Level Economics tutors for West Byfleet students teach them to answer the question in front of them."
+angle_eyebrow: "USE THE EXTRACT"
+angle_heading: "Why West Byfleet Students Miss A-Level Economics Marks for Applying the Data"
+angle_body_1: "Most A-Level Economics papers hand your child extracts and data, then ask questions about them. Marks are set aside for application: using the figures and the situation on the page, not just textbook theory. Capable students often write a perfectly good answer from memory that never mentions the extract, and the mark scheme can't reward what isn't there. Diagrams cause a similar problem when they're drawn neatly and never referred to again."
+angle_body_2: "The tutor teaches your child to read the extract with a pen, marking two or three facts they'll use before writing a word. Each paragraph then has to touch the data at least once. Essays get the same treatment, with evaluation that weighs the evidence in this case, not a general list of pros and cons. Harry, who co-founded The Degree Gap, tutors A-Level Economics himself. Whether your child is at Fullbrook 6, which uses Edexcel, or another sixth form, we match the specification first."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Economics diagrams and notes on a chalkboard"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "From an E to a B: Keira, A-Level Student, wrote on Google that tutoring helped “increase my grades from an E to a B”. The subject isn't named."
+schools:
+  - "Fullbrook School"
+  - "St John the Baptist School"
+  - "Woking College"
+  - "St George's College"
+  - "Sir William Perkins's School"
+steps_heading: "Starting A-Level Economics lessons for a West Byfleet student"
+steps_lead: "Send a marked data-response answer if you have one. Profiles usually follow within a day."
+steps:
+  - title: "A free call about your child"
+    body: "About half an hour with Harry or Joe, free. We'll ask which board, which year, and whether the data questions or the essays are losing more marks."
+  - title: "Choose your tutor"
+    body: "Two or three Economics tutor profiles within 24 hours, matched to your child's specification. Your child meets the one you like on a free 15-minute video call before you pay."
+  - title: "Weekly lessons"
+    body: "Weekly lessons on Lessonspace, with extracts annotated and diagrams drawn on a shared screen, and a replay afterwards. From £37 an hour, no contract."
+faqs:
+  - q: "What does 'application' mean in an A-Level Economics mark scheme?"
+    a: "It means using the case in front of you. If the extract is about a rise in train fares, an answer that names the figures and the passengers affected earns application marks; the same theory written about markets in general doesn't. It's one of the quickest areas for a tutor to improve, because it's a habit, not new content."
+  - q: "My child is good at Maths. Will that help with Economics?"
+    a: "A little, with the calculations and the data. But most of the marks are for written argument: explaining a chain of causes and weighing up how far it holds. Strong mathematicians sometimes need the most help with that part."
+  - q: "Who tutors A-Level Economics for West Byfleet students?"
+    a: "Tutors interviewed by Harry or Joe, each with at least two years' tutoring, and only about 3% of applicants are accepted. Harry, our co-founder, studied at LSE and tutors Economics himself."
+  - q: "How much do A-Level Economics lessons cost?"
+    a: "From £37 an hour, agreed before anything is booked, with essay feedback between lessons included. No contract."
+reviews:
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

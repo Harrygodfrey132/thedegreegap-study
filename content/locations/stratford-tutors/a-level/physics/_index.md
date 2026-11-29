@@ -1,0 +1,53 @@
+---
+title: "Stratford A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Are logs and exponentials tripping up A-Level Physics? Online A-Level Physics tutoring for students in Stratford, east London, matched to the board. From £37."
+layout: "level-subject"
+location: "Stratford"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Stratford Students"
+hero_lead: "Your child follows the physics of radioactive decay and capacitors in class, then the exam wants a log graph and a half-life from its gradient, and it all goes wrong. Our A-Level Physics tutors for Stratford students make the maths inside Physics feel ordinary."
+angle_eyebrow: "WHEN PHYSICS BECOMES MATHS"
+angle_heading: "Why the Maths Costs Stratford Students A-Level Physics Marks"
+angle_body_1: "A-Level Physics leans on maths more heavily as the course goes on. Exponential decay in capacitors and radioactivity, logarithmic graphs, resolving vectors, circular motion and simple harmonic motion all need the maths to be fluent before the physics makes sense. Students who aren't taking A-Level Maths, or who are but are a step behind in it, often understand the ideas perfectly and still drop the marks on the working."
+angle_body_2: "The tutor separates the two problems. First they practise the maths skill on its own, on the shared whiteboard, until it's routine. Then they bring it back into Physics questions from your child's board, so the physics and the maths get used together. Written explanations get attention too, because loosely worded answers lose marks against a precise mark scheme. For a Stratford student aiming at engineering or physics at a competitive university, both matter."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A calculator and diagram for an A-Level Physics calculation"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, a Parent, said on Google that “Degree Gap helped my kid go from Cs to As”. Which subjects isn't said."
+schools:
+  - "London Academy of Excellence"
+  - "Brampton Manor Academy"
+  - "Newham Collegiate Sixth Form Centre"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+steps_heading: "What happens first for a Stratford student taking A-Level Physics"
+steps_lead: "Tell us whether A-Level Maths is one of the other subjects. You'll normally see tutor profiles the next day."
+steps:
+  - title: "A half-hour chat"
+    body: "Harry or Joe will ask, for free, which board, which year, which topics went worst, and how comfortable your child feels with logs and exponentials."
+  - title: "Pick from a shortlist"
+    body: "Two or three profiles, each a Physics tutor who knows the right specification. A free 15-minute video call with your favourite comes before any booking."
+  - title: "Weekly sessions"
+    body: "Maths skills first, then the Physics questions that use them, all on a shared Lessonspace whiteboard. Every session is recorded. From £37 an hour."
+faqs:
+  - q: "My child doesn't take A-Level Maths. Is that a problem for Physics?"
+    a: "Not a serious one. The maths in A-Level Physics is a defined set of skills, including logarithms and exponentials, and a tutor can teach exactly those. Students without A-Level Maths just need to practise them a little more."
+  - q: "Can a tutor help with the written explanation questions?"
+    a: "Yes. Explanation questions are marked against specific points, and students often know the physics but leave out a step. A tutor uses real mark schemes so your child learns what a full answer includes."
+  - q: "What makes a good Physics tutor?"
+    a: "Someone who can explain exponential decay without hiding behind the equations. Harry or Joe interview every applicant, roughly 3% get through, and each has two years or more of tutoring behind them."
+  - q: "What will A-Level Physics lessons cost?"
+    a: "From £37 an hour, and you'll know the exact rate before booking. That covers the lesson, practice in between and the recording. There's no contract."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Maureen|Student|The Degree gap actually made tutoring approachable. It's the worst feeling when you are struggling, frustrated and feel helpless. I was matched with a great tutor who always made time for me. The software made it easy to navigate topics I found difficult. Having that reliable support was critical to my much improved grades. Thank you so much!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

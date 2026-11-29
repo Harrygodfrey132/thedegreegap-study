@@ -1,0 +1,53 @@
+---
+title: "Stratford A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Small algebra slips costing big A-Level Maths marks? Online A-Level Maths tutoring for students in Stratford, east London, by board. From £37 an hour."
+layout: "level-subject"
+location: "Stratford"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Stratford Students"
+hero_lead: "Your child understands the integration perfectly well, then a dropped minus sign three lines in turns a full-mark answer into two marks. Our A-Level Maths tutors for Stratford students make the algebra underneath fast and reliable."
+angle_eyebrow: "THE ALGEBRA UNDERNEATH"
+angle_heading: "Why Shaky Algebra Costs Stratford Students A-Level Maths Marks"
+angle_body_1: "At GCSE, algebra was usually the question. At A-Level it's the tool inside every question, from differentiation to vectors to the binomial expansion. Students who were strong at GCSE, including plenty at Stratford's selective sixth forms, can carry small weaknesses with fractions, indices or factorising that never mattered before. Now they show up everywhere, and under time pressure the slips multiply. The topic gets the blame, when the real problem is two lines earlier."
+angle_body_2: "The tutor watches your child work on the shared whiteboard and spots the slips as they happen, then sets short, targeted practice on exactly that skill. Alongside it, they work through full questions from your child's board, so the fixes get used where they count. Students taking Further Maths as well benefit twice, because the same algebra runs through both."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Close-up of A-Level Maths algebra and calculus working"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna, Parent of A-Level Student, posted on Google that a son's “E and U grades” became “3 C grades”. Which subjects isn't stated."
+schools:
+  - "London Academy of Excellence"
+  - "Brampton Manor Academy"
+  - "Newham Collegiate Sixth Form Centre"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+steps_heading: "What happens first for a Stratford student taking A-Level Maths"
+steps_lead: "If there's Further Maths on the timetable too, say so on the call. You'll normally see tutor profiles the next day."
+steps:
+  - title: "A half-hour chat"
+    body: "Harry or Joe will ask, for free, which board, which year, which topics hurt most on the last paper, and whether the marks went on method or on slips."
+  - title: "Pick from a shortlist"
+    body: "Two or three profiles, each a tutor who teaches the right specification. A 15-minute video call with your favourite is free and happens before any booking."
+  - title: "Weekly sessions"
+    body: "Your child writes every line on a shared Lessonspace whiteboard so the tutor can catch slips live, and each session is recorded. From £37 an hour, and you can stop at any point."
+faqs:
+  - q: "My child got a 9 in GCSE Maths. Why is A-Level so hard?"
+    a: "Because the pace and the algebra both step up at once. A grade 9 shows real ability, but A-Level expects every algebraic step to be quick and accurate, inside much longer problems. A tutor finds the small weaknesses early, before they affect predicted grades."
+  - q: "Can the same tutor do Maths and Further Maths?"
+    a: "Often, and it can work well, because the algebra overlaps. Let us know the board and the optional Further Maths modules and we'll only suggest tutors who've taught those."
+  - q: "What makes a good A-Level Maths tutor?"
+    a: "Someone who notices why a student keeps slipping, not just what the right answer is. Harry or Joe interview every applicant, roughly 3% get through, and each has two years or more of tutoring behind them."
+  - q: "What will A-Level Maths lessons cost?"
+    a: "From £37 an hour, and you'll know the exact rate before booking. That covers the lesson, practice in between and the recording. You pay as you go."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

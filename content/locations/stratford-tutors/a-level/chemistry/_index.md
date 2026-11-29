@@ -1,0 +1,53 @@
+---
+title: "Stratford A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Are pH, buffers and equilibrium calculations falling apart in Year 13? Online A-Level Chemistry tutoring for students in Stratford, east London. From £37."
+layout: "level-subject"
+location: "Stratford"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Stratford Students"
+hero_lead: "Year 12 Chemistry went fine, then Year 13 brings buffer calculations and equilibrium constants and the marks start leaking. Our A-Level Chemistry tutors for Stratford students break the long calculations into steps that hold up under pressure."
+angle_eyebrow: "THE YEAR 13 CALCULATIONS"
+angle_heading: "Why Physical Chemistry Calculations Cost Stratford Students A-Level Marks"
+angle_body_1: "Year 13 physical chemistry asks a lot of the maths: pH of weak acids and buffers, equilibrium constants in terms of concentration and pressure, entropy and free energy. Each question runs over several steps, units have to be tracked carefully, and logarithms turn up just when students thought they'd escaped them. One slip early on, and every later mark goes with it. It catches out plenty of students who found Year 12 comfortable."
+angle_body_2: "The tutor takes one calculation type at a time and writes out each step on the shared whiteboard, with units, then sets mixed questions from your child's board so they practise recognising which method a question needs. Organic and inorganic chemistry get their turn too. Chemistry is required for medicine and dentistry almost everywhere, and medical schools usually want a high grade in it."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A periodic table and beaker for an A-Level Chemistry calculation"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, a Parent, wrote in a Google review that “Degree Gap helped my kid go from Cs to As”. Which subjects isn't given."
+schools:
+  - "London Academy of Excellence"
+  - "Brampton Manor Academy"
+  - "Newham Collegiate Sixth Form Centre"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+steps_heading: "What happens first for a Stratford student taking A-Level Chemistry"
+steps_lead: "If you have the last test to hand, it helps. You'll normally see tutor profiles the next day."
+steps:
+  - title: "A half-hour chat"
+    body: "Harry or Joe will ask, for free, which board, which year, which calculations went wrong, and whether medicine or another science course is the plan."
+  - title: "Pick from a shortlist"
+    body: "Two or three profiles, each a Chemistry tutor who knows the right specification. A free 15-minute video call with your favourite comes before any booking."
+  - title: "Weekly sessions"
+    body: "Long calculations are written out step by step, with units, on a shared Lessonspace whiteboard, and every session is recorded. From £37 an hour, and you can stop at any point."
+faqs:
+  - q: "Why are the Year 13 calculations so much harder?"
+    a: "They're longer, they combine ideas from different topics, and they use more maths, including logarithms for pH. Students who could hold a Year 12 calculation in their head now need to write every step. A tutor builds that habit early."
+  - q: "My child is weak at maths. Can they still do well in A-Level Chemistry?"
+    a: "Yes. The maths in A-Level Chemistry is a limited, predictable set of skills. A tutor practises exactly those until they're routine, which frees your child up to think about the chemistry."
+  - q: "What makes a good Chemistry tutor?"
+    a: "Someone who can take a buffer calculation apart slowly for a student who's stuck. Harry or Joe interview every applicant, roughly 3% get through, and each has two years or more of tutoring behind them."
+  - q: "What will A-Level Chemistry lessons cost?"
+    a: "From £37 an hour, and you'll know the exact rate before booking. That covers the lesson, practice in between and the recording. You pay as you go."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Maureen|Student|The Degree gap actually made tutoring approachable. It's the worst feeling when you are struggling, frustrated and feel helpless. I was matched with a great tutor who always made time for me. The software made it easy to navigate topics I found difficult. Having that reliable support was critical to my much improved grades. Thank you so much!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

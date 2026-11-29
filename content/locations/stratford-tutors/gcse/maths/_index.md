@@ -1,0 +1,53 @@
+---
+title: "Stratford GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Does your child freeze on the wordy problem-solving questions? Online GCSE Maths tutoring for students in Stratford, east London, by board. From £37."
+layout: "level-subject"
+location: "Stratford"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Stratford Students"
+hero_lead: "Your child can do every topic on the revision list, then a question about tiling a floor or comparing phone contracts turns up and the page stays blank. Our GCSE Maths tutors for Stratford students teach how to turn the words into maths."
+angle_eyebrow: "WHEN THE MATHS IS HIDDEN IN WORDS"
+angle_heading: "Why Problem-Solving Questions Cost Stratford Students GCSE Maths Marks"
+angle_body_1: "Since the 9 to 1 GCSE came in, a big share of every Maths paper has been problem solving: a few lines of context, no clue about which topic is being tested, and several steps before an answer. Students who've revised topic by topic find these unsettling, because nothing tells them where to begin. They also eat time, which leaves the last questions rushed. For a Stratford student hoping to take Maths at a selective sixth form, or aiming for a secure 4 or 5, these are some of the most winnable marks on the paper."
+angle_body_2: "The tutor teaches a routine for the first minute: underline what's being asked, write down what you know, decide which topic it looks like, and try something. Then they practise it every week on real questions from your child's board, talking through the thinking on the Lessonspace whiteboard before any working goes down. Students who used to skip these questions start picking up the method marks, then the full ones."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "GCSE Maths working for a multi-step problem-solving question"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "These grades are from GCSE Physics, not Maths. Chamarika, Parent of GCSE Student, wrote on Trustpilot about “a predicted 4-5 in Physics” that became “an 8 within roughly two months of tutoring”."
+schools:
+  - "Sarah Bonnell School"
+  - "Stratford School Academy"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+  - "School 21"
+steps_heading: "Starting GCSE Maths tutoring for a Stratford student"
+steps_lead: "Tell us the tier and the date of the next mock. Profiles usually arrive within a day."
+steps:
+  - title: "A free call about your child"
+    body: "A free call with Harry or Joe, about 30 minutes. We'll ask which school and board, Foundation or Higher, and which questions on the last paper were left blank."
+  - title: "Choose your tutor"
+    body: "Two or three Maths tutor profiles within 24 hours, matched to your child's board and tier. A free 15-minute video call with the one you choose comes before any payment."
+  - title: "Weekly lessons"
+    body: "Weekly lessons on Lessonspace, thinking out loud on a shared whiteboard, with a replay each time. From £37 an hour, no contract, and a new tutor if they don't click."
+faqs:
+  - q: "What Maths grade do the selective sixth forms want?"
+    a: "It depends on the course. Sixth forms like the London Academy of Excellence and Brampton Manor set high grades for A-Level Maths and the sciences and publish them each year, so check the current requirements. If your child is close, a focused term on the weaker parts of the paper can be what tips it."
+  - q: "My child is good at Maths but slow. What helps?"
+    a: "Usually two things: number work that's automatic, so the easy marks come quickly, and a plan for the questions that don't say what they're about. A tutor works on both, then does timed sections so your child learns where the minutes go."
+  - q: "Who are your Maths tutors?"
+    a: "Graduates and university students interviewed by Harry or Joe, with about 3% of applicants accepted and at least two years' tutoring each. We check they can talk a nervous student through a problem they've never seen, not just solve it themselves."
+  - q: "How much do GCSE Maths lessons cost?"
+    a: "From £37 an hour, agreed before anything is booked. That includes the lesson, practice set between lessons and a recording. No contract, and you can pause with a day or two's notice."
+reviews:
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

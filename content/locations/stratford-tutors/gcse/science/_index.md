@@ -1,0 +1,53 @@
+---
+title: "Stratford GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Do the six-mark Science answers come out jumbled? Online GCSE Science tutoring for students in Stratford, east London, Combined or Triple. From £37 an hour."
+layout: "level-subject"
+location: "Stratford"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Stratford Students"
+hero_lead: "Your child knows the facts, then a six-mark question asks them to explain a process and the answer comes out as a jumble of true statements. Our GCSE Science tutors for Stratford students teach how to put the steps in order."
+angle_eyebrow: "SIX MARKS, ONE PARAGRAPH"
+angle_heading: "Why the Six-Mark Questions Cost Stratford Students GCSE Science Marks"
+angle_body_1: "The longest written questions in GCSE Science are marked on how well the answer hangs together, not just how many facts it contains. Describing how a vaccine works, comparing two ways of generating electricity, explaining how to carry out a titration: students who know the content still lose marks by writing it in the wrong order, missing a link or repeating the question back. It happens in Biology, Chemistry and Physics alike, on Combined and Triple."
+angle_body_2: "The tutor takes your child's recent answers and plans them again on the whiteboard as a short chain of steps, each one following from the last. Then your child writes it out against the clock. Calculations and practicals get regular time too. For students eyeing A-Level sciences at a selective Newham sixth form, which usually ask for high Science grades, these marks count."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Laboratory glassware set up for a GCSE Chemistry titration"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From a predicted 4-5 to an 8 in Physics: Chamarika, Parent of GCSE Student, wrote on Trustpilot that a son “managed to turn this around and made it an 8 within roughly two months of tutoring”."
+schools:
+  - "Sarah Bonnell School"
+  - "Stratford School Academy"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+  - "School 21"
+steps_heading: "Starting GCSE Science tutoring for a Stratford student"
+steps_lead: "Tell us Combined or Triple, and send a marked six-mark answer if you have one. Profiles usually arrive within a day."
+steps:
+  - title: "A free call about your child"
+    body: "A free call with Harry or Joe, about 30 minutes. We'll ask which board, Combined or Triple, which tier, and where the marks went on the last test."
+  - title: "Choose your tutor"
+    body: "Two or three Science tutor profiles within 24 hours, matched to your child's board. A free 15-minute video call with the one you choose comes before any payment."
+  - title: "Weekly lessons"
+    body: "Weekly lessons on Lessonspace, planning long answers on a shared whiteboard, with a replay each time. From £37 an hour, no contract, and a new tutor if they don't click."
+faqs:
+  - q: "My child knows the content. Why are the long answers marked down?"
+    a: "Because six-mark questions are marked on the whole answer: whether it's in a sensible order, whether each step links to the next and whether it answers the actual question. A list of correct facts can still land in the bottom band. A tutor teaches a quick plan that fixes most of this."
+  - q: "Combined or Triple: does it matter for sixth form?"
+    a: "It can. Both can lead to A-Level sciences, but some selective sixth forms set higher grades for Combined students or prefer Triple for certain courses. Check the current requirements for the sixth forms your child is considering."
+  - q: "Can one tutor cover all three sciences?"
+    a: "Often, yes, especially for Combined Science. If one science is clearly the problem, a specialist in it may be the better choice. We'll suggest what fits your child."
+  - q: "How much do GCSE Science lessons cost?"
+    a: "From £37 an hour, agreed before anything is booked. That includes the lesson, practice between lessons and a recording. No contract."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Sorland|Grandparent|My Granddaughter uses the Degree Gap tutoring services across a few subjects. She is not only improving academically but really enjoys the setup and structure too. I would recommend to anyone."
+  - "Heidi|Parent|Emir, is simply amazing with our daughter. He 'gets' her totally, her sessions are helping her with her school work so much. We can't thank him enough ! Harry and Joe are always on hand should you need anything. Degreegap is an excellent company to work with, lots of excellent tutors avaliable to teach different subjects, great availability, very reasonably priced. Would highly recommend."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

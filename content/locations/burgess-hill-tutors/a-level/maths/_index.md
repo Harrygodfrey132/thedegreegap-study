@@ -1,0 +1,53 @@
+---
+title: "Burgess Hill A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is Statistics or Mechanics dragging A-Level Maths down? Online A-Level Maths tutoring for Burgess Hill sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Burgess Hill"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Burgess Hill Students"
+hero_lead: "Your child is steady on the Pure, then a Mechanics question about a particle on a slope, or a hypothesis test, appears and the marks fall away. Our A-Level Maths tutors for Burgess Hill students give the applied third of the course the time it needs."
+angle_eyebrow: "THE THIRD THAT GETS SQUEEZED"
+angle_heading: "Why Statistics and Mechanics Cost Burgess Hill Students A-Level Maths Marks"
+angle_body_1: "About a third of A-Level Maths is applied: Statistics and Mechanics, on every board. In a lot of schools it gets less lesson time than Pure, and students tend to revise what they feel good at, so it's often the weakest part of the paper by Year 13. Mechanics needs a clear diagram before any algebra, and Statistics needs careful wording, from stating hypotheses to interpreting a result in context. Lose those habits and the marks go quickly, even for students who are strong on calculus."
+angle_body_2: "The tutor works through past questions from your child's board on the shared whiteboard, drawing the force diagram or writing the hypotheses first, every time, until it's automatic. The Pure underneath, often algebra or trigonometry from Year 12, gets mended as it comes up. For a Burgess Hill student applying for engineering, physics or economics, or just trying to turn a B into an A, these questions are where the gain usually is."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A calculator and diagram for an A-Level Maths Mechanics question"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, said in a Google review that the lessons “definitely helped me increase my grades from an E to a B”. Which subject isn't stated."
+schools:
+  - "St Paul's Catholic College"
+  - "Burgess Hill Girls"
+  - "Hurstpierpoint College"
+  - "Haywards Heath College"
+  - "BHASVIC"
+steps_heading: "How a Burgess Hill sixth former gets going with A-Level Maths"
+steps_lead: "Say on the call if Further Maths is part of it, and roughly when the next test is. Tutor profiles normally land the next day."
+steps:
+  - title: "Talk it through with us"
+    body: "Half an hour on the phone with Harry or Joe, free. Bring the last test if you can: we'll want the board, the year group, and whether the marks went on Pure, Statistics or Mechanics."
+  - title: "Meet two or three tutors"
+    body: "Each profile is a tutor who teaches your child's specification. Your child has a free 15-minute video call with the favourite before you pay a thing."
+  - title: "An hour every week"
+    body: "Sessions run on Lessonspace, with force diagrams and hypotheses written out on the shared whiteboard, and each one is recorded. From £37 an hour, with nothing to sign."
+faqs:
+  - q: "Why does my child do well in Pure but struggle with Mechanics?"
+    a: "Mechanics is less about the maths and more about setting a problem up: the diagram, the directions, which equation applies. Students who skip that step make errors that look like algebra slips. A tutor drills the set-up until it's a habit."
+  - q: "Is the large data set worth revising?"
+    a: "On boards that use one, yes. Questions can assume your child knows its variables and quirks, and those are easy marks with a bit of preparation. A tutor will go through it for your child's board."
+  - q: "Does Further Maths change who you'd pick?"
+    a: "It does. The optional modules differ from board to board and school to school, so we'd look for a tutor who has taught the exact ones your child sits, and mention them on the profile."
+  - q: "What does an A-Level Maths lesson cost?"
+    a: "From £37 an hour, with the rate settled before the first session. Practice questions in between and the recording come as part of it, and you can stop whenever you want."
+reviews:
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

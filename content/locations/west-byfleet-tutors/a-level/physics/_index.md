@@ -1,0 +1,53 @@
+---
+title: "West Byfleet A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Is the maths getting in the way of A-Level Physics? Online A-Level Physics tutoring for West Byfleet sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "West Byfleet"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for West Byfleet Students"
+hero_lead: "Your child understands the physics in lessons, then a question needs a vector resolved or a log graph drawn and the maths gets in the way. Our A-Level Physics tutors for West Byfleet students make that maths routine so the physics can come through."
+angle_eyebrow: "THE MATHS INSIDE THE PHYSICS"
+angle_heading: "Why the Maths Holds Back So Many West Byfleet Students in A-Level Physics"
+angle_body_1: "At least 40% of the marks in A-Level Physics test maths skills, and it's often the maths, not the physics, that costs a student a grade. Resolving forces into components, rearranging equations with several unknowns, using logarithms for radioactive decay or a discharging capacitor: all of it turns up across the course. Students who aren't taking A-Level Maths alongside, or who are finding it hard, feel this most."
+angle_body_2: "The tutor finds the maths skills your child is shaky on and teaches them inside physics questions, not as a separate Maths lesson. Graphs get proper attention, because gradients and intercepts carry marks in the practical questions too. Each lesson then finishes with past questions from your child's board. Whichever sixth form your child is at, Fullbrook 6, St John the Baptist or Woking College, we match the specification before suggesting anyone."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "Forces resolved into components on an A-Level Physics diagram"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna, Parent of A-Level Student, wrote on Google that tutoring helped a son “turn E and U grades into 3 C grades”. The subjects aren't named."
+schools:
+  - "Fullbrook School"
+  - "St John the Baptist School"
+  - "Woking College"
+  - "St George's College"
+  - "Sir William Perkins's School"
+steps_heading: "How A-Level Physics lessons begin for West Byfleet sixth formers"
+steps_lead: "Tell us whether your child is also taking A-Level Maths. It changes what the tutor starts with."
+steps:
+  - title: "A free call about your child"
+    body: "A free call with Harry or Joe, usually about 30 minutes. We'll ask which board and year, and whether it's mechanics, fields or the maths itself that keeps going wrong."
+  - title: "Choose your tutor"
+    body: "Two or three Physics tutor profiles within 24 hours, matched to your child's specification. A free 15-minute video call comes before you pay anything."
+  - title: "Weekly lessons"
+    body: "Weekly lessons online, with diagrams and graphs drawn on a shared Lessonspace whiteboard and a replay each time. From £37 an hour, no contract, and a new tutor if they don't get on."
+faqs:
+  - q: "Does my child need A-Level Maths to do A-Level Physics?"
+    a: "Sixth forms set their own rules, so check, but it helps a lot, because at least 40% of the marks in A-Level Physics test maths skills. If your child isn't taking Maths, a tutor can teach the techniques Physics needs, like logarithms and trigonometry, as they come up."
+  - q: "My child follows A-Level Physics lessons but does badly in tests. Why?"
+    a: "Following an explanation and producing one under time pressure are different skills. Tests ask your child to pick the method, do the maths and explain the result in precise words. A tutor practises all of that on real questions until it holds up in a test."
+  - q: "Do you have tutors for every A-Level Physics board?"
+    a: "Yes, for AQA, Edexcel, OCR and the others. Fullbrook 6 uses Edexcel, for example, and other sixth forms differ, so we check which board your child sits before suggesting a tutor."
+  - q: "How much do A-Level Physics lessons cost?"
+    a: "From £37 an hour, agreed before anything is booked, and each lesson is recorded. No contract."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

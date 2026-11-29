@@ -1,0 +1,53 @@
+---
+title: "Burgess Hill A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Losing A-Level Physics marks on uncertainties and graphs? Online A-Level Physics tutoring for Burgess Hill sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "Burgess Hill"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Burgess Hill Students"
+hero_lead: "Your child can do the physics, then a practical question asks for the percentage uncertainty in a gradient and the answer is a guess. Our A-Level Physics tutors for Burgess Hill students make the practical questions as routine as the calculations."
+angle_eyebrow: "UNCERTAINTIES, GRAPHS AND GRADIENTS"
+angle_heading: "Why Practical Questions Cost Burgess Hill Students A-Level Physics Marks"
+angle_body_1: "A good share of every A-Level Physics paper tests practical skills on paper: plotting and reading graphs, finding a gradient and what it means, combining uncertainties, suggesting how to improve an experiment. The practicals themselves are done in class and signed off for the practical endorsement, but the written questions about them often get far less attention. Students who are confident with the theory lose steady marks here, paper after paper, and rarely notice where they went."
+angle_body_2: "The tutor works through the practical questions from your child's board each week, with graphs drawn on the shared whiteboard and the rules for uncertainties written down until they're second nature. The rest of the lesson goes on the topics that went worst in the last test, with the maths underneath kept sharp. For a Burgess Hill student heading towards engineering or physics, perhaps at Sussex or further away, both halves of the paper matter."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A diagram and graph for an A-Level Physics practical question"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, posted on Google that the tutoring “definitely helped me increase my grades from an E to a B”. Which subject isn't stated."
+schools:
+  - "St Paul's Catholic College"
+  - "Burgess Hill Girls"
+  - "Hurstpierpoint College"
+  - "Haywards Heath College"
+  - "BHASVIC"
+steps_heading: "How a Burgess Hill sixth former gets going with A-Level Physics"
+steps_lead: "Mention whether A-Level Maths is in the mix as well. Tutor profiles normally land the next day."
+steps:
+  - title: "Talk it through with us"
+    body: "Thirty minutes or so with Harry or Joe, free. We'll want the board, the year group, the topics that went worst and how the practical questions are going."
+  - title: "Meet two or three tutors"
+    body: "Each profile is a Physics tutor who teaches your child's specification. A free 15-minute video call with the one you like happens before you pay anything."
+  - title: "An hour every week"
+    body: "On Lessonspace, plotting graphs and working out uncertainties on the shared whiteboard. Every session is recorded. From £37 an hour, no contract."
+faqs:
+  - q: "What is the practical endorsement, and can a tutor help?"
+    a: "It's assessed in school, separately from the grade, and records that your child has done the required practical work. A tutor can't sign it off, but can make sure the written exam questions about practical work, which do count towards the grade, are secure."
+  - q: "Is A-Level Maths essential for Physics?"
+    a: "No. It makes some topics easier, but the maths Physics needs is a fixed list, and a tutor can cover it directly for students who dropped Maths after GCSE."
+  - q: "What makes a good Physics tutor?"
+    a: "Someone who can put a tricky idea, like combining uncertainties, into plain words. Harry or Joe interview every applicant, about 3% are taken on, and all have two or more years of tutoring."
+  - q: "What does an A-Level Physics lesson cost?"
+    a: "From £37 an hour, with the rate fixed before the first session. Practice questions in between and the recording are included, and you can pause with a day or two's notice."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

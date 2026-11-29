@@ -1,0 +1,53 @@
+---
+title: "Stratford A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Right idea, wrong words in A-Level Biology? Online A-Level Biology tutoring for students in Stratford, east London, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Stratford"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Stratford Students"
+hero_lead: "Your child clearly understands how an enzyme works, and the answer still gets one mark out of three because it says 'fits' instead of 'complementary'. Our A-Level Biology tutors for Stratford students teach the exact language the mark scheme is listening for."
+angle_eyebrow: "THE EXACT WORD"
+angle_heading: "Why Loose Wording Costs Stratford Students A-Level Biology Marks"
+angle_body_1: "A-Level Biology mark schemes are strict about vocabulary. 'Complementary shape', 'partially permeable', 'water potential gradient': the right term often earns the mark, and a near miss earns nothing, however good the understanding behind it. Students who explain well in conversation, including many bilingual students, can still lose a mark per question this way, and across three papers it adds up to a grade. Application questions about unfamiliar experiments raise the stakes, because the precise wording has to come out under pressure."
+angle_body_2: "The tutor goes through marked answers alongside the official mark scheme, so your child sees which words carried the marks. Then they build a working vocabulary topic by topic and practise using it in timed answers, from short explanations to the longer questions that link topics together. Plenty of students take A-Level Biology with medicine, dentistry or biomedical science in mind, and those courses look hard at this grade."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, as in an A-Level Biology question on cell structure"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, said on Google that the tutoring “definitely helped me increase my grades from an E to a B”. Which subject isn't given."
+schools:
+  - "London Academy of Excellence"
+  - "Brampton Manor Academy"
+  - "Newham Collegiate Sixth Form Centre"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+steps_heading: "What happens first for a Stratford student taking A-Level Biology"
+steps_lead: "If you have a couple of marked answers, have them handy for the call. You'll normally see tutor profiles the next day."
+steps:
+  - title: "A half-hour chat"
+    body: "Harry or Joe will ask, for free, which board, which year, where the marks went on the last test, and whether medicine or dentistry is on the cards."
+  - title: "Pick from a shortlist"
+    body: "Two or three profiles, each a Biology tutor who knows the right specification. A free 15-minute video call with your favourite comes before any booking."
+  - title: "Weekly sessions"
+    body: "Marked answers go up on a shared Lessonspace screen next to the mark scheme, so your child sees which words earned the marks. Every session is recorded. From £37 an hour."
+faqs:
+  - q: "My child understands Biology. Why are the marks so low?"
+    a: "Often it's the wording. Biology mark schemes credit specific terms, and an answer that's right in spirit but loose in language can score very little. It's one of the quickest things a tutor can fix, because it's visible in every marked answer."
+  - q: "Is a top Biology grade enough for medicine?"
+    a: "It's one piece. Medical schools also set requirements for other subjects and admissions tests, and they differ, so check each one. A tutor's job is the Biology grade and the confidence to talk about the subject."
+  - q: "What makes a good Biology tutor?"
+    a: "Someone who marks like an examiner and can say why a word matters. Harry or Joe interview every applicant, roughly 3% get through, and each has two years or more of tutoring behind them."
+  - q: "What will A-Level Biology lessons cost?"
+    a: "From £37 an hour, and you'll know the exact rate before booking. That covers the lesson, practice in between and the recording. There's no contract."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Nick|Parent of A-Level Student|Sandra Sabu has been tutoring our son for Psychology A Level. Sandra has provided a solid base of tutoring outside of school lessons and helped him to improve his latest grades."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

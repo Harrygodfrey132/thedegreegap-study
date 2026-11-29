@@ -1,0 +1,53 @@
+---
+title: "Cricklewood A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is Statistics or Mechanics dragging the A-Level Maths grade down? Online A-Level Maths tutoring for Cricklewood sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Cricklewood"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Cricklewood Students"
+hero_lead: "The Pure is fine. Then a particle on a rough slope or a hypothesis test appears, and your child's answer turns vague. We find A-Level Maths tutors for Cricklewood students who give Statistics and Mechanics the same attention as the algebra."
+angle_eyebrow: "THE APPLIED THIRD OF THE COURSE"
+angle_heading: "Why Statistics and Mechanics Cost Cricklewood Students So Many A-Level Maths Marks"
+angle_body_1: "Around a third of the marks in A-Level Maths come from Statistics and Mechanics, and they often get less of everyone's time. Pure tends to take over the timetable, the textbooks and the revision guides. Applied questions look different too: long descriptions of a real situation that have to be turned into a diagram or a model before any maths can start, and answers that need a sentence of interpretation at the end. A sixth former who is strong at algebra can still lose a lot of marks here."
+angle_body_2: "Lessons start from your child's last Applied test, going back through how each question should have been set up: the force diagram, the distribution, the hypotheses written out properly. After that it's regular mixed practice from your child's board, so recognising the type of question becomes automatic. Any Pure gaps that show up, often trigonometry or Year 12 algebra, get mended as they come. For a Cricklewood sixth former aiming at Maths, engineering or economics at university, this is often where an A becomes an A*."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A calculator and a diagram for an A-Level Maths Mechanics problem"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, wrote a one-line Google review: the tutoring “definitely helped me increase my grades from an E to a B”. Keira doesn't say which subject."
+schools:
+  - "Hampstead School"
+  - "Clarion School"
+  - "Hendon School"
+  - "Queens Park Community School"
+  - "The Henrietta Barnett School"
+steps_heading: "How A-Level Maths lessons begin for a Cricklewood sixth former"
+steps_lead: "Mention Further Maths on the call if your child takes it. We aim to have profiles with you the following day."
+steps:
+  - title: "Ring us first"
+    body: "Harry or Joe will talk to you for around half an hour, free. Expect questions on the board, the year group, how Pure compares with Statistics and Mechanics, and what the last test showed."
+  - title: "Meet a couple of tutors on paper"
+    body: "We send two or three Maths profiles, each a tutor who has taught your child's specification. Your child spends 15 minutes on video with your first choice, at no cost, before you pay for anything."
+  - title: "Lessons on a set evening"
+    body: "Once a week on Lessonspace, drawing diagrams and setting out working on a shared whiteboard, with a recording each time. Prices start at £37 an hour, there's no contract, and we'll change the tutor if the fit is wrong."
+faqs:
+  - q: "My child is good at Pure. Why do the Applied questions go wrong?"
+    a: "It's usually the setting up rather than the maths. Applied questions describe a situation in words, and the marks depend on turning that into the right diagram, model or hypothesis first. The tutor practises that first step by itself until it stops being the hard part."
+  - q: "Do you cover Further Maths?"
+    a: "We do. Let us know the board and the optional papers your child has chosen, and the tutor we suggest will have taught those."
+  - q: "What sort of person teaches A-Level Maths for you?"
+    a: "Graduates and university students who've tutored for two years or more, each one spoken to by Harry or Joe. About 97 in every 100 applicants are turned down. Part of the interview is explaining a hypothesis test to someone who's lost, because being able to do it isn't enough."
+  - q: "What do A-Level Maths lessons cost?"
+    a: "Prices start at £37 an hour, agreed before you book. The fee covers the lesson, practice set between lessons and the recording. You can stop at any point."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

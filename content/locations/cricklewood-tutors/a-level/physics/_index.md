@@ -1,0 +1,53 @@
+---
+title: "Cricklewood A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Are graphs and uncertainties costing A-Level Physics marks? Online A-Level Physics tutoring for Cricklewood sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Cricklewood"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Cricklewood Students"
+hero_lead: "The theory makes sense, and then the paper hands over a table of results and asks for a gradient, a percentage uncertainty and a conclusion. We find A-Level Physics tutors for Cricklewood students who turn those practical questions into a routine."
+angle_eyebrow: "THE TABLE OF RESULTS"
+angle_heading: "Graphs, Gradients and Uncertainties: The Physics Marks Cricklewood Sixth Formers Miss"
+angle_body_1: "Plenty of the marks on A-Level Physics papers test practical skills, even though the exam is sat at a desk. Your child might have to plot a graph and draw a line of best fit, find a gradient and say what it means, combine uncertainties, or suggest how to improve an experiment. These questions turn up on every paper, and sixth formers who did the practicals in class often haven't practised writing about them. Small slips, like a missing unit or a line forced through the origin, lose marks every time."
+angle_body_2: "Each week there are practical questions from your child's board to work through on the shared whiteboard, until plotting, gradients and uncertainties feel like a drill rather than a guess. The topics that lean hardest on the maths, such as exponential decay in capacitors and radioactivity, get extra time as well. If your child is heading for engineering or physics at university, being dependable on this part of the paper counts for a lot."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A force diagram for an A-Level Physics mechanics problem"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "In Joanna's words on Google, the tutoring helped “turn E and U grades into 3 C grades”. Joanna is a Parent of A-Level Student, and the review doesn't say which subjects."
+schools:
+  - "Hampstead School"
+  - "Clarion School"
+  - "Hendon School"
+  - "Queens Park Community School"
+  - "The Henrietta Barnett School"
+steps_heading: "How Physics lessons begin for a Cricklewood sixth former"
+steps_lead: "Let us know which topics went worst last time. We aim to have profiles with you the following day."
+steps:
+  - title: "Ring us first"
+    body: "Around half an hour on the phone with Harry or Joe, and it's free. We'll ask about the board, the year group, the weakest topics, and whether A-Level Maths is in the mix too."
+  - title: "Meet a couple of tutors on paper"
+    body: "We send two or three Physics profiles, each a tutor who has taught your child's specification. Your child gets 15 minutes on video with the one you like, free, before anything is paid."
+  - title: "Lessons on a set evening"
+    body: "Weekly on Lessonspace, plotting graphs and setting out working on a shared whiteboard, and every lesson is recorded. Prices start at £37 an hour, and you can stop at any point."
+faqs:
+  - q: "How can my child get better at uncertainty questions?"
+    a: "By practising a small set of rules until they're automatic: absolute and percentage uncertainty, how they combine when values are added or multiplied, and how to read them off a graph. It's one of the most learnable parts of the course, and a few weeks of steady practice usually makes it solid."
+  - q: "Is A-Level Physics much harder without A-Level Maths?"
+    a: "A bit, but lots of students manage it. The maths Physics needs is a fixed list of skills, and if your child isn't taking Maths, the tutor makes sure each one is secure."
+  - q: "What sort of person teaches Physics for you?"
+    a: "Graduates and university students with at least two years' tutoring, each spoken to by Harry or Joe, and about 97 in every 100 applicants are turned away. We ask them to explain why a capacitor discharges the way it does, in plain words."
+  - q: "What do A-Level Physics lessons cost?"
+    a: "From £37 an hour, and you'll know the rate before you book. The fee covers the lesson, practice set in between and the recording. There's no contract."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

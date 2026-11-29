@@ -1,0 +1,53 @@
+---
+title: "Cricklewood A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Right idea, wrong words, no marks? Online A-Level Biology tutoring for Cricklewood sixth formers, matched to the board and the mark scheme. From £37 an hour."
+layout: "level-subject"
+location: "Cricklewood"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Cricklewood Students"
+hero_lead: "Your child understands osmosis perfectly well, writes an answer that's nearly right, and gets one mark out of four. We find A-Level Biology tutors for Cricklewood students who teach the exact words the mark scheme is listening for."
+angle_eyebrow: "NEARLY RIGHT SCORES NOTHING"
+angle_heading: "Why Loose Wording Costs Cricklewood Students So Many A-Level Biology Marks"
+angle_body_1: "A-Level Biology mark schemes are strict about language. An enzyme and its substrate are complementary, not matching. Water moves down a water potential gradient, not from where there's more of it. Sixth formers who understand the ideas lose marks over and over by explaining them in everyday words, and because each slip only costs a mark or two, nobody notices how much it adds up to across a paper. Longer answers that pull several topics together make it worse."
+angle_body_2: "Recent answers go up on the screen with the mark scheme from your child's board open beside them, and every spot where the idea was right but the wording wasn't gets circled. Your child builds a short word list for each topic and uses it in timed answers every week. Data and practical questions get regular practice too. Lots of Biology students here have medicine, dentistry or another health course in mind, and those courses look hard at this grade."
+angle_image: "/images/human-anatomy-model.jpg"
+angle_image_alt: "An anatomy model used for A-Level Biology revision"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna's Google review describes E and U grades ending up as “3 C grades” for a son who “had left studying until the final hour”. Joanna, Parent of A-Level Student, doesn't name the subjects."
+schools:
+  - "Hampstead School"
+  - "Clarion School"
+  - "Hendon School"
+  - "Queens Park Community School"
+  - "The Henrietta Barnett School"
+steps_heading: "How Biology lessons begin for a Cricklewood sixth former"
+steps_lead: "Applying for medicine or dentistry this year? Give us the dates on the call. We aim to have profiles with you the following day."
+steps:
+  - title: "Ring us first"
+    body: "A free half hour on the phone with Harry or Joe. We'll ask about the board, Year 12 or 13, the topics your child is least sure of, and whether a health course is the plan."
+  - title: "Meet a couple of tutors on paper"
+    body: "Two or three Biology profiles arrive, each from a tutor who knows your child's specification. Your child talks to the one you prefer for 15 minutes on video, free, and then you decide."
+  - title: "Lessons on a set evening"
+    body: "A weekly hour on Lessonspace, marking answers against the real mark scheme on a shared screen, with each lesson recorded. Prices start at £37 an hour and you can stop whenever you like."
+faqs:
+  - q: "Why does my child lose marks when the answer seems right?"
+    a: "Usually the wording is close to what's wanted but not quite it. Biology examiners credit particular terms, and the everyday version of the same idea often scores nothing. A handful of marked answers is normally enough to see the pattern, and then it's fixed topic by topic."
+  - q: "Will Biology lessons help with a medicine application?"
+    a: "They help with the grade, which comes first. Each medical school sets its own subject, grade and admissions test requirements, so start with those. The lessons then go after whatever is holding your child's Biology back."
+  - q: "What sort of person teaches Biology for you?"
+    a: "Graduates and university students with two years' tutoring or more, all spoken to by Harry or Joe, and we take on only about 3 in every 100 who apply. We ask them to explain water potential to someone who's confused, in plain words first and exam words second."
+  - q: "What do A-Level Biology lessons cost?"
+    a: "From £37 an hour, and you'll know the rate before you book. That pays for the lesson, practice between lessons and the recording, with no contract."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

@@ -1,0 +1,53 @@
+---
+title: "Burgess Hill A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Are the data response questions costing Economics marks? Online A-Level Economics tutoring for Burgess Hill sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "Burgess Hill"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Burgess Hill Students"
+hero_lead: "Your child knows the theory, then a data response question hands them two pages of figures and an extract, and the answer barely mentions either. Our A-Level Economics tutors for Burgess Hill students teach them to use the evidence they're given."
+angle_eyebrow: "THE EXTRACT IS THERE FOR A REASON"
+angle_heading: "Why Data Response Questions Cost Burgess Hill Students A-Level Economics Marks"
+angle_body_1: "Every A-Level Economics paper has questions built around real data: tables, charts and short articles about a market or an economy. They start with quick calculations and build to long answers where the top marks go to students who use the extract, quoting a figure, applying it to a diagram and judging how far it supports an argument. Students who revise by learning theory tend to write a good general answer that ignores the data, and the mark stalls in the middle band."
+angle_body_2: "The tutor works through past data response questions from your child's board, reading the extract together on the shared screen and marking what each part of it could be used for before any writing starts. Your child practises the percentage changes and index numbers until they're quick, then builds paragraphs that tie theory, diagram and evidence together. Plenty of Burgess Hill students take Economics with business, finance or law in mind, in Brighton, London or beyond, and those courses look closely at this grade."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Economics diagrams and calculations on a chalkboard"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, a Parent, wrote on Google that “Degree Gap helped my kid go from Cs to As”. Which subjects isn't stated."
+schools:
+  - "St Paul's Catholic College"
+  - "Burgess Hill Girls"
+  - "Hurstpierpoint College"
+  - "Haywards Heath College"
+  - "BHASVIC"
+steps_heading: "How a Burgess Hill sixth former gets going with A-Level Economics"
+steps_lead: "A marked data response answer is the most useful thing to bring. Tutor profiles normally land the next day."
+steps:
+  - title: "Talk it through with us"
+    body: "Half an hour on the phone with Harry or Joe, free. We'll want the board, the year group, whether micro or macro feels weaker, and what the feedback on data questions keeps saying."
+  - title: "Meet two or three tutors"
+    body: "Each profile is an Economics tutor who teaches your child's specification. A free 15-minute video call with the favourite comes before you pay a thing."
+  - title: "An hour every week"
+    body: "On Lessonspace, with the extract, the diagram and the plan side by side on a shared screen. Every session is recorded. From £37 an hour, with nothing to sign."
+faqs:
+  - q: "Why does my child's Economics answer ignore the data?"
+    a: "Usually because they've learnt the theory well and want to show it. The mark scheme, though, rewards applying it to the case in front of them. A tutor teaches a quick routine for reading the extract first and pulling out the evidence worth using."
+  - q: "How much maths is in A-Level Economics?"
+    a: "Not much beyond GCSE: percentage changes, index numbers, reading a chart. The marks that matter most still go on a well-argued answer, so that's where most lesson time goes."
+  - q: "Who would be teaching my child?"
+    a: "A graduate or university student who has come through an interview with Harry or Joe, which about 3% of applicants do, with two or more years of tutoring. Harry teaches Economics himself."
+  - q: "What does an A-Level Economics lesson cost?"
+    a: "From £37 an hour, with the rate fixed before the first session. Written feedback in between and the recording are included, and you can stop whenever you want."
+reviews:
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

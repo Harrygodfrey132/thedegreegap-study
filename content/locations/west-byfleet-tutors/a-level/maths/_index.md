@@ -1,0 +1,53 @@
+---
+title: "West Byfleet A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Right answers, lost marks on proof and 'show that' questions? Online A-Level Maths tutoring for West Byfleet sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "West Byfleet"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for West Byfleet Students"
+hero_lead: "Your child gets the right answer, then loses marks because the working doesn't show how they got there. Our A-Level Maths tutors for West Byfleet students teach the written side of the subject: proof, 'show that' questions and clear steps."
+angle_eyebrow: "SHOW IT, DON'T JUST KNOW IT"
+angle_heading: "Why West Byfleet Sixth Formers Drop A-Level Maths Marks on Proof and 'Show That' Questions"
+angle_body_1: "At GCSE, the answer did a lot of the work. At A-Level, many questions print the answer and ask your child to show how to reach it, so every mark goes to the steps. Proof by contradiction, showing that an equation has a root between two values, and proof by induction for anyone taking Further Maths all reward a clear, complete argument. Students who are quick in their heads often skip lines an examiner needs to see, and lose marks on maths they understood perfectly well."
+angle_body_2: "The tutor treats each written solution like a short essay: every line follows from the one before, and nothing important happens only in your child's head. They practise on past questions from your child's board, marked against the real scheme, and the habit spreads across Pure, Statistics and Mechanics. Whether your child is at Fullbrook 6, St John the Baptist, Woking College or an independent sixth form, we check the specification first, because each board words these questions its own way."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "An A-Level Maths proof set out line by line"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "From Es and Us to three Cs: Joanna, Parent of A-Level Student, wrote on Google that tutoring helped a son “who had left studying until the final hour”. The review doesn't name the subjects."
+schools:
+  - "Fullbrook School"
+  - "St John the Baptist School"
+  - "Woking College"
+  - "St George's College"
+  - "Sir William Perkins's School"
+steps_heading: "Getting A-Level Maths lessons started for a West Byfleet sixth former"
+steps_lead: "Have your child's last marked test handy, and tell us if Further Maths is involved."
+steps:
+  - title: "A free call about your child"
+    body: "A free call with Harry or Joe, usually about 30 minutes. We'll ask which board, which year, and whether Pure, Statistics or Mechanics is the bigger worry right now."
+  - title: "Choose your tutor"
+    body: "Two or three Maths tutor profiles within 24 hours, each matched to your child's exact specification. Your child meets the one you choose on a free 15-minute video call before you pay."
+  - title: "Weekly lessons"
+    body: "An hour a week online, with every line of working on a shared Lessonspace whiteboard and a replay to revise from. From £37 an hour, no contract."
+faqs:
+  - q: "Why does my child lose A-Level Maths marks when their answers are right?"
+    a: "Because at A-Level a lot of the marks are for method, and on 'show that' questions the answer is already printed. If a step is missing, the examiner can't give credit for it. A tutor teaches your child to write each step as if explaining it to someone else, which feels slow at first and soon becomes normal."
+  - q: "Which board do West Byfleet's nearby sixth forms use for A-Level Maths?"
+    a: "It depends on the sixth form. Fullbrook 6 uses Edexcel, and others may use AQA, OCR or OCR MEI. Your child's textbook or teacher will tell you, and we confirm it on the call."
+  - q: "Is Further Maths worth tutoring for?"
+    a: "If your child is taking it, often yes. It moves fast and it assumes A-Level Maths is secure underneath. A tutor who knows the optional papers your child's school has chosen can keep both subjects on track."
+  - q: "How much do A-Level Maths lessons cost?"
+    a: "From £37 an hour, agreed before anything's booked. Tutors with more experience, or who examine, charge more. There's no contract."
+reviews:
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

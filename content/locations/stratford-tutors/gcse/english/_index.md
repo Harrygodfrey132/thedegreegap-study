@@ -1,0 +1,53 @@
+---
+title: "Stratford GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Quotations learnt but essays still stuck? Online GCSE English tutoring for students in Stratford, east London, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Stratford"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Stratford Students"
+hero_lead: "Your child has pages of quotations learnt for the Literature exam, and the essays still come back with 'explain more' in the margin. Our GCSE English tutors for Stratford students teach them to say what a quotation shows, not just copy it out."
+angle_eyebrow: "QUOTING ISN'T EXPLAINING"
+angle_heading: "Why Stratford Students Lose GCSE English Marks After the Quotation"
+angle_body_1: "Hard-working students in Stratford often prepare for English the way they'd prepare for Science: learn the content, then write it down. For Literature that means long lists of quotations from the Shakespeare play, the 19th-century novel and the poetry anthology. The trouble is that the marks don't sit in the quotation. They sit in the sentence after it, where your child says what a word suggests, why the writer chose it and how it links to the rest of the text. The Language paper works the same way. With the London Academy of Excellence, Brampton Manor and other sixth forms setting high entry grades, those explanation marks often decide the grade."
+angle_body_2: "The tutor works through one of your child's essays on a shared screen, sentence by sentence, asking 'so what?' after every quotation until the answer is on the page. Your child learns to pick out a single word and say two or three things about it, and to cut the quotation list down to the ones that do the most work. If English isn't the main language at home, the tutor also builds the precise vocabulary that top-band answers use. Each week ends with a timed question from your child's own board."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "GCSE English Literature quotations highlighted in revision notes"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "From a grade 5 to a 6/7: Omo, Parent of GCSE Student, wrote on Google that a son who “really struggled with English” has “improved from a grade 5 to a 6/7”."
+schools:
+  - "Sarah Bonnell School"
+  - "Stratford School Academy"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+  - "School 21"
+steps_heading: "Starting GCSE English tutoring for a Stratford student"
+steps_lead: "Tell us the board and the set texts if you know them, and which sixth form your child has in mind. Profiles usually arrive within a day."
+steps:
+  - title: "A free call about your child"
+    body: "A free call with Harry or Joe, about 30 minutes. We'll ask which school and board, which Shakespeare play, novel and poems your child is studying, and whether Language or Literature feels shakier."
+  - title: "Choose your tutor"
+    body: "Two or three English tutor profiles within 24 hours, matched to the board and texts. A free 15-minute video call with the one you choose comes before any payment."
+  - title: "Weekly lessons"
+    body: "Weekly lessons on Lessonspace, with essays marked up on a shared screen and a replay each time. From £37 an hour, no contract, and a different tutor if they don't click."
+faqs:
+  - q: "My child is strong at Maths and Science. Why is English so much harder?"
+    a: "Because English rewards a different kind of answer. In Science a correct point earns the mark; in English the marks go on how well a point is explained and developed. Students who like clear right answers often find that frustrating. A tutor makes it concrete: a shape for each paragraph, and a clear idea of what the next band up looks like."
+  - q: "English isn't our first language at home. Will that hold my child back?"
+    a: "Not in itself. Lots of bilingual students do very well in GCSE English. Where it can show is in vocabulary, and in the small, exact words that make an analysis sharp. A tutor builds those up week by week, using the texts your child is already studying."
+  - q: "How many quotations does my child need to learn?"
+    a: "Fewer than most students think. A handful of strong ones per text, each with two or three ideas attached, beats a list of fifty. The tutor helps choose them, then practises using them on questions your child hasn't seen."
+  - q: "Is there a GCSE English tutor in Stratford who can come to the house, or is it all online?"
+    a: "It's all online. That's how we can choose an English tutor who knows your child's board and texts from anywhere in the UK, rather than whoever lives nearest E15. Your child works from home on a shared screen, and every lesson is recorded so you can see what was covered."
+reviews:
+  - "A Cole|Parent of GCSE Student|Ben has just received his exam results, and we couldn't be more thrilled! Thanks to the incredible support from Ella, Ben has passed all his exams, achieving an amazing result in English. Thank you Ella! Your energy and expertise made a significant difference."
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

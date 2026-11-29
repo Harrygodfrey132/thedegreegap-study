@@ -1,0 +1,53 @@
+---
+title: "West Byfleet A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Knows the notes, stuck when the question changes the example? Online A-Level Biology tutoring for West Byfleet sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "West Byfleet"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for West Byfleet Students"
+hero_lead: "Your child has learnt the notes thoroughly, then the exam asks about an organism they've never heard of and the answer falls apart. Our A-Level Biology tutors for West Byfleet students teach them to apply what they know to examples they haven't seen."
+angle_eyebrow: "THE ORGANISM THEY'VE NEVER MET"
+angle_heading: "Why West Byfleet Sixth Formers Struggle When A-Level Biology Questions Change the Example"
+angle_body_1: "A-Level Biology papers like an unfamiliar example: a desert plant, an enzyme nobody's mentioned in class, results from an experiment your child has never done. The biology underneath is straight from the specification, but a student who has revised by memorising notes word for word finds it hard to see. Add the statistics questions, where your child has to choose and interpret a test such as chi-squared, and plenty of well-prepared students lose marks they shouldn't."
+angle_body_2: "The tutor works the other way round from revision notes. They give your child an unfamiliar question first, ask what topic it's really about, then build the answer from what your child already knows. Pathways like photosynthesis and respiration are learnt as a chain of reasons, not a list of names, so they hold up when a question comes at them sideways. We match the board too: Fullbrook 6 uses AQA for Biology, and St John the Baptist and Woking College make their own choices."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, the kind of image an A-Level Biology question is built around"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "From an E to a B: Keira, A-Level Student, wrote on Google that tutoring “definitely helped me increase my grades”. The review doesn't name the subject."
+schools:
+  - "Fullbrook School"
+  - "St John the Baptist School"
+  - "Woking College"
+  - "St George's College"
+  - "Sir William Perkins's School"
+steps_heading: "Starting A-Level Biology tutoring for your West Byfleet sixth former"
+steps_lead: "A marked test with the examiner-style questions on it is the best thing to bring to the call."
+steps:
+  - title: "A free call about your child"
+    body: "About half an hour with Harry or Joe, free. We'll ask which board, Year 12 or 13, and whether it's recall, application or the statistics that's costing marks."
+  - title: "Choose your tutor"
+    body: "Two or three Biology tutor profiles within 24 hours, chosen for your child's specification. A free 15-minute video call with the tutor you like comes before anything is paid."
+  - title: "Weekly lessons"
+    body: "Weekly online lessons on Lessonspace, with diagrams and data on a shared whiteboard and a replay of each one. From £37 an hour, no contract, and a different tutor if it's not the right fit."
+faqs:
+  - q: "My child knows the A-Level Biology content. Why are the marks still low?"
+    a: "Usually because the questions ask your child to use the content on something new. Knowing the steps of the Krebs cycle is one thing; explaining what happens to a cell when one enzyme stops working is another. A tutor practises that second skill every week, on past questions from your child's board."
+  - q: "How is A-Level Biology different from GCSE?"
+    a: "There's more depth, far more application, and a good deal more maths: at least 10% of the marks test maths skills, from percentages to statistical tests. Children who did well at GCSE by learning facts carefully often find the first Year 12 tests a shock, which is normal and fixable."
+  - q: "Can a tutor help with the A-Level Biology practicals?"
+    a: "Yes. Your child's school assesses the practical work itself, but questions about practical methods and data appear across the written papers. A tutor goes through the practicals on your child's specification so they can explain each method and judge the results."
+  - q: "How much do A-Level Biology lessons cost?"
+    a: "From £37 an hour, agreed in advance, including a recording of every lesson. No contract, and you can pause whenever you need to."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

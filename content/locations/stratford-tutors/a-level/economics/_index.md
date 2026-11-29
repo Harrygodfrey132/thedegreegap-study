@@ -1,0 +1,53 @@
+---
+title: "Stratford A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Are your child's Economics diagrams drawn but never used? Online A-Level Economics tutoring for students in Stratford, east London, by board. From £37 an hour."
+layout: "level-subject"
+location: "Stratford"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Stratford Students"
+hero_lead: "Your child draws a neat diagram in every essay, and the marker writes 'not explained' underneath it. Our A-Level Economics tutors for Stratford students teach them to make the diagram carry the argument."
+angle_eyebrow: "A DIAGRAM IS AN ARGUMENT"
+angle_heading: "Why Diagrams Cost Stratford Students A-Level Economics Marks"
+angle_body_1: "Diagrams sit at the centre of A-Level Economics: supply and demand, cost curves, externalities, aggregate demand and supply. Students learn to draw them from memory, and often draw them well. The marks go when the diagram isn't used: axes mislabelled, the shift not explained, the new equilibrium never linked back to the question. A diagram parked beside a paragraph earns very little. One that the paragraph walks through, step by step, does a lot of the analysis for your child."
+angle_body_2: "The tutor goes through a marked essay and redraws each diagram with your child on the shared screen, talking through what moves and why. Then they practise a paragraph pattern where the diagram is explained in the text, followed by a judgement on how far it holds. Questions come from your child's board each week. Plenty of Stratford students take Economics with finance, law or a competitive economics degree in mind, and those courses look closely at this grade."
+angle_image: "/images/city-skyscrapers-business-district.jpg"
+angle_image_alt: "Office towers in a financial district, the kind of setting A-Level Economics case studies describe"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, wrote in a Google review that the tutoring “definitely helped me increase my grades from an E to a B”. Which subject isn't given."
+schools:
+  - "London Academy of Excellence"
+  - "Brampton Manor Academy"
+  - "Newham Collegiate Sixth Form Centre"
+  - "Chobham Academy"
+  - "Bobby Moore Academy"
+steps_heading: "What happens first for a Stratford student taking A-Level Economics"
+steps_lead: "A recent marked essay, diagrams and all, is the best thing to have ready. You'll normally see tutor profiles the next day."
+steps:
+  - title: "A half-hour chat"
+    body: "Harry or Joe will ask, for free, which board, which year, whether micro or macro feels weaker, and what the essay feedback keeps saying."
+  - title: "Pick from a shortlist"
+    body: "Two or three profiles, each an Economics tutor who knows the right specification. A free 15-minute video call with your favourite comes before any booking."
+  - title: "Weekly sessions"
+    body: "Diagrams are redrawn together on a shared Lessonspace screen and talked through line by line. Every session is recorded. From £37 an hour, and you can stop at any point."
+faqs:
+  - q: "My child is new to Economics this year. Does that matter?"
+    a: "Hardly at all. It's rarely taught at GCSE, so nearly everyone in Year 12 begins at the same point. The students who pull ahead are the ones who learn to use diagrams and evidence properly from the start."
+  - q: "Can a tutor help with an Economics degree application?"
+    a: "With the grades and the subject knowledge, yes. Universities publish their own requirements, and some competitive courses set admissions tests, so check those first. A tutor can push the grade and help your child talk about economics with confidence."
+  - q: "Who would be teaching my child?"
+    a: "A graduate or university student who has passed an interview with Harry or Joe, as roughly 3% of applicants do, with two or more years of tutoring. Harry is an Economics tutor himself."
+  - q: "What will A-Level Economics lessons cost?"
+    a: "From £37 an hour, and you'll know the exact rate before booking. That covers the lesson, essay feedback in between and the recording. You pay as you go."
+reviews:
+  - "J.O|A-Level Student|I was put into contact with Harry from a friend of mine who did economics in the year above me. And at first I was hesitant on getting a Tutor as I wasn’t sure if they were effective especially for the price they demand, but this wasn’t the case with Harry. He’s helped me massively with my essays, topics I didn’t understand beforehand and overall confidence with the subject. I highly recommend!"
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Ali|Grandparent|Harry did an amazing job helping my grandson who was struggling with his economics work. Thank you again, Harry, for all your hard work."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---
