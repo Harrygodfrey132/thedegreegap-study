@@ -18,6 +18,13 @@ RewriteBase /study/
 RewriteCond %{HTTP_HOST} ^www\.thedegreegap\.com$ [NC]
 RewriteRule ^ https://thedegreegap.com%{REQUEST_URI} [L,R=301]
 
+# The webinar joining link goes straight to the YouTube stream (Harry, 1 Dec
+# 2026, for the GCSE Revision Masterclass that evening). 302, not 301: the
+# same /webinar-live/ address is reused for every webinar, and browsers keep a
+# 301 for good, so a 301 would send next time's families to this video. To put
+# the countdown page back, delete these two lines and redeploy.
+RewriteRule ^webinar-live/?$  https://youtu.be/6pRjEysECyk  [L,R=302]
+
 # Personal statement pages moved to /personal-statement-tutor/
 RewriteRule ^personal-statements/oxford/?$      /study/personal-statement-tutor/oxford/     [L,R=301]
 RewriteRule ^personal-statements/cambridge/?$   /study/personal-statement-tutor/cambridge/  [L,R=301]
