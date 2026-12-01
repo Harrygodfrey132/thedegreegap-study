@@ -98,11 +98,13 @@ def music(pattern, key):
     return check(key, [[w, f[c]] for w, c in DMP.items()], EXPECT[key])
 
 q = {}
-# Not rows in the spreadsheet: UCAS Tariff tables PDF, pages 10, 11 and 22.
-q["alevel"] = EXPECT["alevel"]
-q["as"] = EXPECT["as"]
-q["epq"] = EXPECT["epq"]
-# The one A Level the spreadsheet does list (AQA Biblical Hebrew) must match.
+# The spreadsheet lists these as generic rows with no QAN (" A Level", " AS",
+# " Extended Project"). They must also match UCAS's Tariff tables PDF (pages
+# 10, 11 and 22), written out in EXPECT.
+q["alevel"] = check("alevel", pick(from_main(r"^\s*A Level\s*$"), ["A*", "A", "B", "C", "D", "E"]), EXPECT["alevel"])
+q["as"] = check("as", pick(from_main(r"^\s*AS\s*$"), ["A", "B", "C", "D", "E"]), EXPECT["as"])
+q["epq"] = check("epq", pick(from_main(r"^\s*Extended Project\s*$"), ["A*", "A", "B", "C", "D", "E"]), EXPECT["epq"])
+# The named A Level the spreadsheet lists (AQA Biblical Hebrew) must match too.
 check("alevel (AQA GCE row)", pick(from_main(r"AQA Advanced\s+Level 3 GCE"), ["A*", "A", "B", "C", "D", "E"]), EXPECT["alevel"])
 
 q["coremaths"] = check("coremaths", pick(from_main(r"\(Core Maths\)"), ["A", "B", "C", "D", "E"]), EXPECT["coremaths"])
@@ -126,7 +128,11 @@ q["btec_ec"] = check("btec_ec", pick(by_size(360, 4), ["D*", "D", "M", "P"]), EX
 q["btec_c"] = check("btec_c", pick(by_size(180, 2), ["D*", "D", "M", "P"]), EXPECT["btec_c"])
 
 tl = from_sheet("T LEVELS", 1, r"FULL T LEVEL ACHIEVED", 4, 5)
-q["tlevel"] = check("tlevel", pick(tl, [g for g, _ in EXPECT["tlevel"]]), EXPECT["tlevel"])
+check("tlevel", pick(tl, [g for g, _ in EXPECT["tlevel"]]), EXPECT["tlevel"])
+# Shown with the words the guide uses (page 11): the letter is the core grade.
+TL_LABEL = {"D*": "Distinction*", "D": "Distinction", "M": "Merit",
+            "P (A*-C)": "Pass, A* to C in the core", "P (D-E)": "Pass, D or E in the core"}
+q["tlevel"] = [[TL_LABEL[g], p] for g, p in EXPECT["tlevel"]]
 
 hl = from_main(r"^IBO Certificate in Higher Level$")
 q["ib_hl"] = check("ib_hl", [[g, hl["H" + g]] for g, _ in EXPECT["ib_hl"]], EXPECT["ib_hl"])
@@ -161,15 +167,15 @@ META = [
         ("alevel", "A-Level", ""),
         ("as", "AS-Level", "A standalone AS, not one that went on to a full A-Level"),
         ("epq", "Extended Project (EPQ)", ""),
-        ("coremaths", "Core Maths", "Level 3 Mathematical Studies"),
+        ("coremaths", "Core Maths", "Level 3 Core Maths, from any exam board"),
     ]),
     ("BTEC and T Levels", [
-        ("btec_ed", "BTEC National Extended Diploma", "3 A-Levels in size (1,080 hours)"),
-        ("btec_dip", "BTEC National Diploma", "2 A-Levels in size (720 hours)"),
-        ("btec_fd", "BTEC National Foundation Diploma", "1.5 A-Levels in size (510 to 540 hours)"),
-        ("btec_ec", "BTEC National Extended Certificate", "1 A-Level in size (360 hours)"),
-        ("btec_c", "BTEC National Certificate", "Half an A-Level in size (180 hours)"),
-        ("tlevel", "T Level", "Overall grade"),
+        ("btec_ed", "BTEC National Extended Diploma", "3 A-Levels in size (1,080 hours). BTECs from 2010 on"),
+        ("btec_dip", "BTEC National Diploma", "2 A-Levels in size (720 hours). BTECs from 2010 on"),
+        ("btec_fd", "BTEC National Foundation Diploma", "1.5 A-Levels in size (510 to 540 hours). BTECs from 2010 on"),
+        ("btec_ec", "BTEC National Extended Certificate", "1 A-Level in size (360 hours). BTECs from 2010 on"),
+        ("btec_c", "BTEC National Certificate", "Half an A-Level in size (180 hours). BTECs from 2010 on"),
+        ("tlevel", "T Level", "Overall grade for a full T Level"),
     ]),
     ("International Baccalaureate", [
         ("ib_hl", "IB Higher Level subject", ""),
@@ -185,12 +191,12 @@ META = [
         ("ilc_o", "Irish Leaving Certificate, Ordinary Level", ""),
     ]),
     ("Music, speech and drama", [
-        ("music8", "Grade 8 music practical, speech or drama", ""),
-        ("music7", "Grade 7 music practical, speech or drama", ""),
-        ("music6", "Grade 6 music practical, speech or drama", ""),
-        ("theory8", "Grade 8 music theory", ""),
-        ("theory7", "Grade 7 music theory", ""),
-        ("theory6", "Grade 6 music theory", ""),
+        ("music8", "Grade 8 music practical, speech or drama", "ABRSM, Trinity, LAMDA, LCM or ESB. A few other boards differ"),
+        ("music7", "Grade 7 music practical, speech or drama", "ABRSM, Trinity, LAMDA, LCM or ESB. A few other boards differ"),
+        ("music6", "Grade 6 music practical, speech or drama", "ABRSM, Trinity, LAMDA, LCM or ESB. A few other boards differ"),
+        ("theory8", "Grade 8 music theory", "ABRSM, Trinity, LCM or RSL"),
+        ("theory7", "Grade 7 music theory", "ABRSM, Trinity, LCM or RSL"),
+        ("theory6", "Grade 6 music theory", "ABRSM, Trinity, LCM or RSL"),
     ]),
 ]
 groups = []

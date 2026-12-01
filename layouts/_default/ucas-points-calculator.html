@@ -2,7 +2,9 @@
 {{/* The UCAS points calculator. Every number on this page, in the calculator
      and in the tables under it, comes from data/ucas_tariff.json, which
      scripts/ucas/build-tariff.py builds from UCAS's own 2027 Tariff tables.
-     Nothing here types a points value by hand. */}}
+     The calculator and tables type no points values by hand. The FAQ answers
+     in the content file do quote figures, so re-read them when the tables
+     change. */}}
 {{ $t := site.Data.ucas_tariff }}
 {{ $quals := dict }}
 {{ range $t.groups }}{{ range .quals }}{{ $quals = merge $quals (dict .id .) }}{{ end }}{{ end }}
@@ -174,7 +176,7 @@
     <section class="uc-sec">
       <h2>How UCAS points work</h2>
       <p>UCAS Tariff points turn grades from different qualifications into one number, so a university can compare an A-Level, a BTEC, an IB subject and a Scottish Higher on the same scale. A bigger qualification earns more, and so does a higher grade.</p>
-      <p>Only Level 3 qualifications get points. That means A-Levels, BTEC Nationals, the IB, Highers and the like, but not GCSEs. When a course asks for, say, 112 points, you add up the points from your qualifications and check you reach it.</p>
+      <p>Only Level 3 qualifications get points (SCQF Level 6 in Scotland), plus the Irish Leaving Certificate. That means A-Levels, BTEC Nationals, the IB, Highers and the like, but not GCSEs. When a course asks for, say, 112 points, you add up the points from your qualifications and check you reach it.</p>
 
       <h3>A-Level grades in points</h3>
       <div class="uc-tables">
@@ -208,6 +210,7 @@
 
       <h3>BTEC Nationals</h3>
       <p>BTEC points depend on the size of the BTEC as well as the grade. The Extended Diploma is the same size as three A-Levels, so D*D*D* is worth the same as A*A*A*.</p>
+      <p>These tables are for the BTEC Nationals taught since 2010. An older BTEC National, from before 2010, can have different points for the same name, so look it up in <a href="https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points" rel="noopener">UCAS's tariff tables</a>.</p>
       <div class="uc-tables">
         {{ $ed := index $quals "btec_ed" }}
         <table class="uc-table">
@@ -228,7 +231,7 @@
 
       <h3>The International Baccalaureate</h3>
       <p>The IB Diploma doesn't get points as a whole. Each part does, and you add them up: your Higher Level and Standard Level subjects, plus Theory of Knowledge and the Extended Essay.</p>
-      <div class="uc-note"><p><b>The IB changed for 2027 entry.</b> UCAS raised the points for most IB grades in its 2027 tables. A Higher Level 5 was 32 points and is now 40, the same as a B at A-Level. If you've seen lower IB figures elsewhere, they're probably the old ones.</p></div>
+      <div class="uc-note"><p><b>The IB changed for 2027 entry.</b> In its 2027 tables UCAS raised the points for IB grades 5 and below. A Higher Level 5 was 32 points and is now 40, the same as a B at A-Level, and grades 1 and 2, which used to get nothing, now get points. Grades 6 and 7, Theory of Knowledge and the Extended Essay are unchanged. If you've seen lower IB figures elsewhere, even in older UCAS guides, they're the old ones.</p></div>
       <div class="uc-tables">
         {{ $hl := index $quals "ib_hl" }}{{ $sl := index $quals "ib_sl" }}
         <table class="uc-table">
@@ -249,9 +252,13 @@
           <thead><tr><th scope="col">Grade</th><th scope="col">Higher</th><th scope="col">Advanced Higher</th></tr></thead>
           <tbody>{{ range $i, $g := $h.grades }}<tr><td>{{ index $g 0 }}</td><td style="text-align:right">{{ index $g 1 }}</td><td>{{ index (index $ah.grades $i) 1 }}</td></tr>{{ end }}</tbody>
         </table>
+      </div>
+
+      <h3>T Levels</h3>
+      <p>A full T Level gets points from its overall grade. A Pass is worth more when the core component is graded C or above.</p>
+      <div class="uc-tables">
         {{ $tl := index $quals "tlevel" }}
         <table class="uc-table">
-          <caption>{{ $tl.name }}</caption>
           <thead><tr><th scope="col">Overall grade</th><th scope="col">Points</th></tr></thead>
           <tbody>{{ range $tl.grades }}<tr><td>{{ index . 0 }}</td><td>{{ index . 1 }}</td></tr>{{ end }}</tbody>
         </table>
@@ -261,7 +268,7 @@
       <ul>
         <li><b>Lots of universities don't use points.</b> Many, especially the most selective, make offers in grades, such as AAB. Points matter most where a course page gives a points total.</li>
         <li><b>Some only count certain qualifications.</b> A course might take points from your best three A-Levels only, or leave out the EPQ, AS-Levels or General Studies. The course page will say.</li>
-        <li><b>No double counting.</b> You only get points for the highest level in a subject. If an AS became a full A-Level, only the A-Level counts.</li>
+        <li><b>Usually no double counting.</b> Universities generally only count the highest level you reached in a subject. If an AS became a full A-Level, expect only the A-Level to count.</li>
         <li><b>A required subject can still trip you up.</b> 128 points "including a B in Chemistry" means you need both the total and the Chemistry grade.</li>
         <li><b>Not on the list?</b> UCAS gives points to thousands of qualifications. If yours isn't here, look it up in <a href="https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points" rel="noopener">UCAS's tariff tables</a>.</li>
       </ul>
@@ -304,6 +311,8 @@
     combos.push({ g: letters[i] + letters[j] + letters[k], p: al[letters[i]] + al[letters[j]] + al[letters[k]], spread: k - i });
   // the most even combination first: 120 reads "BBB or ABC", not "A*CC"
   combos.sort(function (a, b) { return a.spread - b.spread || b.p - a.p; });
+  var maxC = combos.reduce(function (a, c) { return c.p > a.p ? c : a; });
+  var minC = combos.reduce(function (a, c) { return c.p < a.p ? c : a; });
 
   var rowsEl = document.getElementById('uc-rows');
   var STORE = 'tdg-ucas-calc-v1';
@@ -319,9 +328,19 @@
     });
     return h;
   }
+  // each Access box must be blank or a whole number from 0 to 45
+  function accessValid(r) {
+    return ['d', 'm', 'p'].every(function (k) {
+      var v = r[k];
+      if (v == null || v === '') return true;
+      var n = +v;
+      return /^\d+$/.test(String(v).trim()) && n >= 0 && n <= 45;
+    });
+  }
   function pointsFor(r) {
     if (r.q === 'access') {
-      var d = +r.d || 0, m = +r.m || 0, p = +r.p || 0;
+      if (!accessValid(r)) return null;
+      var d = +(r.d || 0), m = +(r.m || 0), p = +(r.p || 0);
       if (d + m + p !== 45) return null;
       var v = access[d + '-' + m + '-' + p];
       return v === undefined ? null : v;
@@ -358,7 +377,7 @@
       var gs = div.querySelector('[data-grade]');
       if (gs) gs.addEventListener('change', function (e) { r.g = e.target.value; update(); });
       div.querySelectorAll('[data-acc]').forEach(function (inp) {
-        inp.addEventListener('input', function (e) { r[e.target.getAttribute('data-acc')] = e.target.value === '' ? null : Math.max(0, Math.min(45, Math.round(+e.target.value))); update(); });
+        inp.addEventListener('input', function (e) { r[e.target.getAttribute('data-acc')] = e.target.value === '' ? null : e.target.value; update(); });
       });
       div.querySelector('[data-remove]').addEventListener('click', function () { rows.splice(i, 1); if (!rows.length) rows.push({ q: 'alevel', g: '' }); render(); });
       rowsEl.appendChild(div);
@@ -387,7 +406,9 @@
     var accRow = rows.filter(function (r) { return r.q === 'access' && pointsFor(r) == null && (r.d != null || r.m != null || r.p != null); })[0];
     if (accRow) {
       var sum = (+accRow.d || 0) + (+accRow.m || 0) + (+accRow.p || 0);
-      eq.innerHTML = sum === 45
+      eq.innerHTML = !accessValid(accRow)
+        ? 'Each Access to HE box should be a whole number from 0 to 45.'
+        : sum === 45
         ? 'Access to HE credits come in blocks of 3, so each number should be a multiple of 3, such as 30, 12 and 3.'
         : 'Your Access to HE credits add up to ' + sum + '. They need to add up to 45, in blocks of 3.';
     } else if (!items.length) {
@@ -398,28 +419,29 @@
     } else {
       var same = combos.filter(function (c) { return c.p === total; }).map(function (c) { return c.g; });
       if (same.length) eq.innerHTML = 'That\u2019s the same as <b>' + same.slice(0, 2).join('</b> or <b>') + '</b> at A-Level.';
-      else if (total > 168) eq.innerHTML = 'That\u2019s more than <b>A*A*A*</b> at A-Level (168 points).';
-      else if (total < 48) eq.innerHTML = 'That\u2019s less than <b>EEE</b> at A-Level (48 points).';
+      else if (total > maxC.p) eq.innerHTML = 'That\u2019s more than <b>' + maxC.g + '</b> at A-Level (' + maxC.p + ' points).';
+      else if (total < minC.p) eq.innerHTML = 'That\u2019s less than <b>' + minC.g + '</b> at A-Level (' + minC.p + ' points).';
       else {
         var below = combos.filter(function (c) { return c.p < total; }).sort(function (a, b) { return b.p - a.p; })[0];
         var above = combos.filter(function (c) { return c.p > total; }).sort(function (a, b) { return a.p - b.p; })[0];
         eq.innerHTML = 'That\u2019s between <b>' + below.g + '</b> (' + below.p + ') and <b>' + above.g + '</b> (' + above.p + ') at A-Level.';
       }
     }
-    target(total);
+    target(total, open);
     save();
   }
-  function target(total) {
+  function target(total, open) {
     var v = document.getElementById('uc-target').value, msg = document.getElementById('uc-target-msg');
     msg.className = 'uc-target__msg';
     if (v === '' || isNaN(+v)) { msg.textContent = ''; return; }
     var need = Math.round(+v);
+    if (need < 1) { msg.textContent = 'Type the points total from the course page, such as 112.'; return; }
     if (total >= need) { msg.className += ' is-ok'; msg.textContent = 'You’re there' + (total > need ? ', with ' + (total - need) + ' to spare.' : ', exactly.'); }
     else {
       var gap = need - total;
       var g = null; ['E', 'D', 'C', 'B', 'A', 'A*'].some(function (x) { if (al[x] >= gap) { g = x; return true; } });
       msg.className += ' is-short';
-      msg.textContent = gap + ' points short.' + (g ? ' One more A-Level at ' + g + ' would cover it.' : '');
+      msg.textContent = gap + (gap === 1 ? ' point' : ' points') + ' short' + (open ? ' so far.' : '.') + (g && !open ? ' One more A-Level at ' + g + ' would cover it.' : '');
     }
   }
   function save() { try { localStorage.setItem(STORE, JSON.stringify({ rows: rows, target: document.getElementById('uc-target').value })); } catch (e) {} }
@@ -474,10 +496,7 @@
 </script>
 
 <script type="application/ld+json">
-{{ $faq := slice }}{{ range .Params.faqs }}{{ $faq = $faq | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}{{ end }}
-{{ dict "@context" "https://schema.org" "@graph" (slice
-  (dict "@type" "WebApplication" "name" "UCAS Points Calculator" "url" .Permalink "applicationCategory" "EducationalApplication" "operatingSystem" "Any" "description" .Description "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "GBP") "publisher" (dict "@type" "EducationalOrganization" "name" "The Degree Gap" "url" "https://thedegreegap.com"))
-  (dict "@type" "FAQPage" "mainEntity" $faq)
-) | jsonify | safeJS }}
+{{/* The FAQPage schema comes from partials/seo.html, which reads faqs. */}}
+{{ dict "@context" "https://schema.org" "@type" "WebApplication" "name" "UCAS Points Calculator" "url" .Permalink "applicationCategory" "EducationalApplication" "operatingSystem" "Any" "description" .Description "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "GBP") "publisher" (dict "@type" "EducationalOrganization" "name" "The Degree Gap" "url" "https://thedegreegap.com") | jsonify | safeJS }}
 </script>
 {{ end }}

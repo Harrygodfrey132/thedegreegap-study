@@ -98,7 +98,7 @@
     {
      "id": "coremaths",
      "name": "Core Maths",
-     "note": "Level 3 Mathematical Studies",
+     "note": "Level 3 Core Maths, from any exam board",
      "grades": [
       [
        "A",
@@ -130,7 +130,7 @@
     {
      "id": "btec_ed",
      "name": "BTEC National Extended Diploma",
-     "note": "3 A-Levels in size (1,080 hours)",
+     "note": "3 A-Levels in size (1,080 hours). BTECs from 2010 on",
      "grades": [
       [
        "D*D*D*",
@@ -177,7 +177,7 @@
     {
      "id": "btec_dip",
      "name": "BTEC National Diploma",
-     "note": "2 A-Levels in size (720 hours)",
+     "note": "2 A-Levels in size (720 hours). BTECs from 2010 on",
      "grades": [
       [
        "D*D*",
@@ -212,7 +212,7 @@
     {
      "id": "btec_fd",
      "name": "BTEC National Foundation Diploma",
-     "note": "1.5 A-Levels in size (510 to 540 hours)",
+     "note": "1.5 A-Levels in size (510 to 540 hours). BTECs from 2010 on",
      "grades": [
       [
        "D*",
@@ -235,7 +235,7 @@
     {
      "id": "btec_ec",
      "name": "BTEC National Extended Certificate",
-     "note": "1 A-Level in size (360 hours)",
+     "note": "1 A-Level in size (360 hours). BTECs from 2010 on",
      "grades": [
       [
        "D*",
@@ -258,7 +258,7 @@
     {
      "id": "btec_c",
      "name": "BTEC National Certificate",
-     "note": "Half an A-Level in size (180 hours)",
+     "note": "Half an A-Level in size (180 hours). BTECs from 2010 on",
      "grades": [
       [
        "D*",
@@ -281,26 +281,26 @@
     {
      "id": "tlevel",
      "name": "T Level",
-     "note": "Overall grade",
+     "note": "Overall grade for a full T Level",
      "grades": [
       [
-       "D*",
+       "Distinction*",
        168
       ],
       [
-       "D",
+       "Distinction",
        144
       ],
       [
-       "M",
+       "Merit",
        120
       ],
       [
-       "P (A*-C)",
+       "Pass, A* to C in the core",
        96
       ],
       [
-       "P (D-E)",
+       "Pass, D or E in the core",
        72
       ]
      ]
@@ -578,7 +578,7 @@
     {
      "id": "music8",
      "name": "Grade 8 music practical, speech or drama",
-     "note": "",
+     "note": "ABRSM, Trinity, LAMDA, LCM or ESB. A few other boards differ",
      "grades": [
       [
        "Distinction",
@@ -597,7 +597,7 @@
     {
      "id": "music7",
      "name": "Grade 7 music practical, speech or drama",
-     "note": "",
+     "note": "ABRSM, Trinity, LAMDA, LCM or ESB. A few other boards differ",
      "grades": [
       [
        "Distinction",
@@ -616,7 +616,7 @@
     {
      "id": "music6",
      "name": "Grade 6 music practical, speech or drama",
-     "note": "",
+     "note": "ABRSM, Trinity, LAMDA, LCM or ESB. A few other boards differ",
      "grades": [
       [
        "Distinction",
@@ -635,7 +635,7 @@
     {
      "id": "theory8",
      "name": "Grade 8 music theory",
-     "note": "",
+     "note": "ABRSM, Trinity, LCM or RSL",
      "grades": [
       [
        "Distinction",
@@ -654,7 +654,7 @@
     {
      "id": "theory7",
      "name": "Grade 7 music theory",
-     "note": "",
+     "note": "ABRSM, Trinity, LCM or RSL",
      "grades": [
       [
        "Distinction",
@@ -673,7 +673,7 @@
     {
      "id": "theory6",
      "name": "Grade 6 music theory",
-     "note": "",
+     "note": "ABRSM, Trinity, LCM or RSL",
      "grades": [
       [
        "Distinction",
