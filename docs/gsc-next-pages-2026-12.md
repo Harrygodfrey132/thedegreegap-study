@@ -58,4 +58,4 @@ Our national subject pages get large impressions but rank on pages two to six, s
 | a level physics tutor | about 7,900 | 25 |
 | gcse maths tutor | about 7,000 | 63 |
 
-Moving even a few of these to the first page would bring more enquiries than any batch of towns. The new pages show the way: the exam papers explained properly and where marks go from the examiners' reports, which competitors don't have. Linking to the subject pages from the 1,900 location pages would also help.
+Moving even a few of these to the first page would bring more enquiries than any batch of towns. The new pages show the way: the exam papers explained properly and where marks go from the examiners' reports, which competitors don't have. (Internal links are not the problem: each of these pages is already linked from 230 to 470 other pages, mostly town pages.)
