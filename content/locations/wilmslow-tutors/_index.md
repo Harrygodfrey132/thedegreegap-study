@@ -19,7 +19,7 @@ online_2: "The lessons themselves are one-to-one, in the online classroom Lesson
 online_image: "/images/online-study-workspace-with-coffee.jpg"
 map_url: "https://maps.google.com/maps?q=Wilmslow,UK&output=embed"
 areas_intro: "Every lesson runs online, so families in Wilmslow, Handforth, Styal, Alderley Edge and Mobberley use the same tutors as the towns below."
-area_links: ["Knutsford Tutors|/locations/knutsford-tutors/", "Didsbury Tutors|/locations/didsbury-tutors/", "Altrincham Tutors|/locations/altrincham-tutors/", "Stockport Tutors|/locations/stockport-tutors/", "Manchester Tutors|/locations/manchester-tutors/", "Chester Tutors|/locations/chester-tutors/"]
+area_links: ["Knutsford Tutors|/locations/knutsford-tutors/", "Didsbury Tutors|/locations/didsbury-tutors/", "Altrincham Tutors|/locations/altrincham-tutors/", "Stockport Tutors|/locations/stockport-tutors/", "Manchester Tutors|/locations/manchester-tutors/", "Macclesfield Tutors|/locations/macclesfield-tutors/"]
 gcse_subjects: [
   "GCSE English Tuition|Two separate grades, Language and Literature, with quotations learnt properly and timed essays that reach a conclusion.|/book-a-call/",
   "GCSE Physics Tuition|Equations rearranged and units converted until the long calculations stop costing easy marks.|/book-a-call/",

@@ -31,7 +31,7 @@ area_links:
   - "Harrow Tutors|/locations/harrow-tutors/"
   - "Ealing Tutors|/locations/ealing-tutors/"
   - "Enfield Tutors|/locations/enfield-tutors/"
-  - "Borehamwood Tutors|/locations/borehamwood-tutors/"
+  - "Crouch End Tutors|/locations/crouch-end-tutors/"
 gcse_subjects:
   - "GCSE Chemistry Tuition|Moles, rates and bonding, taught for the GCSE or the International GCSE, whichever your child's school has chosen.|/book-a-call/"
   - "GCSE English Tuition|Unseen poems and timed essays, the part of English that improves with practice rather than more reading.|/book-a-call/"

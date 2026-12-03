@@ -29,7 +29,7 @@ area_links:
   - "London Tutors|/locations/london-tutors/"
   - "Fulham Tutors|/locations/fulham-tutors/"
   - "Putney Tutors|/locations/putney-tutors/"
-  - "Colliers Wood Tutors|/locations/colliers-wood-tutors/"
+  - "Battersea Tutors|/locations/battersea-tutors/"
   - "Balham Tutors|/locations/balham-tutors/"
   - "Tooting Tutors|/locations/tooting-tutors/"
 gcse_subjects:
