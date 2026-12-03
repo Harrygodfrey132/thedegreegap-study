@@ -81,6 +81,8 @@ faq_items:
   - q: "Does online tutoring actually work for science?"
     a: "It does, and a lot of children find it easier. On Lessonspace your child and the tutor share the same whiteboard, so the tutor can sketch a circuit or a cell, work through a calculation one line at a time and see exactly where a mark went. Every lesson has a replay too, which is handy before a test."
 related_links:
+  - title: "GCSE Combined Science tutoring"
+    url: "/subjects/gcse-combined-science-tutor/"
   - title: "Triple or Combined Science?"
     url: "/gcse-options/science/"
 sitemap:

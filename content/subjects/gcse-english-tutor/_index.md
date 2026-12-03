@@ -79,6 +79,8 @@ faq_items:
   - q: "Do you cover where we live?"
     a: "Yes, we cover the whole of the UK. All our lessons are online, so it doesn't matter whether you're in a city or a village. It also means we can pick the tutor who's the best fit for your child, rather than whoever happens to live nearby."
 related_links:
+  - title: "GCSE English Language tutoring, question by question"
+    url: "/subjects/gcse-english-language-tutor/"
   - title: "GCSE English Language vs Literature"
     url: "/gcse-options/english/"
   - title: "GCSE English resit tutoring"

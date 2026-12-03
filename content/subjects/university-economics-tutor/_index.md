@@ -88,6 +88,10 @@ faq_items:
   - q: "What if we don't click with the tutor?"
     a: "Just let us know and we'll find someone else, with no charge and no awkward conversation. It's also why you hear from two or three tutors before choosing, rather than being handed one."
 related_links:
+  - title: "Degree-level tutoring, all subjects"
+    url: "/subjects/degree-tutor/"
+  - title: "University Maths tutoring"
+    url: "/subjects/university-maths-tutor/"
   - title: "A-Level Economics tutoring"
     url: "/subjects/a-level-economics-tutor/"
   - title: "Economics personal statement help"
