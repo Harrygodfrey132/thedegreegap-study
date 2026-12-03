@@ -49,12 +49,11 @@
     background:radial-gradient(700px 380px at 50% -30%, rgba(245,165,36,.1), rgba(245,165,36,0) 62%), var(--cream); }
   .jb-final h2 { font-size:clamp(1.6rem,3.4vw,2.2rem); font-weight:800; letter-spacing:-.022em; margin:0 0 10px; }
   .jb-final p { color:var(--muted); font-size:1.05rem; margin:0 0 24px; }
+  .jb-final p a { color:var(--bg); font-weight:600; }
   .jb-cta { display:inline-flex; align-items:center; gap:9px; background:var(--bg); color:var(--cream); font-weight:700; font-size:1rem;
     padding:15px 28px; border-radius:999px; text-decoration:none; box-shadow:0 8px 22px rgba(128,0,32,.18); transition:transform .18s, background .18s; }
   .jb-cta:hover { background:var(--bg-dk); transform:translateY(-1px); }
   .jb-cta--ghost { background:transparent; color:var(--bg); border:1.5px solid var(--bg); box-shadow:none; }
   .jb-cta--ghost:hover { background:rgba(128,0,32,.06); }
-  .jb-cta--wa { background:#1f8f4e; box-shadow:0 8px 22px rgba(31,143,78,.2); }
-  .jb-cta--wa:hover { background:#18773f; }
   .jb-actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
   .jb-actions--center { justify-content:center; }
