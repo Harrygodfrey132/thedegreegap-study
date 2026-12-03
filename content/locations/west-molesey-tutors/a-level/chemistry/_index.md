@@ -1,0 +1,57 @@
+---
+title: "West Molesey A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Can your child explain why each step of a Chemistry practical is done? Online A-Level Chemistry tutoring for West Molesey sixth formers, OCR and more. From £37."
+layout: "level-subject"
+location: "West Molesey"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for West Molesey Students"
+hero_lead: "Your child can set up a reflux in the lab, then a written question asks why the mixture is heated that way and the answer comes out vague. Our A-Level Chemistry tutors for West Molesey students teach the reasons behind each practical step, alongside the chemistry itself."
+angle_eyebrow: "REFLUX, DISTILLATION AND WHY"
+angle_heading: "Why West Molesey Students Lose A-Level Chemistry Marks on Practical Questions"
+angle_body_1: "In the first year at Esher Sixth Form College, Chemistry students use Quickfit glassware to distil, heat under reflux and purify organic liquids, and most of them enjoy it. Then the OCR papers, which mix multiple choice with structured and extended answers, ask about those same techniques on paper: why anti-bumping granules go in, say, or how to dry an impure liquid. Doing it and explaining it are different skills, and the marks go to the explanation. The numbers behind a practical, from percentage yield to a titration result, catch people out in the same way."
+angle_body_2: "The tutor rebuilds each technique on the whiteboard: a quick sketch of the apparatus, the method in numbered steps, and one plain sentence on why each step is there. Real exam questions follow, OCR's if your child is at Esher, or whichever board Hinchley Wood, Three Rivers or Tiffin uses. Organic synthesis gets the same treatment, because a practical question is often a synthesis question in disguise. And it's worth the effort. Esher's own course page lists Chemistry as essential for Medicine, Dentistry and Chemical Engineering."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Laboratory glassware set up for an A-Level Chemistry practical"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "“from Cs to As”, in the words of Alexander, Parent, on Google. The review doesn't name the subjects."
+schools:
+  - "Esher Sixth Form College"
+  - "Hinchley Wood School"
+  - "Three Rivers Academy"
+  - "Tiffin School"
+  - "Hampton School"
+  - "Lady Eleanor Holles School"
+steps_heading: "Getting A-Level Chemistry lessons going for a West Molesey sixth former"
+steps_lead: "A marked test with practical questions on it is the best thing to send, and profiles usually follow within a day."
+steps:
+  - title: "A free call about Chemistry"
+    body: "Half an hour or so with Harry or Joe, and it's free. We'll ask about the specification, Year 12 or 13, and whether the practicals, the calculations or the organic chemistry worries your child most."
+  - title: "A shortlist matched to the board"
+    body: "Two or three Chemistry tutor profiles within 24 hours, each from someone who knows OCR or your child's board. There's a free 15-minute video call between your child and your choice before you pay anything."
+  - title: "Lessons with the apparatus on screen"
+    body: "Weekly lessons on Lessonspace, with apparatus sketched and calculations worked on a shared whiteboard, and a replay each time. From £37 an hour, no contract."
+faqs:
+  - q: "What does a West Molesey student need for A-Level Chemistry at Esher Sixth Form College?"
+    a: "For 2027 entry, the college asks for a 6 in GCSE Chemistry, Physics and Biology, or 6-6 in Combined Science, and a 6 in Maths on the Higher paper. The course is OCR, with three written papers. Other sixth forms set their own grades and boards, so check the one your child is applying to."
+  - q: "What practical questions come up in the written Chemistry papers?"
+    a: "Plenty. Your child might be asked why a mixture is heated under reflux, say, or how to work out a percentage yield and comment on it. None of it needs a lab on the day. It needs a clear picture of the method and the reason for each step, which a tutor can build with sketches and past questions."
+  - q: "My child understands the theory but is slow on calculations. Where should a tutor start?"
+    a: "With the calculation your child dreads most, worked slowly with every unit written down. Most A-Level Chemistry calculations rest on moles, so the tutor checks that first, because a shaky GCSE method there shows up everywhere. Speed comes once the steps are automatic, usually after a few weeks of short, regular practice."
+  - q: "How do you know a tutor can explain Chemistry clearly?"
+    a: "Every tutor sits an interview with Harry or Joe first, and we accept only about 3% of the people who apply. Knowing Chemistry isn't enough to get through. We want to hear a hard idea, like why a reaction is heated under reflux, explained so a struggling seventeen-year-old would follow it. Every tutor also has at least two years' experience."
+  - q: "Can we pause Chemistry lessons around mocks or holidays?"
+    a: "Yes, whenever you like. There's no contract, so a day or two's notice is enough to skip a week, and you can pick back up when it suits. Some families do the opposite and add a lesson before mocks. You pay lesson by lesson either way."
+# FAQ picks: G01, A06, A10, E01, C09
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

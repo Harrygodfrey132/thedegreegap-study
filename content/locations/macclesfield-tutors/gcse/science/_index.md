@@ -1,0 +1,57 @@
+---
+title: "Macclesfield GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Is one science dragging down your child's Combined Science grade? Online GCSE Science tutoring for Macclesfield students, by board. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Macclesfield Students"
+hero_lead: "Biology's fine and Chemistry's fine, but Physics keeps dragging the whole Combined Science grade down with it. We find GCSE Science tutors for Macclesfield students who work out which science is costing the marks and start there."
+angle_eyebrow: "ONE GRADE, THREE SCIENCES"
+angle_heading: "Why One Weak Science Pulls Down the Whole Grade for Macclesfield Teenagers"
+angle_body_1: "Combined Science counts as two GCSEs but comes out as one double grade, such as 6-5. On AQA's Trilogy course there are six papers, two each in Biology, Chemistry and Physics, and the marks from all six go into a single total. So there's no separate Physics grade to hide a bad paper behind. If the equations and calculations keep going wrong in your child's Physics papers, they pull the double grade down even when Biology is solid. That matters here, because Tytherington has asked for 6-6 in Combined Science before any of the science A-Levels."
+angle_body_2: "So the first job is finding which of the three is leaking, from a set of marked mock papers rather than the report. Then the lessons go there: equations and unit conversions for Physics, moles and balancing for Chemistry. Required practicals come up too, because exam questions about them arrive months after the lab lesson. A child taking the three sciences separately gets the same sorting, subject by subject, which matters at The King's School, where a 7 in the science itself has been compulsory for A-Level."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "An empty glass beaker standing on a printed periodic table, seen from above"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From Chamarika's Trustpilot review, about Physics: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.” Chamarika is listed as Parent of GCSE Student."
+schools:
+  - "Tytherington School"
+  - "The King's School in Macclesfield"
+  - "The Fallibroome Academy"
+  - "All Hallows Catholic College"
+  - "The Macclesfield Academy"
+  - "Macclesfield College"
+steps_heading: "From a free call to weekly Science lessons, in three steps"
+steps_lead: "Tell us on the call whether it's Combined Science or the three separate sciences, and which tier. Profiles normally follow the next day."
+steps:
+  - title: "A free call with Harry or Joe"
+    body: "Around 30 minutes, free. We'll ask about the board and tier, and which of the three sciences your child would happily never open again."
+  - title: "Choose from two or three tutors"
+    body: "Profiles of tutors who teach your child's board, and for Combined Science, usually all three sciences. Before you book, your child gets a free 15-minute video call with the one you like."
+  - title: "A lesson every week"
+    body: "Weekly on Lessonspace, with equations and six-mark plans worked out on a shared whiteboard and recorded. It starts at £37 an hour, with nothing to sign."
+faqs:
+  - q: "My daughter wants the Health T Level at Macclesfield College. Does her Science grade matter?"
+    a: "Yes. As well as five GCSEs at grade 4 or above, including English and Maths, the Health T Level has asked for a science at grade 4 or above. If your daughter is taking Combined Science, check how the college treats a split grade such as 4-3 before she applies. Either way, a steady 4-4 is a sensible first aim, and the tutor will work out which of the three sciences is holding it down."
+  - q: "Can my child take a science A-Level in Macclesfield with Combined Science?"
+    a: "Usually, yes, as long as the grade is there. Plenty of sixth forms accept Combined Science for A-Level Biology, Chemistry and Physics, often with a minimum double grade, so read the entry line for the course and sixth form your child wants. If the line asks for 6-6, a 6-5 can fall short, so it's worth knowing early which science is pulling the grade down."
+  - q: "Should my child sit Foundation or Higher in Combined Science?"
+    a: "It depends where the mock marks are now. Higher runs from 4-4 up to 9-9, with a 4-3 allowed for a near miss, while Foundation goes from 1-1 up to 5-5. A child scoring comfortably around 5-5 usually belongs on Higher, especially if a science A-Level is the plan. One who's hovering near 3-3 may do better on Foundation, where more of the paper is within reach. The school makes the final call, and a tutor's view gives you something solid to discuss with them."
+  - q: "What sort of tutor would you suggest for my child's Science?"
+    a: "For Combined Science, usually one tutor who's comfortable across all three sciences, and for Triple, sometimes a tutor who concentrates on the one that's struggling. Every tutor on our platform is a graduate or undergraduate with at least two years of tutoring, interviewed by Harry or Joe, and only about 3% of applicants are accepted. Part of that interview is explaining something like current in a parallel circuit to a teenager who's lost, because that's the job."
+  - q: "Can my child have extra Science lessons over the Easter holidays?"
+    a: "Yes. Lessons run through the holidays, and Easter is when plenty of Year 11s add a second lesson a week, usually on the paper that went worst in the mocks. You agree the times with the tutor, so it fits round family plans. You still pay lesson by lesson, and there's no contract."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+# FAQ picks: G04 (Health T Level), G01, A12, E02, C05
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

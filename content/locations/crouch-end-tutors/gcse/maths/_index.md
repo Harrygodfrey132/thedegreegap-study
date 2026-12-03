@@ -1,0 +1,56 @@
+---
+title: "Crouch End GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Need a 6 in Maths for A-Level Chemistry, Physics or Economics? Online GCSE Maths tutoring for Crouch End students, by tier and board. From £37 an hour."
+layout: "level-subject"
+location: "Crouch End"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Crouch End Students"
+hero_lead: "Your child has their heart set on A-Level Chemistry, and the sixth form wants a 6 in Maths first. We find GCSE Maths tutors for Crouch End students who work on the Higher-paper algebra that usually stands in the way."
+angle_eyebrow: "THE GRADE OTHER SUBJECTS ASK FOR"
+angle_heading: "Why the GCSE Maths Grade Decides More Than Maths for Crouch End Students"
+angle_body_1: "At the sixth forms near Crouch End, the GCSE Maths grade turns up on the entry list for far more than A-Level Maths. Highgate Wood asks for a 6 in Maths before Biology, Chemistry, Physics, Economics or Computer Science, and Fortismere asks for one before Chemistry, Physics, Computing or Economics. A-Level Maths itself needs a 7 at both. A 6 also means sitting Higher, because Foundation stops at a 5. And on the Higher paper, the marks between a 5 and a 6 tend to sit in the algebra and trigonometry: rearranging formulae, quadratics, simultaneous equations and the sine and cosine rules."
+angle_body_2: "The first lesson goes through a recent Higher paper question by question, to see whether marks are going on the algebra itself or on knowing where to start. After that the work is steady: one topic at a time, practised on questions from your child's board until it holds up in a mixed paper against the clock. If your child is on Foundation now and wants the chance of a 6, the tutor will tell you honestly whether moving up a tier looks realistic, and what it would take before entries go in."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths worksheet with algebra worked through in pencil"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From Chamarika's Trustpilot review, about Physics rather than Maths: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.” Chamarika is listed as Parent of GCSE Student."
+schools:
+  - "Highgate Wood School"
+  - "Fortismere School"
+  - "Alexandra Park School"
+  - "Hornsey School for Girls"
+  - "Greig City Academy"
+  - "Highgate School"
+  - "Channing School"
+steps_heading: "From a first call to weekly Maths lessons"
+steps_lead: "Tell us the tier and the date of the next mock, and we'll plan around both. Expect two or three profiles the day after we talk."
+steps:
+  - title: "We talk first"
+    body: "A free call of about half an hour with Harry or Joe. We'll ask about the school, the board, Higher or Foundation, and which A-Levels your child is thinking about, since that changes the grade they need."
+  - title: "You see a shortlist"
+    body: "Within 24 hours, two or three Maths tutors' profiles, each matched to your child's board and tier. Your child meets the one you like best on a free 15-minute video call, and you decide after that."
+  - title: "Lessons begin"
+    body: "One hour a week on Lessonspace, with the working on a whiteboard you can both see and a replay of every lesson. From £37 an hour, no contract, and we'll change the tutor if the fit's wrong."
+faqs:
+  - q: "What Maths grade do sixth forms near Crouch End ask for?"
+    a: "For A-Level Maths, Highgate Wood and Fortismere both currently ask for at least a 7, and Further Maths needs an 8 (Fortismere says an 8 or 9). A 6 in Maths is also on the list for several science and economics courses at both. Alexandra Park wants 5s in English Language and Maths as part of its general entry for four A-Levels. Requirements change, so check this year's prospectus."
+  - q: "My child is borderline. Should they sit Higher or Foundation Maths?"
+    a: "If there's any chance they'll need a 6 or above, Higher, because Foundation can't award more than a 5. Higher runs from a 4 up to a 9, with a 3 possible for a near miss, so it carries more risk for a child who's still unsure of the basics. A tutor can help you decide from a recent mock, ideally in Year 10, before entries are made."
+  - q: "How do you choose who tutors Maths?"
+    a: "Applicants sit a subject test and an interview with Harry or Joe that checks how clearly they explain things under pressure, and their references are followed up. Only about 3% are taken on, and every tutor has at least two years of tutoring behind them. Then we match on your child's board and tier."
+  - q: "Can we keep GCSE Maths tutoring in Crouch End affordable?"
+    a: "Yes. Most children only need one lesson a week, from £37 an hour, and some families add a second just in the weeks before mocks rather than all year. There's no contract or joining fee, and you pay lesson by lesson. If the gap is one topic, a short block of lessons may be all your child needs."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E01, C04
+---

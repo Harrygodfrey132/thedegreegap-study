@@ -1,0 +1,57 @@
+---
+title: "Battersea GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Is Physics the science pulling your child's grade down? Online GCSE Science tutoring for Battersea students, Combined or Triple, by board. From £37 an hour."
+layout: "level-subject"
+location: "Battersea"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Battersea Students"
+hero_lead: "Biology goes in, Chemistry mostly holds, and then Physics turns every question into an equation your child can't quite rearrange. Our GCSE Science tutors for Battersea students start with the Physics, and energy and electricity above all."
+angle_eyebrow: "ENERGY, POWER AND THE NATIONAL GRID"
+angle_heading: "Energy and Electricity: Where GCSE Physics Marks Slip Away for Battersea Students"
+angle_body_1: "Battersea Power Station stopped generating electricity in 1983, but the physics behind it is still very much on the GCSE course. Energy stores and transfers, efficiency, power, and the way the National Grid uses transformers to carry electricity at high voltage all turn up in the exams, whichever board your child sits. Each of those topics leans on equations that have to be recalled and rearranged, with units waiting to catch people out, like kilowatts that need turning into watts first. A child who copes fine in Biology can lose a lot of marks here, on Combined Science or on Physics taken by itself."
+angle_body_2: "The tutor starts with the Physics questions from your child's last mock and sorts the misses: equation not remembered, rearranged wrongly, or unit missed. Each gets its own fix. Equations go on a short list learnt a few at a time, rearranging is practised on the shared whiteboard until it's automatic, and units get said out loud before the final line. Then come the longer explanations, like why the grid steps the voltage up before sending electricity anywhere. If A-Level Physics is the plan, this part of the paper counts: Ark Bolingbroke asks for a 7 in GCSE Physics for 2027 entry."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A calculator beside a physics diagram, as used for GCSE energy and power questions"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika's son had “a predicted 4-5 in Physics” and “made it an 8”, according to her Trustpilot review, which says the family “managed to improve on all 3 x subjects”. She's listed as Parent of GCSE Student."
+schools:
+  - "Ark Bolingbroke Academy"
+  - "Harris Academy Battersea"
+  - "Emanuel School"
+  - "Saint John Bosco College"
+  - "Thames Christian School"
+  - "Southfields Academy"
+steps_heading: "First call to first lesson: GCSE Science for a Battersea teenager"
+steps_lead: "Combined Science or Triple? Mention it on the call, along with the board. Profiles usually come through within a day."
+steps:
+  - title: "Start with a free call"
+    body: "Around 30 minutes with Harry or Joe, at no cost. We'll ask about the board, the tier, Combined or Triple, and which science your child would happily never see again."
+  - title: "Choose from two or three tutors"
+    body: "Within 24 hours you'll have two or three Science profiles, and if Physics is the sticking point, we'll look for tutors strongest in Physics. Your child gets 15 minutes on a free video call with whichever tutor you prefer, before you decide."
+  - title: "One lesson a week, at home"
+    body: "Weekly lessons on Lessonspace, rearranging equations and planning longer answers on a shared whiteboard, with a replay of each one. Lessons cost from £37 an hour with no contract, and if the tutor isn't right, we'll find another."
+faqs:
+  - q: "Does my child need Triple Science to take A-Level sciences at a Battersea sixth form?"
+    a: "Not always, but check before options are fixed. For 2027 entry, Ark Bolingbroke lists a 7 in GCSE Biology, Chemistry or Physics for each of those A-Levels, and Harris Westminster asks for a 7 in every subject your child will study. Some sixth forms accept Combined Science grades instead, sometimes with conditions, so read the current prospectus for each one on your list."
+  - q: "What's the difference between Combined Science and Triple?"
+    a: "Combined Science is worth two GCSEs and covers a bit less content, and its grade comes as a pair, like 6-5. Triple, sometimes called separate sciences, gives a grade in each of Biology, Chemistry and Physics. The topics overlap a lot, so a tutor can help with either, but we check which your child sits before matching anyone."
+  - q: "Why does my child lose marks on Physics calculations they can nearly do?"
+    a: "Usually it's the working or the unit. Examiners give marks for each step, so clear working can still earn something when the final answer is wrong, while a wrong answer with no working gets nothing. And a power left in kilowatts can cost the last mark. The tutor gets your child writing the equation, the numbers and the unit every time, until it's habit."
+  - q: "How do you choose GCSE Science tutors for Battersea students?"
+    a: "Every applicant is interviewed by Harry or Joe, and only about 3% get onto the platform. Each tutor has at least two years' experience and is vetted on subject knowledge, clear explaining and how they get on with teenagers. Then we match on the board and on whichever science your child needs most."
+  - q: "Can we book a few weeks of lessons just before the mocks?"
+    a: "You can. A short run of weekly lessons aimed at one area, Physics energy and electricity for example, suits plenty of families, and with no contract you book what you need. Starting earlier makes it easier, though, because rearranging equations takes a few weeks to become automatic."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+# FAQ picks: G01, A12, A06, E01, C04
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

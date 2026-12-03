@@ -1,0 +1,56 @@
+---
+title: "Newcastle-under-Lyme GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Foundation or Higher for GCSE Maths, and does it matter? Online GCSE Maths tutoring for Newcastle-under-Lyme students, by exam board. From £37 an hour."
+layout: "level-subject"
+location: "Newcastle-under-Lyme"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Newcastle-under-Lyme Students"
+hero_lead: "If your child has been put in for Foundation Maths, the highest grade on offer is a 5, and that can quietly close a door at sixteen. We find GCSE Maths tutors for Newcastle-under-Lyme students who work out whether Higher is within reach, then build towards it."
+angle_eyebrow: "FOUNDATION OR HIGHER"
+angle_heading: "Foundation or Higher: Why the GCSE Maths Tier Matters So Much in Newcastle-under-Lyme"
+angle_body_1: "GCSE Maths comes in two tiers. Foundation covers grades 1 to 5, Higher covers 4 to 9, and the school decides which one your child sits, often after the Year 10 or Year 11 mocks. On Foundation, a 5 is the ceiling. On Higher, the papers are harder from the first question, and a child who falls too far can come away with a 3 or no grade at all. So the borderline children face the hardest call. What usually decides it is a short list of Higher-only topics: the quadratic formula, rearranging a formula when the subject appears twice, and the sine and cosine rules."
+angle_body_2: "The first lesson goes through a recent paper and sorts the lost marks into two piles: Foundation topics that still wobble, and Higher topics never properly met. If the first pile is big, the tutor fixes that first, because the Higher papers are built on the same number work. If it's small, the weeks go on the Higher list. Either way, you'll have something concrete to say when the tier conversation comes up at school. And it counts locally: NSCG's Newcastle College asks for a 6 in Maths before A-Level Maths, which only Higher can give, and a 5 in Maths for any of its A-Level programmes."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths student working through a Higher tier algebra question"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's Google review is about English, not Maths: “he has improved from a grade 5 to a 6/7.” Omo is listed as Parent of GCSE Student."
+schools:
+  - "Clayton Hall Academy"
+  - "St John Fisher Catholic College"
+  - "Newcastle-under-Lyme School"
+  - "Madeley High School"
+  - "Sir Thomas Boughey Academy"
+  - "Newcastle Academy"
+  - "Kidsgrove Secondary School"
+steps_heading: "How GCSE Maths tutoring starts for a Newcastle-under-Lyme Year 10 or 11"
+steps_lead: "If the school has mentioned tiers, tell us on the call, and profiles usually arrive the next day."
+steps:
+  - title: "A free call with Harry or Joe"
+    body: "Around 30 minutes, at no cost. We'll want to know your child's board and which tier the school is suggesting, plus roughly where the last mock went wrong, if you know."
+  - title: "Two or three tutors to choose from"
+    body: "Maths profiles within 24 hours, each from a tutor who teaches your child's board at both tiers. You decide only after your child has had a free 15-minute video call with your favourite."
+  - title: "One lesson a week, online"
+    body: "An hour a week on Lessonspace, with every line of working on a shared whiteboard and a replay to watch before tests. From £37 an hour, nothing to sign, and a new tutor if the first one isn't right."
+faqs:
+  - q: "What Maths grade do Newcastle-under-Lyme colleges ask for before A-Level Maths?"
+    a: "Each sets its own, and they're published. NSCG's Newcastle College asks for a 6 in Maths and an average GCSE point score of 6.0 for A-Level Maths, and a 7 for Further Maths. Trinity Sixth Form at St John Fisher recommends a 6 in the subject, again with a 7 for Further Maths, and Newcastle-under-Lyme School's sixth form looks for a 7 in any subject your child carries on with. Figures can change between years, so check the current pages in Year 10."
+  - q: "How do we know if Higher or Foundation Maths is right for my child?"
+    a: "It depends where their marks sit, so ask the school how it decides. A child scoring solid 5s on Foundation mocks may be ready for Higher with some targeted work, since a 5 is the most Foundation can give. A child hovering around a 3 on Higher papers may be safer on Foundation, where a 4 or 5 is more reachable. A tutor's first few lessons in Year 10 give you evidence for that conversation, rather than a guess."
+  - q: "How do you choose the Maths tutors you put forward?"
+    a: "Harry or Joe interviews every tutor, and about 3% of applicants are accepted onto the platform. Tutors are graduates and university students, many from Russell Group universities, plenty are qualified Maths teachers, and each has at least two years of tutoring. In the interview we ask them to teach something like rearranging formulae to someone who's lost, because doing Maths and explaining it aren't the same skill."
+  - q: "Is a Maths tutor worth it if my child is on Foundation?"
+    a: "Often, yes, but it depends on the goal. If your child needs a 5 in Maths for a college course in Newcastle-under-Lyme, the gap between a 4 and a 5 can decide which course they start in September, and it's usually a few topics, not the whole syllabus. If they're comfortably on track already, practice papers at home may be enough. We'll give you a straight answer on the call, including when we think a tutor isn't needed yet."
+# FAQ picks: G01, A12, E01, C03
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

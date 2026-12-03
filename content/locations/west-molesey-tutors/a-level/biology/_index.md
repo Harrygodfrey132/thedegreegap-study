@@ -1,0 +1,57 @@
+---
+title: "West Molesey A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Not sure how to prepare the article for A-Level Biology Paper 3? Online A-Level Biology tutoring for West Molesey sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "West Molesey"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for West Molesey Students"
+hero_lead: "Your child gets the scientific article before the exam, reads it twice, and then meets questions that seem to be about something else entirely. Our A-Level Biology tutors for West Molesey students teach your child to prepare it the way the paper will use it."
+angle_eyebrow: "THE ARTICLE THEY READ IN ADVANCE"
+angle_heading: "How West Molesey Sixth Formers Can Prepare the Pre-Released Article for A-Level Biology"
+angle_body_1: "At Esher Sixth Form College, A-Level Biology is Pearson Edexcel, and the third paper has a twist: a scientific article to read in advance, with synoptic questions drawing on two or more topics, plus questions on the 18 core practicals. Students tend to treat the article as reading. They highlight it, summarise it, and then a question links one paragraph to enzymes or the immune response. Maths matters across all three papers, about a tenth of the marks, and the statistics questions are where well-prepared students quietly drop them."
+angle_body_2: "The tutor goes through the article with your child section by section and asks the same question each time: which part of the specification is this really about? Your child builds a one-page map from the article to the topics and practicals it touches, then answers questions written the way Edexcel writes them. Earlier in the course the work is more basic, getting pathways like respiration secure. Biology leads to nursing, medicine and biomedical science, and Kingston University trains nurses and midwives a short trip from West Molesey."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Stained cells under a microscope, like the images A-Level Biology questions are built around"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "“Has definitely helped me increase my grades from an E to a B”, Keira wrote on Google. Keira is listed as an A-Level Student, and the review doesn't name a subject."
+schools:
+  - "Esher Sixth Form College"
+  - "Hinchley Wood School"
+  - "Three Rivers Academy"
+  - "Tiffin School"
+  - "Hampton School"
+  - "Lady Eleanor Holles School"
+steps_heading: "A-Level Biology tutoring for a West Molesey sixth former, step by step"
+steps_lead: "If your child already has this year's article for the third paper, send it over. It shapes the first few lessons."
+steps:
+  - title: "A free call about Biology"
+    body: "Roughly half an hour with Harry or Joe, at no cost. We'll ask which board and year, and whether recall, application or the maths is costing the most."
+  - title: "A tutor who knows the specification"
+    body: "Two or three Biology tutor profiles within 24 hours, matched to Edexcel or your child's own board. Before anything's paid, your child talks to the one you pick on a free 15-minute video call."
+  - title: "Weekly lessons, recorded"
+    body: "An hour a week online, with diagrams, data and the article itself on a shared whiteboard, and a replay of each lesson. From £37 an hour, no contract."
+faqs:
+  - q: "Which GCSEs does a West Molesey student need for A-Level Biology at Esher?"
+    a: "For 2027 entry, Esher Sixth Form College asks for a 6 in GCSE Biology and Chemistry, or 6-6 in Combined Science, a 6 in Maths on the Higher paper and a 4 in English Language. That English grade makes sense, because so much of the course is written explanation. Requirements can change, so check the college's course page before your child applies."
+  - q: "What is the pre-released article in Edexcel A-Level Biology, and how should my child use it?"
+    a: "It's a scientific article your child reads before sitting the third paper, and some of that paper's questions are about it. The mistake is treating it as something to memorise. Better to work out which topics it touches, look up anything unfamiliar, and practise answering questions that link it back to the specification. A tutor helps with exactly that."
+  - q: "My child knows the content. Why do the data questions still go wrong?"
+    a: "Because they test a skill, not a fact. Your child has to describe a trend accurately, quote figures, and say whether the data really supports a conclusion, often for an experiment they've never seen. Statistical tests add another layer. A tutor practises these little and often, on real exam data, until reading a graph carefully becomes automatic."
+  - q: "Who would be teaching my child Biology, and how are they checked?"
+    a: "A tutor who's been interviewed by Harry or Joe and has at least two years of tutoring behind them. About 3% of applicants are accepted. For Biology we match on the specification first, so if your child sits Edexcel, the tutor knows the core practicals and the article paper well."
+  - q: "Can we add extra Biology lessons before the summer exams?"
+    a: "Yes. Many families keep one lesson a week through the year and add a second in the spring of Year 13, when past papers take over. There's no contract, so you can drop back to one afterwards."
+# FAQ picks: G01, A02, A06, E01, C05
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Nick|Parent of A-Level Student|Sandra Sabu has been tutoring our son for Psychology A Level. Sandra has provided a solid base of tutoring outside of school lessons and helped him to improve his latest grades."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

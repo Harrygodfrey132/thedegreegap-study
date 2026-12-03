@@ -1,0 +1,56 @@
+---
+title: "Newcastle-under-Lyme GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Combined Science grades come in pairs, like 6-5. Online GCSE Science tutoring for Newcastle-under-Lyme students, Combined or Triple, by board. From £37 an hour."
+layout: "level-subject"
+location: "Newcastle-under-Lyme"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Newcastle-under-Lyme Students"
+hero_lead: "Combined Science comes back as two numbers, a 6-5 or a 5-5, and it isn't obvious what that means or which science caused it. We find GCSE Science tutors for Newcastle-under-Lyme students who work out which of the three is pulling the pair down, and start there."
+angle_eyebrow: "THE DOUBLE GRADE"
+angle_heading: "Why One Weak Science Can Cost Newcastle-under-Lyme Students a Grade in Combined Science"
+angle_body_1: "Combined Science counts as two GCSEs and is graded on a 17-step scale, from 9-9 down to 1-1. Your child sits six papers, two each in Biology, Chemistry and Physics, and the double grade comes from the total across all six. That's why one weak science matters so much. A run of low Physics marks can turn a 6-6 into a 6-5 even when Biology went well. The marks usually leak from the six-mark questions and from calculations where the equation has to be rearranged first, with practical questions asked months after the experiment not far behind."
+angle_body_2: "So the tutor starts by splitting a recent mock's marks into three columns, one per science, which shows straight away where the second grade is going. The weakest column gets most of the time, with a few minutes a week kept for the other two so nothing slides. Six-mark answers get a one-minute plan before writing, and calculations get the equation rearranged before any numbers go in. It matters at sixteen: for A-Level Biology, Chemistry or Physics at NSCG's Newcastle College, the college asks for a 6-6 in Combined Science, or a 6 in the separate science, plus a 6 in Maths."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, as studied in GCSE Biology"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From Chamarika's Trustpilot review: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.” Chamarika is listed as Parent of GCSE Student."
+schools:
+  - "Newcastle-under-Lyme School"
+  - "St John Fisher Catholic College"
+  - "Clayton Hall Academy"
+  - "Sir Thomas Boughey Academy"
+  - "Madeley High School"
+  - "The King's Church of England Academy"
+  - "Chesterton Community Sports College"
+steps_heading: "Three things happen before your Newcastle-under-Lyme teenager's first Science lesson"
+steps_lead: "A recent mock with the marks for each science is the most useful thing to bring, and profiles usually follow the next day."
+steps:
+  - title: "A free call with Harry or Joe"
+    body: "About half an hour, free. We'll ask whether your child takes Combined or Triple and which board, and which of the three sciences they dread most."
+  - title: "Two or three tutors to choose from"
+    body: "Science profiles within 24 hours, sometimes a tutor who covers all three, sometimes one for the weakest. Your child meets your choice on a free 15-minute video call before you book."
+  - title: "One lesson a week, online"
+    body: "An hour a week on Lessonspace, with diagrams and calculations worked on a shared whiteboard and every lesson saved. From £37 an hour, with no contract and nothing paid upfront."
+faqs:
+  - q: "Which GCSE Science grades open the door to A-Level sciences for my child in Newcastle-under-Lyme?"
+    a: "At NSCG's Newcastle College, for A-Level Biology, Chemistry or Physics, the college asks for a 6 in that science or a 6-6 in Combined Science, plus a 6 in Maths and an average GCSE point score of 6.0, on top of its usual five grade 5s including Maths and English Language. So Combined Science is fine, but both halves of the double grade need to be 6s. Trinity Sixth Form at St John Fisher recommends a 6 in the subject. Check the current course pages, since figures change."
+  - q: "What does an hour of GCSE Science tutoring actually involve?"
+    a: "Most lessons have three parts. First, a look at whatever was set last week, marked together so mistakes get caught early. Then new work on the topic costing the most marks, often a calculation or a practical. The last part is exam questions on that topic with the mark scheme open, so your child sees exactly what earns each mark. Every lesson is recorded on Lessonspace for revision later."
+  - q: "Can a Science tutor help if my child has dyslexia or ADHD?"
+    a: "Yes. Mention it on the call, and the profiles we send will be from tutors used to children who learn differently. In Science that often means breaking a six-mark answer into short steps, and using diagrams on the shared whiteboard instead of long blocks of text. If your child has extra time or other access arrangements, the tutor practises with those in place, so the real exam feels familiar."
+  - q: "Can we keep GCSE Science tutoring affordable?"
+    a: "Yes. A common way is one lesson a week on the weakest science rather than all three, which keeps it to a single hourly rate from £37. Some families add an extra lesson in the weeks before mocks, then drop back. There's no contract, so you can change things as you go, and since lessons happen at home in Newcastle-under-Lyme, there's no travel to pay for either."
+# FAQ picks: G01, A08, E03, C04
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Maureen|Student|The Degree gap actually made tutoring approachable. It's the worst feeling when you are struggling, frustrated and feel helpless. I was matched with a great tutor who always made time for me. The software made it easy to navigate topics I found difficult. Having that reliable support was critical to my much improved grades. Thank you so much!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

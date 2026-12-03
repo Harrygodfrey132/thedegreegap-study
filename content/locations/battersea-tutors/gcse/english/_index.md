@@ -1,0 +1,57 @@
+---
+title: "Battersea GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Is the poetry anthology the part of GCSE English your child dreads most? Online GCSE English tutoring for Battersea students, by board. From £37 an hour."
+layout: "level-subject"
+location: "Battersea"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Battersea Students"
+hero_lead: "Your child can talk about the poem printed on the paper, but the question also wants a second one from memory, and the anthology has blurred into a list of titles. Our GCSE English tutors for Battersea students make those poems stick, and show your child how to compare them."
+angle_eyebrow: "ONE POEM ON THE PAGE, ONE FROM MEMORY"
+angle_heading: "What Battersea Students Find Hardest About the GCSE English Poetry Question"
+angle_body_1: "In GCSE English Literature, the poetry question usually prints one poem from the anthology and asks your child to compare it with another of their choosing, from memory. On AQA that means knowing a cluster of fifteen poems well enough to quote from any of them, and there's no book on the desk, because the exam is closed book. Plenty of teenagers revise the poems one at a time. Then in the exam they can't think which second poem fits, pick one they half remember, and write two separate essays joined by an 'also'. The comparison, which is where the marks are, never really happens."
+angle_body_2: "The tutor turns fifteen separate poems into a few groups your child can hold in their head: poems about power, say, or poems that end somewhere different from where they began. For each pairing your child keeps two or three short quotations they can actually recall. Each week they plan a comparison in five minutes on the shared whiteboard, then write a paragraph that moves between both poems in every sentence. And it isn't only Literature riding on this. For 2027 entry, Ark Bolingbroke asks for at least a 6 in English before a student takes three A-Levels there, whatever the subjects."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Highlighted quotations from two anthology poems, planned for a GCSE comparison"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, listed as Parent of GCSE Student, says on Google that her son was “completely disengaged from the subject”, then “improved from a grade 5 to a 6/7” after “six months of working with Malvina”."
+schools:
+  - "Ark Bolingbroke Academy"
+  - "Harris Academy Battersea"
+  - "Saint John Bosco College"
+  - "Emanuel School"
+  - "Thames Christian School"
+  - "Southfields Academy"
+steps_heading: "First call to first lesson: GCSE English for a Battersea teenager"
+steps_lead: "If you know the poetry cluster and the set texts, mention them on the call. Profiles usually arrive within a day."
+steps:
+  - title: "Start with a free call"
+    body: "It's a free conversation of half an hour or so with Harry or Joe. We'll ask about the board, the anthology cluster, the novel and play your child is studying, and whether Language or Literature worries you more."
+  - title: "Choose from two or three tutors"
+    body: "You'll get two or three English profiles within 24 hours, each from a tutor who has taught that board and those texts. Your child has a free 15-minute video call with your first choice before you decide."
+  - title: "One lesson a week, at home"
+    body: "Weekly lessons on Lessonspace, where your child's paragraphs sit on a shared screen for the tutor to mark as they go, and every lesson is recorded. From £37 an hour, no contract, and a new tutor if it isn't the right fit."
+faqs:
+  - q: "Which English grade do Battersea sixth forms look for?"
+    a: "It varies, but it matters even for a future scientist. For 2027 entry, Ark Bolingbroke asks for at least a 6 in English before a student takes three A-Levels, and Harris Westminster wants a 5 in English Language. Saint John Bosco asked for six GCSEs at 5 or above, including English, for its A-Level courses in 2026. Each sets its own rules and they change, so check the current prospectus."
+  - q: "How many anthology poems does my child really need to know?"
+    a: "All of them, though not equally well. On AQA there are fifteen in each cluster and any one can be the poem printed on the paper, so your child needs a working knowledge of every poem and a handful they know closely for the comparison. The tutor sets up those pairings early, so revision has a shape."
+  - q: "What about the unseen poems at the end of the paper?"
+    a: "They get a routine of their own. Your child learns a short set of questions to ask of any poem, such as what changes from start to finish and which of the poet's choices are worth writing about. On AQA there's also a short comparison of two unseen poems, which turns out to be good practice for the anthology question."
+  - q: "Who teaches English, and how are they chosen?"
+    a: "A graduate or university student with at least two years' tutoring behind them, matched to your child's board and texts. Harry or Joe interviews each one, and about 3% of applicants are accepted. We look at how they explain things and how they get on with teenagers as well as what they know, because good English feedback is specific and kind at the same time."
+  - q: "How much are GCSE English lessons for a Battersea family?"
+    a: "Lessons cost from £37 an hour, and you'll know the exact rate before booking. That covers the lesson, any marking set in between and the recording. There's no contract or joining fee, and you can pause with a day or two's notice."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+# FAQ picks: G01, A06, A08, E02, C02
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

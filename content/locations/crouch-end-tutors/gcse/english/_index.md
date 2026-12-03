@@ -1,0 +1,56 @@
+---
+title: "Crouch End GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Essays that retell the plot instead of analysing it? Online GCSE English tutoring for Crouch End students, matched to the board and texts. From £37 an hour."
+layout: "level-subject"
+location: "Crouch End"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Crouch End Students"
+hero_lead: "Your child could tell you what happens in every scene of the set play, and the essay still comes back with 'too much retelling' in the margin. We find GCSE English tutors for Crouch End students who teach the step from what happens to why the writer chose it."
+angle_eyebrow: "WHEN THE ESSAY TELLS THE STORY"
+angle_heading: "Why Retelling the Plot Costs Crouch End Students GCSE English Marks"
+angle_body_1: "In GCSE English Literature, the higher marks go to what your child says about the writer's choices: a word, an image, how a scene is built, and how it connects to the time it was written. A lot of teenagers write about what happens instead, because that's the part they know best. It's accurate and it reads well, but it stays in the lower mark bands. The same habit shows up on the unseen poetry, where there's no plot to fall back on, and on the Language questions that ask how a writer creates an effect."
+angle_body_2: "So a tutor works on the move from 'what' to 'how'. Your child picks a short quotation, says what it shows, then zooms in on a single word and asks why it's there, with the tutor marking each attempt against the board's mark scheme on a shared whiteboard. Because the Literature exams are closed book, they also build a short list of quotations that work for several questions. The grade reaches beyond English, too: at Fortismere, History, Geography and the language A-Levels all ask for a 5 in English."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Highlighted quotations and notes for a GCSE English Literature essay"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, Parent of GCSE Student, on Google: “My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Hornsey School for Girls"
+  - "Highgate Wood School"
+  - "Fortismere School"
+  - "Alexandra Park School"
+  - "Greig City Academy"
+  - "Channing School"
+  - "Highgate School"
+steps_heading: "From a first call to weekly English lessons"
+steps_lead: "It helps to know which novel, play and poetry cluster your child is studying. Expect tutor profiles the day after we speak."
+steps:
+  - title: "We talk first"
+    body: "A free call with Harry or Joe, around half an hour. We'll ask about your child's school and board, which texts they're on, and whether it's Language or Literature that's worrying you more."
+  - title: "You see a shortlist"
+    body: "Two or three English tutors' profiles, each someone who knows that board and those texts. There's a free 15-minute video call for your child to meet whichever one you like best, before you decide anything."
+  - title: "Lessons begin"
+    body: "An hour a week on Lessonspace, with essays marked up on the shared whiteboard and a recording of every lesson to rewatch. Prices start at £37 an hour, nothing's signed, and we'll find someone new if the two of them don't get on."
+faqs:
+  - q: "What English grade do sixth forms near Crouch End ask for?"
+    a: "It depends on the course. Fortismere asks for a 5 in English before History or Geography, and a 5 in both English GCSEs for English Literature or a language. Highgate Wood wants a 5 in English Language for Economics, and LAE Tottenham asks for at least a 6 in English Language whatever your child studies. These change, so check the current prospectus in Year 10."
+  - q: "Why does my child's English essay keep getting 'too much narrative'?"
+    a: "Because the marks are for analysis, and retelling feels safer. The fix is a habit: every paragraph starts from a quotation and says what the writer is doing with it, rather than what happens next. A tutor drills that on single paragraphs first, then whole essays. Most children need a few weeks of short, marked paragraphs before it feels natural."
+  - q: "Who would be teaching my child English?"
+    a: "A graduate or university student with at least two years of tutoring, interviewed by Harry or Joe. Only about 3% of the tutors who apply are accepted. For English we look hard at how they mark: can they read a paragraph and tell your child, in plain words, what would lift it?"
+  - q: "We're in Crouch End. Can we try a few GCSE English lessons and stop if they aren't helping?"
+    a: "Yes. There's no contract, so you pay for each lesson as you go and can stop or pause whenever you like with a day or two's notice. Lessons start at £37 an hour. If the problem is the tutor rather than the tutoring, tell us and we'll suggest someone else, free."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E01, C09
+---

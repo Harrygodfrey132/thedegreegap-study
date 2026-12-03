@@ -1,0 +1,57 @@
+---
+title: "Macclesfield GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Does your child retell the extract instead of analysing it? Online GCSE English tutoring for Macclesfield students, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Macclesfield Students"
+hero_lead: "Your child has read the extract twice and underlined half of it, and the answer still retells the story with a quotation tacked on the end. We find GCSE English tutors for Macclesfield students who show them what the reading questions are really asking for."
+angle_eyebrow: "WHEN THE ANSWER RETELLS THE STORY"
+angle_heading: "Retelling the Extract: Where Macclesfield Teenagers Lose GCSE English Language Marks"
+angle_body_1: "On the English Language papers, the reading questions want to know how a writer creates an effect, not what happens. Most teenagers know that in theory. Then they spend the answer retelling the extract, with a quotation stuck on the end. AQA's first paper has a whole question on structure, which catches even more of them out: why the writer opens on a small detail, say, or cuts to a memory halfway down the page. And the longest reading question asks for a view on whether the writer has pulled something off. It's a way of reading a page, and it can be taught."
+angle_body_2: "The tutor starts with a marked Language paper and goes through your child's answers line by line, showing where a sentence of retelling could have been a sentence about a choice the writer made. Then it's short timed practice on unseen extracts, with a simple shape for each answer. The writing questions get their turn too. It matters beyond the exam: The King's School has asked for at least a 5 in English Language to join its sixth form."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A hand writing on lined paper beside highlighted printed notes and two highlighters"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Six months of lessons, according to Omo (Parent of GCSE Student) on Google: a Year 10 son who “really struggled with English” has “improved from a grade 5 to a 6/7”."
+schools:
+  - "The Fallibroome Academy"
+  - "Tytherington School"
+  - "All Hallows Catholic College"
+  - "The King's School in Macclesfield"
+  - "The Macclesfield Academy"
+  - "Macclesfield College"
+steps_heading: "How GCSE English lessons begin for a Macclesfield family"
+steps_lead: "If you can, dig out a marked Language paper before the call, because it tells us more than any report. Profiles usually follow within a day."
+steps:
+  - title: "A free call with Harry or Joe"
+    body: "Half an hour or so, and it's free. We'll ask about the board and the set texts, and whether Language or Literature is worrying you more at the moment."
+  - title: "Choose from two or three tutors"
+    body: "Each profile is a tutor who knows your child's board, and often the same novel and play. Your child talks to your favourite for 15 minutes on video, free, before you decide."
+  - title: "A lesson every week"
+    body: "Weekly on Lessonspace, with your child's paragraphs up on a shared screen for both of them to mark up, and a replay afterwards. From £37 an hour, stop whenever you like, and we'll change tutor if they don't click."
+faqs:
+  - q: "What English grade do Macclesfield sixth forms and colleges ask for?"
+    a: "It varies, so check the current booklet for wherever your child is applying. Fallibroome has asked for at least a 4 in English and Maths as part of its general entry, and Tytherington has asked for a 5 in English Language before A-Level Economics. Macclesfield College's T Levels start from a 4 in English too. So even for a child who's set on science, the English Language grade is worth protecting."
+  - q: "My child knows the set texts well. Why are the Literature marks still low?"
+    a: "Because knowing the plot and writing about the writer are different skills. The higher marks go to answers that say why a writer made a choice, linked to the time it was written, and backed by short quotations rather than long ones. Lots of teenagers retell scenes accurately and stop there. The tutor practises turning each point into an argument, with a handful of quotations per text that can be used for almost any question."
+  - q: "Will my child have English work to do between lessons?"
+    a: "Yes, about an hour, usually split into short bits. One timed answer for the tutor to mark, and ten minutes here and there on quotations, is plenty for most weeks. More than that tends to turn into rereading notes, which feels like work but doesn't move the marks much."
+  - q: "How do you pick an English tutor for a Macclesfield teenager?"
+    a: "By the board and the texts first, then by personality. Every tutor on our platform has at least two years of tutoring experience and has been interviewed by Harry or Joe, and only about 3% of applicants are accepted. For English, we want someone who'll mark honestly and say plainly what would lift a paragraph, without making your child feel the whole essay was wrong."
+  - q: "My son says he hates English. Will a tutor make it worse?"
+    a: "Usually the opposite, though it's a fair worry. A lot of teenagers who say they hate English mean they don't know what they're supposed to write. One person explaining it calmly, with nobody else in the room, often changes that within a few lessons. He'll meet the tutor on a free video call first, and if it's not working after a couple of lessons, you stop. There's no contract."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+# FAQ picks: G01, A07, A09, E01, C07
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

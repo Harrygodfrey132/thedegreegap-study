@@ -1,0 +1,56 @@
+---
+title: "Crouch End A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Strong at maths but stuck on essays, or the other way round? Online A-Level Economics tutoring for Crouch End sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Crouch End"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Crouch End Students"
+hero_lead: "Some sixth formers find the diagrams easy and dread the long essays. Others write beautifully and lose marks on every calculation. We find A-Level Economics tutors for Crouch End students who work out which half is costing your child, and start there."
+angle_eyebrow: "TWO SUBJECTS IN ONE"
+angle_heading: "Why A-Level Economics Catches Out Crouch End Sixth Formers From Both Sides"
+angle_body_1: "Look at what the sixth forms near Crouch End ask for before A-Level Economics and you can see what's coming. Highgate Wood wants a 6 in GCSE Maths and a 5 in English Language, and Fortismere a 6 in Maths plus a 5 in History, Geography, Economics or Business. The course needs both: calculations, index numbers and elasticities on one side, long evaluative essays on the other. Sixth formers who came in through Maths tend to write short essays that list points. Those who came through History or English often find the diagrams and data harder than they expected."
+angle_body_2: "So the first lesson puts one marked essay and one data question side by side. For the writers, the tutor drills the main diagrams until your child can draw them accurately in under a minute and use them in the argument. For the mathematicians, it's essay structure: a point, a chain of reasoning, a diagram, then a judgement that genuinely weighs something up. Harry, who co-founded The Degree Gap, studied Economics at the LSE and still tutors it."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Supply and demand diagrams and equations for A-Level Economics"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "“Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application.” Alexander, Parent, on Google."
+schools:
+  - "Woodhouse College"
+  - "Fortismere School"
+  - "Highgate Wood School"
+  - "Alexandra Park School"
+  - "London Academy of Excellence Tottenham"
+  - "Highgate School"
+  - "Channing School"
+steps_heading: "From a first call to weekly Economics lessons"
+steps_lead: "Send a marked essay if you have one. You'll have two or three profiles the day after the call."
+steps:
+  - title: "A call to start"
+    body: "Half an hour on the phone with Harry or Joe, and it's free. We'll ask about the board, Year 12 or 13, whether micro or macro feels weaker, and what keeps coming back in red on your child's essays."
+  - title: "Profiles to choose from"
+    body: "Two or three Economics tutors' profiles within 24 hours, each matched to your child's specification. Your child has a free 15-minute video call with your favourite before you pay anything."
+  - title: "One evening a week"
+    body: "An hour a week on Lessonspace, drawing diagrams and planning essays on a shared whiteboard, with a recording of every lesson. From £37 an hour and no contract."
+faqs:
+  - q: "What do sixth forms near Crouch End ask for before A-Level Economics?"
+    a: "Usually a good Maths grade plus evidence your child can write. Highgate Wood currently asks for a 6 in GCSE Maths and a 5 in English Language, and Fortismere a 6 in Maths and a 5 in History, Geography, Economics or Business. Neither needs GCSE Economics, so most students start the subject from scratch. Check the current prospectus, as these change."
+  - q: "Does it matter whether my child sits AQA or Edexcel Economics?"
+    a: "For practice, yes. Much of the theory is shared, but each board builds its papers its own way and words its questions differently, including how the long essays are set and how much multiple choice there is. We confirm the board on the call and pick a tutor who teaches it."
+  - q: "Who teaches A-Level Economics for Crouch End students?"
+    a: "Graduates and university students with at least two years of tutoring, each interviewed by Harry or Joe, and about 3% of applicants make it through. Harry tutors A-Level Economics himself, and several of the reviews on this page come from students and parents he's worked with."
+  - q: "Can we pause lessons around mocks or the holidays?"
+    a: "Yes. Nothing is signed, so a day or two's notice is enough to pause, and you can start again whenever it suits. Some families add extra lessons before the Year 13 mocks instead. Lessons start at £37 an hour, and you only pay for the ones your child has."
+reviews:
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E02, C09
+---

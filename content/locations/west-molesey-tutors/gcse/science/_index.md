@@ -1,0 +1,57 @@
+---
+title: "West Molesey GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Is one weak science pulling down both of your child's Combined grades? Online GCSE Science tutoring for West Molesey students, AQA or any board. From £37."
+layout: "level-subject"
+location: "West Molesey"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for West Molesey Students"
+hero_lead: "Biology goes well, Physics goes badly, and because Combined Science adds them together, both of your child's grades come down. Our GCSE Science tutors for West Molesey students find the science doing the damage and work on that one first."
+angle_eyebrow: "SIX PAPERS, TWO GRADES"
+angle_heading: "Why One Weak Science Holds Back Both Combined Science Grades for West Molesey Students"
+angle_body_1: "At Heathside Walton, Combined Science is AQA: six papers of 1 hour 15 minutes, two each in Biology, Chemistry and Physics, with all the marks added into one double grade, such as a 6-5. That total is the catch. Your child can be comfortable in Biology and still see both grades held back by Physics calculations, or by moles in Chemistry. At least 21 required practicals sit underneath, and questions on them can turn up on any paper. And the double grade matters later, because Esher Sixth Form College asks for 6-6 before A-Level Biology, Chemistry or Physics, so a 6-5 falls short."
+angle_body_2: "The tutor's first job is to find which science is costing most, from a recent mock split paper by paper. The time goes there first: equations learnt and rearranged for Physics, say, or mole calculations taken a line at a time in Chemistry. Required practicals get rebuilt from memory, with a sketch of the apparatus and a numbered method for each. If your child takes the three separate sciences instead, the plan works the same way, one subject at a time, with questions from your child's own board every week."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker in front of a periodic table, ready for GCSE Combined Science revision"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika, Parent of GCSE Student, on Trustpilot: “My son had a predicted 4-5 in Physics” … “only started two months before the exams and managed to improve on all 3 x subjects and get 8s.”"
+schools:
+  - "Heathside Walton-on-Thames"
+  - "Hinchley Wood School"
+  - "Three Rivers Academy"
+  - "Esher Church of England High School"
+  - "Lady Eleanor Holles School"
+  - "Hampton School"
+steps_heading: "Science tutoring for a West Molesey teenager, in three steps"
+steps_lead: "Tell us whether it's Combined or the three separate sciences, and which one your child groans about."
+steps:
+  - title: "A free call about the sciences"
+    body: "Half an hour or so with Harry or Joe, free. We'll ask about the board, the tier, and which practicals or topics keep turning up in your child's mistakes."
+  - title: "One tutor, or one for the weakest science"
+    body: "Within 24 hours you'll have two or three profiles. Sometimes that's a tutor for all three sciences, sometimes someone who mainly teaches the one causing trouble. A free 15-minute video call comes first."
+  - title: "A lesson a week at home"
+    body: "Apparatus sketched and questions worked through on a shared Lessonspace whiteboard, with a replay afterwards. Lessons start at £37 an hour, and stopping is never a problem."
+faqs:
+  - q: "What science grades do West Molesey students need for A-Level sciences at Esher or Tiffin?"
+    a: "At Esher Sixth Form College, A-Level Biology, Chemistry and Physics each ask for 6-6 in Combined Science, or 6s in the separate sciences, plus a 6 in Maths on the Higher paper. Tiffin's sixth form in Kingston asks Combined Science students for an average of 7 to take one science, and 8 for two or three. Both can change their requirements, so check the current versions before your child applies."
+  - q: "How are the two Combined Science grades worked out?"
+    a: "From one total across all six papers. AQA adds up your child's marks and turns them into a double grade on a 17-step scale, from 9-9 down to 1-1, such as 7-6 or 5-5. There's no separate Physics grade, so a weak paper anywhere pulls the whole total down. That's why the tutor looks at all six papers before deciding where to start."
+  - q: "My child missed some of the required practicals. Can a tutor help?"
+    a: "Yes. The exam doesn't ask your child to do the experiment again, only to know it: the method, the variables, and what could go wrong. A tutor goes through each missed practical on the whiteboard with a sketch and a step-by-step method, then sets the exam questions that come up about it."
+  - q: "Do we need three Science tutors, or can one do it all?"
+    a: "One is usually enough for Combined Science, and many tutors on our platform teach all three. If one science is clearly the problem, a tutor who mainly teaches that one can make more sense. We'll tell you what we think on the call, and you can change your mind later."
+  - q: "Can Science lessons carry on through the Christmas and Easter holidays?"
+    a: "Yes. Lessons are online, so a holiday week can be a good time for an extra session or two before mocks, and plenty of families keep the usual slot going. You agree the times with the tutor, and you can pause for a week away whenever you need to."
+# FAQ picks: G01, A02, A06, A13, C05
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

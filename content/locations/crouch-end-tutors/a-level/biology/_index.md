@@ -1,0 +1,56 @@
+---
+title: "Crouch End A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Thrown by Biology questions about experiments they've never seen? Online A-Level Biology tutoring for Crouch End sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Crouch End"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Crouch End Students"
+hero_lead: "Your child has learnt every topic, and then the paper describes an experiment they've never seen and asks what the results show. We find A-Level Biology tutors for Crouch End students who teach them to use what they know on questions like that."
+angle_eyebrow: "THE EXPERIMENT THEY'VE NEVER SEEN"
+angle_heading: "Why Unfamiliar Experiments Cost Crouch End Sixth Formers A-Level Biology Marks"
+angle_body_1: "A-Level Biology papers love a new setting: a graph from a study on bacteria, a table of enzyme results from a plant nobody's heard of, an experiment where your child has to spot what was controlled. The biology is all on the specification, but the context isn't, and teenagers who revised by learning their notes word for word can freeze. At least a tenth of the marks test maths as well, from percentage change to statistical tests such as chi-squared, and those often come in the same unfamiliar wrapping."
+angle_body_2: "The tutor teaches your child to read the question before reaching for the biology: what was changed, what was measured, what the graph really shows, and which topic it belongs to. They work through past questions from your child's board out loud on the shared whiteboard, so the tutor can hear where the reasoning slips. Highgate Wood and Fortismere both ask for a 6 or 7 in GCSE Biology to start the course, so most students arrive knowing plenty. Applying what they know is the next step, and medicine, dentistry and biomedical science courses usually want a strong Biology grade."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, as in an A-Level Biology practical"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander (listed as Parent) on Google: “Degree Gap helped my kid go from Cs to As.” The subjects aren't named in the review."
+schools:
+  - "Fortismere School"
+  - "Highgate Wood School"
+  - "Alexandra Park School"
+  - "Woodhouse College"
+  - "London Academy of Excellence Tottenham"
+  - "Highgate School"
+  - "Channing School"
+steps_heading: "From a first call to weekly Biology lessons"
+steps_lead: "If medicine or another health course is the plan, bring the application dates to the call. Profiles tend to arrive the next day."
+steps:
+  - title: "A call to start"
+    body: "A free half-hour call with Harry or Joe about your child's board, Year 12 or 13, the topics that feel shakiest, and whether a health course is in mind."
+  - title: "Profiles to choose from"
+    body: "Within 24 hours, two or three Biology tutors' profiles, each matched to your child's specification. Your child has a free 15-minute video call with the one you prefer, and you decide after that."
+  - title: "One evening a week"
+    body: "An hour a week on Lessonspace, reading graphs and data together on a shared screen, with a recording of each lesson. Lessons start at £37 an hour, there's no contract, and if the first tutor isn't right we'll find another."
+faqs:
+  - q: "Is Biology tutoring worth it for a Crouch End sixth former applying to medicine?"
+    a: "Yes, mainly for the grade, which every medical school will look at. Each one sets its own A-Level requirements and most ask for the UCAT as well, so read the course pages early in Year 12. Lessons then go after whatever is holding your child's Biology back, often the application questions and the maths. We can help with the personal statement too, in your child's own words."
+  - q: "How can I tell where my child is losing A-Level Biology marks?"
+    a: "Sit down with a recent marked paper and ask, for each lost mark, whether your child didn't know the biology or couldn't apply it. Most sixth formers find far more of the second than they expected, especially on the data and maths questions. A tutor does this in the first lesson, then plans the next few weeks around what it shows."
+  - q: "Who teaches A-Level Biology to Crouch End sixth formers?"
+    a: "Some are qualified teachers and some are graduates or university students who sat these papers recently, and every one has at least two years of tutoring behind them. Harry or Joe interview them all, and around 3% of applicants are taken on. We'll suggest whoever fits your child and their board best."
+  - q: "What if my child doesn't get on with the Biology tutor?"
+    a: "Let us know and we'll put forward someone new, free, without anyone having an awkward conversation. The free 15-minute video call before you book catches most mismatches, but it's fine to change your mind a few lessons in. You pay lesson by lesson, so you're never stuck."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A06, E02, C01
+---
