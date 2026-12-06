@@ -44,7 +44,7 @@ faqs:
 
 A tuition centre suits a child who needs regular, structured practice in Maths or English and is happy working alongside other children. A private tutor suits a child with one specific gap, a particular exam board to prepare for, or a subject the centre doesn't teach.
 
-Our bias, before you read on: we match families with online one-to-one tutors, and we don't run any centres. But a centre is the better answer for some children, and we say so when parents ring us. Here's how the two compare, what three well-known centres publish about themselves, and what to ask before you pay for either.
+Our bias, before you read on: we match families with online one-to-one tutors, and we don't run any centres. But a centre is the better answer for some children, and if that's yours, we'll say so. Here's how the two compare, what three well-known centres publish about themselves, and what to ask before you pay for either.
 
 ## Tuition centre vs private tutor: the main differences
 
@@ -63,11 +63,23 @@ Those are general patterns, and centres differ a lot. That's why the questions f
 
 This is what each one says on its own website. We checked on 6 December 2026.
 
-| | How it works | Subjects | Published price |
-|---|---|---|---|
-| [Kumon](https://www.kumon.co.uk/blog/how-does-kumon-work) | Daily worksheets at home, plus a class at a study centre once or twice a week. An Instructor sets the level. Kumon's [introductory brochure](https://www.kumon.co.uk/storage/uploads/r7c5GKLetvtBKh3VxMEaqNCLs6UGS6gEKZn5HGv6.pdf) says its programmes aren't designed to follow a school curriculum. The aim is independent learning | Maths and English, any age, with work set by ability | Varies by centre. Its [Virtual Study Centre](https://www.kumon.co.uk/virtual) lists £85 per subject a month, plus £50 to register |
-| [Explore Learning](https://www.explorelearning.co.uk/maths-english-tuition/) | In centres, a tutor supports [a maximum of 6 children at a time](https://www.explorelearning.co.uk/why-trust-us/professional-tutors/), each on their own programme. It also offers one-to-one tuition online | Maths and English, ages 4 to 16 | [From £124 a month](https://www.explorelearning.co.uk/pricing/) for one session a week, or from £159 for two. Some centres list more |
-| [Kip McGrath](https://www.kipmcgrath.co.uk/) | Weekly sessions in [small groups of up to five](https://www.kipmcgrath.co.uk/insights/how-small-group-tutoring-helps-your-child), each child on their own programme after a free assessment. Its [centre pages](https://www.kipmcgrath.co.uk/ossett) describe sessions led by qualified teachers | English and Maths | Varies by centre |
+**[Kumon](https://www.kumon.co.uk/blog/how-does-kumon-work)**
+
+- **How it works:** daily worksheets at home, plus a class at a study centre once or twice a week. An Instructor sets the level. Kumon's [introductory brochure](https://www.kumon.co.uk/storage/uploads/r7c5GKLetvtBKh3VxMEaqNCLs6UGS6gEKZn5HGv6.pdf) says its programmes aren't designed to follow a school curriculum. The aim is independent learning.
+- **Subjects:** Maths and English, with work set by ability, not school year.
+- **Published price:** varies by centre. Its [Virtual Study Centre](https://www.kumon.co.uk/virtual) lists £85 per subject a month, plus £50 to register.
+
+**[Explore Learning](https://www.explorelearning.co.uk/maths-english-tuition/)**
+
+- **How it works:** in centres, a tutor supports [a maximum of 6 children at a time](https://www.explorelearning.co.uk/why-trust-us/professional-tutors/), each on their own programme. It also offers one-to-one tuition online.
+- **Subjects:** Maths and English, ages 4 to 16.
+- **Published price:** [from £124 a month](https://www.explorelearning.co.uk/pricing/) for one session a week, or from £159 for two. Some centres list more.
+
+**[Kip McGrath](https://www.kipmcgrath.co.uk/)**
+
+- **How it works:** weekly sessions in [small groups of up to five](https://www.kipmcgrath.co.uk/insights/how-small-group-tutoring-helps-your-child), each child on their own programme after a free assessment. Its [centre pages](https://www.kipmcgrath.co.uk/ossett) describe sessions led by qualified teachers.
+- **Subjects:** English and Maths.
+- **Published price:** varies by centre.
 
 A one-to-one tutor is paid by the hour. Our [guide to GCSE tutor costs](/blog/how-much-does-a-gcse-tutor-cost-per-hour-uk/) puts most online GCSE lessons at £35 to £45. So per session, a centre usually costs less, because the tutor's time is shared.
 

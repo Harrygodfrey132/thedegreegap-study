@@ -41,7 +41,7 @@ faqs:
     a: "Yes, start there, because it's free. Nearly all universities offer some academic support, such as a study skills service, and a personal tutor allocated by the course may help too. A private tutor adds regular one-to-one time on a module. It doesn't replace the university's support."
 ---
 
-Yes, your son or daughter can get a tutor at university. A private university tutor isn't cheating, as long as the tutor teaches and your son or daughter does every piece of assessed work themselves.
+Yes, your son or daughter can get a tutor at university. Having a university tutor isn't cheating, as long as the tutor teaches and the student does every piece of assessed work themselves.
 
 That second sentence is the whole question. Explaining a lecture again is fine. Writing a paragraph of an essay never is. In between, the university's own rules decide. Here's where the line sits, what the law says, the free help to use first and what to ask a tutor.
 
@@ -94,7 +94,7 @@ Still unclear? Your son or daughter can email the module leader and keep the rep
 
 ## The free help to use first
 
-Some support is already included. The Office for Students [requires universities in England](https://www.officeforstudents.org.uk/publications/regulatory-framework-for-higher-education-in-england/part-v-guidance-on-the-general-ongoing-conditions-of-registration/condition-b2-resources-support-and-student-engagement/) to help students understand and avoid academic misconduct, and its guidance names support for essay planning and accurate referencing.
+The Office for Students [requires universities in England](https://www.officeforstudents.org.uk/publications/regulatory-framework-for-higher-education-in-england/part-v-guidance-on-the-general-ongoing-conditions-of-registration/condition-b2-resources-support-and-student-engagement/) to help students understand and avoid academic misconduct, and its guidance names support for essay planning and accurate referencing.
 
 [Discover Uni](https://discoveruni.gov.uk/preparing-start-uni/), the official site for comparing university courses, says nearly all universities and colleges have some academic support. Look for:
 
@@ -107,11 +107,11 @@ None of it costs extra. But nobody will chase your son or daughter to use it. Th
 
 If your son or daughter has a disability, a long-term health condition, a mental health condition or a [specific learning difficulty such as dyslexia or ADHD](https://www.gov.uk/disabled-students-allowance-dsa/eligibility), look at [Disabled Students' Allowance](https://www.gov.uk/disabled-students-allowance-dsa) (DSA). Gov.uk says it can pay for specialist equipment, non-medical helpers such as a British Sign Language interpreter, extra travel and other disability-related study support. For 2026 to 2027 it's up to £27,783 a year. It depends on what the student needs, not on household income, and it doesn't have to be paid back.
 
-It won't pay for a subject tutor, though. Student Finance England's [DSA guidance for 2026 to 2027](https://www.practitioners.slc.co.uk/media/2186/dsa-guidance-2627-v20.pdf) says DSA isn't available for extra academic tuition or subject-specific coaching in the main subject being studied. If you live outside England, check with your own student finance body.
+It won't pay for a subject tutor. Student Finance England's [DSA guidance for 2026 to 2027](https://www.practitioners.slc.co.uk/media/2186/dsa-guidance-2627-v20.pdf) says DSA isn't available for extra academic tuition or subject-specific coaching in the main subject being studied. Outside England, check with your own student finance body.
 
 ## When undergraduate tutoring is worth paying for
 
-When parents ring us about a son or daughter at university, it's usually the same story: a first or second-year module that made sense in October and doesn't now.
+The usual story is a first or second-year module that made sense in October and doesn't now.
 
 What a university rarely has time for is an hour a week, one-to-one, on that module. That's what a private tutor adds: going back through the lecture notes at the student's pace, setting questions like the ones on the problem sheet, and working through past papers before exams.
 
@@ -132,7 +132,7 @@ We match families with [degree-level tutors](/subjects/degree-tutor/) who have s
 
 Two free places to start. Exams coming up? [Download the free revision timetable for your child](/revision-timetable/). It's made for GCSE and A-Level, but it works for a degree too: your son or daughter adds each module as a subject, sets the date of the first exam and gets a week-by-week plan.
 
-Is one module the worry? [Book a free trial lesson with a Degree Gap tutor](/book-a-call/). It starts with a free call with Harry or Joe, usually about 30 minutes, and we'd like your son or daughter on it too. Within 24 hours you'll have two or three tutor profiles. Your son or daughter then meets the tutor free on a 15-minute video call before any paid lesson. The rate depends on the tutor, and we agree it with you on the call. Our tutoring is a paid private service, with no contract.
+Is one module the worry? [Book a free trial lesson with a Degree Gap tutor](/book-a-call/). It starts with a free call with Harry or Joe, usually about 30 minutes. Bring your son or daughter if you can, because they know their modules best. Within 24 hours you'll have two or three tutor profiles. Then the student meets their tutor free on a 15-minute video call, before any paid lesson. The rate depends on the tutor, and we agree it with you on the call. Our tutoring is a paid private service, with no contract.
 
 ## Frequently asked questions
 
