@@ -3,7 +3,7 @@ title: "A-Level Options: How to Help Your Child Choose"
 seo_title: "A-Level Options: How to Choose the Right A-Level Subjects"
 description: "A-Level options for Year 11 families: which A-Levels degrees really need, how many to take, what to ask the sixth form, and when choices are confirmed."
 date: 2026-08-14
-updated: 2026-11-29
+updated: 2026-12-06
 author: "Joe Clark"
 author_role: "Co-founder, The Degree Gap"
 category: "Parent Advice"
@@ -97,7 +97,7 @@ None of that's a reason to avoid them. It's a reason to ask a teacher now what t
 
 ## How many A-Levels, and what about an EPQ or a V Level?
 
-Three is the norm. [UCAS says](https://www.ucas.com/further-education/post-16-qualifications/qualifications-you-can-take/levels) students normally study three or more A-Levels over two years, and most university offers are built around three. Three strong grades beat four stretched ones almost every time. When there is a fourth, it's usually Further Maths.
+Three is the norm. [UCAS says](https://www.ucas.com/further-education/post-16-qualifications/qualifications-you-can-take/levels) students normally study three or more A-Levels over two years, and most university offers are built around three. Three strong grades beat four stretched ones almost every time. When there is a fourth, it's usually Further Maths. Our guide to [how many A-Levels to take](/blog/how-many-a-levels-should-my-child-take/) goes through three against four.
 
 For most teenagers the more useful extra is the Extended Project Qualification, or EPQ. It's worth half an A-Level and up to 28 UCAS points, and some universities lower an offer for it. Oxford doesn't make it a condition of an offer, and Cambridge normally doesn't either. Our guide asks [whether the EPQ is worth it](/blog/is-the-epq-worth-it/).
 

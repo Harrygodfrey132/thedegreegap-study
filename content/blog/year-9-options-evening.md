@@ -23,7 +23,7 @@ related_links:
     description: "How the two science routes differ, and how to decide."
 # Mirrors the visible "Frequently asked questions" section below, word for
 # word, for the FAQ structured data. Edit both together.
-# RE-CHECK before this goes live on 5 Jan 2027: the "new way of measuring schools" paragraph says the DfE's Progress 8 decision was unpublished in late Nov 2026. Update it, and ebacc-explained.md, if the decision is out.
+# RE-CHECK before this goes live on 5 Jan 2027: the "new way of measuring schools" and triple science paragraphs describe proposals out for consultation (revised Progress 8 announced 1 Dec 2026, for pupils starting key stage 4 in Sept 2028). Checked 6 Dec 2026. Update here and in ebacc-explained.md if anything is finalised.
 faqs:
   - q: "What is a Year 9 options evening?"
     a: "It's the evening when the school explains how GCSE choices work: which subjects everyone takes, which are optional and when the form is due. There's usually a talk, then time with subject teachers."
@@ -74,7 +74,7 @@ Teachers expect questions, so don't hold back.
 | Is anything expected beyond English, Maths and Science? | Some schools encourage a language and a humanity, which leaves fewer free choices. |
 | What happens if a subject is full, or doesn't run? | It shows how much the reserve choice matters. |
 | Can choices change after the deadline? | A change is often possible in the first few weeks of Year 10 if there's space. |
-| Has the new way of measuring schools changed your option blocks? | The rules for this year group are changing. More below. |
+| Have your option blocks changed now the EBacc isn't measured? | Schools are no longer judged on it, so some rules may have relaxed. More below. |
 | **About each subject** | |
 | Which exam board is it, and how is the course assessed? | Art, Design and Technology, Drama and PE each include coursework or practical work that counts towards the grade. |
 | What kind of student tends to do well? | Teachers know who thrives in their subject, and they'll usually tell you. |
@@ -105,9 +105,9 @@ The rules have just changed, so these may come up on the night.
 
 **The EBacc.** This set of subjects (English, Maths, science, a language, and History or Geography) is [no longer a school performance measure](https://www.gov.uk/government/publications/english-baccalaureate-ebacc/english-baccalaureate-ebacc). The government removed the EBacc measures from the 2025 to 2026 school year, following its [November 2025 response to the Curriculum and Assessment Review](https://assets.publishing.service.gov.uk/media/690b2a4a14b040dfe82922ea/Government_response_to_the_Curriculum_and_Assessment_Review.pdf). Schools may still encourage a language and a humanity. Our [EBacc explainer](/blog/ebacc-explained/) has more.
 
-**A new way of measuring schools.** The government has [proposed a reformed Progress 8](https://consult.education.gov.uk/school-accountability/key-stage-4-performance-measures-and-targeted-rise) that would reward a broader mix of subjects, including creative ones, for pupils starting GCSEs in September 2027. That's your child's year. It consulted from February to May 2026. When we wrote this in late November 2026, the final decision hadn't been published. So it's fair to ask whether it has changed the school's option blocks.
+**A new way of measuring schools.** The government plans to change Progress 8, the main measure of secondary schools, so that it rewards a broader mix of subjects. Under [the version it set out at the end of November 2026](https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh), English, Maths and Science stay fixed. Four more subjects must cover at least two of four areas: humanities and social sciences, creative subjects, languages, and technical and vocational learning. It would apply to pupils starting key stage 4 in September 2028, which is the year below your child's, and it's still out for consultation. Your school may mention it, but we wouldn't choose a subject to fit it.
 
-**Triple science.** The government plans to help schools build their triple science offer before making it a legal entitlement, so for now it's up to each school. Our guide to [triple or combined science](/blog/triple-vs-combined-science-gcse/) explains the choice.
+**Triple science.** The government has proposed a legal entitlement to triple science, in its [consultation on a new national curriculum](https://assets.publishing.service.gov.uk/media/6b0aa0c31467fac8f01bd88e/Consultation_document_-_Education_for_all_-_a_national_curriculum_with_ambition_for_every_child_accessible.pdf). It isn't in force, so for now it's up to each school. Our guide to [triple or combined science](/blog/triple-vs-combined-science-gcse/) explains the choice.
 
 ## How we can help
 
@@ -151,7 +151,7 @@ Often, yes, in the first few weeks of Year 10 if there's space in the class. Aft
 - [Legislation.gov.uk, the law behind the key stage 4 entitlement areas](https://www.legislation.gov.uk/ukpga/2006/40/section/74)
 - [GOV.UK, English Baccalaureate (EBacc)](https://www.gov.uk/government/publications/english-baccalaureate-ebacc/english-baccalaureate-ebacc)
 - [Government response to the Curriculum and Assessment Review (PDF)](https://assets.publishing.service.gov.uk/media/690b2a4a14b040dfe82922ea/Government_response_to_the_Curriculum_and_Assessment_Review.pdf)
-- [Department for Education consultation on key stage 4 performance measures](https://consult.education.gov.uk/school-accountability/key-stage-4-performance-measures-and-targeted-rise)
+- [GOV.UK, the government's announcement of the revised Progress 8 plan](https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh) and its [consultation on a new national curriculum (PDF)](https://assets.publishing.service.gov.uk/media/6b0aa0c31467fac8f01bd88e/Consultation_document_-_Education_for_all_-_a_national_curriculum_with_ambition_for_every_child_accessible.pdf)
 - [UCAS, qualification levels](https://www.ucas.com/further-education/post-16-qualifications/qualifications-you-can-take/levels)
 
 Every school runs options differently, so check the details in your school's options booklet.

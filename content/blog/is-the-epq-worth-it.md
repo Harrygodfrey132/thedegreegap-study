@@ -66,7 +66,7 @@ The EPQ is graded A* to E. Each grade carries half the UCAS points of the same A
 | D | 12 |
 | E | 8 |
 
-Points only matter for courses that make offers in points, and most selective universities make offers in grades. That's where the EPQ can count for more.
+Our [UCAS points calculator](/ucas-points-calculator/) adds the EPQ to your child's other grades. Points only matter for courses that make offers in points, and most selective universities make offers in grades. That's where the EPQ can count for more.
 
 ## What it's worth to universities
 
