@@ -1,0 +1,56 @@
+---
+title: "Crouch End A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Does one early slip cost a whole Chemistry calculation? Online A-Level Chemistry tutoring for Crouch End sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "Crouch End"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Crouch End Students"
+hero_lead: "One wrong number near the top of a calculation, and the next five marks go with it. We find A-Level Chemistry tutors for Crouch End students who teach a way of setting out working that stops one slip costing the whole question."
+angle_eyebrow: "ONE SLIP, FIVE MARKS"
+angle_heading: "Why Long Calculations Cost Crouch End Sixth Formers A-Level Chemistry Marks"
+angle_body_1: "At least a fifth of the marks in A-Level Chemistry test maths, and many of them sit inside long calculations: moles through a titration, an equilibrium constant, the pH of a buffer, an enthalpy change from a Hess cycle. Each step leans on the one before. A sixth former who rushes, drops a unit or rounds too early can understand the chemistry perfectly and still lose most of the marks. And examiners can only give credit for working they can see, while a lot of teenagers keep half of it in their heads."
+angle_body_2: "The tutor teaches one layout and sticks to it: what's given, what's wanted, the equation, then one line per step with units, all written out on the shared whiteboard. Once that's automatic, the practice moves on to timed questions from your child's board. Organic and inorganic topics get their turn as well, depending on what the last test showed. Chemistry is usually required for medicine, dentistry and pharmacy, and Highgate Wood and Fortismere both ask for a 6 in GCSE Maths before the course, which says a lot about how much maths is in it."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set up for an A-Level Chemistry titration"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "“The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.” Joanna, Parent of A-Level Student, on Google. Joanna doesn't name the subjects."
+schools:
+  - "Highgate Wood School"
+  - "Fortismere School"
+  - "Woodhouse College"
+  - "London Academy of Excellence Tottenham"
+  - "Alexandra Park School"
+  - "Highgate School"
+  - "Channing School"
+steps_heading: "From a first call to weekly Chemistry lessons"
+steps_lead: "A recent marked test is the most useful thing to have to hand. We'll send profiles within 24 hours of the call."
+steps:
+  - title: "A call to start"
+    body: "A free call of around half an hour with Harry or Joe. We'll ask about the board, the year group, whether it's physical, organic or inorganic chemistry that's hurting, and what your child hopes to study next."
+  - title: "Profiles to choose from"
+    body: "Two or three Chemistry tutors' profiles within 24 hours, all from people who've taught that specification. Your child meets your first choice on a free 15-minute video call, and nothing is paid before then."
+  - title: "One evening a week"
+    body: "One hour a week on Lessonspace, with calculations laid out line by line on a shared whiteboard and every lesson recorded. Prices start at £37 an hour, and your child can stop whenever they like."
+faqs:
+  - q: "How much maths is in A-Level Chemistry at sixth forms near Crouch End?"
+    a: "Quite a lot, wherever your child studies it. At least a fifth of the marks test maths skills, and that's set nationally rather than by the school. It's why Highgate Wood and Fortismere both ask for at least a 6 in GCSE Maths before A-Level Chemistry. If the maths is the weak spot, the tutor builds it back up alongside the chemistry."
+  - q: "Does my child need a Chemistry tutor, or would more practice at home do?"
+    a: "Start with the working on a recent marked paper. If it's neat and the marks still go at the end of long questions, it's usually technique, which a tutor can often sort fairly quickly. If the working stops halfway or keeps getting crossed out, your child probably isn't sure of the method, and practising alone tends to repeat the same mistakes."
+  - q: "How do you choose Chemistry tutors?"
+    a: "Every applicant sits a subject test and an interview with Harry or Joe that looks at how clearly they explain things, and their references are checked. Around 3% are accepted. Every tutor has at least two years of tutoring experience, and we match on your child's exact board."
+  - q: "Can my child in Crouch End have A-Level Chemistry lessons in the holidays?"
+    a: "Yes. Lots of families add lessons over half-term or Easter, especially in Year 13, when there's time to go back over a whole topic. Because it's online, nobody has to be anywhere, so lessons can carry on even if you're away. Just agree the times with the tutor."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A10, E01, C05
+---

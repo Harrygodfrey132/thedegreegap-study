@@ -1,0 +1,57 @@
+---
+title: "Macclesfield A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Good with the numbers, stuck on the long essays? Online A-Level Economics tutoring for Macclesfield sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Macclesfield Students"
+hero_lead: "Your child sails through the calculations and the diagrams, then writes a long essay that lists six good points and never decides anything. We find A-Level Economics tutors for Macclesfield students who teach the part examiners reward most: weighing the points and reaching a judgement."
+angle_eyebrow: "THE ESSAY THAT NEVER DECIDES"
+angle_heading: "Evaluation: The Part of A-Level Economics Essays Macclesfield Sixth Formers Find Hardest"
+angle_body_1: "At The King's School, Economics has asked for a 7 in GCSE Maths, and plenty of sixth formers arrive comfortable with numbers. The data questions often go fine. The trouble is the long essays, often worth 25 marks, where the top levels are for evaluation. A list of advantages and disadvantages, however accurate, lands in the middle of the mark scheme. Examiners want your child to say which effect matters more and when, then reach a conclusion that follows from what came before."
+angle_body_2: "The tutor marks one of your child's essays on the shared screen against the board's levels and shows where a point could have been weighed rather than listed. Then comes short, frequent practice: a paragraph of analysis, then a sentence that judges it, again and again until judging is a habit. Diagrams get kept sharp alongside. Economics leads towards business, finance and economics degrees, and to business apprenticeships like the procurement and supply chain schemes on AstraZeneca's list."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "A chalkboard working from a demand equation to total and marginal revenue"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, writing on Google as a Parent, says “Degree Gap helped my kid go from Cs to As”, though not in which subjects."
+schools:
+  - "The Fallibroome Academy"
+  - "Tytherington School"
+  - "All Hallows Catholic College"
+  - "The King's School in Macclesfield"
+  - "Sir John Deane's Sixth Form College"
+  - "Eaton Bank Academy"
+steps_heading: "How Economics lessons get going for a Macclesfield sixth former"
+steps_lead: "A recent marked essay helps more than any report, if you have one to hand. Profiles usually follow the next day."
+steps:
+  - title: "A free call to start"
+    body: "About 30 minutes with Harry or Joe, free. We'll ask about the board and year group, and the comment that keeps coming back on your child's marked essays."
+  - title: "Two or three profiles"
+    body: "Each one from a tutor who teaches your child's specification. Your child meets the one you like best on a free 15-minute video call before anything's paid."
+  - title: "Weekly lessons online"
+    body: "An hour a week on Lessonspace, planning essays and drawing diagrams on a shared whiteboard, with every lesson recorded. From £37 an hour, no contract."
+faqs:
+  - q: "Tytherington asked for a 5 in English Language for Economics. Why does English matter?"
+    a: "Because a big share of the marks come from writing. Tytherington has asked for a 5 in English Language and a 5 in Maths before A-Level Economics, and that balance is a good picture of the course. The calculations and diagrams matter, but the long essays reward a clear argument, written under time pressure. If writing is your child's weaker side, that's where the tutor will spend most of the hour."
+  - q: "What does 'evaluation' actually mean in an Economics essay?"
+    a: "Weighing a point instead of just making it. After explaining an effect, your child says how big it's likely to be and whether it outweighs the effect on the other side. A good conclusion then picks a side and explains why. It sounds simple. It takes a lot of practice to do under time pressure, which is why the tutor builds it into every lesson."
+  - q: "How much reading around should my child do for Economics?"
+    a: "A little, often. Ten minutes of economic news a few times a week gives your child real examples to use in essays, which examiners like to see. The tutor helps build a short bank of examples for each topic, so the reading turns into marks rather than just general knowledge."
+  - q: "Who teaches Economics for you?"
+    a: "Graduates and university students with at least two years of tutoring, each interviewed by Harry or Joe, and only about 3% of applicants get through. Harry, one of our two founders, studied Economics at the LSE, so it's a subject we know from the inside."
+  - q: "Is tutoring worth it if my child is already on a B?"
+    a: "It depends what the B is for. If an offer needs an A, the gap is usually evaluation and timing, which respond well to focused practice. If a B is all your child needs, a few lessons before the exams might be enough, and we'll say so on the call rather than sell you a year of them."
+reviews:
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+# FAQ picks: G01, A10, A09, E04, C03
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

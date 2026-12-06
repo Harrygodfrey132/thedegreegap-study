@@ -1,0 +1,57 @@
+---
+title: "West Molesey A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Is the A-Level Physics option topic squeezed into the last half term? Online A-Level Physics tutoring for West Molesey sixth formers, AQA and more. From £37."
+layout: "level-subject"
+location: "West Molesey"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for West Molesey Students"
+hero_lead: "The final half term of Year 13 brings a brand new Physics topic, just as revision for everything else begins. Our A-Level Physics tutors for West Molesey students start that topic early and keep the practical skills ticking over alongside it."
+angle_eyebrow: "A NEW TOPIC IN THE FINAL HALF TERM"
+angle_heading: "Why the Option Topic and the Practical Questions Catch Out West Molesey Students in A-Level Physics"
+angle_body_1: "At Esher Sixth Form College, Physics is AQA, and the third paper comes in two halves. One tests practical skills and data analysis from the 12 required practicals: uncertainties, gradients, lines of best fit. The other is the option topic, worth 35 marks, which Esher covers in the last half term of Year 13. Astrophysics is taught in lessons, and some sixth formers pick an alternative and study it on their own, most often Engineering. That's a whole topic of new physics arriving as revision starts, and telescopes, stars and red shift need learning, not just understanding."
+angle_body_2: "The tutor starts the option well before Esher does, often in the spring of Year 13, and builds a short list of the definitions and equations the questions lean on. If your child is studying Engineering or Turning Points on their own, that's where a tutor helps most. Practical skills get ten minutes most weeks: a data table, a graph and an uncertainty to work out. And because Esher expects anyone taking Physics to take A-Level Maths too, the tutor keeps an eye on your child's maths, where plenty of Physics marks go."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A force diagram drawn for an A-Level Physics question"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander's review on Google, listed under Parent, reads: “Degree Gap helped my kid go from Cs to As.” It doesn't name the subjects."
+schools:
+  - "Esher Sixth Form College"
+  - "Tiffin School"
+  - "Three Rivers Academy"
+  - "Hinchley Wood School"
+  - "Hampton School"
+  - "Lady Eleanor Holles School"
+steps_heading: "How A-Level Physics tutoring starts for West Molesey sixth formers"
+steps_lead: "Let us know whether your child takes A-Level Maths too, and which option topic they're down for."
+steps:
+  - title: "A free call about Physics"
+    body: "About 30 minutes with Harry or Joe, free of charge. We'll ask which board and year, which option topic, and whether it's mechanics, fields or the practical questions that keep going wrong."
+  - title: "Two or three Physics tutors"
+    body: "Profiles within 24 hours of the call, matched to AQA or your child's specification. Your child has a free 15-minute video call with your choice before you pay anything."
+  - title: "An hour a week, graphs included"
+    body: "Weekly lessons on a shared Lessonspace whiteboard, with graphs, diagrams and uncertainties worked through together and a replay of each lesson. From £37 an hour, no contract."
+faqs:
+  - q: "Does a West Molesey student taking Physics at Esher have to do A-Level Maths too?"
+    a: "It's the college's standard expectation. Esher Sixth Form College says anyone taking A-Level Physics will also take A-Level Maths, and that the most selective Physics, Engineering and Computer Science courses want Further Maths as well. Entry to Physics there asks for 6s in the sciences, or 6-6 in Combined, and a 6 in Maths on the Higher paper."
+  - q: "What is the option topic in AQA A-Level Physics?"
+    a: "It's Section B of Paper 3, worth 35 marks, and your child answers on one of five options: Astrophysics, Medical Physics, Engineering Physics, Turning Points in Physics or Electronics. Esher teaches Astrophysics in lessons in the final half term, and anyone who'd rather do another option studies it largely on their own. Either way it's new content close to the exams, which is why starting early helps."
+  - q: "How can my child get better at the practical questions?"
+    a: "By practising them separately from the theory. Section A of Paper 3 is about the 12 required practicals and data analysis: plotting graphs, finding gradients and working out uncertainties. These are skills, so short regular practice beats one big revision session. A tutor sets one data question most weeks and marks it with your child."
+  - q: "Who would tutor my child in A-Level Physics?"
+    a: "Someone Harry or Joe have interviewed, from the roughly 3% of applicants we accept, with at least two years of tutoring behind them. We match on the board and, where it matters, the option topic, so a tutor for an Esher student knows AQA and Astrophysics well."
+  - q: "Can we add extra Physics lessons in the spring of Year 13, then drop back?"
+    a: "Yes. There's no contract, so you can go to two lessons a week while the option topic and past papers pile up, then return to one, or stop after the exams. You'll agree the rate before anything is booked, from £37 an hour."
+# FAQ picks: G01, A02, A06, E01, C04
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

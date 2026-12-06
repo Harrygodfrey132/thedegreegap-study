@@ -1,13 +1,8 @@
-# WhatsApp line for tutor applications.
-#
-# Deliberately separate from site.Params.phone (+44 7578 134841), which is the
-# parent enquiry number behind the site-wide WhatsApp button and the book-a-call
-# flow. Applications and parent enquiries go to different phones, so the jobs
-# section reads this and nothing else does.
-whatsapp_display: "+44 7446 948019"
-whatsapp_e164: "447446948019"
-
 # Email for tutor applications, on every page under /jobs/. Separate from
 # site.Params.email (admin@), which parents use everywhere else, so that
 # applications go straight to Dan.
+#
+# Email is the only way to apply (Harry, 3 Dec 2026). The jobs pages have no
+# WhatsApp button, and content/jobs/_index.md switches off the site-wide
+# parent WhatsApp button across the whole jobs section.
 email: "dan@thedegreegap.com"

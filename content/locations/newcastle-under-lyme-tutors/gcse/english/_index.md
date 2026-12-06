@@ -1,0 +1,56 @@
+---
+title: "Newcastle-under-Lyme GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Is English Language the GCSE grade holding your child back? Online GCSE English tutoring for Newcastle-under-Lyme students, by exam board. From £37 an hour."
+layout: "level-subject"
+location: "Newcastle-under-Lyme"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Newcastle-under-Lyme Students"
+hero_lead: "Your child can talk about A Christmas Carol for ages, yet English Language comes back a grade lower every time. We find GCSE English tutors for Newcastle-under-Lyme students who work on the reading questions where those Language marks go."
+angle_eyebrow: "THE GRADE COLLEGES ASK FOR"
+angle_heading: "Why the English Language Grade Matters So Much at Sixteen in Newcastle-under-Lyme"
+angle_body_1: "English Language and English Literature are separate GCSEs, and it's easy to assume they move together. Often they don't. A child who writes well about a set text they know can still struggle on the Language papers, where every extract is unseen and the clock is tight: an hour and 45 minutes per paper on AQA. The marks tend to leak in two places. On Paper 1, the 20-mark question asks your child to evaluate a statement about the extract, and plenty just retell it. On Paper 2, comparing two writers' viewpoints turns into two separate summaries."
+angle_body_2: "So the tutor treats each Language question as its own skill. For the evaluation question, your child learns to take a view in the first line and back it with close references to the writer's choices. For the comparison, both sources get planned side by side before a word is written. Each lesson ends with a timed answer, marked on a shared screen against the real mark scheme. It matters here more than people realise: for A-Levels at NSCG's Newcastle College, the requirement names English Language, not Literature, and Trinity Sixth Form at St John Fisher wants a 4 in English before anything else."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A GCSE English Language answer planned with highlighted quotations from an unseen extract"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's Google review: “My son, who is in Year 10, really struggled with English” and “he has improved from a grade 5 to a 6/7.” Omo is listed as Parent of GCSE Student."
+schools:
+  - "St John Fisher Catholic College"
+  - "Clayton Hall Academy"
+  - "Newcastle-under-Lyme School"
+  - "Madeley High School"
+  - "The Orme Academy"
+  - "Chesterton Community Sports College"
+  - "Sir Thomas Boughey Academy"
+steps_heading: "From the first call to the first English lesson, for your Newcastle-under-Lyme teenager"
+steps_lead: "If you can find the last marked Language paper, have it handy for the call, and profiles usually follow the next day."
+steps:
+  - title: "A free call with Harry or Joe"
+    body: "About 30 minutes on the phone, and it's free. We'll ask which board your child sits and whether it's Language or Literature that came back lower, and anything you know about the set texts helps too."
+  - title: "Two or three tutors to choose from"
+    body: "Within 24 hours you'll have English profiles from tutors who know your child's board. Then your child has a free 15-minute video call with the one you like, before you pay anything."
+  - title: "One lesson a week, online"
+    body: "An hour a week on Lessonspace, with your child's answer on a shared screen while the tutor marks it, and a replay of every lesson. It's £37 an hour upwards, with no contract, and if they don't click we'll find someone else."
+faqs:
+  - q: "Which English grade do colleges and sixth forms in Newcastle-under-Lyme look at?"
+    a: "Usually English Language. NSCG's A-Level programmes ask for five GCSEs at grade 5 or above including English Language, so a strong Literature grade can't stand in for it. Trinity Sixth Form at St John Fisher asks for a 4 in English and Maths for general entry and recommends a 6 in any subject taken on to A-Level, so Literature matters too if A-Level English Literature is the plan. Newcastle-under-Lyme School's sixth form sets its bar higher again. Requirements change, so check this year's pages before Year 11."
+  - q: "How can I tell which English Language questions my child is losing marks on?"
+    a: "Ask to see the last mock paper, not just the grade. On AQA, each Language paper has four reading questions and one writing task, 80 marks in all, with the marks for each question printed beside it. If the low scores sit on the last reading question, the problem is usually technique: evaluating or comparing instead of retelling. If they're spread through the writing, it's more often planning and sentence control. Either way, it tells the tutor where to begin."
+  - q: "Will my child's English tutor be a qualified teacher?"
+    a: "Possibly, and you can ask for one. Tutors on our platform are graduates and university students, many from Russell Group universities, and plenty are qualified English teachers. Each has tutored for two years or more and has been interviewed by Harry or Joe. What we test hardest is whether they can show a fifteen-year-old exactly why one paragraph earns more marks than another."
+  - q: "How soon could my child in Newcastle-under-Lyme have a first English lesson?"
+    a: "Usually within a few days. After the free call you'll have two or three profiles within 24 hours, your child meets your favourite on a free 15-minute video call, and the first lesson goes in whenever suits you. If mocks or the summer exams are close, tell us the dates on the call and the tutor will plan backwards from them."
+# FAQ picks: G01, A06, E02, C10
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

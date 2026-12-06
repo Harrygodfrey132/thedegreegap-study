@@ -30,7 +30,7 @@ area_links:
   - "Clapham Tutors|/locations/clapham-tutors/"
   - "Balham Tutors|/locations/balham-tutors/"
   - "Tooting Tutors|/locations/tooting-tutors/"
-  - "Wimbledon Tutors|/locations/wimbledon-tutors/"
+  - "Battersea Tutors|/locations/battersea-tutors/"
   - "Chelsea Tutors|/locations/chelsea-tutors/"
 gcse_subjects:
   - "GCSE Maths Tuition|Higher or Foundation, and the topics that move a 6 to a 7 for sixth form Maths.|/book-a-call/"

@@ -1,0 +1,57 @@
+---
+title: "Battersea GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Does GCSE Maths fall apart once the calculator goes away? Online GCSE Maths tutoring for Battersea students, matched to board and tier. From £37 an hour."
+layout: "level-subject"
+location: "Battersea"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Battersea Students"
+hero_lead: "With a calculator your child is fine. Then one of the three papers takes it away, and the fractions and negatives they used to leave to a button start costing marks. Our GCSE Maths tutors for Battersea students rebuild that by-hand number work first."
+angle_eyebrow: "A THIRD OF THE GRADE, BY HAND"
+angle_heading: "Where a Battersea Teenager's GCSE Maths Marks Go When the Calculator Is Put Away"
+angle_body_1: "All three GCSE Maths papers count equally, and one of them is sat without a calculator, whichever tier your child takes. That's a third of the grade resting on things plenty of teenagers haven't done by hand since Year 7: dividing by a decimal, adding fractions with different denominators, finding 15% of an amount, multiplying negatives. None of it is hard on its own. But a slip on line two of a four-mark question drags the rest of the answer down with it, and a child who's slow with the arithmetic runs out of time before the algebra near the end. The report says 'careless mistakes'. Usually it's the same two or three mistakes, made every time."
+angle_body_2: "The tutor starts with your child's last non-calculator paper and sorts every lost mark into two piles: didn't know how, or knew how and slipped. The second pile is often the bigger one. It shrinks with ten minutes of written arithmetic at the start of each lesson on the shared whiteboard, where every step is visible, before longer questions set out line by line. The payoff reaches past the exam hall. For 2027 entry, Ark Bolingbroke asks for a 7 in GCSE Maths before A-Level Maths, and Saint John Bosco's sixth form wanted a 5 in Maths, among six GCSEs at 5 or above, for its A-Level courses in 2026."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Handwritten maths working of the kind a GCSE non-calculator paper needs"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's review is about English rather than Maths, and she's listed as Parent of GCSE Student. Her Year 10 son “really struggled with English”, then “improved from a grade 5 to a 6/7”, with strategies that suit his “mathematical mindset”."
+schools:
+  - "Ark Bolingbroke Academy"
+  - "Saint John Bosco College"
+  - "Harris Academy Battersea"
+  - "Emanuel School"
+  - "Thames Christian School"
+  - "Southfields Academy"
+steps_heading: "First call to first lesson: GCSE Maths for a Battersea teenager"
+steps_lead: "A marked mock paper is the best starting point, so dig one out if you can. Profiles usually follow within a day of the call."
+steps:
+  - title: "Start with a free call"
+    body: "Around half an hour with Harry or Joe, and it costs nothing. We'll ask about the school, the board, Higher or Foundation, and which paper went worst in the last mock: the one without a calculator, or the two with."
+  - title: "Choose from two or three tutors"
+    body: "Within 24 hours you'll have two or three Maths profiles, each from a tutor who knows your child's board and tier. Nothing's booked until your child has had a free 15-minute video call with the one you like most."
+  - title: "One lesson a week, at home"
+    body: "Weekly one-to-one lessons on Lessonspace, with working written out on a shared whiteboard and a replay of every lesson. From £37 an hour, no contract, and a different tutor if the first one doesn't click."
+faqs:
+  - q: "Which GCSE Maths grade will a Battersea sixth form want before A-Level Maths?"
+    a: "Often a 7, though each sixth form sets its own figure. For 2027 entry, Ark Bolingbroke asks for a 7 in GCSE Maths for A-Level Maths and an 8 for Further Maths, and Harris Westminster wants a 7 in every subject your child plans to take. Requirements can change, so check the current prospectus. A child who's a grade short in Year 10 or early Year 11 usually has time to close the gap."
+  - q: "Should my child practise more for the calculator papers or the non-calculator one?"
+    a: "Start with the non-calculator paper. All three papers count equally, so the two calculator papers carry two-thirds of the grade between them, but the habits that lose marks without a calculator, rushed arithmetic and skipped steps, lose marks with one too. A recent mock shows which paper is costing more, and the tutor plans from there."
+  - q: "Do Battersea schools use different boards for GCSE Maths?"
+    a: "They can, so it's worth checking. AQA, Edexcel and OCR all set GCSE Maths, with the same content but differently worded questions, and OCR numbers its papers differently, so 'Paper 1' isn't always the one without a calculator. The board is printed on the front of any mock paper, and we match the tutor to it."
+  - q: "How do you pick a Maths tutor for my child?"
+    a: "We start from your child's board and tier, then look for a graduate or university student with at least two years of tutoring behind them. Harry or Joe interviews each one, and roughly 3% of applicants are taken on. We check how clearly they explain things as well as what they know, because doing Maths and teaching a nervous fifteen-year-old to divide fractions aren't the same skill."
+  - q: "My child only needs a pass in Maths. Is a tutor worth it?"
+    a: "It can be, especially if the pass is shaky. A 4 is the line for most college courses and apprenticeships, and without it, Maths carries on after sixteen anyway. If a 4 looks secure and nothing your child wants needs more, we'll tell you so on the free call."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+# FAQ picks: G01, A11, A02, E02, C03
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

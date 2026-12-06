@@ -1,0 +1,55 @@
+---
+title: "Macclesfield GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is Maths the GCSE your child's sixth form plans depend on? Online GCSE Maths tutoring for Macclesfield students, Foundation or Higher. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Macclesfield Students"
+hero_lead: "Maths is the GCSE that gets checked for a lot of what comes next, from a science A-Level to an engineering course at sixteen. We find GCSE Maths tutors for Macclesfield students who track down the topics holding the grade back and rebuild those first."
+angle_eyebrow: "THE GRADE OTHER SUBJECTS ASK FOR"
+angle_heading: "Why the Maths Grade Matters Beyond Maths for Macclesfield Teenagers"
+angle_body_1: "Open a Macclesfield sixth form booklet and Maths turns up in places you might not expect. At Tytherington, Biology, Chemistry and Physics have each asked for a 6 in GCSE Maths as well as the science, and A-Level Maths for a 7. The marks that decide those grades are rarely the obvious ones, either. They go on rearranging a formula when the letter appears twice, and on graphs where your child has to find a gradient and say what it means. Those are exactly the skills A-Level Chemistry and Physics use again."
+angle_body_2: "The first lesson goes through a recent paper with your child and sorts the lost marks into careless slips and methods that never properly stuck. The second pile is where the work goes, one skill at a time on the shared whiteboard, practised on questions from your child's own board until it holds with a timer running. For some children the aim is a secure 4 or 5, the grade most college courses start from. For others it's the 6 or 7 that keeps Chemistry, Physics or A-Level Maths on the list for Year 12."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Printed formulas with square roots and fractions, worked through to decimal answers"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's Google review, as a Parent of GCSE Student, is about English rather than Maths: a Year 10 son with a “mathematical mindset” who “improved from a grade 5 to a 6/7”."
+schools:
+  - "Tytherington School"
+  - "The King's School in Macclesfield"
+  - "The Fallibroome Academy"
+  - "All Hallows Catholic College"
+  - "The Macclesfield Academy"
+  - "Macclesfield College"
+steps_heading: "Three steps to weekly Maths lessons for a Macclesfield teenager"
+steps_lead: "If a sixth form subject depends on the Maths grade, say so on the call. We'll usually have profiles with you the next day."
+steps:
+  - title: "A free call with Harry or Joe"
+    body: "It's free and takes about half an hour. We'll ask about the school, the board and the tier, and what your child hopes to take at sixteen, since that tells us which Maths grade really matters."
+  - title: "Choose from two or three tutors"
+    body: "Profiles arrive within 24 hours, each from a tutor who teaches your child's board and tier. Your child gets a free 15-minute video call with your favourite, and nothing's booked until after it."
+  - title: "A lesson every week"
+    body: "An hour a week on Lessonspace, with the working on one shared whiteboard and a replay afterwards. Prices start at £37 an hour with no contract, and if the two of them don't click, we'll find someone else."
+faqs:
+  - q: "My child wants the engineering T Level at Macclesfield College. Is a 4 in Maths enough?"
+    a: "Not for that one, as things stand. The Engineering T Level has asked for a 5 in Maths, alongside five GCSEs at grade 4 or above including English, while the college's other T Levels start from a 4 in both. Check the current entry details before your child applies. A 4 that needs to become a 5 is a very common place to start, and the work usually sits in the ratio and algebra questions in the middle of the paper."
+  - q: "Will GCSE Maths tutoring help with Chemistry and Physics too?"
+    a: "Often, yes, because the same skills turn up in all three. Rearranging an equation and reading a gradient off a graph are Maths skills, but in a science paper they cost science marks. A tutor who sees your child stuck on one in Maths will usually spot the same slip in their Physics homework. If both subjects need help, we can suggest a tutor who covers Maths and a science together."
+  - q: "How do you choose a Maths tutor for a Macclesfield teenager?"
+    a: "We start with your child's board and tier, then think about who'll suit them. Every tutor on our platform is a graduate or undergraduate with at least two years of tutoring, and every one has been interviewed by Harry or Joe. Only about 3% of applicants get through. Part of the interview is explaining something like rearranging a formula to a teenager who's lost. Someone who can't do that clearly isn't offered a place, however strong their own grades."
+  - q: "Can we book just a few lessons before the mocks?"
+    a: "Yes. Some families book a short block, six to eight weekly lessons aimed at one area, such as the non-calculator paper or the longer problems at the back. Others keep one lesson a week and add a second in the month before mocks, then drop back. You pay lesson by lesson, there's no contract, and you can stop when the block's done."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+# FAQ picks: G01 (Macclesfield College T Level), A13, E01, C04
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

@@ -1,0 +1,56 @@
+---
+title: "Crouch End A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Knows the equations but not which one to use? Online A-Level Physics tutoring for Crouch End sixth formers, matched to the board and its papers. From £37."
+layout: "level-subject"
+location: "Crouch End"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Crouch End Students"
+hero_lead: "Your child can recite every equation on the data sheet, and then a question about a mass on a string or a particle in a field leaves them unsure where to begin. We find A-Level Physics tutors for Crouch End students who teach them to choose the physics before the maths."
+angle_eyebrow: "WHICH EQUATION, AND WHY"
+angle_heading: "Why Choosing the Method Costs Crouch End Students A-Level Physics Marks"
+angle_body_1: "At least 40% of the marks in A-Level Physics test maths, more than in any other science, yet the maths is rarely what goes wrong. It's the step before: deciding whether a problem is about energy, momentum or forces, drawing the diagram, and spotting what stays constant. Circular motion, fields and capacitors all punish a student who grabs the first equation with the right letters in it. Explain questions add another layer, because a correct calculation followed by a vague sentence still drops marks."
+angle_body_2: "Lessons slow the start of each problem right down. Your child says what's happening physically, sketches it on the shared whiteboard and names the principle before writing an equation, and the tutor stops them the moment a step gets skipped. Practice comes from your child's board's past papers, mixed up so the chapter doesn't give the topic away. Fortismere and Highgate Wood both ask for a 6 in GCSE Maths before A-Level Physics, and engineering and physics degrees tend to want top grades in both subjects."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A force diagram for an A-Level Physics mechanics question"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "“Has definitely helped me increase my grades from an E to a B”, wrote Keira, listed as A-Level Student, on Google. She doesn't say which subject."
+schools:
+  - "Fortismere School"
+  - "Highgate Wood School"
+  - "Woodhouse College"
+  - "London Academy of Excellence Tottenham"
+  - "Alexandra Park School"
+  - "Highgate School"
+  - "Channing School"
+steps_heading: "From a first call to weekly Physics lessons"
+steps_lead: "Let us know whether your child also takes A-Level Maths. We'll have profiles with you within a day."
+steps:
+  - title: "A call to start"
+    body: "A free call of roughly half an hour with Harry or Joe, covering the board, the year group, the topics that went worst last time and whether A-Level Maths is in the mix."
+  - title: "Profiles to choose from"
+    body: "Two or three Physics tutors' profiles within 24 hours, each someone who has taught your child's specification. Your child gets a free 15-minute video call with the one you like, before anything is paid."
+  - title: "One evening a week"
+    body: "Weekly on Lessonspace, sketching diagrams and setting out working on a shared whiteboard, with every lesson recorded. Lessons are from £37 an hour, and your child can stop any week they like."
+faqs:
+  - q: "Is A-Level Physics very maths-heavy at the sixth forms near Crouch End?"
+    a: "Yes, as it is everywhere: at least 40% of the marks test maths skills, which is a national rule. That's why Fortismere and Highgate Wood both ask for a 6 in GCSE Maths before A-Level Physics. If your child isn't taking A-Level Maths alongside it, the tutor makes sure the skills Physics leans on, like logarithms and rearranging exponentials, are secure."
+  - q: "How is an A-Level Physics lesson usually spent?"
+    a: "It usually opens with last week's practice questions, to catch anything that went wrong. Most of the hour then goes on the topic costing your child the most marks, worked through on the shared whiteboard, and it tends to finish with an exam question or two against the clock. The plan shifts as your child's needs do, and the recording is there to rewatch."
+  - q: "Who are the Physics tutors for Crouch End students?"
+    a: "Graduates, university students and some qualified teachers, every one with at least two years of tutoring and an interview with Harry or Joe behind them. Around 3% of applicants are accepted. We look for tutors who can explain why a method works, as well as how to use it."
+  - q: "How quickly could Physics lessons start before the mocks?"
+    a: "Usually within a few days. Book a free call, get two or three profiles within 24 hours, then your child meets the tutor you like on a free 15-minute video call. Tell us the mock dates and the first lessons will go on the topics that matter most. Prices start at £37 an hour and nothing is signed."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A08, E02, C10
+---

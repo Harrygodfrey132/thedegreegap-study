@@ -1,0 +1,57 @@
+---
+title: "West Molesey A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is the GCSE algebra your child skipped catching up with them in A-Level Maths? Online A-Level Maths tutoring for West Molesey sixth formers. From £37 an hour."
+layout: "level-subject"
+location: "West Molesey"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for West Molesey Students"
+hero_lead: "Your child got the GCSE grade they needed, then the first A-Level Maths topics turned out to be the questions they'd left blank on the Higher paper. Our A-Level Maths tutors for West Molesey students fill those in, so the new work has something to stand on."
+angle_eyebrow: "THE QUESTIONS A GCSE 6 CAN SKIP"
+angle_heading: "Why the GCSE Questions Your Child Skipped Come Back in A-Level Maths"
+angle_body_1: "Esher Sixth Form College lets your child start A-Level Maths with a 6 in GCSE Maths and a 6 average across their GCSEs, and that's a fair bar. But a 6 on the Higher paper can be earned while leaving most of the hardest questions blank: completing the square, surds, algebraic fractions, the equation of a circle. That's exactly where the Edexcel A-Level course begins. So in the first weeks of Year 12, a child who did everything GCSE asked of them is meeting four unfamiliar ideas at once, at A-Level pace."
+angle_body_2: "The tutor starts there, with the GCSE topics your child steered round, taught properly rather than patched, then links each one to the A-Level chapter it feeds. Once the algebra holds, the work moves on to calculus and the Statistics and Mechanics paper. If your child is also taking Physics, which Esher expects alongside A-Level Maths, the mechanics pays off twice. And it isn't only for children who scraped a 6. Plenty who arrive with a 9 find the first Year 12 test shows them where the gaps are."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A student working through algebra on an A-Level Maths worksheet"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "From Keira's Google review, listed under A-Level Student: “Has definitely helped me increase my grades from an E to a B”. It doesn't say which subject."
+schools:
+  - "Esher Sixth Form College"
+  - "Tiffin School"
+  - "Hinchley Wood School"
+  - "Three Rivers Academy"
+  - "Hampton School"
+  - "Lady Eleanor Holles School"
+steps_heading: "A-Level Maths lessons for a West Molesey student, from the first call"
+steps_lead: "Tell us your child's GCSE grade and how the first Year 12 test went. Profiles usually follow within a day."
+steps:
+  - title: "A free call about Maths"
+    body: "About 30 minutes with Harry or Joe, free. We'll ask about the board, whether Further Maths or Physics is in the mix, and which topics have already wobbled."
+  - title: "Two or three Maths tutors to pick from"
+    body: "Profiles within 24 hours, matched to Edexcel or the board your child sits. Your child talks to your favourite on a free 15-minute video call before anything's paid."
+  - title: "Weekly lessons, every line on the board"
+    body: "An hour a week online, with all the working on a shared Lessonspace whiteboard and a replay to revise from. From £37 an hour, no contract."
+faqs:
+  - q: "What GCSE Maths grade does a West Molesey student need for A-Level Maths?"
+    a: "It depends where they apply. For 2027 entry, Esher Sixth Form College asks for a 6 in GCSE Maths and a 6 average across your child's GCSEs, while Tiffin's sixth form asks for a 7. Hinchley Wood and Three Rivers set their own figures. All of them can change from year to year, so check the current requirements early."
+  - q: "Which GCSE topics should my child go over before starting A-Level Maths?"
+    a: "The Higher-paper algebra above all: completing the square, surds and indices, rearranging, and algebraic fractions. Straight-line graphs and trigonometry come up early too. A few weeks on these over the summer, or in the first half term, makes the first A-Level chapters far less of a shock."
+  - q: "How long is each A-Level Maths lesson, and could it be longer?"
+    a: "An hour, once a week, suits most sixth formers. Some families choose 90 minutes in Year 13, when there's a lot of content to get through, and we'll talk it through on the call."
+  - q: "How do you check a tutor can teach A-Level Maths, not just do it?"
+    a: "Being quick at Maths and being able to explain it are different skills, so the interview with Harry or Joe tests the second. Every tutor has to talk an idea through for someone who finds it hard. About 3% of applicants are accepted, and each has tutored for at least two years."
+  - q: "How soon could lessons start if Year 12 is already going badly?"
+    a: "Usually within a few days. After the free call, two or three profiles reach you within 24 hours, your child meets the tutor you like on a free video call, and the first lesson goes in whenever suits you. If there's a test coming, tell us on the call and the tutor will start with that."
+# FAQ picks: G01, A04, A15, E01, C10
+reviews:
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

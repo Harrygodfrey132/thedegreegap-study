@@ -19,7 +19,7 @@ online_2: "The other upside is that we pick the tutor for your child, not for th
 online_image: "/images/online-study-workspace-with-coffee.jpg"
 map_url: "https://maps.google.com/maps?q=Knutsford,UK&output=embed"
 areas_intro: "From Mobberley and Plumley to the villages around Tatton Park, Knutsford families have the same tutors to choose from as the towns below, because every lesson happens online."
-area_links: ["Wilmslow Tutors|/locations/wilmslow-tutors/", "Didsbury Tutors|/locations/didsbury-tutors/", "Altrincham Tutors|/locations/altrincham-tutors/", "Stockport Tutors|/locations/stockport-tutors/", "Manchester Tutors|/locations/manchester-tutors/", "Chester Tutors|/locations/chester-tutors/"]
+area_links: ["Wilmslow Tutors|/locations/wilmslow-tutors/", "Didsbury Tutors|/locations/didsbury-tutors/", "Altrincham Tutors|/locations/altrincham-tutors/", "Stockport Tutors|/locations/stockport-tutors/", "Manchester Tutors|/locations/manchester-tutors/", "Macclesfield Tutors|/locations/macclesfield-tutors/"]
 gcse_subjects: [
   "GCSE English Tuition|Language and Literature count as two GCSEs, so each gets timed practice, with quotations learnt for the set texts.|/book-a-call/",
   "GCSE Physics Tuition|Getting units right and rearranging formulas, practised until your child stops dreading the long calculations.|/book-a-call/",

@@ -1,0 +1,57 @@
+---
+title: "Macclesfield A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Does your child know the content but freeze on unfamiliar examples? Online A-Level Biology tutoring for Macclesfield sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Macclesfield Students"
+hero_lead: "Your child can explain the immune response straight from their notes, then the exam asks about a parasite they've never heard of and the answer dries up. We find A-Level Biology tutors for Macclesfield students who practise exactly that kind of question."
+angle_eyebrow: "THE ORGANISM THEY'VE NEVER MET"
+angle_heading: "Unfamiliar Examples: Where Macclesfield Sixth Formers Lose A-Level Biology Marks"
+angle_body_1: "A-Level Biology papers love a context your child has never studied: a rare disease, or a desert plant with a graph attached. The biology underneath is on the specification, but the question won't say which part. Sixth formers who revise by rereading notes can recite the textbook version and still not spot that a question about a desert plant is really about water potential. And at least a tenth of the marks need maths, from a chi-squared test to a rate worked out from a graph. Those tend to slip away quietly."
+angle_body_2: "So lessons work backwards from unfamiliar questions. With one up on the shared whiteboard, the tutor asks a single thing first: which topic is this really testing? After a few weeks that habit tends to stick, and what your child already knows starts turning into marks. The statistics get regular practice too. Medical schools such as Manchester and Keele, both within easy reach, look for top A-Level grades in the sciences."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Turquoise cells glowing against a dark blue background under a microscope"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "“Has definitely helped me increase my grades from an E to a B”, writes Keira, an A-Level Student, on Google, without naming the subject."
+schools:
+  - "The Fallibroome Academy"
+  - "Tytherington School"
+  - "All Hallows Catholic College"
+  - "The King's School in Macclesfield"
+  - "Sir John Deane's Sixth Form College"
+  - "Eaton Bank Academy"
+steps_heading: "From a free call to weekly Biology lessons for a Macclesfield sixth former"
+steps_lead: "If medicine or a science apprenticeship is on the cards, mention it on the call. Profiles usually follow within a day."
+steps:
+  - title: "A free call to start"
+    body: "About 30 minutes with Harry or Joe, at no cost. Tell us the board, whether it's Year 12 or 13, and which went worse in the last test, the long answers or the data questions."
+  - title: "Two or three profiles"
+    body: "Every profile is from a tutor who teaches your child's specification. A free 15-minute video call with the one you like best comes before you pay anything."
+  - title: "Weekly lessons online"
+    body: "An hour a week on Lessonspace, working through unfamiliar questions on a shared whiteboard, with a replay of each lesson. From £37 an hour, no contract."
+faqs:
+  - q: "Could A-Level Biology lead to a job at AstraZeneca or Alderley Park?"
+    a: "It can. AstraZeneca has advertised laboratory scientist degree apprenticeships in quality control and microbiology at its Macclesfield site, and Alderley Park, a few miles away, is the UK's largest single-site life science campus. Each scheme sets its own A-Level grades and deadlines, so start from this year's advert. The tutor's part is the Biology grade, and we can talk the timings through on the call."
+  - q: "How should my child revise for questions about things they haven't studied?"
+    a: "By practising the questions rather than rereading the notes. Past papers are full of unfamiliar contexts, and the skill is spotting which part of the course each one is really about. The tutor works through them with your child, then checks the mark scheme together to see which words earned the marks. After a few weeks your child starts asking 'what's this really testing?' without being prompted."
+  - q: "Does my child need A-Level Maths to do well in Biology?"
+    a: "No. At least 10% of A-Level Biology marks test maths, but it's a set list of skills, such as rates from graphs and a few statistical tests, all taught within the Biology course. If those are shaky, the tutor folds them into lessons. A solid GCSE Maths grade helps, and some sixth forms, Tytherington among them, have asked for a 6 in Maths before A-Level Biology."
+  - q: "Who teaches Biology for you?"
+    a: "Graduates and university students with at least two years' tutoring experience, each interviewed by Harry or Joe. We accept about 3% of those who apply. We ask candidates to explain a nerve impulse to a sixth former who's lost, and we listen for whether the explanation would actually help."
+  - q: "If we need a break for exams or holidays, can we pause?"
+    a: "Yes, whenever you need to. There's no contract, and you pay lesson by lesson, so pausing just means telling us or the tutor before the next lesson. Plenty of families stop for a fortnight around mocks or over the summer and pick up again afterwards."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+# FAQ picks: G04, A06, A10, E01, C09
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

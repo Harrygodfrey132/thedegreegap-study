@@ -1,0 +1,57 @@
+---
+title: "West Molesey GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Is GCSE English the grade your child needs most? Online GCSE English tutoring for West Molesey students, matched to AQA or their board. Free call, from £37."
+layout: "level-subject"
+location: "West Molesey"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for West Molesey Students"
+hero_lead: "Your child has spent months on the set texts, then the Language paper puts a piece of 19th-century writing in front of them and asks for an article or a speech of their own. Our GCSE English tutors for West Molesey students teach a way into both halves of that paper."
+angle_eyebrow: "TWO SOURCES, TWO CENTURIES, ONE VIEW"
+angle_heading: "Where West Molesey Students Lose GCSE English Marks on the Non-Fiction Paper"
+angle_body_1: "Heathside Walton sits AQA for both English GCSEs, and AQA's second Language paper, Writers' Viewpoints and Perspectives, is the one revision tends to skip. It sets a 19th-century source, a letter or a diary perhaps, beside a modern one on the same subject. The old one is slow going: long sentences, unfamiliar words, a writer who never says outright what they think. Then the 16-mark question asks how the two writers' views differ, and most answers describe one source, then the other, and leave the comparing to the examiner. The last 40 marks go on your child's own argument, which often gets whatever minutes are left."
+angle_body_2: "The tutor starts with the 19th-century source, reading it aloud with your child and putting the trickiest lines into plain English until the old style stops slowing them down. Comparison gets a short routine: one sentence on each writer's attitude before any quotation goes in. For the writing task, your child plans for five minutes and argues one clear point a paragraph, and the tutor marks it against AQA's descriptors on the shared whiteboard. It matters beyond English. Esher Sixth Form College, where KT8 applicants are guaranteed an offer, says a missing 4 in English Language will significantly restrict the courses open to your child, and Tiffin's sixth form asks for at least a 5."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Handwritten notes marked up with highlighters, the way a GCSE English source gets annotated"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, Parent of GCSE Student, on Google: “really struggled with English and was completely disengaged from the subject” … “he has improved from a grade 5 to a 6/7” … “he now looks forward to his lessons”."
+schools:
+  - "Heathside Walton-on-Thames"
+  - "Esher Church of England High School"
+  - "Hinchley Wood School"
+  - "Three Rivers Academy"
+  - "Hampton School"
+  - "Lady Eleanor Holles School"
+steps_heading: "Your West Molesey teenager's first English lesson, in three steps"
+steps_lead: "A marked Language mock is the most useful thing to have nearby, and tutor profiles usually follow within a day of the call."
+steps:
+  - title: "A free call with Harry or Joe"
+    body: "It's free and usually takes about half an hour. We'll ask about the board and set texts, which paper went worst last time, and the English grade your child's next step asks for."
+  - title: "Two or three English tutors to choose from"
+    body: "Profiles arrive within 24 hours, each from a tutor who knows AQA or whichever board your child sits. Before you pay a penny, your child gets a free 15-minute video call with the one you like best."
+  - title: "An hour a week, online"
+    body: "Lessons run on Lessonspace, where your child's writing sits on a shared screen while the tutor marks it, and each one is recorded to watch back. From £37 an hour, no contract, and we'll change the tutor if it isn't working."
+faqs:
+  - q: "Which English grade does a West Molesey student need for sixth form?"
+    a: "English Language is the one the entry rules name. Esher Sixth Form College asks for five GCSEs at 4 or above and says that without a 4 in English Language, the choice of courses will be significantly restricted. Its A-Level Biology and Economics both list a 4 in English Language too. Tiffin's sixth form in Kingston asks for at least a 5 in English Language and Maths. Hinchley Wood and Three Rivers publish their own figures, and they can change from year to year, so check the current ones."
+  - q: "What's actually on AQA English Language Paper 2?"
+    a: "Two linked non-fiction sources on one topic, one from the 19th century and one from the 20th or 21st, then a writing task. The reading half is worth 40 marks across four questions, the longest a 16-mark comparison of how the two writers see things. The other 40 marks are for your child's own piece, such as an article, a letter or a speech, with 24 for content and 16 for technical accuracy. It lasts 1 hour 45 minutes and counts for half the GCSE."
+  - q: "My child's Literature marks are fine. Why does English Language keep coming back lower?"
+    a: "Because Language can't be revised in the same way. Literature, which is closed book on AQA, rewards knowing the set texts and their quotations, and a hard-working child can do that with flashcards. Language hands your child texts they've never seen and asks them to analyse and write on the spot, against the clock. Plenty of careful revisers lose marks there by describing what a source says when the question wants to know how the writer says it. A tutor practises that switch on unseen extracts every week."
+  - q: "Who are your English tutors, and how do you choose them?"
+    a: "Each one has been interviewed by Harry or Joe, and only about 3% of the tutors who apply make it onto the platform. They're graduates and university students, many from Russell Group universities and some qualified teachers, and every one has tutored for at least two years. In the interview we're listening for one thing above all: can they tell a fifteen-year-old, in plain words, what would lift a paragraph?"
+  - q: "How much does a private GCSE English tutor cost for a West Molesey family?"
+    a: "From £37 an hour, and you'll know the exact rate before anything is booked. That covers the lesson, the tutor's preparation and a recording of it. There's no joining fee and no contract. Because lessons are online, there's no travel to fit around either, so an hour's lesson takes an hour of your evening. You pay lesson by lesson, and a day or two's notice is enough to pause or stop."
+# FAQ picks: G01, A02, A14, E01, C02
+reviews:
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

@@ -1,0 +1,57 @@
+---
+title: "West Molesey GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is GCSE Maths the grade your child's sixth form courses hang on? Online GCSE Maths tutoring for West Molesey students, on Edexcel or their board. From £37."
+layout: "level-subject"
+location: "West Molesey"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for West Molesey Students"
+hero_lead: "Your child copes in lessons, then a mock comes back with marks lost on topics they'd 'done' back in Year 9. Our GCSE Maths tutors for West Molesey students find those older gaps and rebuild them before the papers get harder."
+angle_eyebrow: "THE GRADE THE SCIENCE COURSES CHECK"
+angle_heading: "How the GCSE Maths Grade Decides Science A-Levels for West Molesey Students"
+angle_body_1: "Esher Sixth Form College asks for a 6 in GCSE Maths, on the Higher paper, before your child can start A-Level Biology, Chemistry or Physics, not just A-Level Maths. Even Economics wants a 4. So the Maths grade quietly decides the science courses too. Heathside Walton sits Edexcel: three 90-minute papers, the first without a calculator. Around the 5 and 6 boundary the marks tend to go on the same topics: rearranging formulae, quadratics, simultaneous equations and right-angled trigonometry. Nearer a 4, it's more often fractions, percentages and ratio questions hidden in a paragraph of text."
+angle_body_2: "The tutor starts with a marked mock and sorts the lost marks into things your child never learnt and things they knew but rushed. Each lesson opens with a few minutes on last week's weakest topic, moves to new work, and finishes with real Edexcel questions. If your child is at Hampton School, Lady Eleanor Holles or another school on a different board, we match that board instead. Whether the aim is a steady 4 for a college course or the 6 that A-Level Chemistry needs, the order is the same: the gap first, then the exam questions."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Close-up of GCSE Maths working written out by hand"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "None of our Maths reviews gives a before-and-after grade, so these are from GCSE Physics. From Chamarika's Trustpilot review, listed under Parent of GCSE Student: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Heathside Walton-on-Thames"
+  - "Three Rivers Academy"
+  - "Hinchley Wood School"
+  - "Esher Church of England High School"
+  - "Hampton School"
+  - "Lady Eleanor Holles School"
+steps_heading: "Getting a West Molesey teenager started with a GCSE Maths tutor"
+steps_lead: "Bring a marked mock if there is one, and tell us which courses your child has applied for. Profiles usually come the next day."
+steps:
+  - title: "A free call about Maths"
+    body: "Around 30 minutes with Harry or Joe, at no cost. We'll ask about the board and tier, which of the three papers went worst, and whether a science A-Level depends on the grade."
+  - title: "Profiles, then a video call"
+    body: "Two or three Maths tutors who know Edexcel or your child's own board, within 24 hours of the call. Your child talks to your favourite for 15 minutes on video, free, before anything's booked."
+  - title: "Weekly lessons on a shared whiteboard"
+    body: "Every line of working goes on a whiteboard you can both see, and each lesson is recorded. From £37 an hour, nothing to sign, and a new tutor if this one isn't right."
+faqs:
+  - q: "What Maths grade does Esher Sixth Form College ask for from a West Molesey student?"
+    a: "It depends on the course. For 2027 entry, A-Level Maths asks for a 6 in GCSE Maths plus a 6 average across your child's GCSEs. Biology, Chemistry and Physics each want a 6 in Maths on the Higher paper on top of their science grades, and Economics asks for a 4 in Maths and English Language. Every course draws its own line, so look up the ones your child is considering."
+  - q: "Higher or Foundation: which Maths paper suits my child?"
+    a: "Foundation tops out at a grade 5, while Higher runs from 4 to 9, with a 3 possible for a near miss. So if any course your child wants asks for a 6, Higher is the only route. The school decides, usually from mock results. A tutor can help your child show they belong on Higher, or make a 4 or 5 on Foundation feel secure."
+  - q: "Which Maths topics is my child actually losing marks on, and how do I find out?"
+    a: "Look at where in each paper the marks go. Edexcel papers get harder as they go on, so marks lost in the first half usually point to a gap in the basics, while marks lost near the end are more often about longer problems or running out of time. A blank space and a crossed-out answer mean different things too. A tutor goes through a recent paper question by question in the first lesson and shows you the pattern."
+  - q: "Are your Maths tutors for West Molesey families teachers or students?"
+    a: "Both, depending on who suits your child. Some are qualified teachers, others are graduates or university students who sat these exact papers not long ago and know the current mark schemes well. Every one has tutored for at least two years and passed an interview with Harry or Joe, and only about 3% of applicants are accepted."
+  - q: "Is there a cheaper way to do Maths tutoring?"
+    a: "Yes. One lesson a week is enough for most children, with a second added only in the weeks before mocks if you want it. Some families book a short run of six or eight lessons on a single weak topic, then stop. Lessons start at £37 an hour, there's no contract, and you can pause whenever money or time gets tight."
+# FAQ picks: G01, A12, A06, E02, C04
+reviews:
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

@@ -1,0 +1,57 @@
+---
+title: "West Molesey A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Does your child jump from cause to conclusion? Online A-Level Economics tutoring for West Molesey sixth formers, matched to Edexcel or their board. From £37."
+layout: "level-subject"
+location: "West Molesey"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for West Molesey Students"
+hero_lead: "Your child writes that higher interest rates bring inflation down, and it's true, but the mark scheme wants every step in between. Our A-Level Economics tutors for West Molesey students teach the chain of reasoning that turns a correct point into marks."
+angle_eyebrow: "THE STEPS IN THE MIDDLE"
+angle_heading: "Why West Molesey Students Lose A-Level Economics Marks Between the Cause and the Effect"
+angle_body_1: "Most A-Level Economics marks are for analysis: showing how one thing leads to another, link by link. Anyone new to the subject, and that's most sixth formers, tends to write the first link and the last and skip the rest. 'Rates rise, so inflation falls' earns very little. 'Borrowing costs more, so households spend less, aggregate demand falls and pressure on prices eases' earns far more. At Esher Sixth Form College the course is Pearson Edexcel, three two-hour papers mixing short questions with long essays, and the entry rules ask for a 4 in English Language and Maths. That English grade is there for a reason. It's a writing subject."
+angle_body_2: "The tutor has your child write each step as its own short sentence, then join them up, and draw the diagram that proves the middle of the chain. Evaluation comes after: how big the effect is, and who it falls on. Local examples help it stick. The Knight, Bessborough and Island Barn reservoirs around West Molesey belong to Thames Water, and the argument over how a water company should be regulated makes a ready-made essay on market failure that's right on the doorstep. Harry, our co-founder, studied Economics at LSE and tutors it himself."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Economics diagrams and equations chalked on a board"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "“managing to turn E and U grades into 3 C grades”, Joanna, Parent of A-Level Student, wrote on Google. The review doesn't name the subjects."
+schools:
+  - "Esher Sixth Form College"
+  - "Three Rivers Academy"
+  - "Hinchley Wood School"
+  - "Tiffin School"
+  - "Hampton School"
+  - "Lady Eleanor Holles School"
+steps_heading: "Starting A-Level Economics tutoring for your West Molesey sixth former"
+steps_lead: "A marked essay tells us the most, so send one if you can. Profiles normally follow within a day."
+steps:
+  - title: "A free call about Economics"
+    body: "About half an hour with Harry or Joe, at no cost. We'll ask which board and year, and whether the short data questions or the long essays are losing more marks."
+  - title: "Choose from two or three tutors"
+    body: "Economics tutor profiles within 24 hours, matched to Edexcel or your child's own specification. Your child meets your favourite on a free 15-minute video call before you pay."
+  - title: "Essays planned on a shared screen"
+    body: "Weekly online lessons, with chains of reasoning and diagrams built on a Lessonspace whiteboard and a recording of each. From £37 an hour, no contract."
+faqs:
+  - q: "My West Molesey teenager never took GCSE Economics. Can they still choose it at Esher?"
+    a: "Yes. Esher Sixth Form College asks for a 4 in English Language and Maths for A-Level Economics, plus a 4 in GCSE Economics only if your child took it. Most sixth formers start it from scratch, so your child won't be far behind anyone. What helps most is getting good writing habits in place in the first term."
+  - q: "What's the difference between analysis and evaluation in an Economics essay?"
+    a: "Analysis explains how something happens, step by step: this changes, so that changes, which leads to the result. Evaluation weighs it up: how big the effect is likely to be, and what it depends on. It's common to jump straight to evaluation without the analysis underneath, and that loses marks on both. A tutor teaches the order and practises it on real questions."
+  - q: "How should my child use diagrams in A-Level Economics answers?"
+    a: "As part of the argument, not decoration. When it's done well, a diagram shows the change the paragraph describes, with the shift labelled and the new price and quantity marked, and the writing refers to it. A tutor practises drawing them quickly and accurately, then using them to make a point."
+  - q: "Who tutors A-Level Economics for you?"
+    a: "Tutors interviewed by Harry or Joe, each with at least two years' experience, from the roughly 3% of applicants we accept. Harry studied Economics at LSE and he's tutored it for years, and several of the reviews on this page are about his lessons."
+  - q: "My child picked Economics and now regrets it. Is it worth trying a tutor before dropping it?"
+    a: "Often, yes. The first term is usually the hardest, because the subject's new and the writing feels unfamiliar. A few weeks with a tutor can show whether the problem is the subject itself or just the way answers are being written, which is much easier to fix. If dropping it is still the right call, you'll have made it knowing more."
+# FAQ picks: G01, A02, A06, E04, C03
+reviews:
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

@@ -31,7 +31,7 @@ area_links:
   - "Wandsworth Tutors|/locations/wandsworth-tutors/"
   - "Putney Tutors|/locations/putney-tutors/"
   - "Clapham Tutors|/locations/clapham-tutors/"
-  - "Richmond Tutors|/locations/richmond-tutors/"
+  - "Battersea Tutors|/locations/battersea-tutors/"
 gcse_subjects:
   - "GCSE Maths Tuition|For the child who joined a new school mid-course and found the class two topics further on than they were.|/book-a-call/"
   - "GCSE English Tuition|Set texts your child may never have studied before, read closely and planned into timed essays.|/book-a-call/"

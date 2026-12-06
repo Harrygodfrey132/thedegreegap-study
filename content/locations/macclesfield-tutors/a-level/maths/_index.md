@@ -1,0 +1,57 @@
+---
+title: "Macclesfield A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Did Year 12 calculus never quite settle, and now Year 13 builds on it? Online A-Level Maths tutoring for Macclesfield sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Macclesfield Students"
+hero_lead: "Differentiation made sense in Year 12, more or less. Then Year 13 brought integration by parts and differential equations, all built on top of it. We find A-Level Maths tutors for Macclesfield students who shore up Year 12 first, so the new work has something to stand on."
+angle_eyebrow: "CALCULUS THAT KEEPS BUILDING"
+angle_heading: "Why a Shaky Year 12 Topic Becomes a Year 13 Problem in A-Level Maths"
+angle_body_1: "A-Level Maths is one linear course, and Pure keeps building on itself. A Year 12 gap in differentiation, or in the algebra underneath it like negative and fractional powers, doesn't stay in Year 12. It comes back in Year 13 inside integration by substitution and the differential equations that model real situations. By then questions combine several topics at once. A sixth former who half-understood differentiating powers of x can lose marks on a question that looks brand new but mostly isn't."
+angle_body_2: "So the tutor tests the foundations before the latest chapter: a few quick Year 12 questions on indices and differentiation, done on the shared whiteboard so every step is visible. Whatever's shaky gets rebuilt first, which can take a few weeks, and the Year 13 work goes on top after that. Then it's mixed past-paper questions from your child's board. Plenty rides on this grade. Physics and engineering degrees usually ask for it, and AstraZeneca's apprenticeship list even includes a medical statistician route."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A graphing calculator beside a textbook page with a labelled diagram"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "From Alexander's Google review, written as a Parent: “Degree Gap helped my kid go from Cs to As.” It doesn't say which subjects."
+schools:
+  - "The Fallibroome Academy"
+  - "Tytherington School"
+  - "All Hallows Catholic College"
+  - "The King's School in Macclesfield"
+  - "Sir John Deane's Sixth Form College"
+  - "Eaton Bank Academy"
+steps_heading: "Getting A-Level Maths lessons under way"
+steps_lead: "If Further Maths is in the mix, or one paper went far worse than the others, tell us on the call. Profiles usually arrive the next day."
+steps:
+  - title: "A free call to start"
+    body: "About 30 minutes with Harry or Joe, and it's free. We'll ask about the board, the year group and which part of the course feels shakiest, Pure, Statistics or Mechanics."
+  - title: "Two or three profiles"
+    body: "Every profile is a tutor who has taught your child's specification. There's a free 15-minute video call with your first choice before you spend a penny."
+  - title: "Weekly lessons online"
+    body: "An hour a week on Lessonspace, with every line of working on a shared whiteboard and a replay of each lesson. From £37 an hour, no contract, and a new tutor if the fit's wrong."
+faqs:
+  - q: "Tytherington wants a transition task done before A-Level Maths. Is it worth doing with a tutor?"
+    a: "It can be. Tytherington has asked for a 7 at GCSE and a completed transition task before the course starts, and tasks like that are there to check the algebra Year 12 takes for granted. Working through it with a tutor over the summer means any gaps show up in August, not in the first test. It's a gentle way to meet the tutor, too, before term gets busy."
+  - q: "Why does Year 13 Maths feel so much harder than Year 12?"
+    a: "Because it's built on Year 12, and the questions start joining topics together. Year 13 Pure adds integration techniques and parametric equations, and the exam papers cover both years at once. If a Year 12 method is shaky, it shows up again in every topic that uses it. That's why the tutor usually checks Year 12 first, even with a Year 13."
+  - q: "How much practice should my child fit in between Maths lessons?"
+    a: "An hour or so, little and often. A short set of mixed questions from the tutor, marked against the mark scheme, does more than a long session of rereading notes. Much more than 90 minutes a week on top of school work tends to bring diminishing returns."
+  - q: "How do you know a tutor can actually explain A-Level calculus?"
+    a: "We test it. Every tutor has an interview with Harry or Joe, and part of it is walking a confused sixth former through an integration question one step at a time. Roughly 3% of applicants get through. They're graduates or university students who know your child's board, with at least two years of tutoring behind them."
+  - q: "Can Macclesfield sixth formers have A-Level Maths lessons over the summer?"
+    a: "Yes. Lessons run all year, and the summer before Year 12 or Year 13 is a good time to start, with no school timetable in the way. Plenty of families use it to sort out one topic properly, then carry on weekly in September. It's the same price, from £37 an hour, and there's no contract."
+reviews:
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+# FAQ picks: G01 (Tytherington transition task), A05, A09, E01, C05
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

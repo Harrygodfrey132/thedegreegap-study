@@ -1,0 +1,56 @@
+---
+title: "Crouch End A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "A strong GCSE, then a hard first term of A-Level Maths? Online A-Level Maths tutoring for Crouch End sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Crouch End"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Crouch End Students"
+hero_lead: "A strong GCSE Maths grade got your child onto the course, and by November the algebra is moving faster than they can follow. We find A-Level Maths tutors for Crouch End students who make the basics automatic, so the new topics have something to stand on."
+angle_eyebrow: "THE FIRST TERM OF YEAR 12"
+angle_heading: "Why Algebra Decides A-Level Maths for Crouch End Sixth Formers"
+angle_body_1: "Highgate Wood and Fortismere both ask for at least a 7 in GCSE Maths before A-Level Maths, so nobody starts the course weak. It still catches people out. A-Level questions assume the algebra happens without thinking: indices, surds, completing the square, factorising a cubic with the factor theorem. When any of that is slow, calculus and trigonometry feel impossible, because the new idea is buried under old working. Questions are less guided than at GCSE, too, so your child has to choose the method rather than follow one."
+angle_body_2: "The tutor finds the slow spots with a short check, usually built from your child's latest test, then rebuilds them in quick bursts at the start of each lesson while the rest of the hour goes on current topics. Proof and unfamiliar problems get practised out loud, so your child learns how to start a question they haven't seen before. If Further Maths is part of the plan, as a fourth subject at Fortismere or alongside A-Level Maths at Highgate Wood, we'll suggest a tutor who knows the optional papers."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Close-up of A-Level Maths equations worked out on paper"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "“managing to turn E and U grades into 3 C grades”: from Joanna's Google review. Joanna is listed as Parent of A-Level Student and doesn't name the subjects."
+schools:
+  - "Highgate Wood School"
+  - "Fortismere School"
+  - "Woodhouse College"
+  - "London Academy of Excellence Tottenham"
+  - "Alexandra Park School"
+  - "Highgate School"
+  - "Channing School"
+steps_heading: "From a first call to weekly A-Level Maths lessons"
+steps_lead: "If your child also takes Further Maths, say so on the call. A shortlist of tutors follows within 24 hours."
+steps:
+  - title: "A call to start"
+    body: "A free call of about 30 minutes with Harry or Joe. Expect questions on the board, Year 12 or 13, how Pure compares with the applied side, and what the last test showed."
+  - title: "Profiles to choose from"
+    body: "Two or three Maths tutors' profiles within 24 hours, each someone who has taught your child's specification. Your child spends 15 minutes on a free video call with your first choice before anything's booked."
+  - title: "One evening a week"
+    body: "Once a week on Lessonspace, with every line of working on a shared whiteboard and a replay afterwards. It's from £37 an hour, there's no contract, and we'll swap tutors if the fit is wrong."
+faqs:
+  - q: "Can my child take Further Maths at a sixth form near Crouch End?"
+    a: "Often, yes, but the bar is high. Highgate Wood currently asks for an 8 in GCSE Maths for Further Maths, studied alongside A-Level Maths, and Fortismere asks for an 8 or 9 and offers it as a fourth subject. If your child is close, Year 11 lessons on the hardest Higher topics can help. Check the current requirements before applying."
+  - q: "Should A-Level Maths lessons start in Year 12, or can they wait for Year 13?"
+    a: "Ideally early in Year 12, before the gaps from GCSE turn into gaps in calculus. Year 12 tests and exams feed into the predicted grade that goes on UCAS, so a strong second half of Year 12 matters. Year 13 isn't too late, but the plan becomes more about exam papers and less about rebuilding."
+  - q: "Who teaches A-Level Maths for Crouch End students?"
+    a: "A mix of qualified teachers, graduates and university students who've recently sat these papers, all with at least two years of tutoring. Each one has been interviewed by Harry or Joe, and around 3% of the people who apply get through. We match on your child's board, since Edexcel, AQA and OCR set out their Statistics and Mechanics differently."
+  - q: "Could I watch my child's first A-Level Maths lesson?"
+    a: "Of course. Most tutors are happy for a parent to watch the first one, and most parents step back after that, because teenagers tend to ask more questions without an audience. Every lesson is recorded, so you can always see what was covered."
+reviews:
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A05, E02, C06
+---

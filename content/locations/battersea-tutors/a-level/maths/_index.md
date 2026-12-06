@@ -1,0 +1,56 @@
+---
+title: "Battersea A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Can your child integrate when told how, but not when the paper won't say? Online A-Level Maths tutoring for Battersea sixth formers. From £37 an hour."
+layout: "level-subject"
+location: "Battersea"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Battersea Students"
+hero_lead: "Tell your child to integrate by parts and they'll do it neatly. Hand them an integral with no clue attached and they stall, because choosing the method was never part of the homework. Our A-Level Maths tutors for Battersea students teach that choice."
+angle_eyebrow: "BY PARTS, SUBSTITUTION OR NEITHER?"
+angle_heading: "Integration Without a Hint: Where Battersea Sixth Formers Lose A-Level Maths Marks in Year 13"
+angle_body_1: "Year 13 Pure brings a whole kit of integration methods: substitution, integration by parts, partial fractions, and trig identities used to tidy an integrand before anything else happens. In class they're taught one at a time, and the homework says which to use. The exam doesn't. A question might need a substitution and then partial fractions, or might be quicker with no clever method at all, and a sixth former who has only ever followed instructions loses minutes deciding, then marks guessing. The same weakness turns up in differential equations and areas between curves, so it costs marks on more than one paper."
+angle_body_2: "The tutor collects integrals with no instructions and works through them with your child on the shared whiteboard, out loud: what does this one look like, what would make it simpler, what's the first line? Soon your child has a short checklist to run through, and they practise mixed sets from their own board each week instead of a chapter at a time. Algebra slips left over from Year 12 get fixed as they appear. It pays off beyond the exam, too. Engineering and physics degrees very often ask for A-Level Maths, as does Network Rail's rail engineering apprenticeship, and Further Maths, which Ark Bolingbroke offers, builds straight on it."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A student working through integration questions on an A-Level Maths worksheet"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, listed as a Parent, says on Google that Degree Gap helped their child go “from Cs to As”, and that the tutors “also helped with university choices and application”. The subjects aren't named."
+schools:
+  - "Ark Bolingbroke Academy"
+  - "Harris Academy Battersea"
+  - "Emanuel School"
+  - "Saint John Bosco College"
+  - "Thames Christian School"
+steps_heading: "First call to first lesson: A-Level Maths for a Battersea sixth former"
+steps_lead: "If mocks are close, say so on the call and the first lessons will start from the papers your child is about to sit. Profiles usually arrive within a day."
+steps:
+  - title: "A call about your child first"
+    body: "About half an hour with Harry or Joe, free of charge. We'll ask about the board, Year 12 or 13, whether Further Maths is involved, and which questions your child skips on a past paper."
+  - title: "Two or three profiles to pick from"
+    body: "You'll have two or three Maths profiles within 24 hours, each from a tutor who has taught your child's specification. Your child then talks to your top choice on a free 15-minute video call."
+  - title: "Weekly lessons on Lessonspace"
+    body: "An hour a week, with every line of working on a shared whiteboard and a recording to watch back before a test. From £37 an hour, nothing to sign, and another tutor whenever the match isn't right."
+faqs:
+  - q: "My child got a 7 at GCSE, which is what Ark Bolingbroke asks for. Why is A-Level Maths such a struggle?"
+    a: "Because a 7 shows your child can do GCSE Maths well, and A-Level assumes they can do it fast. For 2027 entry, Ark Bolingbroke asks for a 7 before A-Level Maths and Harris Westminster asks for a 7 in every A-Level subject, so much of the class arrives with similar grades. Then the first term moves at a pace where factorising and indices need to be automatic, because they sit inside almost every new question. The tutor checks those first, then moves on to the calculus."
+  - q: "When should a Battersea sixth former start A-Level Maths tutoring, Year 12 or Year 13?"
+    a: "Year 12 if possible, ideally before the end-of-year exams that many sixth forms lean on for predicted grades. Year 13 still works, but the time then goes on the new calculus and on past papers, with less room to mend Year 12 gaps at an easy pace. After Christmas of Year 13 it's mostly timed practice, which still counts for a lot."
+  - q: "Do you cover Statistics and Mechanics as well as Pure?"
+    a: "Yes. Pure carries about two-thirds of the marks, and Statistics and Mechanics share the rest, though which paper they sit on depends on the board. A tutor who knows your child's board will know where the applied questions come and how the large data set appears in the Statistics questions."
+  - q: "Who would teach A-Level Maths to my child?"
+    a: "A graduate or university student with at least two years of tutoring behind them, matched to your child's board. Harry or Joe interviews every applicant, and only about 3% join the platform. We look for people who can explain why a method works, not just how to follow it, because that's what helps on a question your child hasn't seen before."
+  - q: "How much do A-Level Maths lessons cost for a Battersea family?"
+    a: "Lessons start from £37 an hour, and the exact rate is agreed before anything is booked. That covers the lesson, practice set in between and the recording. There's no contract and no joining fee, and a day or two's notice is enough to stop."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+# FAQ picks: G01, A05, A02, E02, C02
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

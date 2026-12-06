@@ -1,0 +1,57 @@
+---
+title: "Macclesfield A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Chemistry calculations going wrong halfway through? Online A-Level Chemistry tutoring for Macclesfield sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Macclesfield Students"
+hero_lead: "The method's right and the working starts well, then somewhere around the third line of a moles question the answer drifts off. We find A-Level Chemistry tutors for Macclesfield students who make the calculations steady enough to trust."
+angle_eyebrow: "THE THIRD LINE OF THE CALCULATION"
+angle_heading: "Where the Maths in A-Level Chemistry Costs Macclesfield Sixth Formers Marks"
+angle_body_1: "At least a fifth of the marks in A-Level Chemistry are for maths, spread across every paper rather than kept in one section. Moles calculations that run over several steps. Equilibrium constants with awkward units. pH, buffers included, where a logarithm has to be used both ways round. Most sixth formers understand the chemistry well enough. What goes wrong is the arithmetic and algebra under time pressure: a ratio flipped, or a number rounded three lines too early."
+angle_body_2: "The tutor puts a recent calculation on the shared whiteboard and has your child talk through every line, which usually finds the slip quickly. From then on, each calculation gets set out in the same order, units included, until it's habit. Organic mechanisms and practical questions get their share of the hour too. The grade matters for plenty of what comes next: pharmacy needs Chemistry, and so do most chemical engineering and medicine courses."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "A pipette in a beaker of liquid, with a conical flask and more beakers on a white bench"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "In Joanna's Google review (Parent of A-Level Student) the subjects go unnamed: a son who “had left studying until the final hour” ended up “managing to turn E and U grades into 3 C grades”."
+schools:
+  - "The Fallibroome Academy"
+  - "Tytherington School"
+  - "All Hallows Catholic College"
+  - "The King's School in Macclesfield"
+  - "Sir John Deane's Sixth Form College"
+  - "Eaton Bank Academy"
+steps_heading: "Three steps to weekly Chemistry lessons"
+steps_lead: "Bring the last test paper to the call if you can, because the working tells us more than the mark. Profiles usually follow within a day."
+steps:
+  - title: "A free call to start"
+    body: "Half an hour with Harry or Joe, free. We'll ask about the board, the year group, and which part of the course feels shakiest."
+  - title: "Two or three profiles"
+    body: "All from tutors who've taught your child's specification. Your child has a free 15-minute video call with your favourite before any money changes hands."
+  - title: "Weekly lessons online"
+    body: "One hour a week on Lessonspace, calculations set out line by line on a shared whiteboard and recorded for later. Prices start at £37 an hour, and stopping is as simple as telling us."
+faqs:
+  - q: "My child wants AstraZeneca's laboratory apprenticeship in Macclesfield. Does Chemistry matter?"
+    a: "Almost certainly. AstraZeneca has advertised Level 6 laboratory scientist degree apprenticeships at its Macclesfield site, including one in pharmaceutical technology and development, and lab science schemes like these generally want a science A-Level. The subjects and grades change between intakes, so read the current advert before your child applies. The tutor's part is the Chemistry grade, and we can talk through timings on the call."
+  - q: "How can my child stop making careless mistakes in Chemistry calculations?"
+    a: "By setting every calculation out the same way. Write the equation first, then the numbers with units, then each step on its own line, and only round at the very end. It feels slower at first. But most 'careless' marks come from doing steps in the head, and once the layout is habit, the slips show up on the page where they can be caught."
+  - q: "Does my child need A-Level Maths to cope with Chemistry?"
+    a: "No, though the maths is real. At least 20% of the marks test maths skills, mostly GCSE-level work used quickly, plus logarithms for pH. Tytherington, for one, has asked for a 6 in GCSE Maths before A-Level Chemistry. If your child isn't taking Maths, the tutor makes sure those skills are secure."
+  - q: "Who are your Chemistry tutors?"
+    a: "Graduates and university students with at least two years of tutoring behind them, all interviewed by Harry or Joe. Only about 3% of applicants are accepted. We want people who can explain why a calculation works, as well as which numbers go where, to a sixth former who's lost confidence."
+  - q: "Can my child have extra lessons before the Year 13 mocks?"
+    a: "Yes. A second weekly lesson in the month before mocks is common, then you drop back to one. You pay lesson by lesson, there's no contract, and the tutor can plan the extra hours round whichever paper is weakest."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+# FAQ picks: G04, A06, A10, E01, C05
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

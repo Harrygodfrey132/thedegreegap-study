@@ -1,0 +1,57 @@
+---
+title: "Macclesfield A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Are rushed multiple-choice questions costing A-Level Physics marks? Online A-Level Physics tutoring for Macclesfield sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Macclesfield"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Macclesfield Students"
+hero_lead: "The long questions get all the revision, and then a block of multiple-choice questions, done in a hurry, quietly costs your child marks they could have had. We find A-Level Physics tutors for Macclesfield students who give those questions as much attention as the rest."
+angle_eyebrow: "THE MULTIPLE-CHOICE SECTION"
+angle_heading: "Why Multiple-Choice Questions Cost Macclesfield Sixth Formers A-Level Physics Marks"
+angle_body_1: "On AQA's A-Level Physics course, each of the first two papers has 25 multiple-choice questions, so 50 marks of the whole A-Level come one mark at a time. Other boards include them too. They look quick, which is the trap. Each is a small calculation or a graph to read, often with a wrong answer waiting for the most common slip, like a power of ten missed or a radius used for a diameter. Sixth formers who practise long questions all year can drop a handful of marks here without noticing where they went."
+angle_body_2: "So multiple-choice gets its own time in lessons. Your child does a timed set on the shared whiteboard, then the two of them go back through every wrong answer and the reasoning behind it, which usually exposes a habit or two worth fixing. The long calculations get proper practice as well, and so does the maths underneath, since at least 40% of the marks test it. For a sixth former eyeing physics or engineering, perhaps at Manchester, whose Jodrell Bank Observatory sits about ten miles west of Macclesfield, these marks count."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A printed diagram of blocks on a slope with arrows marking each force"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "From Keira's Google review, listed as A-Level Student: the tutoring “definitely helped me increase my grades from an E to a B”. No subject is given."
+schools:
+  - "The Fallibroome Academy"
+  - "Tytherington School"
+  - "All Hallows Catholic College"
+  - "The King's School in Macclesfield"
+  - "Sir John Deane's Sixth Form College"
+  - "Eaton Bank Academy"
+steps_heading: "Weekly A-Level Physics lessons for a Macclesfield sixth former, in three steps"
+steps_lead: "Let us know which paper went worst, and whether your child takes A-Level Maths too. Profiles usually follow the next day."
+steps:
+  - title: "A free call to start"
+    body: "Around 30 minutes with Harry or Joe, at no cost. We'll ask about the board and the year, and whether the marks are going on the long questions or the quick ones."
+  - title: "Two or three profiles"
+    body: "Profiles from tutors who know your child's specification well. Your child spends 15 minutes on video with your favourite, free, before you decide."
+  - title: "Weekly lessons online"
+    body: "An hour each week on Lessonspace, with timed multiple-choice sets and longer problems on a shared whiteboard, all recorded. From £37 an hour, nothing to sign."
+faqs:
+  - q: "Tytherington asked for a 6 in GCSE Maths before A-Level Physics. Is the maths really that heavy?"
+    a: "It's a fair warning. At least 40% of the marks in A-Level Physics test maths skills, from rearranging equations to logarithms and reading gradients and areas from graphs. Most of it is GCSE-level maths used quickly and accurately, plus a few new tools. If your child isn't taking A-Level Maths alongside, the tutor makes sure those tools are secure before the topics that lean on them."
+  - q: "How should my child approach the multiple-choice questions?"
+    a: "Work the answer out before looking at the options, then find it. Check powers of ten and units every time, and if a question is eating time, mark it and come back. On AQA's papers there's a little over a minute per mark, so a stuck question can cost far more than one mark if it's allowed to drag on."
+  - q: "Could one tutor cover my child's Physics and Maths?"
+    a: "Often, yes. Plenty of tutors on our platform teach both, and for a sixth former doing the two together it helps to have one person who can see where a Maths gap is causing a Physics problem. If only one subject needs help, we'll match a tutor who concentrates on that one. That's one to decide together on the call."
+  - q: "Who would tutor my child in Physics?"
+    a: "Someone who's graduated or is still at university, with two or more years of tutoring and an interview with Harry or Joe behind them. Only around 3% of applicants get that far. In the interview we ask them to explain something like why a satellite stays in orbit to a sixth former who's convinced it ought to fall."
+  - q: "What does A-Level Physics tutoring cost?"
+    a: "Lessons start at £37 an hour, and the tutor's rate is agreed with you before anything's booked. It pays for the lesson, the tutor's preparation and the replay, with no joining fee and no contract. You can pause for exams or holidays whenever you need to."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+# FAQ picks: G01, A06, A13, E01, C02
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+---

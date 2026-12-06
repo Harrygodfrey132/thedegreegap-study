@@ -1,0 +1,56 @@
+---
+title: "Crouch End GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Is the maths in Science costing your child marks? Online GCSE Science tutoring for Crouch End students, Combined or Triple, by board. From £37 an hour."
+layout: "level-subject"
+location: "Crouch End"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Crouch End Students"
+hero_lead: "Your child understands the Physics, then a question wants an equation rearranged and the units converted, and the marks slip away. We find GCSE Science tutors for Crouch End students who treat the maths in Science as part of the subject."
+angle_eyebrow: "THE MATHS INSIDE SCIENCE"
+angle_heading: "The Calculations Behind Lost GCSE Science Marks for Crouch End Students"
+angle_body_1: "Exam boards have to give a set share of every GCSE Science course to maths. It's at least 10% of the marks in Biology, 20% in Chemistry and 30% in Physics. That covers rearranging equations, converting units, working out a mean or a percentage, reading a gradient from a graph and, in Chemistry, moles. Teenagers who know the science well still drop these marks when the maths turns up somewhere they don't expect it, or when a unit goes missing halfway through. Combined Science has the same mix across its double award."
+angle_body_2: "A tutor spends part of every lesson on that maths, using questions from your child's own board, until the methods feel automatic in a science setting. Required practicals get the same treatment, since questions on them ask for means, graphs and sources of error. It matters at sixteen too. Highgate Wood asks for a 6 in a separate science, or a 7 in Combined Science, before that science at A-Level, and Fortismere asks for a 7, or 7/6 in Combined, plus a 6 in Maths for Chemistry or Physics."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker in front of a periodic table, for GCSE Chemistry calculations"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "“My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s.” Chamarika, Parent of GCSE Student, on Trustpilot."
+schools:
+  - "Highgate Wood School"
+  - "Fortismere School"
+  - "Alexandra Park School"
+  - "Hornsey School for Girls"
+  - "Greig City Academy"
+  - "Channing School"
+  - "Highgate School"
+steps_heading: "From a first call to weekly Science lessons"
+steps_lead: "Let us know whether your child sits Combined Science or the three separate sciences. You'll have two or three profiles by the next day."
+steps:
+  - title: "We talk first"
+    body: "A free call of about 30 minutes with Harry or Joe. We'll ask about the board, the tier, Combined or Triple, and which of the three sciences is giving your child the most trouble."
+  - title: "You see a shortlist"
+    body: "Two or three Science tutors' profiles within 24 hours, each someone who teaches your child's board. Your child talks to your first choice on a free 15-minute video call before anything is booked."
+  - title: "Lessons begin"
+    body: "A weekly hour on Lessonspace, with calculations and graphs worked through on a shared whiteboard and a recording of each lesson. It's £37 an hour to start, and there's nothing to sign."
+faqs:
+  - q: "Can my child take A-Level Sciences near Crouch End after GCSE Combined Science?"
+    a: "Usually, yes, though the bar is often a grade higher. Highgate Wood currently asks for a 6 in the separate science or a 7 in Combined Science, plus a 6 in Maths. Fortismere wants a 7 in the subject or 7/6 in Combined, with a 6 in Maths for Chemistry and Physics. So a child on Combined has a little less room, and it's worth knowing early. Check the current prospectus, as requirements change."
+  - q: "Does my child's Science exam board change anything?"
+    a: "Yes, for practice at least. The core science overlaps, but the papers differ: AQA calls its experiments required practicals and Edexcel calls them core practicals, and OCR runs two separate Science courses with their own layouts. We confirm the board on the call and match a tutor who teaches it, so every practice question looks like the real thing."
+  - q: "My child has ADHD. Will one-to-one Science lessons work?"
+    a: "Often very well. We ask how your child learns on the call and suggest tutors who've worked with children who find long lessons hard. On Lessonspace the tutor can break a calculation into small steps on the whiteboard, and every lesson is recorded, so nothing depends on remembering it all first time."
+  - q: "How soon could GCSE Science lessons start for my child in Crouch End?"
+    a: "Often within a few days of our call. You'll have two or three profiles within 24 hours, your child meets your favourite on a free 15-minute video call, and the first lesson goes in whenever suits you. If mocks are close, tell us the date and the tutor will start with the topics that carry the most marks."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E03, C10
+---

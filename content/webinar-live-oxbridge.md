@@ -15,7 +15,7 @@ webinar_ref: "/webinars/oxbridge-interviews-and-personal-statements"
 # The stream itself. Paste the watch link here once the live stream or
 # Premiere is scheduled in YouTube Studio. While it's empty, people are sent
 # to the channel's live page, which only works while something is live there.
-youtube_url: ""
+youtube_url: "https://youtu.be/Xvb7rOafPp0"
 youtube_channel_live: "https://www.youtube.com/@thedegreegap/live"
 
 # How many minutes before the start the page opens YouTube, so people are
