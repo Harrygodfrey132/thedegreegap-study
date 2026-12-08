@@ -29,7 +29,7 @@ area_links:
   - "Wilmslow Tutors|/locations/wilmslow-tutors/"
   - "Knutsford Tutors|/locations/knutsford-tutors/"
   - "Stockport Tutors|/locations/stockport-tutors/"
-  - "Derby Tutors|/locations/derby-tutors/"
+  - "Stafford Tutors|/locations/stafford-tutors/"
   - "Newcastle-under-Lyme Tutors|/locations/newcastle-under-lyme-tutors/"
   - "Burton upon Trent Tutors|/locations/burton-upon-trent-tutors/"
 gcse_subjects:

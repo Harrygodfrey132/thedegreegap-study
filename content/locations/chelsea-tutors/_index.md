@@ -29,7 +29,7 @@ area_links:
   - "Fulham Tutors|/locations/fulham-tutors/"
   - "Kensington Tutors|/locations/kensington-tutors/"
   - "Wandsworth Tutors|/locations/wandsworth-tutors/"
-  - "Putney Tutors|/locations/putney-tutors/"
+  - "Belgravia Tutors|/locations/belgravia-tutors/"
   - "Clapham Tutors|/locations/clapham-tutors/"
   - "Battersea Tutors|/locations/battersea-tutors/"
 gcse_subjects:

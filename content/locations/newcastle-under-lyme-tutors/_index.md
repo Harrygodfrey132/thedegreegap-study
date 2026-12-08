@@ -31,7 +31,7 @@ area_links:
   - "Wilmslow Tutors|/locations/wilmslow-tutors/"
   - "Cannock Tutors|/locations/cannock-tutors/"
   - "Telford Tutors|/locations/telford-tutors/"
-  - "Chester Tutors|/locations/chester-tutors/"
+  - "Stafford Tutors|/locations/stafford-tutors/"
 gcse_subjects:
   - "GCSE English Tuition|Reading answers that say why the writer chose a word, since colleges here look at the Language grade.|/book-a-call/"
   - "GCSE Physics Tuition|Equations rearranged before any numbers go in, so the long calculations stop falling apart on the last line.|/book-a-call/"

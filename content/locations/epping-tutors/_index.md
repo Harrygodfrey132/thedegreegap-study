@@ -29,7 +29,7 @@ area_links:
   - "Buckhurst Hill Tutors|/locations/buckhurst-hill-tutors/"
   - "Bishop's Stortford Tutors|/locations/bishops-stortford-tutors/"
   - "Brentwood Tutors|/locations/brentwood-tutors/"
-  - "Chelmsford Tutors|/locations/chelmsford-tutors/"
+  - "Harlow Tutors|/locations/harlow-tutors/"
   - "Enfield Tutors|/locations/enfield-tutors/"
   - "Hertford Tutors|/locations/hertford-tutors/"
 gcse_subjects:

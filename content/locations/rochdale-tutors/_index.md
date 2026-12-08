@@ -31,7 +31,7 @@ area_links:
   - "Huddersfield Tutors|/locations/huddersfield-tutors/"
   - "Stockport Tutors|/locations/stockport-tutors/"
   - "Didsbury Tutors|/locations/didsbury-tutors/"
-  - "Leeds Tutors|/locations/leeds-tutors/"
+  - "Bury Tutors|/locations/bury-tutors/"
 gcse_subjects:
   - "GCSE Chemistry Tuition|Moles and balancing equations walked through slowly, then practised until your child can do them without the worked example.|/book-a-call/"
   - "GCSE Maths Tuition|The method your child's school actually teaches, rebuilt from whichever step went missing back in Year 7 or 8.|/book-a-call/"

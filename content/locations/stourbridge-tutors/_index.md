@@ -30,7 +30,7 @@ area_links:
   - "Birmingham Tutors|/locations/birmingham-tutors/"
   - "Worcester Tutors|/locations/worcester-tutors/"
   - "Solihull Tutors|/locations/solihull-tutors/"
-  - "Cannock Tutors|/locations/cannock-tutors/"
+  - "Smethwick Tutors|/locations/smethwick-tutors/"
   - "Sutton Coldfield Tutors|/locations/sutton-coldfield-tutors/"
 gcse_subjects:
   - "GCSE Physics Tuition|Equations rearranged until it's automatic, so a child who calls themselves bad at Physics stops losing the maths marks inside it.|/book-a-call/"

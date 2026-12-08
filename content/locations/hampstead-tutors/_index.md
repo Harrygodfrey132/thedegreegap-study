@@ -28,7 +28,7 @@ areas_intro: "Lessons work exactly the same for families in Belsize Park, West H
 area_links:
   - "London Tutors|/locations/london-tutors/"
   - "Barnet Tutors|/locations/barnet-tutors/"
-  - "Harrow Tutors|/locations/harrow-tutors/"
+  - "Highgate Tutors|/locations/highgate-tutors/"
   - "Ealing Tutors|/locations/ealing-tutors/"
   - "Enfield Tutors|/locations/enfield-tutors/"
   - "Crouch End Tutors|/locations/crouch-end-tutors/"

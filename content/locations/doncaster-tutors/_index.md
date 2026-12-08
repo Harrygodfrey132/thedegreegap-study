@@ -30,7 +30,7 @@ area_links:
   - "Leeds Tutors|/locations/leeds-tutors/"
   - "York Tutors|/locations/york-tutors/"
   - "Nottingham Tutors|/locations/nottingham-tutors/"
-  - "Bradford Tutors|/locations/bradford-tutors/"
+  - "Barnsley Tutors|/locations/barnsley-tutors/"
   - "Wakefield Tutors|/locations/wakefield-tutors/"
 gcse_subjects:
   - "GCSE Chemistry Tuition|Balancing equations and the mole, slowed right down until your child can set out each step without a prompt.|/book-a-call/"

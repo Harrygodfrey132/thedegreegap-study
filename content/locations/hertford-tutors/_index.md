@@ -30,7 +30,7 @@ area_links:
   - "Hatfield Tutors|/locations/hatfield-tutors/"
   - "Stevenage Tutors|/locations/stevenage-tutors/"
   - "Bishop's Stortford Tutors|/locations/bishops-stortford-tutors/"
-  - "Enfield Tutors|/locations/enfield-tutors/"
+  - "Harlow Tutors|/locations/harlow-tutors/"
   - "Potters Bar Tutors|/locations/potters-bar-tutors/"
 gcse_subjects:
   - "GCSE English Tuition|Close reading and essay planning for the child who reads plenty but can't yet say how a writer does it.|/book-a-call/"

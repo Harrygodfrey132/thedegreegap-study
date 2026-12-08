@@ -31,7 +31,7 @@ area_links:
   - "Stourbridge Tutors|/locations/stourbridge-tutors/"
   - "Sutton Coldfield Tutors|/locations/sutton-coldfield-tutors/"
   - "Tamworth Tutors|/locations/tamworth-tutors/"
-  - "Birmingham Tutors|/locations/birmingham-tutors/"
+  - "Stafford Tutors|/locations/stafford-tutors/"
 gcse_subjects:
   - "GCSE Chemistry Tuition|Balanced equations and mole calculations taken slowly, a line at a time, until your child can check their own working.|/book-a-call/"
   - "GCSE French Tuition|Speaking practised out loud with a patient tutor, and Spanish or German tutors found too if that's your child's language.|/book-a-call/"

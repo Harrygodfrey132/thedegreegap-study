@@ -29,7 +29,7 @@ area_links:
 - "Altrincham Tutors|/locations/altrincham-tutors/"
 - "Knutsford Tutors|/locations/knutsford-tutors/"
 - "Wigan Tutors|/locations/wigan-tutors/"
-- "Wilmslow Tutors|/locations/wilmslow-tutors/"
+- "Widnes Tutors|/locations/widnes-tutors/"
 - "Liverpool Tutors|/locations/liverpool-tutors/"
 - "Manchester Tutors|/locations/manchester-tutors/"
 gcse_subjects:

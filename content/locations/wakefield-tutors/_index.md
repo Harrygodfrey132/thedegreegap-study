@@ -30,7 +30,7 @@ area_links:
   - "Bradford Tutors|/locations/bradford-tutors/"
   - "Sheffield Tutors|/locations/sheffield-tutors/"
   - "York Tutors|/locations/york-tutors/"
-  - "Harrogate Tutors|/locations/harrogate-tutors/"
+  - "Barnsley Tutors|/locations/barnsley-tutors/"
   - "Doncaster Tutors|/locations/doncaster-tutors/"
 gcse_subjects:
   - "GCSE Geography Tuition|Case studies learnt with proper detail, so the long answers stop dragging down an otherwise decent set of grades.|/book-a-call/"

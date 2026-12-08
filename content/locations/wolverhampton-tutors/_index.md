@@ -28,7 +28,7 @@ areas_intro: "Your postcode makes no difference to lessons, so we help families 
 area_links:
   - Birmingham Tutors|/locations/birmingham-tutors/
   - Coventry Tutors|/locations/coventry-tutors/
-  - Derby Tutors|/locations/derby-tutors/
+  - "West Bromwich Tutors|/locations/west-bromwich-tutors/"
   - "Cannock Tutors|/locations/cannock-tutors/"
   - "Stourbridge Tutors|/locations/stourbridge-tutors/"
   - Burntwood Tutors|/locations/burntwood-tutors/

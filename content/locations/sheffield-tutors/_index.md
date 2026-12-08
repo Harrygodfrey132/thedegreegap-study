@@ -31,7 +31,7 @@ area_links:
   - Nottingham Tutors|/locations/nottingham-tutors/
   - Derby Tutors|/locations/derby-tutors/
   - Leicester Tutors|/locations/leicester-tutors/
-  - Liverpool Tutors|/locations/liverpool-tutors/
+  - Barnsley Tutors|/locations/barnsley-tutors/
 gcse_subjects:
   - "GCSE Physics Tuition|Forces, energy and electricity practised until your child really understands them, on whichever exam board their school uses.|/book-a-call/"
   - "GCSE English Tuition|How to build an argument and pick apart a text, rather than being told to read more and hoping it all comes together.|/book-a-call/"

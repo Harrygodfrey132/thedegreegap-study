@@ -29,7 +29,7 @@ area_links:
   - "Wigan Tutors|/locations/wigan-tutors/"
   - "Warrington Tutors|/locations/warrington-tutors/"
   - "Liverpool Tutors|/locations/liverpool-tutors/"
-  - "Bolton Tutors|/locations/bolton-tutors/"
+  - "Widnes Tutors|/locations/widnes-tutors/"
   - "Chester Tutors|/locations/chester-tutors/"
   - "Manchester Tutors|/locations/manchester-tutors/"
 gcse_subjects:

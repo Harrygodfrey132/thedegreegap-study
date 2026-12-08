@@ -28,9 +28,9 @@ areas_intro: "How far away a tutor lives doesn't decide whether they're right fo
 area_links:
   - Coventry Tutors|/locations/coventry-tutors/
   - "Stourbridge Tutors|/locations/stourbridge-tutors/"
-  - Leicester Tutors|/locations/leicester-tutors/
+  - "West Bromwich Tutors|/locations/west-bromwich-tutors/"
   - "Cannock Tutors|/locations/cannock-tutors/"
-  - Nuneaton Tutors|/locations/nuneaton-tutors/
+  - "Smethwick Tutors|/locations/smethwick-tutors/"
   - Burntwood Tutors|/locations/burntwood-tutors/
 gcse_subjects:
   - "GCSE Biology Tuition|Cells, genetics and ecology broken down one-to-one, with exam technique practised alongside the content so your child can use what they know.|/book-a-call/"

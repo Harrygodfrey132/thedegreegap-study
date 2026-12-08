@@ -30,7 +30,7 @@ area_links:
   - "Cricklewood Tutors|/locations/cricklewood-tutors/"
   - "Enfield Tutors|/locations/enfield-tutors/"
   - "Barnet Tutors|/locations/barnet-tutors/"
-  - "Stratford Tutors|/locations/stratford-tutors/"
+  - "Highgate Tutors|/locations/highgate-tutors/"
   - "London Tutors|/locations/london-tutors/"
 gcse_subjects:
   - "GCSE English Tuition|Literature essays that explain the writer's choices instead of retelling the plot, with quotations your child can actually remember.|/book-a-call/"

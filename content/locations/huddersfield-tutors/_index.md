@@ -29,7 +29,7 @@ area_links:
   - "Leeds Tutors|/locations/leeds-tutors/"
   - "Bradford Tutors|/locations/bradford-tutors/"
   - "Wakefield Tutors|/locations/wakefield-tutors/"
-  - "Manchester Tutors|/locations/manchester-tutors/"
+  - "Barnsley Tutors|/locations/barnsley-tutors/"
   - "Sheffield Tutors|/locations/sheffield-tutors/"
   - "Rochdale Tutors|/locations/rochdale-tutors/"
 gcse_subjects:

@@ -30,7 +30,7 @@ area_links:
 - "Chiswick Tutors|/locations/chiswick-tutors/"
 - "Putney Tutors|/locations/putney-tutors/"
 - "Hampstead Tutors|/locations/hampstead-tutors/"
-- "Ealing Tutors|/locations/ealing-tutors/"
+- "Belgravia Tutors|/locations/belgravia-tutors/"
 - "London Tutors|/locations/london-tutors/"
 gcse_subjects:
 - "GCSE English Tuition|For a child who reads well in another language, help with what English Literature examiners want from a timed essay.|/book-a-call/"
