@@ -1,0 +1,55 @@
+---
+title: "Highgate A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Gets the calculations right but loses marks explaining why? Online A-Level Chemistry tutoring for Highgate sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "Highgate"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Highgate Students"
+hero_lead: "Your child gets the calculations right, then a three-mark question asks why one substance boils higher than another and the answer talks about bonds breaking. A-Level Chemistry tutors for Highgate students on our platform teach that kind of answer one step at a time."
+angle_eyebrow: "WHY, NOT WHAT"
+angle_heading: "Why Highgate Sixth Formers Lose A-Level Chemistry Marks on the Explanations"
+angle_body_1: "A good share of A-Level Chemistry marks are for explaining, and mark schemes want a chain of reasoning, not a single fact. Why does first ionisation energy dip from magnesium to aluminium? Why does water boil so much higher than hydrogen sulfide? Why does a small rise in temperature speed a reaction up by far more than the extra collisions would explain? Each answer needs its steps in order, from structure to the force or energy involved to the property. Sixth formers used to one-line GCSE answers tend to give a single link and stop, or say covalent bonds break when a simple molecule boils, and the marks go."
+angle_body_2: "The tutor teaches one pattern and keeps using it: name the structure, name the force or the particles involved, say what happens, then tie it back to the question. Your child talks each answer through on the shared whiteboard before writing it, and the tutor marks it against the board's scheme point by point. Once the habit holds, timed questions mix explanations with calculations, as the real papers do. Most medicine and veterinary courses ask for A-Level Chemistry, and for 2026 entry LaSWAP asked for 6s in science, Maths and English to start the course."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Laboratory glassware for an A-Level Chemistry practical"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander (Parent) on Google: “Degree Gap helped my kid go from Cs to As.” The review doesn't name the subjects."
+schools:
+  - "LaSWAP Sixth Form"
+  - "St Aloysius' College"
+  - "Highgate Wood School"
+  - "Highgate School"
+  - "Channing School"
+  - "Fortismere School"
+steps_heading: "Getting Chemistry lessons going"
+steps_lead: "A marked test with a few 'explain' questions on it is ideal. You'll have profiles within a day."
+steps:
+  - title: "A half-hour call"
+    body: "Free, with Harry or Joe. Tell us the board and the year group, which explanations keep coming back marked wrong, and any course your child has in mind for university."
+  - title: "A shortlist of Chemistry tutors"
+    body: "Within 24 hours you'll have two or three profiles, each from someone who teaches that specification. Your child gets 15 minutes on a free video call with your favourite before you decide."
+  - title: "Lessons every week"
+    body: "An hour on Lessonspace each week, with answers built up on a shared whiteboard and the whole lesson recorded. From £37 an hour, nothing to sign, and a new tutor if it isn't working."
+faqs:
+  - q: "What GCSE grades do Highgate sixth forms ask for before A-Level Chemistry?"
+    a: "For 2026 entry, LaSWAP asked for a 6 in GCSE Chemistry plus a 6 in another science, or 6-6 in Combined Science, with 6s in Maths and English too. Channing wants a 7 in the subject from anyone joining its sixth form, and Highgate School asks for an 8 or 9. If your child is still in Year 11 and Chemistry is short of that, a GCSE tutor can help first. Check each sixth form's current page, as requirements change."
+  - q: "Past papers or a tutor: which would help my child's Chemistry more?"
+    a: "Look at the marked papers first. If the explanations are the problem, more papers tend to repeat the same answers and lose the same marks, because nobody is showing your child what a full answer looks like. If marks go on calculations they can already do, timed practice alone may be enough. A tutor's first lesson usually makes it clear which."
+  - q: "Who checks that a Chemistry tutor really knows the subject?"
+    a: "We do. Applicants sit a subject test, then an interview with Harry or Joe where they explain an idea as they would to a sixth former, and their references are followed up. Around 3% are accepted, all with at least two years of tutoring. Then we match on your child's exact board."
+  - q: "What does A-Level Chemistry tutoring cost, and what's included?"
+    a: "Lessons start at £37 an hour, and the rate depends on the tutor's experience; you'll agree it before booking. That covers the live lesson, the tutor's preparation and feedback afterwards, and the recording of every lesson. There are no materials fees, joining fees or contracts."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A10, E01, C02
+---

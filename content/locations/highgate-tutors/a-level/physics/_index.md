@@ -1,0 +1,55 @@
+---
+title: "Highgate A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Sure of the theory but losing marks on uncertainties? Online A-Level Physics tutoring for Highgate sixth formers, matched to the board's practicals. From £37."
+layout: "level-subject"
+location: "Highgate"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Highgate Students"
+hero_lead: "Your child can explain the physics until a practical question asks for the percentage uncertainty in a gradient. Then the page stays blank. A-Level Physics tutors for Highgate students on our platform treat practical skills as part of the course, not an afterthought."
+angle_eyebrow: "WHERE THE PRACTICAL MARKS ARE"
+angle_heading: "Why Uncertainties Cost Highgate Sixth Formers A-Level Physics Marks"
+angle_body_1: "On AQA's A-Level Physics, at least 15% of the marks in the written papers test practical work, and confident theorists often come unstuck there. The questions ask for a percentage uncertainty, then for how uncertainties combine when two readings are multiplied, then for the uncertainty in a gradient from error bars and a worst-fit line. Others want a method described clearly enough for someone else to repeat it, or the difference between a random and a systematic error. The practicals themselves were done in class months earlier, so by the summer of Year 13 the detail has usually faded."
+angle_body_2: "So the tutor goes back through the required practicals on your child's board, one at a time, on the shared whiteboard: the set-up, the readings, the graph and what its gradient means. Uncertainty questions get practised in short sets until the steps are automatic, then mixed into full papers. LaSWAP's 2026 requirements for A-Level Physics were 6s in Physics and one other science, or 6-6 in Combined Science, plus 6s in Maths and English, with A-Level Maths strongly recommended alongside. Many engineering and physics degrees ask for A-Level Maths as well."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A graph with error bars for an A-Level Physics practical"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna (Parent of A-Level Student) on Google: “managing to turn E and U grades into 3 C grades.” The subjects aren't named."
+schools:
+  - "LaSWAP Sixth Form"
+  - "Highgate School"
+  - "Channing School"
+  - "St Aloysius' College"
+  - "Highgate Wood School"
+  - "Fortismere School"
+steps_heading: "How A-Level Physics lessons begin"
+steps_lead: "If your child takes A-Level Maths too, mention it on the call. Profiles usually follow within 24 hours."
+steps:
+  - title: "A call with us"
+    body: "About half an hour with Harry or Joe, free. Tell us the board, the year group, which topics or practicals went worst last time, and whether Maths is one of the other subjects."
+  - title: "Two or three profiles"
+    body: "Within 24 hours, profiles of Physics tutors who teach your child's specification. Your child gets a free 15-minute video call with your pick, and nothing is paid until then."
+  - title: "Weekly from home"
+    body: "An hour each week on Lessonspace, with graphs plotted and uncertainties worked through on the shared screen, and a replay saved. From £37 an hour and no contract."
+faqs:
+  - q: "What GCSE grades do Highgate sixth forms want before A-Level Physics?"
+    a: "At LaSWAP it was 6s in Physics and another science, or 6-6 in Combined Science, for 2026 entry, with 6s in Maths and English too and A-Level Maths strongly recommended. Channing wants a 7 in the subject from new sixth formers, and Highgate School an 8 or 9. If your child is in Year 11 and Physics is short of that, a GCSE tutor can help first. Requirements change between years, so check each sixth form's current page."
+  - q: "How do I find out where my child is losing Physics marks?"
+    a: "Take a recent marked paper and sort the lost marks into three piles: calculations, explanations and questions about practicals. If the practical pile is the biggest, that's good news in a way, because the same few skills repeat from question to question and they're quick to practise. The tutor sorts them with your child in the first lesson, and the plan comes out of that."
+  - q: "How do you know a Physics tutor can actually teach?"
+    a: "Applicants are tested on the subject first. Those who pass explain a topic to Harry or Joe as if to a stuck sixth former, and their references are checked. About 3% are taken on, all with two or more years of tutoring. For Physics, we also check they're at home with the practical side, not only the theory."
+  - q: "If we call this week, when could Physics lessons start?"
+    a: "Often within a week. Profiles follow within 24 hours of the call, there's a free 15-minute video meeting with your favourite, and the first lesson goes in on whichever evening suits. With mocks coming, give the tutor the dates and the early lessons will start with the practical questions, since they're often the quickest to tidy up."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E01, C10
+---

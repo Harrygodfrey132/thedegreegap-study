@@ -1,0 +1,55 @@
+---
+title: "Stafford A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "AQA at one Stafford sixth form, Edexcel at another? Online A-Level Biology tutoring for Stafford students, matched to the exact course. From £37 an hour."
+layout: "level-subject"
+location: "Stafford"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Stafford Students"
+hero_lead: "A friend at another school is revising different topics in a different order, and half the videos online don't match your child's course. Our A-Level Biology tutors for Stafford students work from the exact specification your child sits, past papers and all."
+angle_eyebrow: "TWO BIOLOGY COURSES, ONE TOWN"
+angle_heading: "Why the Exam Board Matters So Much for Stafford Students Taking A-Level Biology"
+angle_body_1: "Stafford's sixth forms don't all teach the same Biology. The Weston Road Academy uses Edexcel's Biology A, built around topics with names like 'Lifestyle, health and risk' and 'Run for your life', while Sir Graham Balfour, King Edward VI and Blessed William Howard teach AQA. The biology overlaps a lot. The papers don't. AQA's final paper includes an essay, and its second paper has a 15-mark comprehension question, so your child has to write at length and read scientific prose against the clock. Edexcel A builds each topic around a real-life situation, as those titles suggest, and its questions often follow suit."
+angle_body_2: "So the first thing we check is the course. A tutor who teaches your child's board works from its past papers and mark schemes from lesson one, and knows where its marks tend to go: planning that essay and reading quickly on AQA, spotting which topic a context is really testing on Edexcel A. It's worth sorting early. Every partnership school asks for a 6 in GCSE Biology or Combined Science to start, and Biology is a common choice for teenagers eyeing medicine or the health degrees taught at the University of Staffordshire's Centre for Health Innovation on Blackheath Lane."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, like those studied in A-Level Biology practicals"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "From a Google review by Alexander, listed as Parent, which doesn't name the subjects: “Degree Gap helped my kid go from Cs to As.”"
+schools:
+  - "The Weston Road Academy"
+  - "Sir Graham Balfour School"
+  - "King Edward VI High School"
+  - "Blessed William Howard Catholic School"
+  - "Walton High School"
+  - "Stafford Grammar School"
+steps_heading: "Getting A-Level Biology lessons going"
+steps_lead: "The front of a past paper or the course sheet will tell you the board. Profiles usually follow the day after the call."
+steps:
+  - title: "Start with a call"
+    body: "Harry or Joe rings you for a free chat of about 30 minutes. Expect questions on the exam board, which year your child is in, the topics that worry them most and any thoughts about medicine or nursing."
+  - title: "Pick from two or three"
+    body: "By the next day you'll have a shortlist of Biology tutors who teach your child's course, with profiles to read. Your pick then has a free 15-minute video meeting with your child."
+  - title: "Settle into a weekly hour"
+    body: "Then one lesson a week on Lessonspace, where graphs and data tables go up on a screen you can both see, and every lesson is saved to watch again. Prices start at £37 an hour, and if the match isn't working we'll find another tutor."
+faqs:
+  - q: "My child wants to study nursing or medicine. Where near Stafford teaches them?"
+    a: "The University of Staffordshire teaches nursing and paramedic science at its Centre for Health Innovation on Blackheath Lane in Stafford, and Keele, just up the M6, has its own medical school. Requirements differ from course to course and change every year, so it's worth reading them in the autumn of Year 12. Most medicine courses also expect the UCAT. A tutor can work on whatever is dragging the Biology grade down, and Harry or Joe can read personal statement drafts too."
+  - q: "Should Biology tutoring start in Year 12, or can it wait for Year 13?"
+    a: "Year 12 is usually the better time. A-Level Biology is linear, so Year 12 topics like biological molecules and cells come back in the final exams, and the Year 12 tests feed into the predicted grade on UCAS. Starting in Year 13 still works, but the lessons lean more on past papers than on rebuilding."
+  - q: "Will my child's Biology tutor be a qualified teacher or a recent graduate?"
+    a: "It could be either. Some tutors on our platform are qualified teachers, and others are graduates or undergraduates who took these exams not long ago. All of them have tutored for two years or more and been interviewed by Harry or Joe, and roughly 3% of applicants get through. You'll see the profiles and choose."
+  - q: "Can we stop Biology lessons once things improve?"
+    a: "Yes, whenever you like. There's no contract, so a day or two's notice is enough to pause or stop, and you only pay for the lessons your child has. Some families drop to a lesson every other week once the marks settle, then add more before the Year 13 mocks."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A05, E02, C09
+---

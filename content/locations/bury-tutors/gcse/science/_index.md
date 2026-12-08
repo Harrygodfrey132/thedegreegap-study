@@ -1,0 +1,56 @@
+---
+title: "Bury GCSE Science Tutors, Greater Manchester | The Degree Gap"
+nav_title: "Science"
+description: "A 6-5 in Combined Science can rule out A-Level Chemistry at Holy Cross. Online GCSE Science tutoring for students in Bury, Greater Manchester. From £37."
+layout: "level-subject"
+location: "Bury"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Bury Students"
+hero_lead: "Combined Science gives a pair of grades, and a 6-5 falls just short of the 6-6 that A-Level Chemistry or Physics at Holy Cross asks for. We find GCSE Science tutors for students in Bury, Greater Manchester who find your child's weakest science and start there."
+angle_eyebrow: "TWO GRADES FROM THREE SCIENCES"
+angle_heading: "How Combined Science Grades Decide A-Level Science Choices for Bury Students"
+angle_body_1: "Combined Science is worth two GCSEs, so the result is a pair of grades like 6-6 or 6-5. On AQA's version it comes from six papers, a pair for each science, with the marks added together. So one weak science pulls the pair down, however good the other two are. In Bury that can decide what your child studies next. Holy Cross College asks for 6-6 before A-Level Chemistry or Physics, along with a 6 in Maths, and 6-6 with a 5 in Maths for Biology. The marks that go missing are usually the same few: required practicals, six-mark answers and calculations where a unit goes astray."
+angle_body_2: "The first lesson goes through your child's latest Science mock, paper by paper, to find which of the three costs the most. That's where the tutor starts, with the practicals talked through on the shared whiteboard and six-mark answers planned as bullet points before they're written. Calculations get a slot every week until rearranging and converting units feel routine. In Triple Science the same approach works one GCSE at a time, and Bury Grammar pupils hoping to take a science in their own sixth form will need a 7 in it."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Laboratory glassware set out for a GCSE Chemistry required practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From Chamarika's Trustpilot review, where she's listed as Parent of GCSE Student: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Holy Cross College"
+  - "Bury College"
+  - "Bury Grammar School"
+  - "Tottington High School"
+  - "Philips High School"
+  - "Hazel Wood High School"
+  - "St Monica's RC High School"
+steps_heading: "Science lessons for your child in Bury, step by step"
+steps_lead: "Bring your child's last Science report if you have it, since it often shows which of the three sciences is lowest. Profiles usually follow within a day."
+steps:
+  - title: "A free half-hour call"
+    body: "Harry or Joe will ask about the exam board and tier, Combined or Triple, and which A-Levels your child is considering, since that sets the grades worth aiming for."
+  - title: "A shortlist the next day"
+    body: "You'll see two or three Science tutors who teach your child's board, usually the day after the call. Before anything's booked, your child gets a free 15-minute video call with the tutor you like best."
+  - title: "An hour a week, online"
+    body: "Weekly lessons on Lessonspace. The tutor and your child talk through practicals and calculations on the same screen, and you can replay any lesson. Lessons start at £37 an hour, and you won't be asked to sign anything."
+faqs:
+  - q: "What Science grades do Bury colleges ask for before A-Level sciences?"
+    a: "At Holy Cross, Chemistry and Physics need a 6 in the subject or 6-6 in Combined Science, plus a 6 in Maths. Biology needs 6-6 in Combined Science with a 5 in Maths, or a 6 in Biology with a 6 and a 5 in another science and Maths. Each also asks for an average GCSE score of 5.5. Bury College asks for a 6 in Combined Science, or 6s in the science and one other, plus a 5 in English Language and at least a 5 in Maths (a 6 for Physics). Check the latest course pages before applying."
+  - q: "My child's school is deciding between Higher and Foundation Science. Which is right?"
+    a: "If A-Level sciences are a possibility, Higher, because Foundation can't award more than 5-5 in Combined Science, or a 5 in a separate science, and the colleges ask for 6s. Higher is riskier for a child who's unsure of the basics, so it's worth deciding from a Year 10 mock, with your child's teacher. A tutor can help you weigh it up before entries go in."
+  - q: "Who would teach my child GCSE Science?"
+    a: "Science graduates and university students, some of them qualified teachers, every one with at least two years of tutoring. Harry or Joe interview each applicant, and only around 3% are accepted. For Combined Science we look for someone at ease across all three sciences, while a Triple Science student might want a tutor for the subject that's lowest."
+  - q: "Is Easter in Year 11 a good time for a few extra Science lessons?"
+    a: "Yes. The Easter holidays are a good time to go through a whole topic and its practicals without school work competing for the time. And because it's all online, a week away doesn't have to stop the lessons. Sort the times out with the tutor directly, and there's no contract to change."
+reviews:
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Anders|iGCSE Student|I reached out to The Degree Gap to get some help to prepare for my iGCSE exams and was very impressed by their tutors and professionalism!"
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E02, C05
+---

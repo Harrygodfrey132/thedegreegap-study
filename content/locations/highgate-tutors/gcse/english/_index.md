@@ -1,0 +1,56 @@
+---
+title: "Highgate GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "On AQA, half the English Language marks go on your child's own writing. Online GCSE English tutoring for Highgate students, matched to the board. From £37."
+layout: "level-subject"
+location: "Highgate"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Highgate Students"
+hero_lead: "Your child can pick a poem apart in class, then a blank page and a story to write against the clock leaves them stuck after one paragraph. The GCSE English tutors for Highgate students we suggest teach the writing questions as carefully as the reading."
+angle_eyebrow: "WRITING, NOT JUST READING"
+angle_heading: "Why Highgate Students' GCSE English Grade Rests on Their Own Writing"
+angle_body_1: "On AQA's English Language GCSE, each paper ends with one writing task worth 40 of its 80 marks: a description or a story on Paper 1, a piece arguing a point of view on Paper 2. That's half the grade. Yet most of the revision we see goes on the reading questions, because writing feels like something you can't practise. The marks leak in familiar places. An opening that takes too long to get anywhere. Sentences that all start the same way. A viewpoint piece that never deals with the other side. And the 16 marks for technical accuracy, where commas do the work of full stops."
+angle_body_2: "So the tutor treats writing as a skill to drill. Your child plans in five minutes, writes an opening, then rewrites it while the tutor marks it the way an examiner would, on a whiteboard they can both see, and the technical slips get fixed one habit at a time. Over a few weeks the pieces get longer and the time gets shorter. It matters beyond English, too. LaSWAP's A-Level route wanted English Language at grade 5 or above for 2026 entry, and English at 6 for subjects as different as History, Psychology and Physics. Channing asks everyone joining its sixth form for a 6 in English."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A plan for a GCSE English Language descriptive writing question"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "From Omo's Google review (Parent of GCSE Student): “after six months of working with Malvina, he has improved from a grade 5 to a 6/7.” The review is about English."
+schools:
+  - "Parliament Hill School"
+  - "La Sainte Union Catholic School"
+  - "William Ellis School"
+  - "Highgate Wood School"
+  - "St Aloysius' College"
+  - "Channing School"
+  - "Highgate School"
+steps_heading: "How GCSE English lessons get going"
+steps_lead: "A recent piece of marked writing is the most useful thing to have. You'll see tutor profiles the day after the call."
+steps:
+  - title: "Tell us about the writing"
+    body: "Book a free call and you'll talk to Harry or Joe for around half an hour: the school, the exam board, the Literature texts, and whether reading or writing is the bigger worry right now."
+  - title: "Pick from two or three"
+    body: "Expect two or three English tutors' profiles within a day, all of them familiar with that board. Before you commit, your child gets a short free video call, 15 minutes, with the one you like."
+  - title: "Write every week"
+    body: "Weekly lessons run online on Lessonspace, drafts get marked up on the screen you share, and each lesson is saved to replay. Prices start at £37 an hour, there's no contract, and we'll swap tutors if the first one doesn't suit."
+faqs:
+  - q: "What English grade will my child need for a sixth form near Highgate?"
+    a: "It depends on the sixth form and the subjects. For 2026 entry, LaSWAP wanted at least a grade 5 in English Language for every A-Level, and a 6 in English Language or Literature for many, including History, Psychology and all three sciences. A-Level English Literature there needed a 6 in both English GCSEs. Channing asks everyone joining its sixth form for a 6 in English. Sixth forms review their requirements most years, so look again in Year 10."
+  - q: "Why does my child talk well about books but do badly in the English exam?"
+    a: "Because talking about a text and writing about it against the clock are different skills. In class there's time to think out loud and someone to nudge the idea along. On AQA it's an hour and 45 minutes per Language paper, nobody to nudge, and half the marks go on your child's own writing. A tutor practises both halves under time, so the ideas that come easily in discussion make it onto the page."
+  - q: "Are the English tutors qualified teachers or university students?"
+    a: "Some of each. The tutors on our platform include qualified teachers, graduates and university students who sat these papers not long ago, and every one has at least two years of tutoring and an interview with Harry or Joe behind them. For the writing questions, we want someone who'll show your child a better sentence, not just tell them theirs was weak."
+  - q: "My child is fed up with English. Will a tutor just make it worse?"
+    a: "It's a fair worry, and it usually goes the other way. One adult, no classmates and short pieces your child can actually finish tends to feel very different from a school lesson. Before any lesson there's a free 15-minute video meeting, so your child can see who they'd be working with. If they still hate it after a couple of lessons, you stop, and you've only paid for the lessons they had."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E02, C07
+---

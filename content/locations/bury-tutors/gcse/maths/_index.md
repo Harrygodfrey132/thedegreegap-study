@@ -1,0 +1,56 @@
+---
+title: "Bury GCSE Maths Tutors, Greater Manchester | The Degree Gap"
+nav_title: "Maths"
+description: "Higher or Foundation? Online GCSE Maths tuition for students in Bury, Greater Manchester, matched to the tier, the board and the grade the next course needs."
+layout: "level-subject"
+location: "Bury"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Bury Students"
+hero_lead: "Foundation or Higher sets the top Maths grade your child can get, and at sixteen that grade decides which courses are open. We find GCSE Maths tutors for students in Bury, Greater Manchester who work on whichever paper your child sits, and help you check it's the right one."
+angle_eyebrow: "FOUNDATION OR HIGHER?"
+angle_heading: "How the GCSE Maths Tier Shapes the Options for Bury Students at Sixteen"
+angle_body_1: "The Foundation paper tops out at a 5. That's enough for plenty of courses, since Holy Cross College asks for a 5 in Maths before A-Level Biology or Economics, and most college courses start from a 4. But A-Level Maths, Physics and Chemistry at Holy Cross need a 6, as do Maths and Physics at Bury College, and only the Higher paper can award one. The marks your child needs sit in different places on each. On Foundation it's usually number work against the clock, like fractions, percentages and ratio. On Higher, the step up is algebra inside longer problems, such as quadratics, simultaneous equations and rearranging formulae."
+angle_body_2: "In the first lesson, the tutor and your child work through a recent mock together, to see where the marks went and whether the tier looks right. If it's Foundation and a 6 is the goal, the tutor works through the Higher-only topics in good time, so you can talk to school with evidence before entries go in. If it's Higher and the worry is slipping below a 4, the work starts with the earlier questions on each paper, so those marks are banked every time. And for Bury Grammar pupils hoping to take Maths in their own sixth form, the bar is a 7."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths paper with Higher-tier algebra worked through in pencil"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "The grades belong to Chamarika's son and were in Physics rather than Maths. She's listed as Parent of GCSE Student on Trustpilot: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Holy Cross College"
+  - "Bury College"
+  - "Bury Grammar School"
+  - "Woodhey High School"
+  - "The Elton High School"
+  - "Philips High School"
+  - "Parrenthorn High School"
+steps_heading: "How GCSE Maths tuition starts for a Bury family"
+steps_lead: "If you know which course your child is aiming for after Year 11, bring it to the call. Two or three tutor profiles follow within a day of that conversation."
+steps:
+  - title: "A free half-hour call"
+    body: "Harry or Joe will ask about your child's school, exam board and tier, and what they'd like to do after Year 11, because that sets the Maths grade worth aiming for. A recent mock paper helps, if you have one."
+  - title: "A shortlist the next day"
+    body: "Within 24 hours you'll get profiles of two or three Maths tutors who know your child's board and tier. Pick a favourite, and your child talks to them on a free 15-minute video call before you decide."
+  - title: "An hour a week, online"
+    body: "Weekly lessons on Lessonspace, where your child writes out each step and the tutor sees exactly where it slips, with a replay of every lesson. It's from £37 an hour, there's no contract, and if the tutor isn't right we'll find another."
+faqs:
+  - q: "What Maths grade do Bury colleges want before A-Level Maths?"
+    a: "At Holy Cross it's a 6, with a 7 recommended, plus an average GCSE score of 5.5, and Further Maths needs a 7. Bury College asks for a 6. If your child is at Bury Grammar and hoping to stay on, the school expects a 7 in Maths for A-Level Maths. Colleges update these, so check the course pages again in the autumn of Year 11."
+  - q: "Would more practice at home do the job, or does my child need a Maths tutor?"
+    a: "Ask to see the working on their last mock. Neat working with marks slipping in the last few questions usually points to timing, and that's quick to tighten with a tutor. Half-finished or crossed-out working usually means the method isn't secure, and more practice alone tends to bake the same mistake in. If the mocks already match the grade your child needs, a bit of targeted practice may do, and we'll say so."
+  - q: "How do you check a Maths tutor is good before they teach my child?"
+    a: "Applicants take a subject test, then an interview with Harry or Joe, and we check their references. In the interview we ask them to explain something like simultaneous equations to someone who's lost, because knowing Maths and teaching it are separate skills. Only about 3% get through, and every tutor has at least two years of tutoring behind them."
+  - q: "Is GCSE Maths tuition in Bury worth the money?"
+    a: "It's worth it when Maths is the grade standing between your child and the course they want, because a few months of lessons can widen what they're able to choose at sixteen. If your child is already comfortably above the grade their plan needs, the money may be better spent on another subject, and we'll say that on the call. Lessons start at £37 an hour with no contract, so you can stop once you're happy."
+reviews:
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A10, E01, C03
+---

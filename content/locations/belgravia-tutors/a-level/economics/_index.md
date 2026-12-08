@@ -1,0 +1,56 @@
+---
+title: "Belgravia A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Exchange rate and trade essays stuck below the top bands? Online A-Level Economics tutoring for Belgravia sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Belgravia"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Belgravia Students"
+hero_lead: "Year 13 brings exchange rates, trade and development, and your child's essays on them read like a good article rather than economics. The A-Level Economics tutors we suggest for Belgravia students put the models back in, one diagram at a time."
+angle_eyebrow: "THE GLOBAL TOPICS IN YEAR 13"
+angle_heading: "Why the Global Topics Cost Belgravia Sixth Formers A-Level Economics Marks"
+angle_body_1: "On Edexcel's Economics A, which the Grey Coat Hospital teaches, Theme 4 takes the course abroad: trade, exchange rates, the balance of payments, poverty and development. It's examined on Paper 2 and again on the synoptic Paper 3. Teenagers who know a fair bit about the world still drop marks here, because the essays want theory: comparative advantage worked out from opportunity costs, a terms of trade calculation, and why a falling pound can make the trade balance worse before it gets better. Without a model or a diagram, a well-argued answer stays in the lower bands."
+angle_body_2: "Each topic gets built around one diagram or one calculation before any essay is written. Your child draws the exchange rate diagram on the shared whiteboard, explains the J-curve in their own words, then uses both in a timed 25-mark answer that ends with a real judgement. LSE's Economics degree, where Harry studied, recommends A-Level Economics without requiring it. Maths is compulsory there, with an A* in the typical offer, so a sixth former heading that way needs both subjects moving."
+angle_image: "/images/us-dollar-bills.jpg"
+angle_image_alt: "Banknotes, for an A-Level Economics question on exchange rates"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander's Google review, listed under Parent, puts it plainly: “Degree Gap helped my kid go from Cs to As.” Which subjects isn't stated."
+schools:
+  - "The Grey Coat Hospital"
+  - "Harris Westminster Sixth Form"
+  - "Westminster School"
+  - "Westminster City School"
+  - "Pimlico Academy"
+  - "St Paul's Girls' School"
+  - "Francis Holland Sloane Square"
+steps_heading: "Your first steps with an A-Level Economics tutor"
+steps_lead: "A marked essay, ideally on one of the global topics, is the most useful thing to share. Profiles follow within 24 hours."
+steps:
+  - title: "A free first call"
+    body: "Half an hour with Harry or Joe about the board, Year 12 or 13, and whether the essays, the diagrams or the data questions are losing the most marks. Have a recent marked essay nearby if you can."
+  - title: "Choose a tutor"
+    body: "Profiles of two or three Economics tutors within 24 hours, each matched to your child's specification. Before you pay anything, your child spends 15 minutes on a free video call with the tutor you like most."
+  - title: "An hour a week"
+    body: "Weekly lessons on Lessonspace, with diagrams drawn and essays planned on a shared whiteboard, and every lesson recorded. Prices start at £37 an hour, and there's no contract to sign."
+faqs:
+  - q: "Can my child take A-Level Economics near Belgravia without GCSE Economics?"
+    a: "Usually, yes, and most sixth formers start it from scratch in Year 12. Harris Westminster asks for at least a 7 in GCSE Maths from anyone taking Economics without the GCSE, and Westminster City School says most of its A-Levels want a 6 or 7 in the subject or a related one. So a strong Maths grade helps wherever your child applies. Check this year's requirements, as they change."
+  - q: "What does an hour of A-Level Economics tutoring look like?"
+    a: "Usually three things. The tutor checks last week's work, often an essay plan or a few calculations, and goes over anything that went wrong. Then comes the topic costing your child the most, taught with a diagram and a real example. The last part is exam practice, a data question or part of an essay against the clock, marked the way the board marks it."
+  - q: "Does anyone at The Degree Gap know A-Level Economics well?"
+    a: "Yes, Harry especially. He studied Economics at the LSE and still tutors it, and most of the reviews below are about his lessons. Both founders had A-Level Economics tutoring themselves and finished with A*AA after being predicted lower, which is a big part of why the company exists. Every Economics tutor on the platform has been interviewed by Harry or Joe."
+  - q: "How much is A-Level Economics tutoring for a Belgravia family, and is there a contract?"
+    a: "Lessons start at £37 an hour. Tutors with more experience, or who mark for an exam board, can charge more, and we agree the rate with you before anything is booked. There's no contract or joining fee: you pay lesson by lesson and can pause or stop with a day or two's notice. There's no charge for the first call, nor for the video meeting where your child gets to know the tutor."
+reviews:
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A08, E04, C02
+---

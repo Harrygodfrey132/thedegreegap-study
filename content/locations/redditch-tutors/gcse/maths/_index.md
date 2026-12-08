@@ -1,0 +1,56 @@
+---
+title: "Redditch GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Fractions and ratio from middle school still shaky in Year 10? Online GCSE Maths tutoring for Redditch students, by tier and exam board. From £37 an hour."
+layout: "level-subject"
+location: "Redditch"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Redditch Students"
+hero_lead: "The algebra your child meets in Year 10 sits on number work they learnt at middle school, and if that's wobbly, everything above it wobbles too. Our GCSE Maths tutors for Redditch students make the older methods secure first, then practise them on real papers."
+angle_eyebrow: "BUILT ON MIDDLE-SCHOOL MATHS"
+angle_heading: "Why GCSE Maths in Redditch Often Goes Back to Years 7 and 8"
+angle_body_1: "A lot of what GCSE Maths is built on, such as fractions, negative numbers, ratio and the first steps of algebra, is taught at middle school here, in Years 7 and 8. By the time it counts on a GCSE paper, your child is in a different building with different teachers. A method that never quite settled can sit quietly until Year 10, then turn up inside a longer question, like simplifying an algebraic fraction or working backwards from a percentage increase. The marks rarely go on the new idea. They go on the older step underneath it."
+angle_body_2: "So the first lesson puts a few Year 7 and 8 questions next to a recent paper and looks for the step that's costing marks. The tutor rebuilds it, then practises it on your child's exam board. At Trinity that's Edexcel, with one non-calculator paper and two calculator papers, each an hour and a half long. The grade matters beyond Maths, too. Arrow Vale currently asks for a 7 in GCSE Maths before A-Level Maths, while most college courses and apprenticeships look for at least a 4, so the plan works back from whichever your child needs."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths worksheet with fractions and algebra worked through in pencil"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "A Physics grade rather than Maths, from Chamarika (Parent of GCSE Student) on Trustpilot: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Trinity High School and Sixth Form Centre"
+  - "Arrow Vale High School"
+  - "St Augustine's Catholic High School"
+  - "Tudor Grange Academy Redditch"
+  - "Woodfield Academy"
+  - "Birchensale Middle School"
+  - "Walkwood Church of England Middle School"
+steps_heading: "How GCSE Maths lessons get started for Redditch families"
+steps_lead: "A recent test or mock is the most useful thing to have to hand, along with the tier your child is entered for. Expect a shortlist of tutors by the following day."
+steps:
+  - title: "A free call about your child"
+    body: "Harry or Joe rings you for a free chat, usually about 30 minutes. We'll ask which middle and high schools your child has been to, Higher or Foundation, and the grade they need for whatever comes after Year 11."
+  - title: "Choose your tutor"
+    body: "Within 24 hours you'll have profiles for two or three tutors who teach your child's tier and board. Pick a favourite, and your child gets a free 15-minute video call with them before anything is settled."
+  - title: "Weekly lessons"
+    body: "Your child works with the tutor once a week on Lessonspace, both writing on the same whiteboard, and every lesson is saved to replay. Prices start at £37 an hour, there's no contract, and a change of tutor is free if it isn't working."
+faqs:
+  - q: "What Maths grade do Redditch sixth forms want before A-Level Maths?"
+    a: "It varies by school, so check each one's current requirements. Arrow Vale, for example, asks for a 7 in GCSE Maths before A-Level Maths, and its Further Maths AS is only for students also taking Maths. A 7 means sitting the Higher paper, because Foundation stops at a 5. If your child is close in Year 10, there's time to work on the harder Higher topics before the mocks in Year 11."
+  - q: "Which GCSE Maths paper should my child focus on?"
+    a: "All three count for a third of the grade each, but most children don't lose marks evenly across them. On Edexcel, which Trinity uses, the first paper is non-calculator and rewards quick, accurate arithmetic and algebra. The two calculator papers reward problem-solving over several steps. Most children drop marks early on the non-calculator paper and towards the end of the last calculator one, and a recent mock shows the tutor which pattern your child has."
+  - q: "Who would be teaching my child GCSE Maths?"
+    a: "It could be a graduate, a university student who sat GCSE Maths not long ago, or a qualified teacher. What they share is at least two years of one-to-one experience and an interview with Harry or Joe, and only about 3% of the people who apply make it onto the platform. We choose between them on tier, board and the way your child likes things explained."
+  - q: "How quickly could Maths lessons start for my child in Redditch?"
+    a: "In most cases, within a few days of us speaking. The tutor profiles land within 24 hours, your child has a short free video meeting with the one you choose, and then you pick a day for the first lesson. If there's a mock coming, mention it, and the tutor will begin with whatever is most likely to come up and cost marks."
+reviews:
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E02, C10
+---

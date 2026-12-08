@@ -1,0 +1,55 @@
+---
+title: "Redditch A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Coping with pure maths but losing marks on statistics and mechanics? Online A-Level Maths tutoring for Redditch sixth formers, by exam board. From £37 an hour."
+layout: "level-subject"
+location: "Redditch"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Redditch Students"
+hero_lead: "Maths came easily to your child at GCSE, and now the first A-Level test has come back with a grade they've never had before. Our A-Level Maths tutors for Redditch students work out where the marks went, from slow algebra to the statistics and mechanics paper."
+angle_eyebrow: "THE THIRD PAPER"
+angle_heading: "Why Statistics and Mechanics Catch Out Redditch Sixth Formers in A-Level Maths"
+angle_body_1: "Trinity teaches Edexcel A-Level Maths: two papers of pure maths and a third split between statistics and mechanics, which also asks about a large data set studied in class. Plenty of strong GCSE mathematicians hold their own on the pure papers and drop marks on the third. The statistics half wants a conclusion written in words, and in context, after a hypothesis test. The mechanics half wants a force diagram and a choice of model before any algebra. A sixth former who isn't taking Physics can find that half of the course unfamiliar in a way the rest isn't."
+angle_body_2: "The tutor goes through your child's last test paper by paper to see where the marks went. On the pure side, it's often algebra that needs to be quicker, so calculus and trigonometry have room to breathe. On the applied side, it's practice at the sentence after the calculation, and at turning a worded mechanics problem into a diagram. If your child is at Arrow Vale and adding the Further Maths AS, we'll suggest a tutor who has taught it. Plenty of engineering, economics and computing degrees ask for A-Level Maths, including at the University of Birmingham, a direct train from Redditch."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "A-Level Maths working for a hypothesis test and a mechanics problem"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "“Has definitely helped me increase my grades from an E to a B”, wrote Keira, listed as A-Level Student, in her Google review. She doesn't say which subject."
+schools:
+  - "Arrow Vale High School"
+  - "Trinity High School and Sixth Form Centre"
+  - "St Augustine's Catholic High School"
+  - "Alcester Grammar School"
+steps_heading: "How A-Level Maths tutoring starts for Redditch sixth formers"
+steps_lead: "Mention Further Maths if it's on your child's timetable, as it changes who we'd suggest. Profiles follow within 24 hours."
+steps:
+  - title: "A free call about your child"
+    body: "Harry or Joe will call you for half an hour or so, free of charge. We'll want to know the sixth form and exam board, whether it's Year 12 or 13, and which paper, pure or applied, worries your child more."
+  - title: "Choose your tutor"
+    body: "Two or three Maths tutors' profiles come through within 24 hours, each matched to your child's specification. Your child spends 15 minutes on a free video call with your favourite before any lesson is booked."
+  - title: "Weekly lessons"
+    body: "An hour a week on Lessonspace, setting out working line by line on a shared whiteboard, with each lesson recorded to rewatch before a test. From £37 an hour, with no minimum number of lessons."
+faqs:
+  - q: "Can a tutor help with the Further Maths AS at Arrow Vale?"
+    a: "Yes. Arrow Vale offers Further Maths as an AS, taken over one or two years alongside A-Level Maths, and its entry list asks that students are taking Maths too. The AS moves quickly through new ideas such as complex numbers and matrices, and the optional papers differ between schools, so we'll check which ones your child sits and suggest a tutor who has taught them. Lessons can cover both subjects, or just the one that's struggling."
+  - q: "My son is in Year 12 and already finding Maths hard. Should we wait until Year 13 to get help?"
+    a: "No, Year 12 is the better time. It's when slow algebra starts to show up in calculus, and his Year 12 results will feed the predicted grade on his UCAS form. Starting in Year 13 still makes sense, especially before the mocks, but then each hour has to cover old gaps and exam practice at the same time."
+  - q: "My daughter does hours of practice questions. Why isn't her Maths mark going up?"
+    a: "Practice only helps if it's fixing the right thing, so have a look at the working on her last marked test. If it's tidy and the marks go at the end of long questions, or on the written conclusions in statistics, that's technique, which tends to respond well to tutoring. If the working stops halfway or keeps changing direction, she probably isn't sure of the method, and practising alone tends to repeat the same mistake."
+  - q: "How do you decide who's good enough to tutor A-Level Maths?"
+    a: "Each applicant takes a subject test and has an interview with Harry or Joe, where the real question is whether they can explain a proof or a mechanics model to a 17-year-old in plain words. References are checked, and about 3% of applicants are accepted. Every tutor has at least two years of tutoring, and many sat these papers themselves only a few years ago."
+  - q: "What does A-Level Maths tutoring cost for a Redditch family, and what do we get for it?"
+    a: "Lessons start at £37 an hour, with the exact rate agreed before you book. That covers the live lesson, the tutor's preparation, practice questions between lessons and a recording of every lesson on Lessonspace. There's no joining fee and no contract, so you pay lesson by lesson and can stop when you like. Neither the first call with us nor your child's meeting with the tutor costs anything."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A05, A10, E01, C02
+---

@@ -1,0 +1,55 @@
+---
+title: "Barnsley A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Physics and Maths slipping together? Online A-Level Physics tutoring for Barnsley sixth formers, where Physics comes with A-Level Maths attached. From £37."
+layout: "level-subject"
+location: "Barnsley"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Barnsley Students"
+hero_lead: "Your child's Physics marks have dropped, and it isn't clear whether the trouble is the physics or the maths underneath it. We find A-Level Physics tutors for Barnsley students who can tell the difference, then work on whichever is really costing the marks."
+angle_eyebrow: "A PAIRING BOTH SIXTH FORMS INSIST ON"
+angle_heading: "What Taking A-Level Physics With Compulsory Maths Means for Your Child in Barnsley"
+angle_body_1: "At both sixth forms in Barnsley, A-Level Physics comes with A-Level Maths attached. Penistone Grammar and Barnsley Sixth Form College each insist the two are taken together, and each asks for a 6 in GCSE Maths before Physics. It makes sense, because Physics leans on maths all the time: resolving forces into components, reading a gradient or the area under a graph, and in Year 13, exponentials and logarithms for capacitors and radioactive decay. That means a bad few weeks in Maths can turn up as lost Physics marks, and from the outside it's hard to tell which subject your child is really stuck on."
+angle_body_2: "So the first lesson takes a marked Physics paper and asks of every lost mark: was it the physics or the maths? The tutor then works on both, often teaching a Maths skill inside a Physics question, and drills the 'explain' questions, where a right number followed by a vague sentence still drops marks. Practice uses your child's board's past papers, shuffled so the chapter heading can't give the topic away. The practical side counts too. At Barnsley Sixth Form College the Practical Endorsement is assessed by teachers, while the written papers ask about practical work as well."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A force diagram with components resolved, from an A-Level Physics mechanics question"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "From Joanna's Google review (listed as Parent of A-Level Student): “The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.” The subjects aren't named."
+schools:
+  - "Penistone Grammar School"
+  - "Barnsley Sixth Form College"
+  - "Kirk Balk Academy"
+  - "Darton Academy"
+  - "Outwood Academy Carlton"
+  - "Horizon Community College"
+steps_heading: "Getting weekly A-Level Physics lessons started"
+steps_lead: "Tell us how A-Level Maths is going as well, since the two lean on each other. Profiles normally arrive within a day."
+steps:
+  - title: "A call with us"
+    body: "Around 30 minutes on the phone with Harry or Joe, free. Expect questions about the sixth form, the year group, which Physics topics feel shakiest, and how Maths is going alongside."
+  - title: "Your shortlist"
+    body: "Within a day, two or three Physics tutors' profiles, some of whom teach Maths too. Your child has a free 15-minute video call with your pick, and then you decide."
+  - title: "Weekly lessons"
+    body: "Once a week on Lessonspace, sketching diagrams and working through calculations on a shared whiteboard, with a replay of each lesson. It's £37 an hour to start, with no contract."
+faqs:
+  - q: "Is it true my child can't take A-Level Physics in Barnsley without A-Level Maths?"
+    a: "Yes, at both sixth forms. Barnsley Sixth Form College and Penistone Grammar's sixth form each build A-Level Maths into the Physics entry rules. On the GCSE side, both want a 6 in Maths, plus a 6 in Physics or 6-6 from Combined Science. It's a demanding pairing, but with at least 40% of A-Level Physics marks set aside for maths skills, it makes sense. Check the current requirements when your child applies."
+  - q: "My child understands Physics in class. Why is the predicted grade so low?"
+    a: "Usually because of the gap between what your child understands in class and what they can do in a timed paper. Physics questions rarely say which topic they're on, and under time pressure it's easy to grab the wrong equation or skip the diagram. Maths slips cost marks too. A tutor reads the recent papers to see which it is, then practises under timed conditions, week by week."
+  - q: "How do you pick the Physics tutors you suggest?"
+    a: "Each applicant has an interview with Harry or Joe, plus checks on subject knowledge and references, and roughly 3% get through. Every one has been tutoring for two years at least. For Physics we listen for whether they can talk a teenager through a problem they've never seen before, because that's what the exam asks for."
+  - q: "How quickly can Physics lessons start?"
+    a: "Within a few days, as a rule. After the call, two or three profiles arrive within 24 hours, and once your child has met a tutor on a free 15-minute video call you can book the first lesson for any evening that works. If the Year 12 exams or mocks are close, give the tutor the dates."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A14, E01, C10
+---

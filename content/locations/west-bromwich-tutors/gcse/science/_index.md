@@ -1,0 +1,55 @@
+---
+title: "West Bromwich GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Required practicals turning up in the exam? Online GCSE Science tutoring for West Bromwich students, Trilogy or Triple, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "West Bromwich"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for West Bromwich Students"
+hero_lead: "Your child did the practical in class months ago, and now the exam wants to know what the variables were and why the results looked odd. We find GCSE Science tutors for West Bromwich students who bring the practicals back to life on paper."
+angle_eyebrow: "THE PRACTICALS, ON PAPER"
+angle_heading: "Why Required Practicals Cost West Bromwich Students GCSE Science Marks"
+angle_body_1: "AQA, the board George Salter uses for all its GCSE Science, sets a list of required practicals, from osmosis in potato to rates of reaction and specific heat capacity, and at least 15% of the exam marks draw on them. The exam doesn't ask your child to repeat the experiment. It'll ask them to plan it, name the variables, read a results table and say what went wrong. A teenager who was at the back of a busy lab that day, or off sick, has nothing to picture when the question appears."
+angle_body_2: "The tutor walks through each practical on Lessonspace's shared screen, sketching the method a step at a time, then sets past questions on it until your child can answer without notes. The course choice matters at 16 as well. George Salter places students on Trilogy or Triple from Year 10, by aptitude and ability, and Sandwell Academy currently asks for 6-6 in Combined Science (Trilogy), or a 6 in the separate science, before A-Level Biology or Chemistry."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set out for a GCSE Science required practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "A Trustpilot review by Chamarika, listed as Parent of GCSE Student: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8”."
+schools:
+  - "George Salter Academy"
+  - "Sandwell Academy"
+  - "The Phoenix Collegiate"
+  - "Q3 Academy Great Barr"
+  - "West Bromwich Collegiate Academy"
+  - "Shireland Biomedical UTC"
+steps_heading: "Starting GCSE Science lessons, step by step"
+steps_lead: "Tell us whether it's Trilogy or Triple, and when the next mocks are. You'll have profiles within 24 hours."
+steps:
+  - title: "Tell us the course"
+    body: "It's a free call, about half an hour, with Harry or Joe. They'll want to know the board, the tier, whether it's Trilogy or Triple, and the practicals your child can't remember doing."
+  - title: "Pick a Science tutor"
+    body: "You'll get profiles of Science tutors who teach your child's board within a day. Your child can chat to the one you like on a free 15-minute video call, and there's nothing to pay until you're happy."
+  - title: "Practicals, weekly"
+    body: "Sixty minutes a week on Lessonspace, where practicals get sketched out and results tables read together on a shared whiteboard. Every lesson's recorded, prices start at £37 an hour, and no contract is involved."
+faqs:
+  - q: "Is Combined Science enough for A-Level sciences in West Bromwich?"
+    a: "It can be, if the grades are high enough. Sandwell Academy currently asks for 6-6 in Combined Science (Trilogy), or a 6 in the separate science, plus a 6 in Maths, before A-Level Biology or Chemistry. Physics needs a 7 in Maths there, and it has to be taken alongside Chemistry or Maths. Other sixth forms set their own grades, so check each prospectus while your child is in Year 10."
+  - q: "Should my child sit Foundation or Higher Science?"
+    a: "If A-Level sciences are a possibility, it's Higher, because Foundation tops out at a 5, or 5-5 on Combined Science. Higher papers start at a 4 and can award a 3 for a near miss, so they're right for a child who's secure on most of the content. The school makes the final entry decision, usually from mocks. A tutor can help by showing you, from a recent paper, which tier fits."
+  - q: "Who actually teaches the Science lessons?"
+    a: "It depends what suits your child. Some are qualified science teachers, and others are graduates or undergraduates who've sat these exams recently and still know the mark schemes well. Every tutor has at least two years of tutoring experience, and Harry or Joe has interviewed each one. If your child sits AQA, we pick tutors who know its required practicals."
+  - q: "How soon could Science lessons begin?"
+    a: "Usually it's a matter of days. Profiles come through the day after the free call, your child has a short video chat with the tutor you've picked, and then you choose a lesson time that works. When mocks are only weeks away, the early lessons go straight to the practicals and the heaviest-weighted topics on your child's board."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E02, C10
+---

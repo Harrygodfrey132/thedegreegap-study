@@ -1,0 +1,56 @@
+---
+title: "Harlow GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Is your child losing marks on the longer Science questions? Online GCSE Science tutoring for Harlow students, Combined or Triple. From £37 an hour."
+layout: "level-subject"
+location: "Harlow"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Harlow Students"
+hero_lead: "In class it all seems fine, then a six-mark question comes up and your child's answer is three loose facts. Our GCSE Science tutors for Harlow students teach them to build those longer answers step by step, on their own board's papers."
+angle_eyebrow: "THREE FACTS IN NO ORDER"
+angle_heading: "Why Longer Answers Cost Harlow Students GCSE Science Marks"
+angle_body_1: "Each GCSE Science paper keeps some marks back for longer questions, often worth six each, that ask your child to explain a process, plan an experiment or compare two things. The marks go to a clear sequence, and that's where plenty of capable teenagers lose them: correct facts in no order, a step missing from the middle, or a practical described without saying what was measured. Questions on the required practicals catch out the same children, because remembering doing an experiment isn't the same as explaining it on paper. On Combined Science, those marks count towards two grades at once."
+angle_body_2: "The tutor teaches a simple plan for long answers: pick out the key words in the question, jot the steps in order, then write one point per step. Your child practises it on real questions from their board, and the tutor marks each one against the mark scheme on the shared whiteboard. It matters at sixteen. St Mark's accepts a 6 in Combined Science in place of the separate science for A-Level Biology, Chemistry or Physics, and BMAT STEM Academy asks for a 6 in the subject or a closely related one."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set out for a GCSE Science required practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika, on Trustpilot: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.” Chamarika is listed as Parent of GCSE Student."
+schools:
+  - "St Mark's West Essex Catholic School"
+  - "BMAT STEM Academy"
+  - "Sir Frederick Gibberd College"
+  - "Stewards Academy"
+  - "Burnt Mill Academy"
+  - "Passmores Academy"
+  - "Mark Hall Academy"
+steps_heading: "How GCSE Science tutoring begins for Harlow students"
+steps_lead: "Say whether it's Combined Science or Biology, Chemistry and Physics separately. Profiles tend to arrive the next day."
+steps:
+  - title: "First, a call"
+    body: "About 30 minutes on the phone with Harry or Joe, free. We'll go through the board and the tier, Combined or Triple, and which science is your child's real headache right now."
+  - title: "Choosing a tutor"
+    body: "Two or three profiles from Science tutors who teach your child's board, usually the next day. Your child gets a free 15-minute video meeting with your pick before any money changes hands."
+  - title: "Weekly at home"
+    body: "Each week, an hour on Lessonspace working through diagrams and six-mark plans on a shared whiteboard, with every lesson recorded. Lessons are from £37 an hour, and you can stop whenever you want."
+faqs:
+  - q: "Does Combined Science rule out A-Level sciences in Harlow?"
+    a: "No, not at the sixth forms we've checked. St Mark's accepts a 6 in Combined Science, which it calls Trilogy, in place of a 6 in the separate science for A-Level Biology, Chemistry or Physics. BMAT STEM Academy asks for a 6 in the subject or a closely related one, and Sir Frederick Gibberd College lists a 6 for each science. Requirements change, so check the current prospectus."
+  - q: "Should my child sit Higher or Foundation tier in Science?"
+    a: "If A-Level sciences are even a possibility, usually Higher, because Foundation tops out at a 5. Higher starts at a 4, with only a small safety net for a near miss, so it's riskier for a child who's unsure of the basics. A tutor can help you decide using a Year 10 mock, before entries are made in Year 11."
+  - q: "How do you vet the Science tutors?"
+    a: "Each applicant goes through a written application, a subject test and an interview with Harry or Joe about how clearly they explain things, and we check their references. Only around 3% are accepted. For Science we also ask which board each tutor knows best, so your child practises on the same kind of papers they'll sit."
+  - q: "Can my child in Harlow have GCSE Science lessons in the school holidays?"
+    a: "Yes. Half-term and Easter are good times for a few extra lessons, especially in Year 11, when there's room to revisit a whole topic such as electricity or organic chemistry. Since everything happens online, lessons can carry on wherever you are. Times are simply agreed between you and the tutor."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E01, C05
+---

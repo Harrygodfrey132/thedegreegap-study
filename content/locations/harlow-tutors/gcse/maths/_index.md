@@ -1,0 +1,56 @@
+---
+title: "Harlow GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is your child aiming for a 4, or the 6 that A-Level Maths needs? Online GCSE Maths tutoring for Harlow students, matched to tier and board. From £37."
+layout: "level-subject"
+location: "Harlow"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Harlow Students"
+hero_lead: "Maybe your child needs a solid 4 in Maths to keep their options open, or maybe it's the 6 that A-Level Maths asks for. Either way, the GCSE Maths tutors we choose for Harlow students start from your child's last mock and work on the topics where the marks stop."
+angle_eyebrow: "A 4 FOR EVERYTHING, A 6 FOR A-LEVEL"
+angle_heading: "The Two Maths Grades That Matter Most for Harlow Students at Sixteen"
+angle_body_1: "At sixteen in Harlow, two Maths grades keep coming up. The first is a 4. St Mark's asks every A-Level applicant for at least a 4 in Maths and English, BMAT STEM Academy wants a pass in both, and a teenager who leaves Year 11 without one carries on studying Maths. The second is a 6, which St Mark's, Sir Frederick Gibberd College and BMAT STEM Academy all list for A-Level Maths. The marks in between tend to hide in a few places: ratio and percentage questions buried in a paragraph of words, working left off the page so the method marks go too, and algebra such as solving a quadratic."
+angle_body_2: "The tutor goes through your child's last mock one question at a time, to see whether the marks are lost in the maths or in not knowing how to start. Then the work settles into a rhythm: a topic gets taught, practised on questions from your child's own board, and tested again a fortnight later inside a mixed set. If Further Maths at BMAT STEM Academy is the hope, that needs a 7, so later lessons go on the hardest Higher questions. And if your child sits Foundation, where the top grade is a 5, the tutor can tell you from real papers whether switching to Higher is worth it."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Ratio and algebra working for a GCSE Maths question, written out in pencil"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "This one is about Physics rather than Maths. In Chamarika's Trustpilot review: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.” Chamarika is listed as Parent of GCSE Student."
+schools:
+  - "St Mark's West Essex Catholic School"
+  - "Sir Frederick Gibberd College"
+  - "BMAT STEM Academy"
+  - "Burnt Mill Academy"
+  - "Mark Hall Academy"
+  - "Passmores Academy"
+  - "Stewards Academy"
+steps_heading: "Three steps to Maths lessons for your Harlow teenager"
+steps_lead: "Have your child's tier and next mock date to hand if you can. We'll send tutor profiles the day after the call."
+steps:
+  - title: "First, a call"
+    body: "A free call of about 30 minutes. Harry or Joe will want to know whether your child sits Higher or Foundation, which board the school uses and what they'd like to do at sixteen, since a 4 and a 6 need different plans."
+  - title: "Choosing a tutor"
+    body: "The day after, you'll see two or three Maths tutors' profiles, each picked for the tier and board. Your child has a free 15-minute video meeting with your favourite before you commit to anything."
+  - title: "Weekly at home"
+    body: "An hour each week on Lessonspace, where your child and the tutor share one whiteboard, with a replay of every lesson for revision. Prices start at £37 an hour with nothing to sign, and if the two of them don't get on, we'll find someone else."
+faqs:
+  - q: "We'd looked at Maths tuition centres in Harlow. Are your GCSE Maths lessons all online?"
+    a: "Yes, every one is live, online and one-to-one. Your child and the tutor work on a shared whiteboard, so the tutor watches each line of working appear and can stop a mistake as it happens, which is where most of the value in Maths tutoring lies. Nobody has to drive across town, and each lesson is recorded. A child who keeps quiet in class often asks far more when it's just them and the tutor."
+  - q: "Which Maths paper should my child worry about more, calculator or non-calculator?"
+    a: "Both in the end, but not equally at first. The three papers carry equal weight, so two-thirds of the grade comes from the calculator ones. Even so, most children drop more marks early on the non-calculator paper, where a slip with fractions or negative numbers costs the method marks as well as the answer. The tutor checks a recent mock to see which paper is losing more, and starts there."
+  - q: "Who might my child's Maths tutor be: a teacher, or someone at university?"
+    a: "Some of each, plus graduates who've finished university. Each has tutored for at least two years and got through an interview with Harry or Joe. A student who sat GCSE Maths a few years ago can be great with a teenager who's lost confidence, while a qualified teacher might suit a child going for the hardest Higher questions. We'll suggest whoever fits your child."
+  - q: "How much does GCSE Maths tutoring cost in Harlow, and what does that include?"
+    a: "From £37 an hour, and the rate is agreed before anything is booked. It covers the live lesson, the tutor's preparation, practice questions set between lessons and a recording of every session. There are no materials fees or joining fees, and no contract, so you can stop whenever you like."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G03, A11, E02, C02
+---

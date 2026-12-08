@@ -1,0 +1,55 @@
+---
+title: "Stafford A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Have circuits stopped making sense in Year 12? Online A-Level Physics tutoring for Stafford students, AQA or OCR, matched to the course. From £37 an hour."
+layout: "level-subject"
+location: "Stafford"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Stafford Students"
+hero_lead: "GCSE circuits felt fine, then A-Level brings internal resistance and potential dividers, and your child's answers stop adding up. Our A-Level Physics tutors for Stafford students rebuild electricity from the ideas upwards, so each circuit makes sense before the maths starts."
+angle_eyebrow: "WHEN THE CIRCUIT WON'T ADD UP"
+angle_heading: "Why Electricity Catches Out So Many Stafford Students in A-Level Physics"
+angle_body_1: "Electricity comes in Year 12, and it looks familiar, which is the trap. GCSE rules like 'current is the same everywhere in a series circuit' still hold. But A-Level questions add things the GCSE picture can't handle, such as a battery with internal resistance, whose terminal voltage drops as it supplies more current, or a potential divider with a thermistor that changes as the room warms up. Sixth formers who learnt circuits as rules rather than ideas get stuck quickly. They put numbers into V = IR without asking which resistance, or which voltage, the question means."
+angle_body_2: "The tutor goes back to charge and energy, what a volt actually measures and where the energy goes. Your child sketches each circuit on screen and talks it through before any numbers go in, then practises past questions from their own board: AQA at Sir Graham Balfour, King Edward VI and The Weston Road Academy, and OCR's Physics A at Blessed William Howard. And electricity is hardly abstract in Stafford. GE Vernova's factory here, the only large-scale grid manufacturing site in the UK, has been expanding, with apprentices among the new jobs."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A graphical calculator beside a physics textbook diagram"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira's Google review, listed as A-Level Student, doesn't name a subject: “increase my grades from an E to a B”."
+schools:
+  - "Blessed William Howard Catholic School"
+  - "Sir Graham Balfour School"
+  - "King Edward VI High School"
+  - "The Weston Road Academy"
+  - "Walton High School"
+  - "Stafford Grammar School"
+steps_heading: "Starting A-Level Physics lessons"
+steps_lead: "Let us know if your child takes A-Level Maths as well, since it changes where the tutor starts. Profiles follow within 24 hours."
+steps:
+  - title: "Start with a call"
+    body: "Harry or Joe will ring you for a free chat of about half an hour. We'll ask whether your child sits AQA or OCR, which year they're in, which topics went badly last time, and whether they take A-Level Maths too."
+  - title: "Pick from two or three"
+    body: "Within a day there's a shortlist of two or three tutors who teach that Physics course. Whichever one you choose has a free 15-minute video meeting with your child before anything is paid."
+  - title: "Settle into a weekly hour"
+    body: "Then a lesson each week on Lessonspace, drawing circuits and field lines together on one screen, with every lesson saved. Prices start at £37 an hour, and your child can stop any week."
+faqs:
+  - q: "Could A-Level Physics help my child towards an apprenticeship at GE Vernova in Stafford?"
+    a: "It could. GE Vernova has been growing its Stafford site, described as the UK's only large-scale grid manufacturing facility, and apprentices are among the new jobs. Each scheme sets its own entry requirements and dates, so check GE Vernova's careers pages for the current ones. Engineering schemes tend to look at Physics and Maths, and a tutor can work on whichever is holding your child back."
+  - q: "How much Physics practice should my child do between lessons?"
+    a: "An hour or so a week is plenty for most sixth formers, ideally in two sittings. Usually it's a handful of past-paper questions on the last lesson's topic, with full working shown. The tutor marks them at the start of the next lesson, which is where a lot of the learning happens. More than that tends to eat into their other subjects."
+  - q: "What kind of tutor would teach my child Physics?"
+    a: "Some have Physics degrees, some are still at university, and some are qualified teachers. Every one has tutored for two years or more and been interviewed by Harry or Joe, and roughly 3% of applicants are taken on. We match on your child's exact course, because AQA and OCR's Physics A order their topics and papers differently."
+  - q: "And if my child and the Physics tutor don't hit it off?"
+    a: "Say so, and we'll find someone else without charging you or making it awkward. Most families can tell from the free video call whether it'll work, but if doubts creep in a month later, that's fine too. Nothing is signed, and you only pay for lessons that have happened."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A09, E02, C01
+---

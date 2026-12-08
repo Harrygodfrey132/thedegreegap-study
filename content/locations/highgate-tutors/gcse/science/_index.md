@@ -1,0 +1,56 @@
+---
+title: "Highgate GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Exam questions on practicals your child did months ago? Online GCSE Science tutoring for Highgate students, Combined or Triple, by board. From £37 an hour."
+layout: "level-subject"
+location: "Highgate"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Highgate Students"
+hero_lead: "Your child did the experiment in Year 10. Now the exam wants it planned again, the variables named and the errors explained, and the details have gone. Those come back with practice, and it's where GCSE Science tutors for Highgate students on our platform usually begin."
+angle_eyebrow: "THE EXPERIMENTS COME BACK"
+angle_heading: "Why Highgate Students Lose GCSE Science Marks on Experiments They Did Months Ago"
+angle_body_1: "Nobody grades the experiments while your child does them. The written papers ask about them instead, and on AQA those questions make up at least 15% of the marks. Combined Science alone has 21 required practicals, from osmosis in potato pieces to measuring the resistance of a wire, and plenty were done a year or more before the exam. The marks go on a method set out in the right order, naming the independent and control variables, spotting a random error and saying how to make the results more accurate. On Edexcel they're called core practicals, and the questions work in much the same way."
+angle_body_2: "The tutor rebuilds each practical on the shared whiteboard: what changed, what was measured, what stayed the same and why. Then your child answers past-paper questions on it, the six-mark method questions included, until the pattern feels familiar. It pays off at sixteen. LaSWAP's 2026 rules for A-Level Biology, Chemistry or Physics asked for 6-6 in Combined Science, or 6s in that science and one other, plus 6s in Maths and English. Channing looks for a 7 in any subject a new sixth former wants to study."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker and a periodic table for a GCSE Chemistry required practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika (Parent of GCSE Student) on Trustpilot, about GCSE Physics: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Highgate Wood School"
+  - "Parliament Hill School"
+  - "William Ellis School"
+  - "La Sainte Union Catholic School"
+  - "St Aloysius' College"
+  - "Channing School"
+  - "Highgate School"
+steps_heading: "How Science lessons begin"
+steps_lead: "If the school has given your child a list of the practicals they've done, keep it handy. Profiles reach you within a day of the call."
+steps:
+  - title: "A call about the sciences"
+    body: "Around 30 minutes with Harry or Joe, at no cost. Tell us the board, the tier, whether it's Combined or separate sciences, and which practicals your child would rather never see again."
+  - title: "Two or three to choose from"
+    body: "Inside 24 hours you'll have profiles from Science tutors who teach that board. Your child sees your favourite on a free video call of about 15 minutes, and you book nothing until afterwards."
+  - title: "Lessons from home"
+    body: "Weekly hour-long lessons on Lessonspace, with apparatus sketched and results tables filled in on the shared screen, and a replay after each one. It costs from £37 an hour, with no contract, and we'll change the tutor if the fit's wrong."
+faqs:
+  - q: "What does LaSWAP want in GCSE Science before an A-Level science?"
+    a: "For 2026 entry, LaSWAP asked for 6-6 in Combined Science, or a 6 in the science plus another 6, with 6s in Maths and English as well, and it strongly recommends A-Level Maths for anyone taking Physics. Channing wants a 7 in each A-Level subject from new sixth formers, and Highgate School asks for 8s or 9s. So Combined Science doesn't rule anything out at LaSWAP, but the grade matters. Check this year's figures, as they change."
+  - q: "Does my child need to remember every single practical?"
+    a: "Every one on their board's list, yes, because any of them can come up, and questions often change a detail to check your child understands it. A different liquid, a different range of temperatures. The good news is that the same few skills repeat: variables, a fair test, errors and accuracy. Once those are secure, each new practical takes much less learning."
+  - q: "My child is dyslexic. Can a Science tutor help with the long written answers?"
+    a: "Yes. Mention it on the call and we'll put forward tutors with experience of dyslexia. Long answers can be planned as a few key words or a quick sketch first, then written up in order, and the tutor can keep each step visible on the whiteboard. The replay of each lesson lets your child go back over anything that went too fast."
+  - q: "Only one science is weak. Is a tutor still worth it?"
+    a: "Often, yes, and it keeps the cost down, because the lessons only go on that one. A weekly hour on the weakest science, from £37, with no contract, is often enough to pull it closer to the other two. When it's there, you stop. If the problem turns out to be the practical questions across all three, the tutor can cover those too."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Anders|iGCSE Student|I reached out to The Degree Gap to get some help to prepare for my iGCSE exams and was very impressed by their tutors and professionalism!"
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E03, C03
+---

@@ -1,0 +1,56 @@
+---
+title: "Highgate GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Losing marks on the non-calculator paper? Online GCSE Maths tutoring for Highgate students, matched to your child's tier and exam board. From £37 an hour."
+layout: "level-subject"
+location: "Highgate"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Highgate Students"
+hero_lead: "Your child understands the algebra. Then the non-calculator paper hands them a fraction or a negative number, and one slip halfway down undoes the whole answer. GCSE Maths tutors for Highgate students on our platform start by making that arithmetic safe."
+angle_eyebrow: "ONE PAPER, NO CALCULATOR"
+angle_heading: "Where Highgate Students Drop GCSE Maths Marks Once the Calculator Goes"
+angle_body_1: "On AQA and Edexcel, GCSE Maths is three papers of equal weight, and the first is sat without a calculator, so a third of the grade rests on working by hand. That paper isn't just number work. Algebra, geometry and problem-solving all turn up, and each leans on arithmetic your child usually hands to a machine: adding fractions, dividing by a decimal, expanding brackets full of negatives, simplifying surds on Higher. One slip in the second line turns a right method into a wrong answer. And if the working is scrappy, the method marks disappear with it."
+angle_body_2: "So the tutor builds fluency in short bursts, ten minutes of non-calculator questions at the start of each lesson, then the topic your child is doing at school. Working gets laid out one step per line, the way examiners can reward it, so a slip costs a mark instead of a question. The grade carries weight at sixteen. LaSWAP's rules for 2026 entry show how far it reaches: 7 or above to start A-Level Maths, 8 for Further Maths, 6 for Biology, Chemistry, Physics, Economics or Psychology, and a 4 from everyone, or a resit alongside."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Fractions and negative numbers worked by hand for a GCSE Maths non-calculator paper"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "A Physics result rather than a Maths one, from Chamarika's Trustpilot review (Parent of GCSE Student): “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Parliament Hill School"
+  - "William Ellis School"
+  - "La Sainte Union Catholic School"
+  - "Highgate Wood School"
+  - "St Aloysius' College"
+  - "Highgate School"
+  - "Channing School"
+steps_heading: "Getting GCSE Maths lessons started"
+steps_lead: "A recent mock, the non-calculator paper especially, is the best thing to have to hand. Profiles land the day after the call."
+steps:
+  - title: "Start with a call"
+    body: "It's free and takes about half an hour. Harry or Joe will want to know the board, whether your child sits Higher or Foundation, and which paper cost the most marks in the last mock."
+  - title: "Meet a few Maths tutors"
+    body: "Within a day you'll get two or three profiles, all from tutors who know that board and tier. Your child then has a 15-minute video chat, free, with your top pick."
+  - title: "Weekly, at home"
+    body: "Lessons are an hour, once a week, on Lessonspace: working goes down on a whiteboard you can both see, and every lesson can be replayed. It's £37 an hour to start, with no contract and a different tutor if it isn't working."
+faqs:
+  - q: "Do Highgate School or Channing set a Maths test for sixth form entry?"
+    a: "Not a written one, at the moment. Highgate School decides on interviews and GCSE grades, asking for 8s or 9s in the subjects your child will take at A-Level. Channing interviews applicants, asks their school for predicted grades and a reference, and wants a 7 in each A-Level subject plus a 6 in Maths from everyone. So for A-Level Maths at either, the GCSE grade does the job an entrance paper would. Channing only sets an exam for its sixth form scholarships."
+  - q: "Is the non-calculator paper really where most marks go?"
+    a: "For a lot of children it's where the easiest marks slip away, through arithmetic early in the paper. But it varies. All three papers count equally, and plenty of marks also go near the end of the calculator papers, where the long problem-solving questions sit. In the first lesson the tutor sorts a recent mock's lost marks by paper, then spends the time where the marks actually went."
+  - q: "What checks do your Maths tutors go through?"
+    a: "A subject test, then an interview with Harry or Joe that's mostly about explaining: can they take a Year 10 through a method they've got wrong twice, without making them feel slow? References are followed up. We take on roughly 3% of the people who apply, and all of them have tutored for two years or more."
+  - q: "Do we have to book lessons for the whole of Year 11?"
+    a: "No. Some families book a short run of six to eight weekly lessons aimed at one paper or one topic and stop there. Others have a lesson a week through Year 10 and only add a second as the mocks get close. Either way it's from £37 an hour, pay as you go, and there's nothing to sign."
+reviews:
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E01, C04
+---

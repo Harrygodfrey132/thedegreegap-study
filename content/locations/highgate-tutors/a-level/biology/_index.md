@@ -1,0 +1,55 @@
+---
+title: "Highgate A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Right idea, wrong word, no mark? Online A-Level Biology tutoring for Highgate sixth formers, matched to the board and its mark schemes. From £37 an hour."
+layout: "level-subject"
+location: "Highgate"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Highgate Students"
+hero_lead: "Your child knows the biology. Then an answer says the enzyme 'dies', or that respiration 'makes energy', and the mark scheme gives nothing for it. Examiners are fussy about words, so the A-Level Biology tutors for Highgate students we match teach the precise terms they want."
+angle_eyebrow: "CLOSE ISN'T CLOSE ENOUGH"
+angle_heading: "Why Highgate Sixth Formers Lose A-Level Biology Marks on a Single Word"
+angle_body_1: "Every Biology mark scheme lists the answers examiners will accept, and some they won't. Plenty of sixth formers understand the idea and lose the mark anyway, on the wording. An enzyme 'dies' instead of being denatured. Water moves 'from high to low concentration' when the course wants water potential. Respiration 'makes energy' rather than releasing it to make ATP, and a substrate is 'the same shape' as the active site rather than complementary to it. Each slip costs a mark or two, and across three papers that can add up to a grade. Most of it comes from GCSE habits that were fine at the time."
+angle_body_2: "So the tutor keeps a running list of your child's own near misses, taken from marked work, and drills the exact phrasing until it comes out without thinking in timed answers. Practice questions get marked against your child's board's scheme on the shared whiteboard, word by word. It counts most on the courses that ask most of Biology. UCL trains medical students at the Whittington in Archway, and the Royal Veterinary College teaches its first vet years on Royal College Street in Camden Town, and both kinds of course set high offers. For 2026 entry, LaSWAP asked for 6s in science, Maths and English before A-Level Biology."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Plant cells under a microscope for an A-Level Biology water potential practical"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, listed as A-Level Student, in a Google review: “Has definitely helped me increase my grades from an E to a B”. The subject isn't stated."
+schools:
+  - "LaSWAP Sixth Form"
+  - "Highgate School"
+  - "Channing School"
+  - "St Aloysius' College"
+  - "Highgate Wood School"
+  - "Fortismere School"
+steps_heading: "How A-Level Biology lessons start"
+steps_lead: "Bring a recent marked paper if you can, red pen and all. Profiles usually follow within 24 hours."
+steps:
+  - title: "A call first"
+    body: "Free, and usually about 30 minutes with Harry or Joe. We'll cover the board, whether your child is in Year 12 or 13, which topics keep dropping marks, and any plans for medicine, vet science or another health course."
+  - title: "Profiles to look through"
+    body: "Within a day you'll see two or three Biology tutors' profiles, each matched to the specification. Your child meets your preferred tutor over a free 15-minute video call, and nothing's paid until then."
+  - title: "Weekly lessons online"
+    body: "One hour a week on Lessonspace, answers marked word by word on the whiteboard you share, and a recording of each lesson. Lessons cost from £37 an hour, nobody signs a contract, and a tutor who doesn't click gets swapped."
+faqs:
+  - q: "Can A-Level Biology tutoring help my child towards medicine at UCL or vet school in Camden?"
+    a: "It can help with the part those applications rest on, the Biology grade, and we can help with the personal statement too. Medicine, dentistry and veterinary courses close for UCAS in mid-October of Year 13, months earlier than most, and medicine usually means an admissions test as well, so read each course page during Year 12. A tutor then works on whatever is holding the Biology back, often the wording and the data questions."
+  - q: "What should I look for on my child's marked Biology paper?"
+    a: "Start with the one- and two-mark questions. If the idea is there but a word has been crossed out, or the margin says 'vague', it's wording, which usually improves quickly with practice. If whole answers are missing or wrong, it's content, and that takes longer. Data and maths questions are the third place to check. A tutor does this with your child in the first lesson."
+  - q: "Who actually teaches the Biology lessons?"
+    a: "Some tutors are qualified teachers; others are graduates or university students who sat these papers a few years ago. All of them have tutored for at least two years and were interviewed by Harry or Joe, and roughly 3% of applicants are taken on. For Biology we want tutors who know the mark schemes well enough to say why one word scores and another doesn't."
+  - q: "Can lessons stop over the summer holidays and start again in Year 13?"
+    a: "They can. Nothing is signed, so a day or two's notice pauses lessons and you restart whenever it suits. That said, some families keep a lighter lesson going through the summer so Year 12 topics don't go cold before September. You're only ever charged for lessons that happen, from £37 an hour."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A06, E02, C09
+---

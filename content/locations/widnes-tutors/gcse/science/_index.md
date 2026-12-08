@@ -1,0 +1,56 @@
+---
+title: "Widnes GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Entered for Foundation Science but hoping for A-Level sciences at Cronton? Online GCSE Science tutoring for Widnes students, by board. From £37 an hour."
+layout: "level-subject"
+location: "Widnes"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Widnes Students"
+hero_lead: "Your child would love to take Biology or Chemistry at A-Level, but they're entered for Foundation in Combined Science, where the top grade on offer is a 5-5. Our GCSE Science tutors for Widnes students work on the topics that decide whether Higher is realistic."
+angle_eyebrow: "HIGHER, FOUNDATION AND THE 6-6"
+angle_heading: "Why the Science Tier Matters So Much for Widnes Students"
+angle_body_1: "Most children take Combined Science, which ends in a double grade such as 5-5 or 6-5. On Foundation, the highest possible result is 5-5, while Higher runs from 4-4 up to 9-9. That matters at sixteen, because Cronton wants at least a 6 before A-Level Biology or Physics, which for a Combined Science student means 6-6, and a 6 in Chemistry or Combined Science before A-Level Chemistry. The marks that decide whether Higher is realistic tend to sit in two places: the six-mark answers and the calculations."
+angle_body_2: "The tutor starts with a recent paper from your child's board and sorts the lost marks by type. Six-mark answers get a simple plan, with the key idea first and then each step in order. Calculations get rearranging and units every lesson until they're automatic, and the required practicals are talked through on paper, since the exam asks about method and errors. If moving up a tier looks realistic, the tutor will say so in time for you to raise it with school before entries are made."
+angle_image: "/images/human-anatomy-model.jpg"
+angle_image_alt: "An anatomy model of the kind used in GCSE Biology lessons"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "A predicted 4-5 in Physics became an 8, according to Chamarika's Trustpilot review: “he managed to turn this around and made it an 8”. She's listed as Parent of GCSE Student."
+schools:
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+  - "Cronton Sixth Form College"
+  - "Riverside College"
+  - "Carmel College"
+  - "Priestley College"
+steps_heading: "How GCSE Science lessons get going"
+steps_lead: "Let us know whether it's Combined or separate sciences, and which tier your child is entered for. A shortlist follows the next day."
+steps:
+  - title: "A free call first"
+    body: "Over a free half-hour call, Harry or Joe will ask which board and tier your child is on, Combined or Triple, and which science drags the grade down."
+  - title: "Pick from a shortlist"
+    body: "Within 24 hours you'll get profiles for two or three Science tutors who know that board. Your child has 15 minutes on video with your pick, free, before you agree to anything."
+  - title: "Weekly lessons at home"
+    body: "Diagrams, graphs and calculations go up on the shared Lessonspace whiteboard each week, and every lesson is saved to replay. It's £37 an hour to start, with no minimum number of lessons."
+faqs:
+  - q: "What Science grades does Cronton ask for before A-Level sciences?"
+    a: "For A-Level Biology or Physics, Cronton currently wants a 6 in that GCSE, or 6-6 if your child sits Combined Science. For Chemistry it's a 6 in Chemistry or in Combined Science. Every A-Level there also needs 5s in English Language and Maths, and Physics adds a 6 in Maths, with A-Level Maths taken alongside. These can change, so check the college's website in Year 10."
+  - q: "Should my child in Widnes sit Higher or Foundation Science?"
+    a: "If there's a chance they'll want a science A-Level, Higher is usually the aim, because Foundation can't give more than 5-5. But Higher is a harder paper, and a child who falls below its lowest grades can end up with no grade at all. Schools decide entries during Year 11, so a Year 10 mock is the best time to look at it. A tutor can give you an honest view from your child's recent papers."
+  - q: "How do you choose your Science tutors?"
+    a: "Harry or Joe interview every applicant, and part of the interview is explaining a tricky idea, such as why a reaction speeds up when it's heated, to someone who doesn't get it yet. There's a subject test as well, and references are checked. Roughly 3% get through, all with two or more years of tutoring behind them."
+  - q: "Is the Easter holiday too late to start Science lessons?"
+    a: "No, though earlier is easier. With school off, a tutor can take one whole topic, say electricity or inheritance, and go through it properly in two or three longer lessons, which is often what a child needs most just before the exams. You set the times with the tutor, and because it's online, a family trip doesn't have to stop it."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E01, C05
+---

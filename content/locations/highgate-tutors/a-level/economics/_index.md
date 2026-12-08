@@ -1,0 +1,55 @@
+---
+title: "Highgate A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Essays that jump from cause to conclusion? Online A-Level Economics tutoring for Highgate sixth formers, matched to the board and its papers. From £37 an hour."
+layout: "level-subject"
+location: "Highgate"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Highgate Students"
+hero_lead: "Your child writes that higher interest rates bring inflation down, and the teacher has written 'how?' in the margin. Those missing steps are where the analysis marks go, and they're what A-Level Economics tutors for Highgate students work on first."
+angle_eyebrow: "THE STEPS IN BETWEEN"
+angle_heading: "Why Highgate Sixth Formers Lose A-Level Economics Marks Between Cause and Effect"
+angle_body_1: "Analysis marks in A-Level Economics go to the chain of reasoning, and most of the essays we read have links missing. 'Interest rates rise, so inflation falls' is a conclusion. The marks sit in the middle: borrowing costs more, so households cut spending and firms put off investment, aggregate demand falls, and there's less demand-pull pressure on prices. Micro has the same gap, where a tax on sugary drinks 'reduces consumption' without a word about price elasticity of demand. Evaluation can't do much with an argument that has holes in it, so the top mark bands stay out of reach."
+angle_body_2: "So the tutor slows the essay down. Your child says each link out loud, draws the diagram that backs it up, then writes it as a paragraph, and the tutor marks it against the board on the shared whiteboard. Short chains come first, full essays against the clock later. LaSWAP wanted 6s in both Maths and English before A-Level Economics for 2026 entry, which says a lot about the mix of skills involved. Harry, one of our two founders, read Economics at the LSE and tutors the A-Level himself."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "An aggregate demand diagram for an A-Level Economics essay"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "“Degree Gap helped my kid go from Cs to As”, from Alexander's Google review, where the reviewer is listed as Parent. No subjects are named."
+schools:
+  - "LaSWAP Sixth Form"
+  - "Highgate School"
+  - "Channing School"
+  - "St Aloysius' College"
+  - "Highgate Wood School"
+  - "Fortismere School"
+steps_heading: "Starting A-Level Economics lessons"
+steps_lead: "A marked essay with the teacher's comments is the most useful thing to send. Profiles come through the day after."
+steps:
+  - title: "A free call"
+    body: "Half an hour or so with Harry or Joe. Tell us the board, the year, whether micro or macro is the weaker half, and what the comments on your child's essays keep saying."
+  - title: "Your shortlist"
+    body: "A day later you'll have two or three Economics tutors' profiles, each teaching your child's specification. Your child chats to your favourite over a free 15-minute video meeting."
+  - title: "Lessons each week"
+    body: "Weekly lessons on Lessonspace, with diagrams and chains of analysis built up on the shared screen and every one recorded. From £37 an hour, and stopping is as simple as telling us."
+faqs:
+  - q: "My child has their eye on Economics at the LSE or UCL. What matters in Year 12?"
+    a: "The A-Level grades first, since every offer depends on them, and many competitive Economics degrees want A-Level Maths as well, so check the course pages early. After that, reading beyond the syllabus helps: a book or a few long articles your child can explain in their own words, which also feeds the personal statement. A tutor can keep the A-Level work on track while Harry or Joe help with the application side."
+  - q: "My child's sixth form uses Edexcel. Does the board change how they should write essays?"
+    a: "Yes, in the details. The economics is broadly the same, but Edexcel's A specification is organised into four themes and its papers ask for long answers in their own format, so timings and plans that suit AQA won't quite fit. On the call we check which board each subject is on, and the tutor we suggest will teach that one."
+  - q: "Does Harry teach A-Level Economics himself?"
+    a: "Sometimes. Harry read Economics at the LSE and still tutors the A-Level, and four of the five reviews on this page are about lessons with him. More often your child is matched with another tutor on the platform who knows their board, interviewed by Harry or Joe and with two or more years of tutoring."
+  - q: "Can I listen in on my child's first Economics lesson?"
+    a: "Yes, if your child doesn't mind. Most tutors are happy for a parent to sit in on the first lesson, and most parents drift off after that, because sixth formers ask more questions when nobody's listening. And because every lesson is recorded, you can look at what was covered any time."
+reviews:
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Ali|Grandparent|Harry did an amazing job helping my grandson who was struggling with his economics work. Thank you again, Harry, for all your hard work."
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A02, E02, C06
+---

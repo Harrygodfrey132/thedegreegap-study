@@ -1,0 +1,55 @@
+---
+title: "Stafford GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Is the 19th-century extract on the English Language paper throwing your child? Online GCSE English tutoring for Stafford students, by board. From £37."
+layout: "level-subject"
+location: "Stafford"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Stafford Students"
+hero_lead: "Your child reads plenty, then the exam hands them an unseen extract from the 1800s, and the long sentences and old-fashioned words get in the way. Our GCSE English tutors for Stafford students make older writing readable first, then teach what to say about it."
+angle_eyebrow: "AN EXTRACT FROM THE 1800S"
+angle_heading: "Why Older Unseen Texts Cost Stafford Students GCSE English Language Marks"
+angle_body_1: "Every GCSE English Language course asks your child to read an unseen text from the 19th century. On AQA it's one of the two sources on Paper 2, often a letter or a diary, and on Edexcel it's the fiction extract on Paper 1. The ideas are usually simple once they're found. Finding them is the problem: sentences that run for five lines, words like 'countenance' and 'wretched', punctuation that looks strange. A teenager who stalls on the first paragraph runs short of time for the comparison and evaluation questions, which carry the most reading marks."
+angle_body_2: "The tutor builds a habit for older prose: read it in chunks and pin down who's speaking and what has happened before any analysis starts. Then your child practises on past extracts from their own board, timed, with the tutor marking against the mark scheme on a shared whiteboard. Literature helps here as well, since A Christmas Carol and Jekyll and Hyde are common set texts and the vocabulary carries across. And it matters at sixteen. Sir Graham Balfour asks for a 5 in both English Language and English Literature before A-Level English Literature."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Highlighted notes on an older extract for GCSE English Language"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "From Omo's Google review (Parent of GCSE Student): “he has improved from a grade 5 to a 6/7.” Later in the same review: “I honestly can’t believe I’m saying this, but he now looks forward to his lessons.”"
+schools:
+  - "Sir Graham Balfour School"
+  - "Blessed William Howard Catholic School"
+  - "King Edward VI High School"
+  - "The Weston Road Academy"
+  - "Walton High School"
+  - "Stafford Grammar School"
+steps_heading: "How English lessons get going"
+steps_lead: "It helps to know your child's exam board and set texts before the call. You'll have two or three tutor profiles within a day."
+steps:
+  - title: "First, a call"
+    body: "Around half an hour with Harry or Joe, and it's free. Tell us the school, the board and the set texts, and which of the two English GCSEs is keeping you up at night."
+  - title: "Then a shortlist"
+    body: "Two or three English tutors' profiles within 24 hours, each someone who knows those texts and that board. Your child chats to your first choice on a free 15-minute video call."
+  - title: "Then weekly lessons"
+    body: "One hour a week on Lessonspace, with extracts annotated on a shared screen and every lesson recorded. It's from £37 an hour, and nothing gets signed."
+faqs:
+  - q: "Which English grades matter for sixth form in Stafford?"
+    a: "It depends on the course. For 2027 entry, Sir Graham Balfour asks for a 5 in both English Language and English Literature before A-Level English Literature, and King Edward VI asks for at least a 5 in any subject your child carries on from GCSE. English also sits inside every partnership school's general entry requirements. The course sheets on the Stafford Sixth Form Partnership's website are updated each year, so check the latest."
+  - q: "Can one tutor cover both English Language and English Literature for my child?"
+    a: "Yes, and many English tutors on our platform teach both. They're separate GCSEs with different demands, though. Language is about unseen texts and your child's own writing, while Literature tests set texts from memory, because the exams are closed book. A tutor can split the hour or alternate weeks, depending on which is further behind and which exam comes first."
+  - q: "How do you know an English tutor is any good?"
+    a: "We ask them to mark. Alongside a subject test and an interview with Harry or Joe, we want to see whether they can read a paragraph and tell a teenager, in plain words, what would lift it. Only about 3% of applicants are taken on, and each one has at least two years of tutoring behind them."
+  - q: "Can my child have English lessons over Christmas or the Easter holidays?"
+    a: "Yes. Lessons are online, so they carry on wherever you are, and you agree the times with the tutor. Some families use the Easter of Year 11 for timed practice on full papers, when there's space in the week. Others keep one lesson going through the summer. Prices start at £37 an hour, and you can pause whenever you like."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A13, E01, C05
+---

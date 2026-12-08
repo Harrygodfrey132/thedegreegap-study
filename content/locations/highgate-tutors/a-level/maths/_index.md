@@ -1,0 +1,55 @@
+---
+title: "Highgate A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Strong at pure but losing marks on statistics and mechanics? Online A-Level Maths tutoring for Highgate sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "Highgate"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Highgate Students"
+hero_lead: "Your child is fine with the pure maths. Then a hypothesis test wants its conclusion in context, or a box slides down a rough slope, and the score falls apart. A-Level Maths tutors for Highgate students give that applied side regular time, not a revision-week rush."
+angle_eyebrow: "STATISTICS AND MECHANICS COUNT TOO"
+angle_heading: "Where the Applied Questions Catch Out Highgate Sixth Formers in A-Level Maths"
+angle_body_1: "Since the course was reformed, every A-Level Maths student sits statistics and mechanics as well as pure, and that's where a lot of strong mathematicians drop marks. The maths is rarely hard. The words are. A hypothesis test can be calculated perfectly and still lose marks for a conclusion that isn't in context, or that says the claim has been 'proved'. Every board also sets a large data set that students are expected to know well by exam day, and some questions assume that familiarity. In mechanics it's modelling: what 'light', 'smooth' and 'inextensible' let you assume, and resolving forces on a slope with friction."
+angle_body_2: "The tutor gives applied questions a regular slot rather than saving them for revision. Your child learns a short set of phrases for hypothesis tests and practises conclusions until they come out right every time, explores the board's large data set on screen, and draws force diagrams on the shared whiteboard before writing any equation. LaSWAP's 2026 entry rules asked for at least a 7 in GCSE Maths for the A-Level and an 8 for Further Maths, taught only alongside it, and the sixth form strongly recommends A-Level Maths for anyone taking Physics."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A force diagram and a hypothesis test worked through for A-Level Maths"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Google review from Keira (A-Level Student), subject not given: “Has definitely helped me increase my grades from an E to a B”."
+schools:
+  - "LaSWAP Sixth Form"
+  - "Highgate School"
+  - "Channing School"
+  - "St Aloysius' College"
+  - "Highgate Wood School"
+  - "Fortismere School"
+steps_heading: "Three steps to A-Level Maths lessons"
+steps_lead: "Say whether your child takes Further Maths or Physics as well. You'll have profiles within a day."
+steps:
+  - title: "Call us first"
+    body: "A free half-hour call with Harry or Joe. We'll ask about the board, the year group, and how your child's pure, statistics and mechanics marks compared on the last test."
+  - title: "Choose a Maths tutor"
+    body: "Two or three profiles reach you within 24 hours, each from a tutor who teaches your child's board, applied papers included. Then comes a free 15-minute video call with whichever you like best."
+  - title: "An hour each week"
+    body: "Weekly lessons on Lessonspace, with every line of working on screen for both of you and a recording to revisit. Lessons start at £37 an hour, there's no contract, and you can change tutor at any point."
+faqs:
+  - q: "My child takes Physics at LaSWAP. Should they take A-Level Maths as well?"
+    a: "If they can, yes. LaSWAP strongly recommends A-Level Maths alongside Physics, and for 2026 entry it wanted at least a 7 in GCSE Maths for the course. A lot of A-Level Physics is maths, and mechanics turns up in both courses, so each helps the other. If your child isn't taking Maths, a Physics tutor can cover the maths skills that course leans on."
+  - q: "How many lessons before my child's Maths marks start to move?"
+    a: "It depends on the gap. If marks are going on how statistics conclusions are worded, a few weeks of practice can show on the next test. Rebuilding algebra that the pure topics depend on takes longer, often a term of weekly lessons. Nobody can promise a grade, but the first lesson tells you which kind of gap it is."
+  - q: "My child has ADHD and drifts off in long lessons. Will an hour of Maths work?"
+    a: "Often, yes. Tell us on the call and we'll suggest tutors used to keeping a restless sixth former with them. The hour can be broken into short tasks, the whiteboard keeps each step in view, and the recording means nothing has to be caught first time. If a shorter lesson would suit better, just ask."
+  - q: "Can my child have Maths lessons in the Easter holidays before the exams?"
+    a: "Yes. Easter is a good time for a few extra lessons, especially in Year 13, when there's room to go back over a whole topic such as hypothesis testing or moments. Lessons are online, so they can carry on even if you're away. Agree the times with the tutor, and it's from £37 an hour as usual."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A01, E03, C05
+---

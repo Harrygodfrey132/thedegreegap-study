@@ -1,0 +1,55 @@
+---
+title: "Widnes A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "New to Economics in Year 12 and losing marks on the data questions? Online A-Level Economics tutoring for Widnes students, matched to the board. From £37."
+layout: "level-subject"
+location: "Widnes"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Widnes Students"
+hero_lead: "Most sixth formers start Economics with no GCSE in it, and by the first mock the data questions and long essays both feel like a new language. Our A-Level Economics tutors for Widnes students teach your child to read the figures and build an argument step by step."
+angle_eyebrow: "THE DATA BEFORE THE ESSAY"
+angle_heading: "Where Widnes Sixth Formers Lose Marks on A-Level Economics Data Questions"
+angle_body_1: "Cronton teaches AQA A-Level Economics, examined entirely in three two-hour papers at the end of Year 13. On Papers 1 and 2, half the marks come from a data response: an extract with figures, a couple of short questions on the data, then a 9-mark explanation with a diagram and a 25-mark evaluation. Plenty of students rush the early parts to get to the essay. They misread a percentage change, or describe the data instead of explaining it, and those marks are hard to win back later."
+angle_body_2: "The tutor works through past data responses with your child, slowly at first, showing what each command word wants: calculate, explain, analyse, evaluate. Diagrams get drawn until they're quick and labelled properly, then used in the answer rather than parked beside it. The essays come next, built a point at a time towards a judgement. Before the course, Cronton asks for 5s in English Language, Maths and one more written subject, and GCSE Economics isn't needed, so most of the class starts from the same place in September."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Economics data and a diagram worked through for an A-Level data response question"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "From Alexander's Google review, where he's listed as Parent: “Degree Gap helped my kid go from Cs to As.” He doesn't say which subjects."
+schools:
+  - "Cronton Sixth Form College"
+  - "Carmel College"
+  - "Priestley College"
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+steps_heading: "How A-Level Economics lessons get going"
+steps_lead: "A marked data response or essay is the most useful thing to send. Expect profiles within 24 hours of the call."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "Book a free call, about half an hour, and tell us the board, the year, and the comment that keeps coming back on your child's essays."
+  - title: "Meet the tutor first"
+    body: "Two or three Economics tutors who teach your child's board will be sent to you within 24 hours. A quick free video call, 15 minutes long, lets your child meet the one you like."
+  - title: "Lessons each week"
+    body: "Weekly lessons on Lessonspace, with diagrams sketched together, data picked apart, and a recording of each one. They start at £37 an hour, and there's no contract."
+faqs:
+  - q: "Does my Widnes child need GCSE Economics to take it at Cronton?"
+    a: "No. Cronton currently asks for 5s in English Language, Maths and one more written subject, on top of its general three 5s and two 4s, and GCSE Economics isn't on the list. The course is AQA and assessed entirely by exams at the end of Year 13. Check the college's website before applying, as requirements can change."
+  - q: "Is AQA Economics very different from the other boards?"
+    a: "Different enough to matter for practice. The boards share most of the theory but set it out in their own ways, and AQA's Paper 3 is a good example: it starts with 30 multiple-choice questions and ends with a case study. We'll match your child with a tutor who teaches their board, so the practice papers look like the real ones."
+  - q: "Who would tutor my Widnes child in Economics?"
+    a: "Usually a graduate or undergraduate with two years' tutoring or more, and sometimes a qualified teacher, always interviewed by Harry or Joe first. Lucas, Binh and Mahir, whose reviews are on this page, were all tutored in Economics by Harry, our co-founder, who studied it at the LSE. We'll suggest two or three people who know your child's board."
+  - q: "How soon could Economics lessons start?"
+    a: "Usually within a few days. After the free call, two or three profiles arrive within 24 hours, your child meets the one you like on a free 15-minute video call, and the first lesson goes in whenever suits. If mocks are close, tell us the date and the tutor will start with the data questions and essay plans that carry the most marks."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E02, C10
+---

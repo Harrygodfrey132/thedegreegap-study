@@ -1,0 +1,55 @@
+---
+title: "Widnes A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Dreading the long Biology essay? Online A-Level Biology tutoring for Widnes students, with practice on essays, data questions and practicals. From £37 an hour."
+layout: "level-subject"
+location: "Widnes"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Widnes Students"
+hero_lead: "Your child knows each topic well, then the long essay asks them to link ideas from across the whole course, and the answer drifts. Our A-Level Biology tutors for Widnes students show them how to plan it in a few minutes and keep to the plan."
+angle_eyebrow: "THE 25-MARK ESSAY"
+angle_heading: "Why the Biology Essay Catches Out Widnes Sixth Formers"
+angle_body_1: "Cronton teaches AQA A-Level Biology, which ends with three two-hour exams. Paper 3 includes an essay worth 25 marks, chosen from two titles, and the best answers draw on topics from across both years, such as enzymes or gene expression. Most sixth formers have never written anything like it. They tend to pick one topic they know well and stay there, or list facts with nothing joining them. The same paper asks your child to analyse experimental data they haven't seen before, and questions on the 12 required practicals come up in the written papers."
+angle_body_2: "So the tutor teaches a plan your child can sketch in five minutes, with a handful of topics from different parts of the course, each linked clearly back to the title. At first they write one paragraph a week, then whole essays against the clock, with the tutor marking them the way the board's mark scheme does. The data questions get the same treatment, from past papers. A strong Biology grade matters for medicine and many health degrees, and Liverpool John Moores runs healthcare degree apprenticeships too."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, as seen in an A-Level Biology required practical"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira wrote on Google, listed as A-Level Student, that her grades went “from an E to a B”, without saying in which subject."
+schools:
+  - "Cronton Sixth Form College"
+  - "Carmel College"
+  - "Priestley College"
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+steps_heading: "How A-Level Biology lessons get going"
+steps_lead: "A marked essay or a recent Paper 3 is handy to have on the call. You'll hear back with tutors the next day."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "Thirty minutes or so on the phone, free. We'll want the board, the year, the topics your child dreads, and whether medicine or nursing is on the horizon."
+  - title: "Meet the tutor first"
+    body: "Inside a day, profiles for two or three Biology tutors who teach that specification. Your child chats to your favourite for 15 minutes on video, free, before you commit."
+  - title: "Lessons each week"
+    body: "One hour weekly on Lessonspace, essays planned and graphs read together on the whiteboard, each lesson recorded. Lessons cost from £37 an hour, and you can stop when you like."
+faqs:
+  - q: "Could A-Level Biology lead to a healthcare degree apprenticeship from Widnes?"
+    a: "It can. Liverpool John Moores is one university that runs degree apprenticeships in healthcare, alongside routes such as policing and civil engineering, and NHS trusts advertise apprenticeships too. Each scheme sets its own entry grades, and Biology often helps for the health ones. Look at current vacancies in Year 12, so there's time to aim the work at what they ask for."
+  - q: "What would a tutor actually do about the Biology essay?"
+    a: "Start small. Your child writes one paragraph linking a topic to a title, the tutor marks it and shows how to tighten the link, and the next week there are two. After a while they're planning whole essays in five minutes and writing them against the clock. Tutors use real titles from past papers, so your child gets used to how broad they can be."
+  - q: "Are the Biology tutors teachers or recent graduates?"
+    a: "Both. Some are qualified teachers, while others did A-Level Biology themselves not long ago and are now graduates or undergraduates, so today's mark schemes are fresh in their heads. Each has two or more years of tutoring behind them and was interviewed by Harry or Joe before joining. We'll suggest the ones who know your child's board."
+  - q: "My Widnes child is already on a B in Biology. Is a tutor worth it?"
+    a: "Sometimes, and if we don't think so, we'll say on the call. It earns its cost when the grade is holding back an offer your child wants, or when one paper keeps dragging the others down. If your child is steady and on target, a few lessons on the essay before the mocks may be plenty. No contract, and the rate is agreed before you book, from £37 an hour."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A08, E02, C03
+---

@@ -1,0 +1,56 @@
+---
+title: "Widnes GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Every A-Level at Cronton needs a 5 in Maths. Online GCSE Maths tutoring for Widnes students, starting with the non-calculator basics. From £37 an hour."
+layout: "level-subject"
+location: "Widnes"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Widnes Students"
+hero_lead: "Put a calculator in front of your child and they're fine, then the non-calculator paper turns up with a fraction to divide and a percentage to find by hand. The GCSE Maths tutors for Widnes students we put forward start there, and make those basics automatic again."
+angle_eyebrow: "THE PAPER WITHOUT A CALCULATOR"
+angle_heading: "Where Widnes Students Drop GCSE Maths Marks Without a Calculator"
+angle_body_1: "Every board sets three GCSE Maths papers that count equally, and one of them is sat without a calculator. That's the paper where gaps from Years 7 and 8 show up: dividing fractions, working with negative numbers, finding a percentage of an amount by hand. A child who leans on the calculator in class can hide those gaps for years. Then the same skills turn up again inside harder questions, rearranging a formula or simplifying a ratio, and the marks go even when your child understands the topic. That's a foundation gap, not a lack of effort."
+angle_body_2: "The first lesson starts with a short set of non-calculator questions, so the tutor can see exactly which methods your child is unsure of. Those get rebuilt first, ten minutes at the start of each lesson, while the rest of the hour goes on whatever is coming up in class. It matters at sixteen, because every A-Level programme at Cronton asks for at least a 5 in Maths, and A-Level Maths or Physics there needs a 6 in Maths."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths worksheet of fractions and percentages worked out by hand"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "On Trustpilot, Chamarika (Parent of GCSE Student) says her son had “a predicted 4-5” in Physics and “made it an 8”. Physics, then, rather than Maths."
+schools:
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+  - "Cronton Sixth Form College"
+  - "Riverside College"
+  - "Carmel College"
+  - "Priestley College"
+steps_heading: "How GCSE Maths lessons get going"
+steps_lead: "Have the date of the next mock handy, and the tier your child is entered for, if you know it."
+steps:
+  - title: "A free call first"
+    body: "Harry or Joe talk it through with you for half an hour or so, free. They'll want to know your child's school, board and tier, and which questions went wrong on the last non-calculator paper."
+  - title: "Pick from a shortlist"
+    body: "Within 24 hours there'll be two or three Maths tutors to read about, all used to your child's board. The one you pick spends 15 minutes on video with your child, at no charge, and then you decide."
+  - title: "Weekly lessons at home"
+    body: "Lessons run on Lessonspace once a week, with the working visible to both of them and saved as a replay. They cost from £37 an hour, you can stop at any point, and changing tutor is free."
+faqs:
+  - q: "What GCSE Maths grade do Widnes teenagers need for Cronton?"
+    a: "Any A-Level programme at Cronton needs Maths at grade 5 or above, alongside a 5 in English Language. For A-Level Maths the college wants a 6, for Further Maths a 7, and A-Level Physics also asks for a 6 in Maths. Its vocational Level 3 courses look for at least a 4 in Maths and in English Language. Requirements change, so check the college's website each year."
+  - q: "Which GCSE Maths paper should my child worry about more?"
+    a: "Usually the non-calculator one, at least at first. All three papers count equally and two of them allow a calculator, but shaky arithmetic shows up fastest when there isn't one. Later in Year 11, the final calculator paper often catches children out on the longer problem-solving questions near the end. A tutor looks at which paper is costing more and starts there."
+  - q: "Is my child's Maths tutor going to be a teacher, or a student?"
+    a: "It could be either. Some are qualified teachers, and others are graduates or undergraduates who sat GCSE Maths recently enough to remember how it feels. Each one has tutored for two years or more, and Harry or Joe interviewed them before they joined. For a child rebuilding the basics, we look for patience first: someone who won't rush past a fraction."
+  - q: "What if my child in Widnes misses the 5 in Maths in August?"
+    a: "Ring the college on results day, because they'll tell you what's possible for your child's course. Anyone without at least a 4 keeps studying Maths after 16, and there's a resit in November as well as in the summer. A tutor can use September and October on the topics that cost the most marks, so your child goes into the resit with a plan."
+reviews:
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E02, C08
+---

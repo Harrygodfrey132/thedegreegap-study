@@ -1,0 +1,56 @@
+---
+title: "Belgravia A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Strong on pure but losing marks on statistics and mechanics? Online A-Level Maths tutoring for Belgravia sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Belgravia"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Belgravia Students"
+hero_lead: "Your child is comfortable with the pure maths, yet the statistics and mechanics paper keeps coming back lower, and it's a third of the grade. Our A-Level Maths tutors for Belgravia students give the applied side the same care as the rest."
+angle_eyebrow: "THE THIRD PAPER"
+angle_heading: "Why the Applied Paper Pulls Down A-Level Maths for Belgravia Sixth Formers"
+angle_body_1: "Edexcel A-Level Maths, which the Grey Coat Hospital teaches, has three two-hour papers: two pure, and one split equally between statistics and mechanics. That third paper is a third of the grade, and plenty of sixth formers who are strong on pure treat it as an afterthought. Statistics questions lean on the large data set studied in class, and a hypothesis test can lose its last mark for a conclusion with no context. In mechanics, the marks for a clear force diagram or a line about a modelling assumption go to whoever writes them down."
+angle_body_2: "The tutor starts with a recent applied paper and sorts the lost marks into method and explanation. After that, the applied topics get a fixed slot in every lesson, written up in full on the shared whiteboard, with the hypotheses stated and the answer put back into context. It matters for what comes next. LSE makes Maths compulsory for its Economics degree, with an A* in the typical offer, and statistics turns up again in psychology, biology and economics degrees."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A statistics and mechanics worksheet for A-Level Maths"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "In Keira's Google review: “Has definitely helped me increase my grades from an E to a B”. She's listed as an A-Level Student, with no subject named."
+schools:
+  - "The Grey Coat Hospital"
+  - "Harris Westminster Sixth Form"
+  - "Westminster School"
+  - "Westminster City School"
+  - "Pimlico Academy"
+  - "St Paul's Girls' School"
+  - "Francis Holland Sloane Square"
+steps_heading: "How A-Level Maths tutoring gets under way"
+steps_lead: "Bring the last applied paper if you have it. Tutor profiles usually arrive the day after the call."
+steps:
+  - title: "A call with us"
+    body: "Free, and about half an hour. Harry or Joe will ask about the board, Year 12 or Year 13, and how the pure papers compare with statistics and mechanics. Mention Further Maths if your child takes it."
+  - title: "A tutor you choose"
+    body: "By the next day you'll see two or three profiles, all tutors who've taught that specification. Your child spends 15 minutes on a free video call with your first choice, and then you decide."
+  - title: "Lessons every week"
+    body: "An hour each week on Lessonspace. Your child writes full solutions where the tutor can follow every line, and the replay is there for revision. Prices start at £37 an hour, there's no contract, and you can change tutor if the first doesn't suit."
+faqs:
+  - q: "My child is at the Grey Coat Hospital, near Belgravia. How is their A-Level Maths examined?"
+    a: "On Edexcel's specification, in three two-hour papers. Two are pure, and the third is applied, split equally between statistics and mechanics. Any pure topic can turn up on either pure paper, and calculators are allowed throughout. If your child is at another sixth form, check the board, because AQA and OCR mix the applied topics into their papers differently. We confirm it on the call."
+  - q: "How much A-Level Maths should my child practise between lessons?"
+    a: "An hour to an hour and a half a week is plenty for most sixth formers. That's usually a set of past-paper questions on the lesson's topic, plus one applied question so statistics and mechanics never go cold. Much more than that tends to help less than you'd expect. The tutor marks it at the start of the next lesson, and that shows what comes next."
+  - q: "Who would tutor A-Level Maths for a Belgravia sixth former?"
+    a: "Some are qualified teachers, and others are graduates or undergraduates who sat these exact papers not long ago. Each has tutored for two years or more and got through an interview with Harry or Joe, which only about 3% of applicants do. For Maths we also look at the board: someone who knows Edexcel's applied paper inside out suits a Grey Coat sixth former better than someone who mostly teaches AQA."
+  - q: "What happens if my child and the Maths tutor don't click?"
+    a: "Tell us and we'll suggest someone new, at no cost and without any awkward conversation. Most mismatches show up in the free 15-minute video call, before anything's booked, but changing your mind after a few lessons is fine too. There's no contract, so you're never stuck with a tutor who isn't working for your child."
+reviews:
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A09, E02, C01
+---

@@ -1,0 +1,55 @@
+---
+title: "Stafford A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Liked GCSE Business but finding Economics harder? Online A-Level Economics tutoring for Stafford students, diagrams and essays, by board. From £37 an hour."
+layout: "level-subject"
+location: "Stafford"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Stafford Students"
+hero_lead: "Your child enjoyed GCSE Business, chose Economics for Year 12, and by October the diagrams and the macro data feel like a different subject. Our A-Level Economics tutors for Stafford students make the models click first, then the essays that use them."
+angle_eyebrow: "BUSINESS OR ECONOMICS?"
+angle_heading: "Why A-Level Economics Surprises Stafford Students Who Liked GCSE Business"
+angle_body_1: "In Stafford, A-Level Business is on the course lists at Sir Graham Balfour, The Weston Road Academy and Blessed William Howard, and Walton High School teaches both Business and Economics. The two share words like 'demand' and 'profit', which is where the mix-up starts. Business asks your child to apply ideas to a company in a case study. Economics asks them to model a whole market or economy, draw it accurately and say what happens when one thing changes, from elasticity and market failure to the multiplier. Many teenagers meet it for the first time in the sixth form."
+angle_body_2: "The tutor starts with the diagrams, because so much hangs on them: supply and demand, and aggregate demand and supply, drawn accurately and quickly. Then come the long answers, where each point leads into a chain of reasoning and finishes on a real judgement rather than 'it depends'. If your child is still deciding between the two subjects, Harry or Joe can talk it through on the call. It's Harry's own subject, too: he studied it at the LSE before starting The Degree Gap with Joe."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Economics diagrams and equations on a chalkboard"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander's Google review, listed under Parent, doesn't say which subjects: “Degree Gap helped my kid go from Cs to As.”"
+schools:
+  - "Walton High School"
+  - "The Weston Road Academy"
+  - "Sir Graham Balfour School"
+  - "Blessed William Howard Catholic School"
+  - "King Edward VI High School"
+  - "Stafford Grammar School"
+steps_heading: "Getting Economics lessons started"
+steps_lead: "A marked essay or data question is handy if you have one. Tutor profiles come through the day after the call."
+steps:
+  - title: "Start with a call"
+    body: "Harry or Joe will ring for a free chat of about half an hour, asking which board your child sits, whether micro or macro is the worry, and if it's the essays or the diagrams losing more marks."
+  - title: "Pick from two or three"
+    body: "Next day, a shortlist of two or three Economics tutors who teach that specification. Your child then has a free 15-minute video meeting with whichever one you choose."
+  - title: "Settle into a weekly hour"
+    body: "A lesson every week on Lessonspace, sketching diagrams and planning answers together on screen, with each lesson saved to rewatch. It's £37 an hour to start, and stopping only needs a day or two's notice."
+faqs:
+  - q: "Where can my child take A-Level Economics in Stafford?"
+    a: "Walton High School teaches A-Level Economics, and The Weston Road Academy lists Economics among the subjects its sixth formers can study at another centre in the Stafford Sixth Form Partnership. Course offers can change from year to year, so ask the schools when your child applies. Wherever your child ends up studying it, tell us the board and we'll match a tutor who teaches it."
+  - q: "My child got a good grade in GCSE Business. Will Economics feel similar?"
+    a: "Partly. Some ideas carry over, like demand and costs. But Economics is more theoretical, with diagrams in almost every answer and some maths, such as percentage changes and elasticity calculations. The essays need evaluation that genuinely weighs one effect against another. Most of the adjustment happens in the first term, which is a good time for a tutor to help."
+  - q: "What sort of tutor would we get for Economics?"
+    a: "Normally someone who studied Economics at university, or is studying it now, and occasionally a qualified teacher. Every one has tutored for two years or more and sat an interview with Harry or Joe, and we take on roughly 3% of the people who apply. Harry still teaches it himself, and his name comes up in a few of the reviews below."
+  - q: "My child says Economics is fine and doesn't want a tutor. What should we do?"
+    a: "It's a common reaction, and often it's about the idea of more school rather than the subject. Let your child meet the tutor in the free 15-minute video meeting before deciding anything. Plenty come off that call more open to it than they went in. If they still don't want lessons after one or two, you stop, and you'll only have paid for those."
+reviews:
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Ali|Grandparent|Harry did an amazing job helping my grandson who was struggling with his economics work. Thank you again, Harry, for all your hard work."
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E02, C07
+---

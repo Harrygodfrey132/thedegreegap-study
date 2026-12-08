@@ -1,0 +1,56 @@
+---
+title: "Bury GCSE English Tutors, Greater Manchester | The Degree Gap"
+nav_title: "English"
+description: "Is English Literature the grade that keeps coming back lower? Online GCSE English tutoring for students in Bury, Greater Manchester, by board. From £37."
+layout: "level-subject"
+location: "Bury"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Bury Students"
+hero_lead: "English is two GCSEs, and it's often Literature, with three set texts and a cluster of poems to remember, that comes back lower. We find GCSE English tutors for students in Bury, Greater Manchester who help your child learn the quotations that matter and use them to argue."
+angle_eyebrow: "THE SECOND ENGLISH GRADE"
+angle_heading: "Why GCSE English Literature Matters as Much as Language for Bury Students"
+angle_body_1: "GCSE English gives your child two grades, and in Bury both can matter. Holy Cross College wants a 4 in English Language and English Literature before A-Level English Literature, and a 4 in Literature alongside a 5 in Language for A-Level English Language. Both grades also count towards the average GCSE score it uses for several other courses. Literature is the harder one to keep on top of. The exams are closed book, so your child needs quotations ready for three set texts and a cluster of poems, plus an unseen poem on the day. A lot of lost marks come from essays with too few quotations, or ones that drift away from the question."
+angle_body_2: "So the tutor builds a short bank of quotations with your child for each text, a handful per character and theme, picked because each one can answer several questions. They test it at the start of every lesson, then use it in timed paragraphs on the shared whiteboard, marked against your child's exam board's scheme. Language isn't forgotten. Bury College asks for a 5 in English Language before A-Levels such as Biology, Chemistry or Economics, so the reading questions and the writing task get their turn too."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Quotation cards and notes for GCSE English Literature revision"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, listed as Parent of GCSE Student, wrote on Google: “My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Holy Cross College"
+  - "Bury College"
+  - "St Gabriel's RC High School"
+  - "The Derby High School"
+  - "Bury Church of England High School"
+  - "St Monica's RC High School"
+  - "Bury Grammar School"
+steps_heading: "What happens after you get in touch about GCSE English"
+steps_lead: "If you know which set texts your child is on, tell us, since the tutor will want them from week one. We'll send profiles the day after you've spoken to us."
+steps:
+  - title: "A free half-hour call"
+    body: "Harry or Joe will want to know your child's school and exam board, which texts and poems they're studying, and whether it's Literature or Language that's worrying you more. Bring a recent essay if there's one to hand."
+  - title: "A shortlist the next day"
+    body: "Two or three English tutors' profiles within 24 hours, from people who know your child's board and have taught those texts. Your child gets a free 15-minute video call with your first choice before anything's booked."
+  - title: "An hour a week, online"
+    body: "Weekly lessons on Lessonspace, with paragraphs marked up live on a shared whiteboard and every lesson recorded to watch again. Prices begin at £37 an hour with no contract, and if your child and the tutor don't gel, we'll suggest someone else."
+faqs:
+  - q: "What English grades do Bury colleges ask for?"
+    a: "For A-Levels at Bury College, at least a 4 in English Language, and a 5 in it before courses such as Biology, Chemistry, Physics or Economics. Holy Cross asks for a 4 in English Language and Literature before A-Level English Literature, and a 5 in Language with a 4 in Literature for A-Level English Language. Without a 4 in English Language, your child would keep studying it at college. Requirements change, so check each year."
+  - q: "Why does my child know the books well but still lose marks in the Literature exam?"
+    a: "Usually because knowing a book and quoting it under time pressure are different things. The exams are closed book, so your child has to recall exact words, then say what the writer is doing with them, in a few minutes per paragraph. Keen readers often write long summaries instead. A tutor practises short, quotation-led paragraphs until the habit sticks."
+  - q: "My son is dyslexic. Will GCSE English tutoring still work for him?"
+    a: "Yes. Let us know on the call, and the tutors we suggest will be ones with experience of teaching children with dyslexia. On Lessonspace the tutor can break an essay into small, visual steps on the whiteboard, and every lesson is recorded, so your son can rewatch it instead of taking notes. If he has extra time or a reader in exams, the tutor can practise with that in mind."
+  - q: "How quickly could GCSE English lessons start for my child in Bury?"
+    a: "Often within a week. The call comes first, then two or three profiles within 24 hours, then a free 15-minute video call so your child can meet the tutor. Then you book the first lesson for whenever suits your family. If mocks are close, tell us the date, and the tutor will start with the texts and questions worth the most marks."
+reviews:
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E03, C10
+---

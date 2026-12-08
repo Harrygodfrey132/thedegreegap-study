@@ -1,0 +1,55 @@
+---
+title: "Stafford GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Knows the science but loses marks on six-mark answers? Online GCSE Science tutoring for Stafford students, Combined or Triple, by board. From £37 an hour."
+layout: "level-subject"
+location: "Stafford"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Stafford Students"
+hero_lead: "Your child knows the facts, then a six-mark question asks them to explain a whole process and the answer comes out as a jumble of half-right points. Our GCSE Science tutors for Stafford students teach a quick way to plan those answers before writing."
+angle_eyebrow: "THE SIX-MARK ANSWER"
+angle_heading: "Why Six-Mark Questions Cost Stafford Students So Many GCSE Science Marks"
+angle_body_1: "Most GCSE Science papers include longer questions worth around six marks, and they aren't marked point by point. The examiner reads the whole answer and places it in a level, so correct facts in a muddled order can land lower than your child expects. These questions tend to ask for a sequence, how a vaccine protects you, say, or how crude oil is separated into fractions. Others want an evaluation that ends in a conclusion. Teenagers who revise from flashcards often know every step and still lose the logic that joins them."
+angle_body_2: "So the tutor teaches a short plan: jot the steps in order, link each one with 'so' or 'because', and finish where the question asks you to. Your child practises on real questions from their board, writes on a shared whiteboard and compares each answer with the mark scheme's levels straight away. It pays off at sixteen as well. To take a science at A-Level through the Stafford Sixth Form Partnership, your child needs a 6 in that science or in Combined Science, and King Edward VI and Blessed William Howard want a 6 in Maths before Chemistry."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Laboratory glassware set up for a GCSE Science practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "About GCSE Physics, from Chamarika's Trustpilot review (Parent of GCSE Student): “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8”."
+schools:
+  - "Sir Graham Balfour School"
+  - "King Edward VI High School"
+  - "Blessed William Howard Catholic School"
+  - "The Weston Road Academy"
+  - "Walton High School"
+  - "Stafford Grammar School"
+steps_heading: "Starting GCSE Science lessons, step by step"
+steps_lead: "It helps to know whether your child is doing Combined Science or Triple. We'll send tutor profiles the next day."
+steps:
+  - title: "First, a call"
+    body: "A free 30-minute call with Harry or Joe about the board, the tier, Combined or Triple, and which science is giving your child the most trouble right now."
+  - title: "Then a shortlist"
+    body: "Two or three Science tutors' profiles within 24 hours, each familiar with your child's board and its longer questions. The one you prefer then has a free 15-minute video call with your child."
+  - title: "Then weekly lessons"
+    body: "A weekly hour on Lessonspace, planning long answers on a shared whiteboard, with a replay of each lesson afterwards. Prices start at £37 an hour, with no contract, and we'll swap tutors if the first doesn't suit."
+faqs:
+  - q: "Which GCSE Science grades open up A-Level sciences in Stafford?"
+    a: "For 2027 entry, the four schools in the Stafford Sixth Form Partnership want a grade 6 or higher in the science your child means to continue, or in Combined Science if they didn't sit it separately. King Edward VI's Chemistry course and Blessed William Howard's Chemistry and Physics courses also want a 6 in GCSE Maths. The requirements sit on the partnership's course sheets, so check the latest ones in Year 11."
+  - q: "How much Science work should there be between lessons?"
+    a: "Roughly an hour a week, ideally in two or three short bursts rather than one long evening. The tutor usually sets exam questions on whatever the last lesson covered, with at least one longer answer among them. Past ninety minutes it tends to stop helping. Everything gets marked together when the next lesson begins, so mistakes are caught while they're fresh."
+  - q: "Who would teach my child Science, and how are they chosen?"
+    a: "Graduates, university students and some qualified teachers, each with at least two years of tutoring behind them. Harry or Joe interview every applicant, and roughly 3% make it onto the platform. For Science we also check which sciences a tutor covers, because a Chemistry graduate who teaches all three can suit a Combined Science student, while a child doing Triple might prefer someone who goes deep on the one science that's furthest behind."
+  - q: "How much does GCSE Science tutoring cost for a Stafford family?"
+    a: "Lessons cost from £37 an hour, and you'll know the exact rate before you book. That covers the live lesson, the tutor's preparation and feedback afterwards, and there are no materials fees or joining fee. There's no contract either, so you pay lesson by lesson and can stop whenever you want."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A09, E02, C02
+---

@@ -1,0 +1,55 @@
+---
+title: "Barnsley A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "New to Economics at sixteen, with every paper sat at the end of Year 13? Online A-Level Economics tutoring for Barnsley sixth formers, by exam board. From £37."
+layout: "level-subject"
+location: "Barnsley"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Barnsley Students"
+hero_lead: "Most sixth formers meet Economics for the first time in September, and by the spring the diagrams and new words are piling up. We find A-Level Economics tutors for Barnsley students who build the basics properly first, then the essays that sit on top of them."
+angle_eyebrow: "NEW AT SIXTEEN, EXAMINED AT EIGHTEEN"
+angle_heading: "How a Tutor Helps Barnsley Sixth Formers Who Start Economics From Scratch"
+angle_body_1: "Neither sixth form in Barnsley needs a GCSE in Economics. Barnsley Sixth Form College asks for a 5 in English Language and Maths, and Penistone Grammar for a 5 in Maths plus a 5 in either GCSE Economics or English Language. So plenty of students start from nothing. Then the whole course is examined in one go: at Barnsley Sixth Form College, as three papers of two hours each in the summer of Year 13. The words and diagrams from the first term, elasticity, market failure, aggregate demand, have to be sharp nearly two years later, inside long answers that ask your child to weigh things up."
+angle_body_2: "Lessons begin with the language of the subject. Your child draws each key diagram and explains what moves and why, without notes, until it takes under a minute. Then the tutor builds essays a paragraph at a time: a point, the chain of reasoning behind it, a diagram, and a judgement that depends on something specific. Old topics come back every few weeks on purpose, so Year 12 is still there when the papers arrive. Economics is close to home for us, too. Harry studied it at the LSE and still teaches it."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Supply and demand diagrams on a board, as drawn in A-Level Economics"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander (Parent) on Google: “Degree Gap helped my kid go from Cs to As.” No subjects are named in the review."
+schools:
+  - "Barnsley Sixth Form College"
+  - "Penistone Grammar School"
+  - "Horizon Community College"
+  - "Trinity Academy St Edward's"
+  - "Netherwood Academy"
+  - "Darton Academy"
+steps_heading: "Three steps to weekly A-Level Economics lessons"
+steps_lead: "If there's a marked essay or data question to hand, keep it for the call. Profiles usually land in your inbox the next day."
+steps:
+  - title: "Start with a call"
+    body: "A free call of about 30 minutes with Harry or Joe, covering the sixth form, which half of the course is harder going, and what teachers keep writing on your child's essays."
+  - title: "Choose a tutor"
+    body: "The next day, profiles of two or three tutors who teach your child's Economics board. Your child can talk to your favourite on a free 15-minute video call before anything is booked."
+  - title: "Weekly lessons"
+    body: "An hour a week on Lessonspace, drawing diagrams and planning answers on a shared whiteboard, with every lesson recorded. From £37 an hour, with no contract."
+faqs:
+  - q: "My child never took Economics at GCSE. Can they still do the A-Level in Barnsley?"
+    a: "Yes. Barnsley Sixth Form College asks for a 5 in English Language and Maths, and recommends taking Core Maths alongside. Penistone Grammar's sixth form asks for a 5 in Maths plus a 5 in either GCSE Economics or English Language. So a good English grade matters as much as anything, because the course is full of extended writing. Requirements change, so check the current ones before your child applies."
+  - q: "What should my child be doing on Economics between lessons, and for how long?"
+    a: "About an hour, or a little more, is plenty for most weeks. That's usually one practice question on the lesson's topic, plus a few minutes redrawing the week's diagrams from memory. The next lesson opens with the tutor marking it. Piling on much more tends to help less than you'd think, unless the exams are close."
+  - q: "Who would be teaching my child Economics?"
+    a: "Graduates, university students and some qualified teachers, every one with at least two years of tutoring behind them and an interview with Harry or Joe. About 3% of applicants are accepted. We match the tutor to your child's exam board, since each board sets its long questions in its own way."
+  - q: "Can we keep A-Level Economics tutoring affordable?"
+    a: "Yes. One lesson a week, from £37 an hour, is enough for most sixth formers, and some families add a second only in the weeks before mocks or the final exams. You pay as you go, with no contract. If the gap is one area, like evaluation in essays, a short block of lessons may be all your child needs."
+reviews:
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Ali|Grandparent|Harry did an amazing job helping my grandson who was struggling with his economics work. Thank you again, Harry, for all your hard work."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A09, E02, C04
+---

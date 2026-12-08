@@ -1,0 +1,55 @@
+---
+title: "Widnes A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "At Cronton, A-Level Physics comes with A-Level Maths. Online A-Level Physics tutoring for Widnes students, matched to the board and its papers. From £37."
+layout: "level-subject"
+location: "Widnes"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Widnes Students"
+hero_lead: "For a lot of sixth formers, Physics and Maths come as a pair, and when one wobbles the other tends to follow, from vectors in mechanics to the exponentials in radioactive decay. Our A-Level Physics tutors for Widnes students keep both steady."
+angle_eyebrow: "PHYSICS WITH MATHS ALONGSIDE"
+angle_heading: "Why A-Level Physics and Maths Rise and Fall Together for Widnes Sixth Formers"
+angle_body_1: "At Cronton, A-Level Physics comes with a condition: your child has to take A-Level Maths as well, and needs a 6 in GCSE Maths to start. That makes sense once you see the course. Projectile and circular motion lean on vectors and trigonometry, while capacitors and radioactive decay need exponentials and logarithms. When the Maths course hasn't reached a technique yet, or your child is shaky on it, Physics marks go with it. The course is AQA, examined in three papers in the summer of Year 13."
+angle_body_2: "So the tutor checks both sides in the first lesson. If a Physics topic needs maths your child hasn't met yet, the tutor teaches just enough of it, then gets back to the physics. Problems get drawn out first, with the principle named before any equation. Cronton runs Physics mocks in May of Year 12 and March of Year 13, which gives the plan a natural rhythm. And across the river at Sci-Tech Daresbury, STFC's Daresbury Laboratory works on accelerator science and runs a four-year engineering apprenticeship."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A physics diagram and a calculator for an A-Level Physics problem"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira (A-Level Student) on Google: “increase my grades from an E to a B”. No subject is named."
+schools:
+  - "Cronton Sixth Form College"
+  - "Carmel College"
+  - "Priestley College"
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+steps_heading: "How A-Level Physics lessons get going"
+steps_lead: "If your child's class has picked an option topic, such as astrophysics, tell us which. Two or three profiles follow within a day."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "A free half-hour call where we ask about the board, which year your child is in, the topics that went worst last time and how A-Level Maths is going."
+  - title: "Meet the tutor first"
+    body: "Two or three Physics tutors' profiles reach you within 24 hours, each someone who knows the AQA papers or your child's own board. Fifteen minutes on video with your favourite is free and comes first."
+  - title: "Lessons each week"
+    body: "An hour each week, set-ups sketched and maths worked through on the shared Lessonspace whiteboard, with a replay afterwards. From £37 an hour, and you can stop whenever you want."
+faqs:
+  - q: "Does my Widnes child have to take A-Level Maths with Physics at Cronton?"
+    a: "Yes, at the moment. Cronton asks A-Level Physics students to study A-Level Maths too, with at least a 6 in GCSE Maths and a 6 in Physics, or 6-6 in Combined Science, plus a 5 in English Language. If your child is applying to Carmel or Priestley instead, check their rules, as they can differ. Look at the college's current course pages before applying."
+  - q: "How can I tell whether it's the Physics or the Maths costing my child marks?"
+    a: "Look at a recent marked test together. If the set-up is right and the answer goes wrong in the algebra or the logs, it's the maths. If the working starts from the wrong equation, or the explain questions lose marks, it's the physics. Most children have a bit of both, and a tutor sorts it out in the first lesson, then plans the next few weeks around what they find."
+  - q: "Are the Physics tutors qualified teachers?"
+    a: "A few are. The rest are graduates and undergraduates who sat these papers recently, which helps with today's mark schemes. Every one has tutored for two years or more and met Harry or Joe for an interview before joining, and we'll suggest people who know AQA, or whichever board your child sits."
+  - q: "What if my Widnes child doesn't get on with their Physics tutor?"
+    a: "Say so, and we'll find a different tutor at no charge. It happens now and then, and it's usually about personality rather than ability. Your child will already have met the tutor on a free 15-minute video call, which helps, and since there's no contract, nobody is stuck with an arrangement that isn't working."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E02, C01
+---

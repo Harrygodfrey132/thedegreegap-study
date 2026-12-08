@@ -1,0 +1,56 @@
+---
+title: "Harlow GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Running out of time before the writing task? Online GCSE English tutoring for Harlow students, matched to the board and set texts. From £37 an hour."
+layout: "level-subject"
+location: "Harlow"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Harlow Students"
+hero_lead: "Your child reads well, but the reading questions eat the clock, and the writing task ends up with twenty rushed minutes. Our GCSE English tutors for Harlow students fix the timing and the planning first, so the writing gets the time it's worth."
+angle_eyebrow: "HALF THE MARKS ARE FOR WRITING"
+angle_heading: "Why the Writing Task Decides GCSE English Language for Many Harlow Students"
+angle_body_1: "On AQA's GCSE English Language papers, the writing task in Section B is worth 40 of the 80 marks, exactly as much as all the reading questions before it. Yet it comes last, and a lot of teenagers reach it with the clock nearly gone. The marks then slip in familiar ways: a story with no shape, paragraphs that never quite get going, punctuation that falls apart under pressure. Your child may write perfectly well at home. What's usually missing is time spent coaching the writing as closely as the reading."
+angle_body_2: "So the tutor times every question of a practice paper with your child, then builds a routine: reading answers kept to their time, a few minutes to plan the writing, and a check at the end for full stops and capitals. Writing gets practised in short pieces first, a strong opening or a single paragraph, before whole answers. It matters beyond the exam, too. St Mark's asks every A-Level applicant for at least a 4 in English, and a 5 in both English GCSEs for English Literature, while Sir Frederick Gibberd College lists a 6 for its English A-Levels."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A plan and notes for a GCSE English Language writing task"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "“However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.” From Omo's Google review, about English; Omo is listed as Parent of GCSE Student."
+schools:
+  - "St Mark's West Essex Catholic School"
+  - "Passmores Academy"
+  - "Stewards Academy"
+  - "Burnt Mill Academy"
+  - "Mark Hall Academy"
+  - "Sir Frederick Gibberd College"
+  - "BMAT STEM Academy"
+steps_heading: "How a Harlow family gets from first call to first English lesson"
+steps_lead: "Tell us the board and the set texts if you know them, and we'll send profiles the next day."
+steps:
+  - title: "First, a call"
+    body: "Around half an hour on a free call with Harry or Joe, about the board, the set texts and whether Language or Literature is the bigger worry, since each needs a different kind of help."
+  - title: "Choosing a tutor"
+    body: "Profiles for two or three English tutors arrive within 24 hours, all from people who know your child's board. Your child meets the one you like on a free 15-minute video call, and nothing gets booked until you're happy."
+  - title: "Weekly at home"
+    body: "A lesson each week on Lessonspace, with your child's writing marked up live on the shared whiteboard and a recording to look back on. It's from £37 an hour, with no contract, and you can switch tutor whenever you like."
+faqs:
+  - q: "Which English grades do the sixth forms in Harlow want?"
+    a: "It depends where, and on what your child wants to study. St Mark's currently asks every A-Level applicant for at least a 4 in English and Maths, and for English Literature it wants a 5 in both English GCSEs. Sir Frederick Gibberd College lists a 6 for A-Level English Literature and English Language, and subjects there such as Politics and Film Studies ask for a 6 in an English GCSE. Requirements change each year, so read the current prospectus in Year 10."
+  - q: "Does it matter which board my child sits for GCSE English Language?"
+    a: "For practice, yes. The skills overlap, but each board builds its papers its own way. On AQA, each Language paper splits its marks evenly between reading and writing, while other boards organise their texts and questions differently. We confirm the board on the call and match a tutor who teaches it, so practice papers look like the real thing."
+  - q: "My child has dyslexia. Can a tutor help with GCSE English?"
+    a: "Yes. Mention it on the call and we'll put forward tutors who've taught dyslexic teenagers. On Lessonspace a big task can be split into small steps your child can see on the whiteboard, and a recording of each lesson means nothing hangs on catching it first time. Ask school about access arrangements, like extra time, well ahead of the exams, too."
+  - q: "My teenager insists they're fine at English. Should we push?"
+    a: "That's very common, and pushing hard rarely helps. Most of them are imagining another lesson like the ones at school. A free 15-minute video meeting lets your child see what the tutor is actually like first, and many relax within two or three lessons, because it's one person giving them full attention, with nobody to compare themselves to. If they still hate it after a couple of lessons, you stop."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E03, C07
+---

@@ -1,0 +1,55 @@
+---
+title: "Stafford A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Worried about the first weeks of A-Level Maths? Online A-Level Maths tutoring for Stafford students, from summer prep to Year 13 papers. From £37 an hour."
+layout: "level-subject"
+location: "Stafford"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Stafford Students"
+hero_lead: "The summer after GCSEs is long, and by September plenty of the algebra A-Level Maths takes for granted has gone rusty. Our A-Level Maths tutors for Stafford students make that algebra quick again, so calculus has something to build on."
+angle_eyebrow: "THE WORK BEFORE YEAR 12"
+angle_heading: "Why the First Few Weeks of A-Level Maths Matter So Much for Stafford Students"
+angle_body_1: "Sir Graham Balfour sets new A-Level mathematicians transition work to finish before the course begins, then tests it in the first weeks of the autumn term. It's a sensible idea, because A-Level Maths expects GCSE algebra, surds and completing the square among it, to be there from day one. After a long summer it's often slow, though. A-Level questions expect it to be automatic, because differentiation and logarithms sit on top of it. If the old algebra takes all your child's attention, there's none left for the new work."
+angle_body_2: "In the first lesson the tutor checks that GCSE algebra with a handful of short questions. Anything slow gets ten minutes of practice at the top of each lesson until it's automatic, and the rest of the time goes on whatever your child is being taught now. Boards differ across Stafford: Sir Graham Balfour sits OCR, while The Weston Road Academy and Blessed William Howard sit Pearson Edexcel, so the practice papers match. And if Further Maths is on the cards, Sir Graham Balfour teaches it in roughly three hours a week of enrichment time, and we can find a tutor who knows OCR's version."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Close-up of A-Level Maths algebra worked out on paper"
+angle_stat_from: "E"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna's Google review (listed under Parent of A-Level Student) doesn't name the subjects: “The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.”"
+schools:
+  - "Sir Graham Balfour School"
+  - "The Weston Road Academy"
+  - "Blessed William Howard Catholic School"
+  - "King Edward VI High School"
+  - "Walton High School"
+  - "Stafford Grammar School"
+steps_heading: "Starting A-Level Maths lessons"
+steps_lead: "Lessons can begin in the summer before Year 12 or at any point after. Profiles come through the day after we talk."
+steps:
+  - title: "Start with a call"
+    body: "Harry or Joe rings you for a free chat, usually about 30 minutes, about the exam board, the year group, how Pure is going next to Statistics and Mechanics, and the latest test."
+  - title: "Pick from two or three"
+    body: "Within 24 hours you'll get a shortlist of two or three tutors who teach OCR or Pearson Edexcel, whichever your child sits. Your favourite then has a free 15-minute video meeting with your child."
+  - title: "Settle into a weekly hour"
+    body: "A weekly lesson on Lessonspace, where every step of working goes up on one screen, plus a replay to watch later. Prices start at £37 an hour, there's no contract, and we'll change tutor if the fit's wrong."
+faqs:
+  - q: "Is Further Maths an option for my child in Stafford?"
+    a: "Yes, at Sir Graham Balfour, which lists Further Maths among its courses on the Stafford Sixth Form Partnership's website for 2027. It runs in enrichment time, about three hours a week, taken together with A-Level Maths, and the course sheet asks for at least an 8 in GCSE Maths. It's recommended as a fourth A-Level. If your child is a little short of that, A-Level Maths on its own is still a strong choice."
+  - q: "Is it worth starting A-Level Maths tutoring before Year 12 begins?"
+    a: "It can be, especially if GCSE Maths felt like a stretch or the summer was long. A few lessons in August on algebra and graphs can make the first weeks of Year 12 much calmer. Otherwise, early in Year 12 is the next best time, before a shaky bit of GCSE algebra starts causing trouble in calculus. Year 13 still works, but the lessons become more about exam papers than rebuilding."
+  - q: "What kind of person would be teaching my child A-Level Maths?"
+    a: "It might be a qualified teacher, or a graduate or undergraduate who sat these exams recently, depending on what suits your child. They'll all have two or more years of tutoring and an interview with Harry or Joe behind them, and only around 3% of applicants make it. We match the board as well, since OCR and Pearson Edexcel lay out their papers differently."
+  - q: "How soon could lessons start if the first test goes badly?"
+    a: "Usually within a few days. Book a free call, and two or three tutor profiles follow within 24 hours. Your child meets the one you like on a free 15-minute video call, then the first lesson goes in whenever suits you. Tell us what the test covered, and the tutor will start there."
+reviews:
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A05, E02, C10
+---

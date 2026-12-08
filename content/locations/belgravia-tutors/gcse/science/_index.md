@@ -1,0 +1,56 @@
+---
+title: "Belgravia GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Knows the science but loses marks on the six-mark answers? Online GCSE Science tutoring for Belgravia students, Combined, Triple or iGCSE. From £37 an hour."
+layout: "level-subject"
+location: "Belgravia"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Belgravia Students"
+hero_lead: "Your child knows the facts, and the six-mark answer still comes back with two marks and 'needs more explanation'. Our GCSE Science tutors for Belgravia students show how to join those facts into the chain an examiner is looking for."
+angle_eyebrow: "TWO MARKS OUT OF SIX"
+angle_heading: "Why the Six-Mark Questions Hold Back Belgravia Students in GCSE Science"
+angle_body_1: "On AQA's Science papers, the six-mark questions are marked in levels rather than by counting facts. Six true statements in a row tend to stay in the bottom level, because the top level wants them linked: this happens, which causes that, so the result is the next thing. 'Compare' needs both sides in every sentence, and 'evaluate' needs a judgement at the end. Questions about required practicals have their own trap, since the steps must come in an order someone could actually follow in a lab."
+angle_body_2: "The tutor slows the long answers right down. Your child plans in three or four bullet points on the shared whiteboard, links them with 'because' and 'so', then marks the answer against the board's own scheme with the tutor. After a few weeks the plan takes thirty seconds. It pays off whatever your child is aiming for. A child heading for a 5 often gains most on exactly these questions, and at sixteen Harris Westminster asks for a 7 in each subject taken at A-Level."
+angle_image: "/images/human-anatomy-model.jpg"
+angle_image_alt: "An anatomy model beside notes for a six-mark GCSE Biology answer"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From a Trustpilot review by Chamarika, listed as Parent of GCSE Student: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Westminster School"
+  - "St Paul's Girls' School"
+  - "Francis Holland Sloane Square"
+  - "The Grey Coat Hospital"
+  - "Pimlico Academy"
+  - "Westminster City School"
+  - "London Park School Mayfair"
+steps_heading: "How GCSE Science lessons are set up"
+steps_lead: "Say whether your child sits Combined Science, the three separate sciences or iGCSEs. You'll see profiles within 24 hours of the call."
+steps:
+  - title: "A free call to begin"
+    body: "Half an hour with Harry or Joe covering the board, Higher or Foundation, and the science that feels shakiest. If you can, share a marked paper with some long answers on it."
+  - title: "Profiles to choose from"
+    body: "Profiles for two or three tutors arrive within 24 hours, each picked for your child's board and for the science that needs the most work. First, though, your child has a free 15-minute video call with your favourite."
+  - title: "A lesson every week"
+    body: "Weekly hour-long lessons on Lessonspace, where long answers get planned and marked side by side on screen and each lesson is saved for later. £37 an hour to start, no contract, and a new tutor if the fit is wrong."
+faqs:
+  - q: "Which Science grades do sixth forms near Belgravia ask for?"
+    a: "It depends on the sixth form and the A-Levels your child wants. Harris Westminster asks for a 7 in each subject taken at A-Level, and students there taking two or three sciences must also take A-Level Maths or Core Maths. Westminster City School says most of its A-Levels need a 6 or 7 in that subject or a related one, and the Grey Coat Hospital publishes its own subject grades. Check each list in Year 10."
+  - q: "Can the same tutor teach all three sciences?"
+    a: "Sometimes. Plenty of tutors teach all three at GCSE, which suits Combined Science and keeps things simple. If your child takes the separate sciences and one is well behind the others, a tutor who concentrates on that subject is often the better choice. Some families have one tutor for Physics and Chemistry and another for Biology. We'll suggest what fits once we know where the marks are going."
+  - q: "Who are the Science tutors: teachers, graduates or students?"
+    a: "All three, and we pick between them with your child in mind. Some are qualified science teachers, others are graduates or current students who sat these papers recently and know the mark schemes well. All of them have at least two years of tutoring experience and have been interviewed by Harry or Joe. You'll see each tutor's background on their profile before your child meets them."
+  - q: "Can GCSE Science lessons carry on over half-term if we're away from Belgravia?"
+    a: "Yes. Because lessons are online, they happen wherever your child is, and the holidays are often when there's time to go back over a whole topic properly. Some families add a few extra lessons over the Easter of Year 11. Others pause for the summer. You and the tutor settle the times between you, and you're only charged for lessons that actually happen."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Anders|iGCSE Student|I reached out to The Degree Gap to get some help to prepare for my iGCSE exams and was very impressed by their tutors and professionalism!"
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A13, E02, C05
+---

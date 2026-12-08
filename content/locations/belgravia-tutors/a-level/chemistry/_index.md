@@ -1,0 +1,56 @@
+---
+title: "Belgravia A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Year 12 topics coming back to bite in Year 13? Online A-Level Chemistry tutoring for Belgravia sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Belgravia"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Belgravia Students"
+hero_lead: "Your child revises the Year 13 topics hard, then the final paper asks about something from the first month of Year 12. Our A-Level Chemistry tutors for Belgravia students keep every topic fresh, since the exam can join any two together."
+angle_eyebrow: "ANY TOPIC, ANY QUESTION"
+angle_heading: "Why Joined-Up Questions Catch Out Belgravia Sixth Formers in A-Level Chemistry"
+angle_body_1: "OCR's Chemistry A, taught at the Grey Coat Hospital, ends with Unified Chemistry: a 70-mark paper, just over a quarter of the grade, where any of the six modules can appear, often in the same question. One might start with a titration, ask for the structure of an organic product, then want an enthalpy change from data. Sixth formers who revised a topic at a time find this hard, because those topics never sat side by side in their notes. Practical techniques get tested in writing as well."
+angle_body_2: "The fix is to mix topics from early in Year 12 rather than leaving it until Easter. Each lesson opens with a short question on older material, moles one week and bonding the next, and every few weeks your child tries a mixed question on the shared whiteboard against the clock. Most medicine and pharmacy degrees ask for A-Level Chemistry, and Imperial College London, one Tube stop from Sloane Square at South Kensington, is where plenty of chemists and chemical engineers start out."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker beside a periodic table, for a mixed A-Level Chemistry question"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna's Google review, listed under Parent of A-Level Student: “The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.” The subjects aren't named."
+schools:
+  - "The Grey Coat Hospital"
+  - "Harris Westminster Sixth Form"
+  - "Westminster School"
+  - "Westminster City School"
+  - "Pimlico Academy"
+  - "St Paul's Girls' School"
+  - "Francis Holland Sloane Square"
+steps_heading: "How A-Level Chemistry tutoring begins"
+steps_lead: "A recent mock with a long mixed question on it tells us most. Profiles for two or three tutors land the day after we talk."
+steps:
+  - title: "Talk to us first"
+    body: "A free half hour with Harry or Joe. We'll want the board and year group, the branch of chemistry that feels weakest, and whether medicine, pharmacy or another science is the plan."
+  - title: "Pick from a shortlist"
+    body: "Within a day you'll have profiles for two or three Chemistry tutors who teach your child's specification. Your child has a free 15-minute video call with your pick before you commit to anything."
+  - title: "Lessons each week"
+    body: "A weekly hour on Lessonspace, drawing mechanisms and setting out calculations where both of them can see, with a recording saved after each lesson. From £37 an hour, no contract, and stopping is as simple as telling us."
+faqs:
+  - q: "Is A-Level Chemistry essential for medicine at a London university?"
+    a: "For most medical schools, yes, and the grade matters as much as the subject. King's College London's typical offer for Medicine is A*AA for 2027 entry, and most medical schools also ask for the UCAT, an admissions test sat in the summer after Year 12. Each school publishes its own subject list, so check the ones your child likes early in Year 12, before predicted grades are written."
+  - q: "My child's sixth form near Belgravia uses a different board. Is there still a Chemistry paper that mixes everything?"
+    a: "Yes, in some form. OCR's Chemistry A, which the Grey Coat Hospital teaches, has Unified Chemistry. AQA's third paper can test any content and any practical skill, and Edexcel's third paper, General and Practical Principles in Chemistry, covers the whole course too. So older topics need to stay fresh on every board. We check your child's board on the call and match a tutor who teaches it."
+  - q: "My child has ADHD, and long revision sessions don't work. Will Chemistry tutoring be any different?"
+    a: "Often, yes. Tell us on the call and we'll suggest tutors who've worked with children who find long sessions hard. Lessons can be broken into short pieces on the whiteboard, one calculation at a time, with a change of task every 15 minutes or so. Every lesson is recorded as well, so nothing depends on remembering it all the first time."
+  - q: "Is a Chemistry tutor worth it for a Belgravia sixth former already predicted a B?"
+    a: "It depends on what the B is for. If the offer your child wants needs an A or an A*, a few weeks on the questions costing the most marks can be the difference, and that's usually clear from one marked paper. If a B is enough for the plan, you may not need us, and we'll say so on the call. Lessons cost from £37 an hour, with nothing signed."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A02, E03, C03
+---

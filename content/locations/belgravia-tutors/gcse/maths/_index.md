@@ -1,0 +1,56 @@
+---
+title: "Belgravia GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Stuck when a Maths question doesn't say which topic it is? Online GCSE Maths tutoring for Belgravia students, matched to board and tier. From £37 an hour."
+layout: "level-subject"
+location: "Belgravia"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Belgravia Students"
+hero_lead: "Your child can do every topic when the worksheet says which one it is, then freezes on an exam question that doesn't. The GCSE Maths tutors we suggest for Belgravia students show your child how to start a problem nobody has labelled."
+angle_eyebrow: "THE QUESTION WITHOUT A LABEL"
+angle_heading: "Why Unlabelled Problems Cost Belgravia Students GCSE Maths Marks"
+angle_body_1: "In class, Maths usually arrives a topic at a time: a fortnight of simultaneous equations, then a week of circle theorems. The exam mixes it all up. Near the back of each Higher paper, one question might need Pythagoras, then an equation, then an area, with no hint about the order. Others begin 'show that', so the answer is already printed and every mark sits in the steps. A teenager who is sound on each topic can drop a lot of marks here, and it looks like carelessness when the real trouble is not knowing where to begin."
+angle_body_2: "From early on, the tutor brings in mixed questions from your child's own board and asks the same two things before any working: what do we know, and what are we trying to find? Your child says a first step out loud on the shared whiteboard and tries it before the tutor steps in. The grade matters at sixteen. The Grey Coat Hospital's general entry includes a 5 in Maths, Westminster City School says most A-Levels ask for a 6 or 7 in the subject, and Harris Westminster wants an 8 or 9 before Further Maths."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Algebra and geometry worked through for a mixed GCSE Maths problem"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "No review gives both grades in Maths, so this one is Physics. “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.” Chamarika, Parent of GCSE Student, on Trustpilot."
+schools:
+  - "Westminster School"
+  - "St Paul's Girls' School"
+  - "Francis Holland Sloane Square"
+  - "The Grey Coat Hospital"
+  - "Pimlico Academy"
+  - "Westminster City School"
+  - "London Park School Mayfair"
+steps_heading: "How GCSE Maths lessons get going"
+steps_lead: "Mention Higher or Foundation, and the date of the next mock or entrance paper. Expect two or three tutor profiles by the following day."
+steps:
+  - title: "First, a free call"
+    body: "Harry or Joe will want to know the school, the board and the tier, and which kind of question keeps going wrong. A recent marked paper on the table makes that half hour far more useful."
+  - title: "Then a shortlist"
+    body: "A day later you'll have two or three Maths profiles matched to that board and tier. Before anything's booked, your child meets the tutor you like best on a free 15-minute video call."
+  - title: "Then weekly lessons"
+    body: "Lessonspace puts your child's working on screen as they write it, so the tutor sees exactly where a question turns, and every lesson can be replayed. From £37 an hour, nothing to sign, and a different tutor if they don't click."
+faqs:
+  - q: "How high does the GCSE Maths grade need to be for A-Level Maths at a sixth form near Belgravia?"
+    a: "Higher than for most subjects, and it varies. Harris Westminster asks for at least a 7 in every subject taken at A-Level, and an 8 or 9 in Maths for Further Maths. Westminster City School says most of its A-Levels want a 6 or 7 in the subject, and Westminster's 16+ offers ask for 8s or 9s in the A-Level subjects. Figures move from year to year, so check the current prospectus."
+  - q: "How can I tell whether it's the Maths or the problem-solving that's losing marks?"
+    a: "Look at where the marks go on a recent Higher paper. If the early, single-topic questions are mostly right and the long ones near the end are blank or abandoned after a line, it's problem-solving. If mistakes are scattered across every part, there are gaps in the topics themselves. Often it's a bit of both, and a tutor can sort out which is which in one lesson."
+  - q: "How do you check a tutor can teach problem-solving, not only methods?"
+    a: "Harry or Joe interview every applicant, and part of it is explaining a question out loud under a bit of pressure, the way they would with your child. Applicants also sit a subject test, and we follow up their references. Around 3% are accepted, and every one has tutored for two years or more. Board and tier come into the match after that."
+  - q: "Our child in Belgravia insists they're fine at Maths and won't hear of a tutor. What then?"
+    a: "That's common, especially from a child who has always been good at it. The free 15-minute video call helps, because your child can see the tutor isn't a teacher in disguise. Some agree to try two or three lessons. If they still don't want it after that, stop, and there's nothing more to pay. Now and then a child asks to start again a few weeks later."
+reviews:
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E01, C07
+---

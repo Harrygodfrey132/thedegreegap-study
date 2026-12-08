@@ -1,0 +1,56 @@
+---
+title: "Belgravia GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Does your child run out of time on the English paper? Online GCSE English tutoring for Belgravia students, with timed practice on their own board. From £37."
+layout: "level-subject"
+location: "Belgravia"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Belgravia Students"
+hero_lead: "Your child writes well, and the last answer on the English paper is still half a page because the clock ran out. Our GCSE English tutors for Belgravia students teach timing as seriously as the reading and the writing."
+angle_eyebrow: "WHEN THE CLOCK WINS"
+angle_heading: "Why Running Out of Time Costs Belgravia Students GCSE English Marks"
+angle_body_1: "Each of AQA's English Language papers lasts an hour and 45 minutes, and the writing task at the end is worth half the marks. Plenty of capable teenagers spend too long on the reading, especially the 20-mark evaluation question on Paper 1, then rush the piece of writing worth 40. Literature has its own squeeze: two hours 15 minutes for Paper 2, with an unseen poem waiting at the end. And if your child types most of their schoolwork, writing by hand for that long is tiring in a way they've rarely practised."
+angle_body_2: "So the tutor times everything from the first lesson. Your child learns a plan for each paper, minute by minute, then answers single questions against the clock on the shared whiteboard before moving on to whole papers. The 40-mark writing task gets its own drill: a plan in five minutes, every time, because a plan is what holds a hurried answer together. The grade matters beyond English, too. Harris Westminster asks for a 7 in an essay-based subject before any humanities A-Level, and the Grey Coat Hospital and Pimlico Academy both want at least a 5 in English for general entry."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Handwritten essay notes with a timing plan for a GCSE English paper"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "“However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.” That's from Omo's Google review, listed under Parent of GCSE Student, and the subject was English."
+schools:
+  - "Francis Holland Sloane Square"
+  - "Westminster School"
+  - "St Paul's Girls' School"
+  - "The Grey Coat Hospital"
+  - "Pimlico Academy"
+  - "Westminster City School"
+  - "London Park School Mayfair"
+steps_heading: "Three steps to a weekly GCSE English lesson"
+steps_lead: "Tell us the board, the set texts and any exam arrangements such as extra time. Profiles usually follow within a day."
+steps:
+  - title: "A free call"
+    body: "Harry or Joe will talk to you for half an hour or so about the board, the set texts, Language against Literature, and how the last timed essay went."
+  - title: "A shortlist"
+    body: "Within a day, profiles for two or three English tutors who teach that board. Your child tries a 15-minute video meeting with your favourite, at no cost, and only then do you decide."
+  - title: "Lessons that run to time"
+    body: "One timed hour a week on Lessonspace, with essays drafted and marked on the same whiteboard and each lesson saved to replay. It's £37 an hour to start, there's no contract, and you can swap tutors if the first one isn't right."
+faqs:
+  - q: "Which sixth forms around Belgravia look at the English GCSE grade?"
+    a: "Most of them, one way or another. The Grey Coat Hospital's general entry is five grade 5s including English Language and Maths, and Pimlico Academy also asks for a 5 in English. Harris Westminster wants at least a 5 in English Language, plus a 7 in an essay-based subject before any humanities A-Level, and Westminster's 16+ offers depend on strong GCSE or iGCSE grades. Requirements change, so check each school's current list in Year 10."
+  - q: "How can I tell if timing is what's costing my child English marks?"
+    a: "Look at a marked mock from the end backwards. If the last answer is short, unplanned or unfinished while earlier ones run long, timing is the likely cause. Compare the two halves of a Language paper too: on AQA, reading and writing are worth 40 marks each, so an hour on reading and a rushed 20 minutes of writing costs far more than it saves. A tutor can usually confirm it in the first lesson."
+  - q: "My child has dyslexia and writes slowly. Can English tutoring help with that?"
+    a: "Yes. Tell us on the call and we'll suggest tutors who have worked with dyslexic children before. The tutor can teach shorter, sharper plans, so less has to be held in your child's head while writing, and practise with whatever access arrangements the school has in place, such as extra time or a word processor. The shared whiteboard keeps the plan in view, and every lesson can be replayed."
+  - q: "With the mocks close, could our child in Belgravia have a short block of English lessons rather than a whole year?"
+    a: "Yes, and for a timing problem that often works well. Six to eight weekly lessons on one paper, with a timed question in each, gives your child time to change how they use the hour and 45 minutes. Lessons are from £37 an hour, there's no contract, and you can carry on afterwards or stop. We'll suggest what makes sense once we've heard where things stand."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E03, C04
+---

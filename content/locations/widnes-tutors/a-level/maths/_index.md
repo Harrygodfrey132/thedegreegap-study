@@ -1,0 +1,55 @@
+---
+title: "Widnes A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is the pure maths where your child's marks keep going? Online A-Level Maths tutoring for Widnes students, at Cronton or elsewhere, by board. From £37 an hour."
+layout: "level-subject"
+location: "Widnes"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Widnes Students"
+hero_lead: "Your child enjoys the statistics or the mechanics, but pure maths carries about two-thirds of the marks, and that's where theirs keep going. Our A-Level Maths tutors for Widnes students make the pure side quicker and surer, starting with the algebra."
+angle_eyebrow: "TWO-THIRDS OF THE MARKS"
+angle_heading: "Pure Maths Runs Through Every A-Level Paper for Widnes Sixth Formers"
+angle_body_1: "Cronton teaches AQA A-Level Maths: three two-hour papers at the end of Year 13, with pure maths on all of them. Paper 1 is pure on its own, Paper 2 adds mechanics and Paper 3 adds statistics. So a slow spot in the pure, such as the laws of logarithms or differentiating a product, costs marks three times over. And A-Level questions rarely tell your child which method to use, which is a big change from GCSE. Deciding how to start is where a lot of Year 12s freeze."
+angle_body_2: "In the first lesson, the tutor gives your child five or six short pure questions and watches how they go about them. Whatever's slow gets ten minutes at the start of every lesson after that, until it's automatic, and the rest of the time follows the class. New-looking problems are worked through out loud, so your child practises starting a question rather than staring at it. Cronton also asks A-Level Physics students to take A-Level Maths, so if your child does both, the tutor can link the mechanics on Paper 2 to what comes up in Physics."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Pure maths working for an A-Level Maths question"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, listed as Parent, wrote on Google that Degree Gap “helped my kid go from Cs to As”. The review doesn't name the subjects."
+schools:
+  - "Cronton Sixth Form College"
+  - "Carmel College"
+  - "Priestley College"
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+steps_heading: "How A-Level Maths lessons get going"
+steps_lead: "If Further Maths or A-Level Physics is in the mix, mention it on the call. A shortlist follows within 24 hours."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "It's a free call, half an hour or so, covering the board, which year your child is in, how the pure compares with the applied papers and what the last test said."
+  - title: "Meet the tutor first"
+    body: "You'll have two or three Maths tutors to choose between within 24 hours, all familiar with your child's specification. Fifteen minutes on video with the one you like costs nothing and comes before any booking."
+  - title: "Lessons each week"
+    body: "Each lesson is an hour on Lessonspace, with all the working on one shared screen and a replay saved. From £37 an hour, nothing to sign, and switching tutor is free."
+faqs:
+  - q: "What does Cronton ask for before A-Level Maths or Further Maths?"
+    a: "At the moment, at least a 6 in GCSE Maths and a 5 in English Language for A-Level Maths, and a 7 in Maths for Further Maths, on top of the usual three 5s and two 4s. Both are AQA courses there. If your child is hovering around a 6, a few months on the hardest Higher topics in Year 11 can help them get there. Check the college's website, as requirements change."
+  - q: "Can the same tutor help my Widnes child with A-Level Maths and Physics?"
+    a: "Sometimes, yes. Some tutors teach both, and the subjects overlap a lot in mechanics, so one person can join the dots between them. If the weaker subject needs a lot of time, two tutors may work better, each on their own board. We'll talk it through on the call and suggest whichever fits your child."
+  - q: "How are the A-Level Maths tutors picked?"
+    a: "Each applicant sits a subject test and talks it through with Harry or Joe in an interview, and we chase up their references. Roughly 3% of applicants are accepted, all with two years' tutoring or more. For A-Level Maths we also want someone who can explain why a method works, as well as how to use it."
+  - q: "Can we add extra Maths lessons before the Year 13 mocks without paying for a whole year?"
+    a: "Yes. There's no contract, so you can book one lesson a week for most of the year and add a second for the few weeks before the mocks. You pay lesson by lesson, from £37 an hour, and the rate is agreed before you book. Some families only want a short block on one weak topic, which is fine too."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A13, E01, C04
+---

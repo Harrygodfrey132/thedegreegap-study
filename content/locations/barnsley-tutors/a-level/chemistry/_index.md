@@ -1,0 +1,55 @@
+---
+title: "Barnsley A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Year 13 Chemistry wobbling because Year 12 never quite settled? Online A-Level Chemistry tutoring for Barnsley sixth formers, by exam board. From £37 an hour."
+layout: "level-subject"
+location: "Barnsley"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Barnsley Students"
+hero_lead: "Your child is working hard on this term's Chemistry, but the marks keep going on questions that lean on moles and bonding from the very first term. We find A-Level Chemistry tutors for Barnsley students who make those foundations secure, then build the harder topics on top."
+angle_eyebrow: "THE FIRST TERM COMES BACK"
+angle_heading: "Why Year 12 Foundations Decide A-Level Chemistry for Barnsley Sixth Formers"
+angle_body_1: "A-Level Chemistry is examined at the end of Year 13, but most of it rests on what your child met in the first few months: amount of substance, bonding and the shapes it produces, energy changes. At Barnsley Sixth Form College, two of the course's six modules are practical skills and the foundations of chemistry, and the other four lean on them. If moles or bonding stay shaky, equilibria, pH and organic synthesis feel impossible later, because every question quietly calls on them. Your child can be working hard on Year 13 content while the marks leak out through Year 12."
+angle_body_2: "The tutor checks the foundations first, with a short set of questions drawn from those early topics, then rebuilds whatever wobbles alongside the current work. Calculations get one fixed layout, with units on every line. That matters here, because Barnsley Sixth Form College asks for a 6 in GCSE Maths before Chemistry and Penistone Grammar for a 5. Organic chemistry gets its turn once the basics hold, one mechanism at a time. Chemistry is usually required for medicine and pharmacy, so a slipping grade can narrow your child's options faster than it seems."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker beside a periodic table, ready for an A-Level Chemistry calculation"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira's Google review puts it simply: “Has definitely helped me increase my grades from an E to a B”. Keira is listed as A-Level Student, and the review doesn't say which subject."
+schools:
+  - "Barnsley Sixth Form College"
+  - "Penistone Grammar School"
+  - "Kirk Balk Academy"
+  - "Outwood Academy Shafton"
+  - "Horizon Community College"
+  - "Darton Academy"
+steps_heading: "Getting A-Level Chemistry lessons going"
+steps_lead: "Dig out the last marked Chemistry test before the call if you can. We'll have tutor profiles with you by the following day."
+steps:
+  - title: "First, a free call"
+    body: "Half an hour or so with Harry or Joe. We'll ask which topics went worst in the last test, how your child copes with the calculations, and what they hope to study after Year 13."
+  - title: "Then a shortlist"
+    body: "By the next day you'll have a shortlist of two or three tutors who know your child's Chemistry specification. Nothing gets paid until your child has spoken to one of them on a free 15-minute video call."
+  - title: "Weekly lessons from there"
+    body: "Weekly hour-long lessons on Lessonspace, where each calculation goes up on the whiteboard one step at a time and the whole lesson can be replayed. Lessons begin at £37 an hour, and your child is free to stop in any week."
+faqs:
+  - q: "Can A-Level Chemistry really be tutored online from home in Barnsley?"
+    a: "Yes. Most of what costs Chemistry marks happens on paper, in calculations and written explanations. On Lessonspace your child and the tutor write on the same whiteboard, so the tutor can watch a calculation unfold and stop it at the step that goes wrong. Practical work stays at school, where the Practical Endorsement is assessed by teachers, but the written questions about practicals are easy to practise online. Your child stays at home, and every lesson is recorded."
+  - q: "How long are A-Level Chemistry lessons?"
+    a: "Most are an hour. Some Year 12 and 13 students prefer 90 minutes, which leaves time for a full long question after the teaching, and a few like shorter, more frequent lessons in the run-up to exams. We'll settle on a length during the call, and it's easy to change later."
+  - q: "What credentials does The Degree Gap have?"
+    a: "We were voted GCSE Tutoring Specialists of the Year by the Prestige Awards, in 2025 and in 2026. Every tutor on the platform has sat an interview with Harry or Joe, and about 3% of the people who apply make it through. Plenty of those tutors teach A-Level as well as GCSE, and we match your child with someone who knows their exact Chemistry course."
+  - q: "What if my child and the Chemistry tutor don't get on?"
+    a: "Then we change the tutor. Just say so, to us rather than to them if that's easier, and we'll send new profiles within a day. Some teenagers click with the first person they meet and some need a second try. Neither is a problem, and there's no charge for switching."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Serena|Student|Malvina is a very intuitive and superb teacher. She listened acutely to my specific concerns and bolstered my confidence in answering the questions. She taught me how to think critically and helped me through this highly demanding and complex course.\nI will happily recomend her without a second thought!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G03, A15, E04, C01
+---

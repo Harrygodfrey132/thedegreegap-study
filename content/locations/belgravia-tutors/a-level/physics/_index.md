@@ -1,0 +1,56 @@
+---
+title: "Belgravia A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Uncertainties and log graphs costing your child Physics marks? Online A-Level Physics tutoring for Belgravia sixth formers, by board. From £37 an hour."
+layout: "level-subject"
+location: "Belgravia"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Belgravia Students"
+hero_lead: "Your child can handle fields and circuits, then loses marks on a question about an experiment's uncertainties or a log graph. The A-Level Physics tutors we suggest for Belgravia students treat those questions as a topic in their own right."
+angle_eyebrow: "THE MARKS IN THE PRACTICAL QUESTIONS"
+angle_heading: "Why Practical-Skills Questions Cost Belgravia Sixth Formers A-Level Physics Marks"
+angle_body_1: "OCR's Physics A, which the Grey Coat Hospital teaches, tests practical skills in every paper, including Unified Physics, the 70-mark paper that can draw on any module. So your child meets questions about experiments they did months ago: percentage uncertainties combined correctly, error bars, a worst-fit line for the uncertainty in a gradient, a log graph turned into a straight line to find a power. Each of these gets easy with practice, and most sixth formers simply practise them far less than fields or circuits."
+angle_body_2: "In lessons, practical skills get a regular slot. Your child works through real data on the shared whiteboard, finds the uncertainty, plots the graph and explains what the gradient means, with each step checked against the board's mark scheme. It's maths-heavy work, which is one reason Harris Westminster asks anyone taking two or three sciences to take A-Level Maths or Core Maths as well. Physics and engineering degrees build on it from the first term."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A calculator and a ray diagram, for A-Level Physics data analysis"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "“managing to turn E and U grades into 3 C grades”, says Joanna's Google review. She's listed as Parent of A-Level Student, and the subjects aren't named."
+schools:
+  - "The Grey Coat Hospital"
+  - "Harris Westminster Sixth Form"
+  - "Westminster School"
+  - "Westminster City School"
+  - "Pimlico Academy"
+  - "St Paul's Girls' School"
+  - "Francis Holland Sloane Square"
+steps_heading: "What happens before the first Physics lesson"
+steps_lead: "A marked test with a practical question on it helps most. Tutor profiles reach you within a day of the call."
+steps:
+  - title: "A short free call"
+    body: "Around 30 minutes with Harry or Joe on the board, Year 12 or 13, what the last test showed, and whether A-Level Maths sits alongside Physics."
+  - title: "Profiles within a day"
+    body: "Two or three Physics tutors who know your child's specification, sent within 24 hours. A free 15-minute video meeting with your favourite comes before any payment."
+  - title: "Weekly lessons online"
+    body: "Once a week on Lessonspace, graphs get plotted and uncertainties worked through where both of them can see, and every lesson is saved to rewatch. Lessons cost from £37 an hour, and your child can stop in any week."
+faqs:
+  - q: "Do sixth forms near Belgravia expect A-Level Maths alongside Physics?"
+    a: "Some do. Harris Westminster asks anyone taking two or three sciences to take A-Level Maths or Core Maths too, and it wants at least a 7 in each subject studied at A-Level. Physics leans hard on maths wherever your child studies it, so if they aren't taking A-Level Maths, the tutor makes sure logarithms and rearranging equations are secure before the harder topics."
+  - q: "How can I tell if practical skills are where my child is losing Physics marks?"
+    a: "Go through a marked paper and circle every question that mentions uncertainty, a graph, an improvement to an experiment or a source of error. If those marks are going while the calculations elsewhere are mostly right, practical skills are the gap. It's a common pattern, partly because these questions feel less like 'real' physics. A tutor can usually see it within one lesson."
+  - q: "How do you check a Physics tutor can teach the practical side well?"
+    a: "Applicants take a subject test, then explain a question out loud to Harry or Joe as if your child were listening, and their references are checked. Roughly 3% are taken on, all with two or more years of tutoring. We also match on your child's board, since OCR, AQA and Edexcel set out their practical questions in their own ways."
+  - q: "If we get in touch today, how soon could our child in Belgravia start A-Level Physics lessons?"
+    a: "Often within the week. Profiles come the day after the free call, your child meets your favourite on a free 15-minute video call, and the first lesson goes in whenever suits you. Give us the exam dates and the opening lessons will go on the topics worth most. Lessons cost from £37 an hour."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E01, C10
+---

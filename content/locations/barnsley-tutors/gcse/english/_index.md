@@ -1,0 +1,56 @@
+---
+title: "Barnsley GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Hoping to start Psychology or Law at sixth form? It needs a 5 in English Language. Online GCSE English tutoring for Barnsley students, by exam board. From £37."
+layout: "level-subject"
+location: "Barnsley"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Barnsley Students"
+hero_lead: "Your child has their heart set on Psychology or Criminology next year, and the first line of the entry requirements asks for a 5 in English Language. We find GCSE English tutors for Barnsley students who work on the writing and reading questions where that grade gets decided."
+angle_eyebrow: "THE GRADE BEHIND THE NEW SUBJECTS"
+angle_heading: "Why English Language Opens the New A-Levels for Barnsley Students"
+angle_body_1: "Psychology, Criminology and Politics aren't GCSE subjects, so Penistone Grammar's sixth form looks at English Language instead and asks for a 5. Sociology and Economics there will take a 5 in English Language in place of a GCSE in the subject. Barnsley Sixth Form College wants a 5 in English Language for every A-Level it runs. So the Language GCSE counts for more than most families expect. Its marks fall in two places. Half come from two writing tasks, and much of the rest from reading questions that ask your child to judge or compare a writer's choices rather than simply spot them."
+angle_body_2: "The tutor starts with one timed writing task and one reading answer from a recent mock, marked against your child's board. For writing, the work is usually planning: two minutes on a shape before the first sentence, then paragraphs that open differently and vary in length. For reading, it's saying what a writer does with a single word, then why it works on the reader. Literature gets its turn too, with a short list of quotations that fit several questions, because the exams are closed book. If English Language and Literature is the A-Level in mind, Barnsley Sixth Form College asks for a 5 in both GCSEs."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Highlighted notes and a planned paragraph for a GCSE English Language writing task"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, Parent of GCSE Student, wrote on Google: “However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons.”"
+schools:
+  - "Trinity Academy St Edward's"
+  - "Penistone Grammar School"
+  - "Holy Trinity Catholic and Church of England School"
+  - "Horizon Community College"
+  - "Outwood Academy Carlton"
+  - "Barnsley Academy"
+  - "Netherwood Academy"
+steps_heading: "How weekly GCSE English lessons get going"
+steps_lead: "It helps to know the set texts, and whether Language or Literature worries you more. Expect profiles the day after the call."
+steps:
+  - title: "We start with a chat"
+    body: "Half an hour on the phone with Harry or Joe, free of charge. Tell us the novel and play your child is studying, and whether the reading or the writing questions worry you more."
+  - title: "Choose from a shortlist"
+    body: "Within a day you'll see two or three profiles from tutors who know your child's board and set texts. Nothing is booked until your child has met your favourite on a free 15-minute video call."
+  - title: "Then one lesson a week"
+    body: "Weekly lessons on Lessonspace, where the tutor marks your child's paragraphs as they're written and every session is saved to watch again. From £37 an hour, no contract, and a different tutor any time the fit is wrong."
+faqs:
+  - q: "Which A-Levels in Barnsley need a 5 in English Language?"
+    a: "At Barnsley Sixth Form College, all of them: a 5 in English Language is part of the entry for every A-Level, along with a 5 in Maths. Penistone Grammar's sixth form asks for the same two 5s as a minimum, then uses English Language as the gateway for Psychology, Criminology and Politics, which nobody takes at GCSE. English Language and Literature at Barnsley Sixth Form College asks for a 5 in both English GCSEs. Check the current requirements before your child applies."
+  - q: "How can I tell which English questions are costing my child marks?"
+    a: "Ask for the marked mock and look at the marks question by question, not just the grade. They usually go in one of two places: the long writing task, often rushed in the last few minutes, or the reading questions that ask your child to evaluate or compare. A low writing total is usually about planning and time. A low reading total usually means your child is saying what happens instead of how the writer makes it work. The tutor does exactly this in the first lesson."
+  - q: "My child is dyslexic. Can an English tutor still help?"
+    a: "Yes. Mention it on the call, and the tutors we put forward will be ones who've taught dyslexic teenagers before. On Lessonspace the tutor can break a writing task into short steps on the whiteboard and use colour to show how a paragraph is built. Every lesson is recorded, so your child can replay an explanation rather than trying to hold it all in their head first time. It's worth asking school about exam access arrangements, such as extra time, too."
+  - q: "My child won't hear of a tutor. Is there any point pushing?"
+    a: "A little, gently. Most teenagers who refuse are refusing an imaginary version: another hour of school with a stranger. So keep the ask small and let them meet the tutor on the free 15-minute video call first. One adult, nobody watching, and a lesson that starts from their own writing feels very different from a classroom. If they still hate it after a couple of lessons, stop. You'll only have paid for the lessons they had."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him. …"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E03, C07
+---

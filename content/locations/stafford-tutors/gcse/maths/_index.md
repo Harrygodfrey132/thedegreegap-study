@@ -1,0 +1,55 @@
+---
+title: "Stafford GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Losing marks on the non-calculator paper? Online GCSE Maths tutoring for Stafford students, Foundation or Higher, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Stafford"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Stafford Students"
+hero_lead: "With a calculator in hand your child copes, then the non-calculator paper arrives and the fractions and negative numbers start to wobble. Our GCSE Maths tutors for Stafford students rebuild the number work underneath, so that paper stops being the one they dread."
+angle_eyebrow: "ONE PAPER, NO CALCULATOR"
+angle_heading: "Why the Non-Calculator Paper Costs Stafford Students So Many GCSE Maths Marks"
+angle_body_1: "One of the three GCSE Maths papers is sat without a calculator, and it counts exactly as much as each of the others. It's where gaps from Year 7 and 8 come to the surface: dividing by a decimal, say, or adding fractions with different denominators. Plenty of teenagers have leaned on a calculator for years without anyone noticing, themselves included. Then the algebra on that paper falls over as well, because expanding brackets and solving equations still need the arithmetic underneath. That's a foundation gap rather than a lack of effort, and it turns up on Foundation and Higher papers alike."
+angle_body_2: "So the first lesson works through a recent non-calculator paper, with the tutor watching every line on a shared whiteboard. After that, the opening ten minutes of each lesson go on number skills until they're quick, and the rest on the kinds of question your child's board tends to set without a calculator. It counts after the exam too. Every school in the Stafford Sixth Form Partnership asks for a 6 in GCSE Maths before A-Level Maths, and King Edward VI also asks that your child sat the Higher paper. If a secure 4 or 5 is the goal, for college or an apprenticeship, the same number work is often where the quickest marks are."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths worksheet worked through by hand, without a calculator"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "These grades are for English, not Maths. Omo, listed as Parent of GCSE Student, wrote on Google: “after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "King Edward VI High School"
+  - "Sir Graham Balfour School"
+  - "The Weston Road Academy"
+  - "Blessed William Howard Catholic School"
+  - "Walton High School"
+  - "Stafford Grammar School"
+steps_heading: "Three steps to a weekly Maths lesson"
+steps_lead: "Have a recent mock paper handy if you can, the non-calculator one especially. Expect two or three tutor profiles by the next day."
+steps:
+  - title: "First, a call"
+    body: "A free call with Harry or Joe, around half an hour. We'll ask which school your child is at, whether they're entered for Foundation or Higher, and how the non-calculator paper went last time."
+  - title: "Then a shortlist"
+    body: "Two or three Maths tutors' profiles within a day, each matched to your child's board and tier. Whoever you like the look of has a free 15-minute video call with your child, and only then do you decide."
+  - title: "Then weekly lessons"
+    body: "A weekly hour on Lessonspace, the online classroom where your child and the tutor write on the same board, with every lesson saved to replay. It costs from £37 an hour with no contract, and if the two of them don't click, we'll find someone else."
+faqs:
+  - q: "What Maths grade do Stafford sixth forms ask for before A-Level Maths?"
+    a: "A 6, at every school in the Stafford Sixth Form Partnership for 2027 entry: Blessed William Howard, King Edward VI, Sir Graham Balfour and The Weston Road Academy. King Edward VI also asks that your child sat the Higher paper. Further Maths, taught at Sir Graham Balfour alongside A-Level Maths, needs an 8. King Edward VI and Blessed William Howard want a 6 in Maths before A-Level Chemistry too. Course sheets change, so check the current ones on the partnership's website."
+  - q: "Is the non-calculator paper really where my child should start?"
+    a: "Usually, though it isn't the whole picture. Each of the three papers is worth the same, which means the two calculator papers make up two-thirds of the grade together. Still, the non-calculator paper is often where the earliest marks slip, because it tests quick, accurate arithmetic with no safety net. The calculator papers lean more on problem-solving and accuracy across several steps, and the last one often ends with the longest questions. The first lesson usually shows which paper is costing your child more, and the plan starts there."
+  - q: "What makes a Maths tutor good enough for your platform?"
+    a: "Every tutor sends a written application, sits a subject test and has an interview with Harry or Joe, where they explain a topic as they would to a nervous Year 10. References get checked as well. Only around 3% of applicants are accepted, and each has at least two years of tutoring behind them. For your child, we then narrow it down to tutors who know the right board and tier."
+  - q: "My child only needs a 4 in Maths. Is a tutor still worth it?"
+    a: "Often, yes, because the 4 matters so much. Without it, your child keeps studying Maths after Year 11 alongside whatever they do next, and plenty of college courses and apprenticeships ask for it. A tutor working on number skills and the questions that come up most can make a 4 feel far more secure. Lessons start at £37 an hour with no contract, so you can stop once the grade looks safe."
+reviews:
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E01, C03
+---

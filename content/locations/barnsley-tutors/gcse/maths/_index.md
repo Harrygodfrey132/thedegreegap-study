@@ -1,0 +1,56 @@
+---
+title: "Barnsley GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Stuck on a 4 in Maths when sixth form wants a 5? Online GCSE Maths tutoring for Barnsley students, on Foundation or Higher, by exam board. From £37 an hour."
+layout: "level-subject"
+location: "Barnsley"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Barnsley Students"
+hero_lead: "Two mocks running, your child's Maths has come back a 4, and A-Levels here need a 5. We find GCSE Maths tutors for Barnsley students who go after the marks between those two grades, starting with the ones your child is closest to."
+angle_eyebrow: "BETWEEN A 4 AND A 5"
+angle_heading: "Where Barnsley Students Find the Marks Between a 4 and a 5 in GCSE Maths"
+angle_body_1: "A 4 in Maths is a pass, and plenty of college courses are happy with it. A-Levels aren't. Barnsley Sixth Form College and Penistone Grammar's sixth form both ask for at least a 5, and more for some subjects. Most of the missing marks aren't on the hardest questions, either. They tend to sit in topics your child half-knows: percentage change, dividing by a fraction, expanding double brackets, a ratio problem wrapped in a paragraph of words. On the non-calculator paper, a right method can still lose the mark to one slip in the arithmetic. So it's usually a foundations gap, not an effort gap."
+angle_body_2: "In the first lesson, the tutor and your child go through a recent paper together, sorting every lost mark into 'didn't know it' and 'knew it, slipped'. Slips come first, since they're the fastest marks to win back. Then the tutor works topic by topic through the questions worth a 4 or a 5, practising each on your child's own board until it holds up in a mixed paper. If Foundation tier is being discussed, you'll get a straight view: a 5 is the highest grade Foundation offers, so aiming for one there leaves very little room. A-Level Maths itself asks for more, a 6 at Penistone Grammar and a 7 at Barnsley Sixth Form College, or a 6 with an entrance test."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "A GCSE Maths question on fractions and percentages worked through on paper"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "From Omo's Google review, about English rather than Maths: “My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.” Omo is listed as Parent of GCSE Student."
+schools:
+  - "Penistone Grammar School"
+  - "Horizon Community College"
+  - "Netherwood Academy"
+  - "Kirk Balk Academy"
+  - "Outwood Academy Shafton"
+  - "Darton Academy"
+  - "Astrea Academy Dearne"
+steps_heading: "Three steps to weekly GCSE Maths lessons"
+steps_lead: "Have the latest mock paper handy if you can, and tell us the tier. Tutor profiles normally follow within a day of the call."
+steps:
+  - title: "A free call first"
+    body: "About half an hour on the phone with Harry or Joe, at no cost. We'll ask which school your child is at, the exam board, Foundation or Higher, and what the last two mocks came back as."
+  - title: "Two or three tutors to pick from"
+    body: "Within 24 hours you'll get profiles of Maths tutors who teach your child's board and tier. Your child chats to the one you like on a free 15-minute video call, and you decide after that."
+  - title: "Lessons every week"
+    body: "Lessons run weekly on Lessonspace, an online whiteboard you both write on, and each one is recorded so your child can rewatch it. From £37 an hour with no contract, and if the first tutor isn't right, we'll find another."
+faqs:
+  - q: "What Maths grade do Barnsley's sixth forms ask for?"
+    a: "At least a 5 for any A-Level course. Barnsley Sixth Form College and Penistone Grammar's sixth form both want a 5 in Maths alongside a 5 in English Language. A-Level Maths asks for more: a 7 at Barnsley Sixth Form College, or a 6 plus an entrance test, and a 6 at Penistone Grammar. A-Level Physics needs a 6 in Maths at both, and Further Maths an 8. Requirements change from year to year, so check the current prospectus."
+  - q: "Is my child losing more marks on the calculator or non-calculator paper?"
+    a: "A recent mock will tell you. There are three papers and all three count equally: one without a calculator and two with one, so the calculator papers carry two-thirds of the grade between them. Without a calculator, it comes down to careful arithmetic and algebra your child can do without second-guessing. With one, it's more about longer problems that take several steps. The tutor checks which paper is leaking more in the first lesson and starts there."
+  - q: "Would my child's Maths tutor be a qualified teacher?"
+    a: "Sometimes, depending on what suits your child. Some are qualified teachers, others are graduates or university students who sat these papers not long ago, and every one has at least two years of tutoring experience. Harry or Joe interviews each of them, and only about 3% of applicants are taken on. For a child moving from a 4 towards a 5, patience matters as much as maths ability, so that's what we match on."
+  - q: "What if results day brings a 4, or a 3?"
+    a: "There's a plan for either. A 4 still opens many college courses in Barnsley, even if A-Levels need a 5. With a 3, your child will carry on studying Maths at college, and there's a November resit for students who were 16 or over by the end of August, as well as the summer exams. A few weeks of focused lessons in September and October can help them get ready for it."
+reviews:
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E02, C08
+---

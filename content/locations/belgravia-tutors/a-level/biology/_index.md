@@ -1,0 +1,56 @@
+---
+title: "Belgravia A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Genetics crosses and chi-squared tests costing marks? Online A-Level Biology tutoring for Belgravia sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Belgravia"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Belgravia Students"
+hero_lead: "Your child can explain how DNA is copied, then a genetics question with two genes and a chi-squared test leaves the page half empty. Our A-Level Biology tutors for Belgravia students take the crosses and the statistics one step at a time."
+angle_eyebrow: "TWO GENES AND A STATISTICS TEST"
+angle_heading: "Why Genetics Problems Trip Up Belgravia Sixth Formers in A-Level Biology"
+angle_body_1: "Genetics usually comes late in the course. On OCR's Biology A, which the Grey Coat Hospital teaches, it sits in the Biological Diversity paper with evolution and ecosystems, and it can turn up again in Unified Biology. The questions are problems, not recall: a dihybrid cross where one gene masks another, linked genes that knock the expected ratio off course, a chi-squared test to decide whether a difference is real, and the Hardy-Weinberg equation for how common an allele is. Definitions learnt word for word won't get your child past the first step."
+angle_body_2: "The tutor teaches one layout for every cross, with a key for the alleles and each gamete written out, and your child uses it on the shared whiteboard until it's automatic. The statistics get the same treatment: a null hypothesis, the degrees of freedom, the critical value, then a conclusion in a full sentence. Medicine, dentistry and biomedical science often look for a strong Biology grade, and King's College London trains its medical students in hospitals including St Thomas', just across Westminster Bridge."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, for an A-Level Biology genetics topic"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "In Keira's words on Google, where she's listed as an A-Level Student: “Has definitely helped me increase my grades from an E to a B”. She doesn't name the subject."
+schools:
+  - "The Grey Coat Hospital"
+  - "Harris Westminster Sixth Form"
+  - "Westminster School"
+  - "Westminster City School"
+  - "Pimlico Academy"
+  - "St Paul's Girls' School"
+  - "Francis Holland Sloane Square"
+steps_heading: "Three steps to an A-Level Biology tutor"
+steps_lead: "If medicine or dentistry is the plan, say so on the call. Profiles usually arrive within a day."
+steps:
+  - title: "A free call"
+    body: "About half an hour with Harry or Joe on the board, Year 12 or Year 13, which modules feel shaky and whether a health course is in mind. A marked test with a genetics question on it is ideal."
+  - title: "Two or three profiles"
+    body: "Within 24 hours of the call, profiles of tutors who teach your child's specification. Your child spends 15 minutes on a free video call with your first choice before anything is booked."
+  - title: "Weekly online lessons"
+    body: "An hour a week on Lessonspace, working crosses and statistics through on a shared whiteboard, with each lesson recorded to rewatch. Prices start at £37 an hour, nothing is signed, and we'll find another tutor if this one doesn't suit."
+faqs:
+  - q: "Is genetics really the hardest part of A-Level Biology for Belgravia sixth formers?"
+    a: "For many, it's near the top, because it comes late and it's problem-solving rather than recall. Biochemical pathways such as respiration and photosynthesis are the other common sticking point. The Grey Coat Hospital's course, OCR Biology A, puts genetics in the Biological Diversity paper, and Unified Biology can draw on any module. A tutor will usually check both areas in the first few lessons."
+  - q: "Should A-Level Biology lessons be an hour or longer?"
+    a: "An hour suits most sixth formers, once a week. In Year 13, with a lot to get through before the summer, some families move to 90 minutes so there's time for a full exam question after the teaching. Shorter lessons rarely leave room for that. We can settle the length on the call, and it's easy to change later."
+  - q: "Who would tutor A-Level Biology for my child in Belgravia?"
+    a: "Some tutors are qualified teachers and some are graduates or university students who sat these papers recently. Every one has at least two years of tutoring behind them and was interviewed by Harry or Joe, and around 3% of applicants make it onto the platform. We'll suggest two or three who know your child's board, and you'll see their backgrounds before anyone meets."
+  - q: "My child thinks needing help in Year 13 means they're behind. How do we bring it up?"
+    a: "Gently, and as something practical rather than a verdict. Plenty of strong sixth formers get help with a single topic, and genetics is a common one. The free 15-minute video call lets your child meet the tutor before agreeing to anything, which takes a lot of the awkwardness out of it. If it isn't for them after a couple of lessons, you stop."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A15, E02, C07
+---

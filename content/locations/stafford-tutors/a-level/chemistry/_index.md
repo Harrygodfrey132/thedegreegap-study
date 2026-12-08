@@ -1,0 +1,55 @@
+---
+title: "Stafford A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Gets the calculations right but loses the 'explain why' marks? Online A-Level Chemistry tutoring for Stafford students, matched to the board. From £37."
+layout: "level-subject"
+location: "Stafford"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Stafford Students"
+hero_lead: "Your child can do the moles calculation, then a question asks why boiling points rise down Group 7 and the answer earns a single mark. Our A-Level Chemistry tutors for Stafford students teach your child to explain chemistry the way it's marked, one link at a time."
+angle_eyebrow: "THE 'EXPLAIN WHY' MARKS"
+angle_heading: "Where Stafford Sixth Formers Drop Marks on Chemistry's 'Explain Why' Questions"
+angle_body_1: "Plenty of A-Level Chemistry marks go on explanations rather than numbers: why first ionisation energy falls down a group, say, or why one molecule boils at a higher temperature than another. Mark schemes want a chain of reasoning with the right words in the right order, more shielding, weaker attraction to the nucleus, less energy needed. Sixth formers who are strong at maths often write one true sentence and stop. Others fall back on GCSE phrases like 'stronger bonds' when the question is about the forces between molecules. The knowledge is usually there. The chain isn't."
+angle_body_2: "So the tutor gathers the explanation questions your child keeps dropping marks on and turns each into a short chain they can rebuild under pressure, then tests it in a new setting the following week. Answers get checked against your child's own mark scheme, which matters in Stafford: The Weston Road Academy teaches OCR's Chemistry A, and Sir Graham Balfour, King Edward VI and Blessed William Howard teach AQA. The calculations still get their share of the hour. Medicine and pharmacy courses usually ask for Chemistry, so it's often the grade an offer hangs on."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker in front of a periodic table, for A-Level Chemistry"
+angle_stat_from: "E"
+angle_stat_to: "C"
+angle_stat_detail: "From Joanna's Google review (Parent of A-Level Student): “turn E and U grades into 3 C grades”. The subjects aren't named."
+schools:
+  - "The Weston Road Academy"
+  - "King Edward VI High School"
+  - "Blessed William Howard Catholic School"
+  - "Sir Graham Balfour School"
+  - "Walton High School"
+  - "Stafford Grammar School"
+steps_heading: "Starting A-Level Chemistry lessons"
+steps_lead: "Dig out a recent marked test, especially one with explanation questions on it. Profiles follow within a day."
+steps:
+  - title: "Start with a call"
+    body: "Harry or Joe will call you, free, for around half an hour. We'll want to know the board, the year group, which branch of chemistry is hurting most, and whether a medicine or pharmacy application is on the horizon."
+  - title: "Pick from two or three"
+    body: "Within a day, a shortlist of two or three Chemistry tutors who teach your child's exact course. The one you pick has a free 15-minute video meeting with your child before you commit to anything."
+  - title: "Settle into a weekly hour"
+    body: "One lesson a week on Lessonspace, where explanations get drafted, picked apart and redrafted on screen, with a recording of each lesson to go back to. Prices start at £37 an hour and there's no paperwork to sign."
+faqs:
+  - q: "What do Stafford sixth forms ask for before A-Level Chemistry?"
+    a: "For 2027 entry, the four schools in the Stafford Sixth Form Partnership each want a grade 6 or better in GCSE Chemistry, or in Combined Science if your child didn't take Chemistry on its own. King Edward VI and Blessed William Howard add a grade 6 in GCSE Maths as well. Requirements can change from one year to the next, so look at the partnership's latest course sheets before applying."
+  - q: "How many Chemistry lessons before the marks start to move?"
+    a: "It depends on the gap, and nobody can promise a grade. If the problem is how explanations are written, your child may see a difference within a few weeks, because that's a technique. Gaps in content, like organic mechanisms or equilibria, take longer, often a term of weekly lessons. The first lesson goes through a recent paper, so you'll know early which kind of gap it is."
+  - q: "Who are the Chemistry tutors, and do they know OCR as well as AQA?"
+    a: "Yes. Whoever we suggest will know your child's exact course, AQA or OCR's Chemistry A, so practice questions look like the real thing. Tutors on our platform include Chemistry graduates, undergraduates and qualified teachers. Each has tutored for two years or more, passed an interview with Harry or Joe, and is one of roughly 3% of applicants we take on."
+  - q: "Is A-Level Chemistry tutoring worth the cost?"
+    a: "Honestly, it depends on the gap. If Chemistry is the one subject between your child and the offer they want, a term of lessons is often good value. If they're already comfortable and just want reassurance, past papers at home may be enough, and we'll say so on the call. Prices begin at £37 an hour, and you can stop whenever you like."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A01, E02, C03
+---

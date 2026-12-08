@@ -1,0 +1,55 @@
+---
+title: "Widnes A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Cronton teaches OCR A-Level Chemistry, with an exam at the end of Year 12. Online A-Level Chemistry tutoring for Widnes students, by board. From £37 an hour."
+layout: "level-subject"
+location: "Widnes"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Widnes Students"
+hero_lead: "Chemistry at Cronton includes a progression exam at the end of Year 12, and the first tests in the autumn show you how it's heading. Our A-Level Chemistry tutors for Widnes students sort out the calculations and the organic before that exam comes round."
+angle_eyebrow: "THE EXAM AT THE END OF YEAR 12"
+angle_heading: "How Widnes Sixth Formers Get Ready for the Year 12 Chemistry Exam"
+angle_body_1: "Cronton teaches OCR A-Level Chemistry, with an internal progression exam at the end of Year 12 and three written papers at the end of Year 13. Those papers cover the whole course, practical skills included, and students carry out at least 12 practical activities along the way. Year 12 lays the groundwork. Mole calculations and the first organic reactions turn up again in almost every Year 13 topic, so a child who got through GCSE Chemistry by memorising tends to struggle once the questions expect them to explain why a reaction happens."
+angle_body_2: "The tutor starts with your child's latest marked test and sorts the lost marks into calculation slips and organic gaps. Calculations get one layout, used every time, with units checked on each line. Organic reactions are learnt as a map of what turns into what, which makes a long synthesis question far less frightening. The aim is a calm progression exam in the summer, then a strong start to Year 13. Medicine and pharmacy degrees usually ask for A-Level Chemistry, so the grade can count for more than the subject itself."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set up for an A-Level Chemistry titration"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "“E and U grades into 3 C grades”: Joanna's review on Google, under Parent of A-Level Student. She doesn't name the subjects."
+schools:
+  - "Cronton Sixth Form College"
+  - "Carmel College"
+  - "Priestley College"
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+steps_heading: "How A-Level Chemistry lessons get going"
+steps_lead: "A recent marked test is the most useful thing to bring to the call. Tutors' profiles reach you the next day."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "A free conversation, usually around half an hour, about the board, which year your child is in, and whether it's moles or mechanisms causing the trouble."
+  - title: "Meet the tutor first"
+    body: "Within 24 hours there'll be two or three Chemistry tutors to read about, people who teach OCR if your child is at Cronton. Your child talks with your first choice on video for 15 minutes, at no cost."
+  - title: "Lessons each week"
+    body: "An hour a week, every step of a calculation written out on the Lessonspace whiteboard and saved as a replay. Prices start at £37 an hour, paid lesson by lesson."
+faqs:
+  - q: "Does it matter that Cronton uses OCR for A-Level Chemistry?"
+    a: "It matters for practice. OCR covers much the same chemistry as AQA or Edexcel, but it words and structures its questions in its own way, including how practical skills are tested in the written papers. So we match your child with a tutor who teaches OCR and uses its past papers. If your child is at Carmel or Priestley instead, we'll check their board on the call."
+  - q: "Should my Widnes child start Chemistry lessons in Year 12, before the progression exam?"
+    a: "Ideally, yes, in the autumn or early spring of Year 12. That leaves time to fix mole calculations and the first organic topics before the progression exam, and Year 12 work feeds into the predicted grade that goes on UCAS. Starting in Year 13 still helps, but the lessons tilt towards exam papers and away from rebuilding."
+  - q: "How do you know a Chemistry tutor can actually explain things?"
+    a: "We make them show us. Every applicant explains a piece of chemistry to Harry or Joe in their interview, say why a buffer resists a change in pH, as if to a sixth former who's lost. There's a subject test and a reference check too. About 3% of applicants make it onto the platform, and every one of them has tutored for two years or more."
+  - q: "Can we stop Chemistry lessons once things are back on track?"
+    a: "Yes. There's no contract and nothing to pay upfront, so you can stop or pause with a day or two's notice, after the progression exam or at any other point. Some families keep a lesson every fortnight in Year 13 as a check-in, then go weekly again before the mocks. You're only charged for lessons your child actually has."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A05, E01, C09
+---

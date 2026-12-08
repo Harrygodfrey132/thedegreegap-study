@@ -1,0 +1,56 @@
+---
+title: "Barnsley GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Long Science answers coming back with half the marks? Online GCSE Science tutoring for Barnsley students, Combined or Triple, by exam board. From £37 an hour."
+layout: "level-subject"
+location: "Barnsley"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Barnsley Students"
+hero_lead: "Your child knows the science, and the six-mark answers still come back with three. We find GCSE Science tutors for Barnsley students who show them how to build a long answer the way the mark scheme reads it."
+angle_eyebrow: "WHEN SIX MARKS COME BACK AS THREE"
+angle_heading: "Why Long Answers Cost Barnsley Students Marks in GCSE Science"
+angle_body_1: "Every GCSE Science paper has a few long-answer questions, often worth six marks, and examiners mark them in levels rather than ticking off facts. Six correct facts written one after another tend to stall in the middle level. The top level wants a chain, each step leading to the next in a sensible order, with the right scientific words in place. Questions about the practicals your child did in class work the same way: describe the method, or say how to make the results more accurate. Teenagers who'd sail through a quiz on the content can drop two or three marks on each of these."
+angle_body_2: "So the tutor slows those questions right down. Your child jots the key steps first, writes them out as a chain, then marks the answer with the tutor against a real scheme from their own board, on a shared whiteboard. Calculations and short answers get practised as well. It all matters at sixteen. Both of the borough's sixth forms ask for at least a 6 in the science your child wants to carry on, or 6-6 in Combined Science, before A-Level Biology, Chemistry or Physics, and Physics also needs a 6 in Maths at either one."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Lab glassware set out for a GCSE Chemistry practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Taken from Chamarika's Trustpilot review (listed as Parent of GCSE Student): “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Penistone Grammar School"
+  - "Kirk Balk Academy"
+  - "Darton Academy"
+  - "Outwood Academy Shafton"
+  - "Netherwood Academy"
+  - "Horizon Community College"
+  - "Astrea Academy Dearne"
+steps_heading: "Getting GCSE Science lessons started in three steps"
+steps_lead: "Combined or Triple makes a difference to who we'd suggest, so let us know which. Profiles normally follow the next day."
+steps:
+  - title: "A short free call"
+    body: "A free half-hour phone call with Harry or Joe. Have the latest Science report to hand, because we'll want the tier and which of the three sciences keeps pulling the total down."
+  - title: "Profiles to look through"
+    body: "By the next day you'll have profiles for two or three tutors who teach your child's exam board. Pick one, and your child can try a free 15-minute video call with them first."
+  - title: "Weekly lessons online"
+    body: "An hour a week on Lessonspace, planning long answers and working through calculations on a shared whiteboard, with every lesson saved as a replay. Prices start at £37 an hour, and you won't sign a contract."
+faqs:
+  - q: "What Science grades will my child need for A-Level sciences in Barnsley?"
+    a: "Usually a 6 in the science itself, or 6-6 if your child sits Combined Science, at both Barnsley Sixth Form College and Penistone Grammar's sixth form, and the college also wants a 6 in a second science from anyone taking them separately. A Maths grade comes with it: a 5 for Biology at both, a 6 for Physics at both, and for Chemistry a 6 at Barnsley Sixth Form College or a 5 at Penistone. A 6-5 in Combined Science is one step short of 6-6, so the weaker half matters. Check the current requirements before applying."
+  - q: "Would more revision at home be enough for my child's Science?"
+    a: "It might be. Look at a recent marked paper. If the short questions are mostly right and the marks go on the six-markers and calculations, that's technique, and a tutor can often help fairly quickly. If whole topics are blank, your child needs them taught again, and revising alone tends to go round in circles. If they're already scoring well across the board, a few targeted past papers may be enough, and we'll say so."
+  - q: "How do you decide which Science tutors to put forward?"
+    a: "Every applicant has an interview with Harry or Joe, plus checks on their subject knowledge and references, and only about 3% are accepted onto the platform. For Science we also want to see how they'd explain a long answer, because that's where so many marks go. Then we match on your child's board, and on whether they sit Combined or Triple."
+  - q: "Could my child keep having Science lessons through the Easter holidays?"
+    a: "Yes. Easter is a popular time for an extra lesson or two, with the exams close and no school day to fit around. Because it's all online, a few days away over Easter needn't mean missing a lesson. You and the tutor agree the times, and you're only charged for lessons that actually happen."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Dawn|Parent|The Degree Gap took time to understand my child’s worries. They paired me with Connor, who my daughter got on well with. Her confidence has skyrocketed since. Thanks again."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A10, E01, C05
+---

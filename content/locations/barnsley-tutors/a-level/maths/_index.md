@@ -1,0 +1,55 @@
+---
+title: "Barnsley A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Started A-Level Maths on a 6 or 7 and finding it fast? Online A-Level Maths tutoring for Barnsley sixth formers, matched to the exam board. From £37 an hour."
+layout: "level-subject"
+location: "Barnsley"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Barnsley Students"
+hero_lead: "Your child got onto A-Level Maths, and by the first test the algebra is moving faster than they can keep up with. We find A-Level Maths tutors for Barnsley students who rebuild the GCSE topics the course takes for granted, quickly, while the class carries on."
+angle_eyebrow: "STARTING FROM A GRADE 6"
+angle_heading: "What A-Level Maths Expects From Week One, for Barnsley Sixth Formers Who Started on a 6"
+angle_body_1: "Penistone Grammar's sixth form takes A-Level Maths students with a 6 at GCSE, and Barnsley Sixth Form College asks for a 7, or a 6 plus an entrance test. A 6 on the Higher paper is a solid grade, but it usually means some of the hardest algebra never quite landed. And that's exactly where A-Level Pure begins: completing the square, surds and indices, function notation, algebraic fractions. Gaps that cost a mark or two at GCSE turn into questions your child can't start. At Barnsley Sixth Form College, two of the three final papers are pure maths."
+angle_body_2: "The tutor starts with a short check on the GCSE algebra A-Level relies on, built from your child's first tests, then rebuilds the gaps in quick bursts at the top of each lesson while the rest of the hour follows the class. Calculus and trigonometry come next, once the algebra stops slowing them down. It reaches beyond Maths, too. A-Level Physics has to be taken with A-Level Maths at both sixth forms, so a wobble in logarithms or rearranging tends to show up in Physics as well. If Further Maths is on the cards, we'll suggest a tutor who knows those papers."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "An A-Level Maths student completing the square on a worksheet"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "In Keira's own words on Google (listed as A-Level Student): “Has definitely helped me increase my grades from an E to a B”. The review doesn't name the subject."
+schools:
+  - "Barnsley Sixth Form College"
+  - "Penistone Grammar School"
+  - "Horizon Community College"
+  - "Darton Academy"
+  - "Kirk Balk Academy"
+  - "Netherwood Academy"
+steps_heading: "Three steps to A-Level Maths lessons at home"
+steps_lead: "Mention Physics or Further Maths if they're on your child's timetable, since that changes who we'd suggest. Profiles usually reach you the next day."
+steps:
+  - title: "Talk to us"
+    body: "A free call of around half an hour with Harry or Joe. We'll ask which sixth form, Year 12 or 13, what GCSE grade your child started the course with, and where the last test went wrong."
+  - title: "Meet a tutor"
+    body: "Two or three A-Level Maths tutors' profiles within 24 hours, each familiar with your child's course. Before you book, your child gets a free 15-minute video call with whichever one you like best."
+  - title: "Lessons each week"
+    body: "One hour a week on Lessonspace, with all the working on a shared whiteboard and a replay afterwards. From £37 an hour, no contract, and a different tutor if it isn't working."
+faqs:
+  - q: "Is a 6 in GCSE Maths enough to start A-Level Maths in Barnsley?"
+    a: "It can be. Penistone Grammar's sixth form asks for a 6, and Barnsley Sixth Form College asks for a 7, or a 6 with an entrance test before the course starts. A 6 gets your child through the door, but some of the Higher algebra may still be shaky, and A-Level leans on it from the first week. A few lessons on that algebra over the summer, or early in Year 12, can make the first term far less of a shock. Check the current requirements, as they can change."
+  - q: "Could the same tutor cover my child's Maths and Physics?"
+    a: "Sometimes, yes. Some tutors on our platform teach both, which suits Barnsley sixth formers well, since both sixth forms make Physics students take A-Level Maths. One tutor can then see where a Maths gap is costing Physics marks as well. If your child needs a lot of help in both, two tutors may be better, one for each subject, and we'll tell you on the call which makes more sense."
+  - q: "Are your A-Level Maths tutors teachers or students?"
+    a: "A mix: qualified teachers, plus graduates and university students who took A-Level Maths not long ago. Each has tutored for at least two years and been interviewed by Harry or Joe, who accept roughly 3% of the people who apply. We'll also match the tutor to your child's exam board, because the papers aren't laid out the same way from one board to the next."
+  - q: "Is A-Level Maths tutoring worth paying for?"
+    a: "That depends on what's going wrong, and you'll get a straight answer on the call. If your child is coping and just wants more practice, past papers and the sixth form's own support may be enough. If GCSE algebra is holding everything back, or Maths is dragging Physics down with it, that's usually where a weekly lesson from £37 helps most. There's no contract, so you can stop once things are back on track."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A13, E02, C03
+---

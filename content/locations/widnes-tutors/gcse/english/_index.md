@@ -1,0 +1,56 @@
+---
+title: "Widnes GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Runs out of time before the writing question? Online GCSE English tutoring for Widnes students, for the Language papers and the set texts. From £37 an hour."
+layout: "level-subject"
+location: "Widnes"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Widnes Students"
+hero_lead: "Your child spends so long on the reading that the writing task, worth half of each AQA Language paper, gets the last twenty minutes. Our GCSE English tutors for Widnes students fix the timing first, then give the writing a plan that holds up."
+angle_eyebrow: "HALF THE MARKS, TWENTY MINUTES"
+angle_heading: "Why the Writing Question Costs Widnes Students GCSE English Marks"
+angle_body_1: "On AQA, the most common board, each English Language paper lasts 1 hour 45 minutes and carries 80 marks, split evenly between reading and writing. The writing is a single piece worth 40 marks, and 16 of those are for spelling, punctuation and the range of sentences and vocabulary. A lot of teenagers spend too long on the reading questions, the long evaluation question on Paper 1 above all, then rush a story or an article with no plan. The ideas are often fine. What slips when the clock runs short is the structure, and then the accuracy."
+angle_body_2: "The tutor starts by timing your child on one paper, so you can both see where the minutes go. Then they practise a five-minute plan for the writing and a fixed time for each reading question, marking every attempt against the board's mark scheme on a shared whiteboard. It matters beyond English. Every A-Level programme at Cronton asks for English Language at grade 5 or above, and A-Level English Literature there wants a 5 in the Literature GCSE as well. Anyone who leaves Year 11 without a 4 keeps studying English after 16."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A planned GCSE English Language answer with highlighted notes"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "On Google, Omo (Parent of GCSE Student) says her son, in Year 10, “improved from a grade 5 to a 6/7” in English."
+schools:
+  - "Wade Deacon High School"
+  - "Saints Peter and Paul Catholic High School"
+  - "Ormiston Chadwick Academy"
+  - "Cronton Sixth Form College"
+  - "Riverside College"
+  - "Carmel College"
+  - "Priestley College"
+steps_heading: "How GCSE English lessons get going"
+steps_lead: "It helps to know your child's board and which novel, play and poems they're studying. You'll have tutors to look at the day after we speak."
+steps:
+  - title: "A free call first"
+    body: "Around 30 minutes on the phone with Harry or Joe, free of charge, about the school, the board and the set texts, and whether Language or Literature is the bigger worry."
+  - title: "Pick from a shortlist"
+    body: "Inside 24 hours you'll see two or three English tutors who teach that board. The one you choose meets your child over video for 15 minutes first, free, so nothing is booked blind."
+  - title: "Weekly lessons at home"
+    body: "An hour each week, with timed answers marked up on the shared Lessonspace whiteboard and a recording saved afterwards. Prices start at £37 an hour, and you're never tied in."
+faqs:
+  - q: "What English grade does my child need for Cronton or Riverside College?"
+    a: "Every A-Level programme at Cronton needs English Language at grade 5 or above. For A-Level English Literature, the college wants 5s in both English GCSEs, along with Maths and another written subject, and its Level 3 vocational courses look for a 4 or better, with Level 2 and Level 1 courses for lower grades. The college can change these, so check its website in Year 10."
+  - q: "How can I see which English questions my child is losing marks on?"
+    a: "Ask to see a recent mock paper, not just the grade. On AQA, the reading questions come first on each paper and the writing comes last, so you can tell at a glance where the marks went. A blank or half-finished final answer usually means timing. A full answer that scored low usually means the plan or the accuracy. That's the first thing a tutor checks."
+  - q: "My son has dyslexia. Can a tutor still help with English?"
+    a: "Yes. Mention it on the call, and the tutors we put forward will be ones who've taught dyslexic teenagers. Lessons can go at your son's pace, with a plan and sentence starters on the whiteboard where he can see them as he writes, and each lesson is saved, so he doesn't have to rely on his notes. His school can also tell you about exam access arrangements, like extra time."
+  - q: "My daughter in Widnes says she doesn't need help with English. Should we push it?"
+    a: "Plenty of teenagers say that, and it's worth hearing her out. Sometimes she's right and it's one paper rather than the whole subject. A free 15-minute video call lets her meet the tutor and decide whether she likes them before anything is booked. If she tries a few lessons and still isn't keen, you can stop with a day or two's notice."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E03, C07
+---
