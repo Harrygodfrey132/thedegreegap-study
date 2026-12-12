@@ -30,7 +30,7 @@ area_links:
   - "Orpington Tutors|/locations/orpington-tutors/"
   - "Bromley Tutors|/locations/bromley-tutors/"
   - "Sevenoaks Tutors|/locations/sevenoaks-tutors/"
-  - "Basildon Tutors|/locations/basildon-tutors/"
+  - "Gillingham Tutors|/locations/gillingham-tutors/"
   - "Maidstone Tutors|/locations/maidstone-tutors/"
 gcse_subjects:
   - "GCSE Physics Tuition|Equations rearranged with algebra instead of a formula triangle, ready for an IB or A-Level science later on.|/book-a-call/"

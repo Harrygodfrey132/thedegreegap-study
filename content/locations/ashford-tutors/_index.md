@@ -31,7 +31,7 @@ area_links:
   - "Tonbridge Tutors|/locations/tonbridge-tutors/"
   - "Tunbridge Wells Tutors|/locations/tunbridge-wells-tutors/"
   - "Sevenoaks Tutors|/locations/sevenoaks-tutors/"
-  - "Gravesend Tutors|/locations/gravesend-tutors/"
+  - "Margate Tutors|/locations/margate-tutors/"
 gcse_subjects:
   - "GCSE History Tuition|Source questions answered with a judgement, and essays planned before the clock starts running.|/book-a-call/"
   - "GCSE Maths Tuition|The algebra your child dodged in Year 8, rebuilt so the Higher paper stops feeling like guesswork.|/book-a-call/"

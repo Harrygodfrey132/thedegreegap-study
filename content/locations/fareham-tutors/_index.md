@@ -19,7 +19,7 @@ online_2: "Every lesson is recorded. If a method starts to slip the week before 
 online_image: "/images/child-using-online-learning-laptop.jpg"
 map_url: "https://maps.google.com/maps?q=Fareham,UK&output=embed"
 areas_intro: "Portchester, Gosport or Fareham itself: lessons are the same wherever you live, and these are some of the other places we cover."
-area_links: ["Portsmouth Tutors|/locations/portsmouth-tutors/", "Southampton Tutors|/locations/southampton-tutors/", "Winchester Tutors|/locations/winchester-tutors/", "Basingstoke Tutors|/locations/basingstoke-tutors/", "Aldershot Tutors|/locations/aldershot-tutors/", "Brighton Tutors|/locations/brighton-tutors/"]
+area_links: ["Portsmouth Tutors|/locations/portsmouth-tutors/", "Southampton Tutors|/locations/southampton-tutors/", "Winchester Tutors|/locations/winchester-tutors/", "Basingstoke Tutors|/locations/basingstoke-tutors/", "Gosport Tutors|/locations/gosport-tutors/", "Brighton Tutors|/locations/brighton-tutors/"]
 gcse_subjects: [
   "GCSE Maths Tuition|Lost marks from the mock sorted by topic, with the costliest ones tackled first.|/book-a-call/",
   "GCSE English Tuition|A close look at recent essays, then a quick planning habit so the best points get written in the time.|/book-a-call/",

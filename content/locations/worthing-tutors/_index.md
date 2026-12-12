@@ -31,7 +31,7 @@ area_links:
   - "Crawley Tutors|/locations/crawley-tutors/"
   - "Havant Tutors|/locations/havant-tutors/"
   - "Portsmouth Tutors|/locations/portsmouth-tutors/"
-  - "Dorking Tutors|/locations/dorking-tutors/"
+  - "Bognor Regis Tutors|/locations/bognor-regis-tutors/"
 gcse_subjects:
   - "GCSE English Tuition|Language Paper 1 writing and Literature quotations, for the child who knows what to say but not how to start.|/book-a-call/"
   - "GCSE Maths Tuition|Algebra and problem solving rebuilt, so the last few questions on each paper stop being skipped.|/book-a-call/"

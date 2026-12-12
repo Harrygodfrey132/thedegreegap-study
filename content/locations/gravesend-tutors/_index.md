@@ -30,7 +30,7 @@ area_links:
   - "Sevenoaks Tutors|/locations/sevenoaks-tutors/"
   - "Bromley Tutors|/locations/bromley-tutors/"
   - "Basildon Tutors|/locations/basildon-tutors/"
-  - "Havering Tutors|/locations/havering-tutors/"
+  - "Rochester Tutors|/locations/rochester-tutors/"
   - "Dartford Tutors|/locations/dartford-tutors/"
 gcse_subjects:
   - "GCSE Geography Tuition|Named places and real figures for every case study, so the long answers have something solid to argue with.|/book-a-call/"

@@ -30,7 +30,7 @@ area_links:
   - Reading Tutors|/locations/reading-tutors/
   - Oxford Tutors|/locations/oxford-tutors/
   - Southampton Tutors|/locations/southampton-tutors/
-  - Portsmouth Tutors|/locations/portsmouth-tutors/
+  - Weston-super-Mare Tutors|/locations/weston-super-mare-tutors/
   - Taunton Tutors|/locations/taunton-tutors/
 gcse_subjects:
   - "GCSE English Tuition|Reading an unseen extract closely and writing to the clock in Language and Literature, so a surprise text on the day doesn't throw your child.|/book-a-call/"

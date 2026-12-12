@@ -31,7 +31,7 @@ area_links:
   - "Bath Tutors|/locations/bath-tutors/"
   - "Plymouth Tutors|/locations/plymouth-tutors/"
   - "Gloucester Tutors|/locations/gloucester-tutors/"
-  - "Cheltenham Tutors|/locations/cheltenham-tutors/"
+  - "Weston-super-Mare Tutors|/locations/weston-super-mare-tutors/"
 gcse_subjects:
   - "GCSE Physics Tuition|Rearranging equations and converting units calmly, since a Physics grade sits on the entry list for A-Level Physics.|/book-a-call/"
   - "GCSE English Tuition|Language papers planned before the writing starts, because English Language turns up on more course pages than parents expect.|/book-a-call/"

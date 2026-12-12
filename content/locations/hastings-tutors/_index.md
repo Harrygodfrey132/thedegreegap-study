@@ -31,7 +31,7 @@ area_links:
   - "Ashford Tutors|/locations/ashford-tutors/"
   - "Tonbridge Tutors|/locations/tonbridge-tutors/"
   - "Maidstone Tutors|/locations/maidstone-tutors/"
-  - "Crawley Tutors|/locations/crawley-tutors/"
+  - "Eastbourne Tutors|/locations/eastbourne-tutors/"
 gcse_subjects:
   - "GCSE Maths Tuition|The Year 8 gaps found and fixed, so the grade a college course asks for stops feeling out of reach.|/book-a-call/"
   - "GCSE English Tuition|Language Paper 2 writing and Literature quotations, for the child who knows the story but can't prove a point.|/book-a-call/"

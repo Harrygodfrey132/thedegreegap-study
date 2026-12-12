@@ -30,7 +30,7 @@ area_links:
   - Southampton Tutors|/locations/southampton-tutors/
   - Portsmouth Tutors|/locations/portsmouth-tutors/
   - Swindon Tutors|/locations/swindon-tutors/
-  - Reading Tutors|/locations/reading-tutors/
+  - Paignton Tutors|/locations/paignton-tutors/
   - Taunton Tutors|/locations/taunton-tutors/
 gcse_subjects:
   - "GCSE English Tuition|Essays built around one clear argument, which helps the GCSE grade now and any essay subject your child picks for A-Level.|/book-a-call/"

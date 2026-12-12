@@ -19,7 +19,7 @@ online_2: "It also fits the evenings you've actually got. Maybe you're coming of
 online_image: "/images/student-studying-at-night-with-laptop.jpg"
 map_url: "https://maps.google.com/maps?q=Bournemouth,UK&output=embed"
 areas_intro: "Because it's all online, families in Bournemouth, Christchurch and Poole work with the same tutors as the towns along the coast, rather than whoever happens to be nearest."
-area_links: ["Southampton Tutors|/locations/southampton-tutors/", "Winchester Tutors|/locations/winchester-tutors/", "Portsmouth Tutors|/locations/portsmouth-tutors/", "Fareham Tutors|/locations/fareham-tutors/", "Havant Tutors|/locations/havant-tutors/", "Exeter Tutors|/locations/exeter-tutors/"]
+area_links: ["Southampton Tutors|/locations/southampton-tutors/", "Winchester Tutors|/locations/winchester-tutors/", "Portsmouth Tutors|/locations/portsmouth-tutors/", "Fareham Tutors|/locations/fareham-tutors/", "Weymouth Tutors|/locations/weymouth-tutors/", "Exeter Tutors|/locations/exeter-tutors/"]
 gcse_subjects: [
   "GCSE Physics Tuition|The maths inside the physics, rearranging and units, practised until the multi-step questions stop costing your child marks.|/book-a-call/",
   "GCSE English Tuition|Language and Literature worked on separately, with the timed writing task on the Language papers practised against the clock.|/book-a-call/",

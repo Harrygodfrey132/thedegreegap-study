@@ -29,9 +29,9 @@ area_links:
   - Southampton Tutors|/locations/southampton-tutors/
   - Portsmouth Tutors|/locations/portsmouth-tutors/
   - Bristol Tutors|/locations/bristol-tutors/
-  - Oxford Tutors|/locations/oxford-tutors/
+  - Bognor Regis Tutors|/locations/bognor-regis-tutors/
   - Reading Tutors|/locations/reading-tutors/
-  - Cambridge Tutors|/locations/cambridge-tutors/
+  - Eastbourne Tutors|/locations/eastbourne-tutors/
 gcse_subjects:
   - "GCSE English Tuition|Close reading and analytical writing for Language and Literature, built up paragraph by paragraph until your child trusts their own ideas.|/book-a-call/"
   - "GCSE Physics Tuition|Forces, energy and waves, with plenty of practice on the calculation questions where marks tend to leak away.|/book-a-call/"

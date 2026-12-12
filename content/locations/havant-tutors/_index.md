@@ -19,7 +19,7 @@ online_2: "For a lot of families here, the school day already means a bus, espec
 online_image: "/images/child-using-online-learning-laptop.jpg"
 map_url: "https://maps.google.com/maps?q=Havant,UK&output=embed"
 areas_intro: "Wherever you are in south east Hampshire, lessons work exactly the same way, and we can help families in the towns below too."
-area_links: ["Portsmouth Tutors|/locations/portsmouth-tutors/", "Fareham Tutors|/locations/fareham-tutors/", "Winchester Tutors|/locations/winchester-tutors/", "Southampton Tutors|/locations/southampton-tutors/", "Basingstoke Tutors|/locations/basingstoke-tutors/", "Brighton Tutors|/locations/brighton-tutors/"]
+area_links: ["Portsmouth Tutors|/locations/portsmouth-tutors/", "Fareham Tutors|/locations/fareham-tutors/", "Winchester Tutors|/locations/winchester-tutors/", "Southampton Tutors|/locations/southampton-tutors/", "Bognor Regis Tutors|/locations/bognor-regis-tutors/", "Brighton Tutors|/locations/brighton-tutors/"]
 gcse_subjects: [
   "GCSE Maths Tuition|Needed on both campuses, so the tutor finds where it first stopped making sense and rebuilds calmly from there.|/book-a-call/",
   "GCSE English Tuition|Close reading and a quick plan before writing, for the English grade both routes at 16 look at.|/book-a-call/",

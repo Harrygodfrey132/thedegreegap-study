@@ -28,10 +28,10 @@ areas_intro: "Because lessons are online, families along the Kent coast and acro
 area_links:
   - Tunbridge Wells Tutors|/locations/tunbridge-wells-tutors/
   - Brighton Tutors|/locations/brighton-tutors/
-  - Portsmouth Tutors|/locations/portsmouth-tutors/
+  - Margate Tutors|/locations/margate-tutors/
   - Guildford Tutors|/locations/guildford-tutors/
   - Epsom Tutors|/locations/epsom-tutors/
-  - Winchester Tutors|/locations/winchester-tutors/
+  - Gillingham Tutors|/locations/gillingham-tutors/
 gcse_subjects:
   - "GCSE Maths Tuition|Algebra, ratio and the wordy problem-solving questions, practised steadily so none of them is new to your child by the mocks.|/book-a-call/"
   - "GCSE English Tuition|Unseen extracts read closely, and the knack of saying something worthwhile about them, built up week by week.|/book-a-call/"

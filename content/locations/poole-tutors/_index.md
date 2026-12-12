@@ -31,7 +31,7 @@ area_links:
   - "Winchester Tutors|/locations/winchester-tutors/"
   - "Fareham Tutors|/locations/fareham-tutors/"
   - "Portsmouth Tutors|/locations/portsmouth-tutors/"
-  - "Exeter Tutors|/locations/exeter-tutors/"
+  - "Weymouth Tutors|/locations/weymouth-tutors/"
 gcse_subjects:
   - "GCSE English Tuition|Language paper timing and Literature quotes that actually get used, worked on at the pace your child needs.|/book-a-call/"
   - "GCSE Chemistry Tuition|Moles, ionic equations and the practical questions, set out step by step on the whiteboard.|/book-a-call/"

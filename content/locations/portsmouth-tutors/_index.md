@@ -29,9 +29,9 @@ area_links:
   - Southampton Tutors|/locations/southampton-tutors/
   - Brighton Tutors|/locations/brighton-tutors/
   - Bristol Tutors|/locations/bristol-tutors/
-  - Oxford Tutors|/locations/oxford-tutors/
+  - Bognor Regis Tutors|/locations/bognor-regis-tutors/
   - Reading Tutors|/locations/reading-tutors/
-  - Swindon Tutors|/locations/swindon-tutors/
+  - Gosport Tutors|/locations/gosport-tutors/
 gcse_subjects:
   - "GCSE Maths Tuition|Number, algebra and geometry at your child's pace, with any gap traced back to where it started instead of rushed past.|/book-a-call/"
   - "GCSE Physics Tuition|Forces, electricity and waves, with the focus on turning what your child understands into marks on the paper.|/book-a-call/"
