@@ -1,0 +1,56 @@
+---
+title: "Gillingham GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "A few marks off a pass in English Language? Online GCSE English tutoring for Gillingham students, on the reading and writing papers. From £37 an hour."
+layout: "level-subject"
+location: "Gillingham"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Gillingham Students"
+hero_lead: "Your child reads perfectly well, so it's baffling when English Language comes back lower than Maths. Our GCSE English tutors for Gillingham students show them what the reading questions are really after, then practise writing the answers against the clock."
+angle_eyebrow: "THE PASS EVERY COURSE ASKS ABOUT"
+angle_heading: "Why GCSE English Language Opens So Many Doors for Gillingham Teenagers"
+angle_body_1: "Most teenagers stuck a few marks under a pass in English Language read perfectly well. The marks go in the same places, though. On the language question they spot a simile and stop, without saying what it does to the reader. On the longer question that asks how far they agree with a statement, or wants two sources compared, they run out of things to say after a paragraph. Then the writing task comes last, with twenty minutes left instead of forty-five, and a good idea loses marks to missing paragraphs and loose punctuation. That's a pattern, and patterns can be changed."
+angle_body_2: "The first lesson goes through a marked paper and times each section, because a lot of teenagers lose the writing task simply by reaching it late. After that the tutor takes one question type at a time, looks at a strong answer with your child, then has them write their own. The grade reaches well beyond English here. MidKent College has anyone starting with a 2 or 3 resit English Language in June, Medway Maritime Hospital wants a 4 before its level 3 apprenticeships, and Rainham Mark's sixth form asks for a 6 in English Literature before that A-Level."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "GCSE English Language reading notes with quotations highlighted"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's son was in Year 10 when he started. From her Google review: “However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+  - "MidKent College"
+steps_heading: "Three steps to weekly English lessons"
+steps_lead: "Send us a marked mock if you have one. Profiles follow, usually by the next day."
+steps:
+  - title: "A chat about your child"
+    body: "Harry or Joe calls you for free, usually for about 30 minutes. We'll ask whether the reading or the writing paper worries you more, which board the school uses for English Language, and what grade the next step needs."
+  - title: "Profiles within a day"
+    body: "Two or three tutors who teach your child's English board, and a free 15-minute video call so your child can meet the one you like best before anything's booked."
+  - title: "Lessons once a week"
+    body: "An hour online on Lessonspace, with extracts and essays on a shared screen and a recording of every lesson. Prices from £37 an hour, no contract, and a fresh match if the first tutor doesn't suit."
+faqs:
+  - q: "Is GCSE English tutoring for Rainham and Gillingham families done online, or can someone visit?"
+    a: "It's all online, and for English that works well. Your child and the tutor look at the same extract on screen, mark it up together and plan an answer side by side, from your home in Hempstead, Twydall or Rainham. Being online also means the tutor can live anywhere in the UK, so we can choose the one who knows your child's board best, not the nearest."
+  - q: "English Language and English Literature: does my child need one tutor or two?"
+    a: "Usually one. Most English tutors teach both, and the core skills overlap: reading closely, picking evidence and writing clearly against the clock. What changes is the material. Language uses unseen extracts and your child's own writing, while Literature means set texts and remembering quotations. The tutor splits the time by whichever paper is costing more, and that can change after a mock."
+  - q: "Who would teach my child English?"
+    a: "A graduate or university student, often from a Russell Group university, and sometimes a qualified teacher. Every tutor has at least two years of tutoring experience and has been interviewed by Harry or Joe, and about 3% of applicants are accepted. For English we look hard at how they give feedback on writing, because that's where a lot of the progress happens."
+  - q: "What if my child doesn't get a 4 in English this summer?"
+    a: "Then there's another go, and it's worth planning rather than drifting into. Students aged 16 or over can resit English Language in November, and colleges such as MidKent build a June resit into the course. A tutor starts from the summer paper and works on the questions that cost most, which is quicker than going through the whole course again. Lessons start at £37 an hour, and you can stop when you like."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G03, A13, E02, C08
+---

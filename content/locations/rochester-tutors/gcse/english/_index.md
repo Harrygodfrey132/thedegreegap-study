@@ -1,0 +1,56 @@
+---
+title: "Rochester GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Both grammar sixth forms on Maidstone Road want at least a 5 in English. Online GCSE English tutoring for Rochester and Strood students. From £37 an hour."
+layout: "level-subject"
+location: "Rochester"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Rochester Students"
+hero_lead: "Whatever your child hopes to study in the sixth form, Rochester Grammar and Sir Joseph Williamson's will want at least a 5 in English first. Our GCSE English tutors for Rochester students help reluctant writers get their ideas down in the time."
+angle_eyebrow: "THE 5 EVERY SIXTH FORM ASKS FOR"
+angle_heading: "Why GCSE English Matters to Rochester Teenagers Who'd Rather Do Maths"
+angle_body_1: "Both grammar sixth forms on Maidstone Road ask for at least a 5 in English before any A-Level, alongside a 5 in Maths. For a child who loves Maths or Physics and dreads essays, that can turn into the grade that matters most. The trouble usually isn't reading. It's turning thoughts into a written answer: a Literature essay that never states an opinion, a language question answered with a list of techniques, or a piece of creative writing that starts well and stops when the time runs out."
+angle_body_2: "So the tutor gives your child a structure to rely on, which tends to suit a mathematical mind. A one-line argument before the essay starts, then a point for each paragraph with a quotation and a sentence on its effect, and a set number of minutes for each section of the paper. Practice is short and frequent rather than one long essay a week. Rochester Grammar also asks for 6s in at least five GCSEs, so a stronger English grade can count twice."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "An essay plan for GCSE English with one quotation per paragraph"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "From Omo's Google review, about her son's English: “However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "The Rochester Grammar School"
+  - "Sir Joseph Williamson's Mathematical School"
+  - "The Thomas Aveling School"
+  - "King's School Rochester"
+  - "Leigh Academy Strood"
+  - "Maritime Academy"
+  - "St John Fisher Catholic Comprehensive School"
+steps_heading: "Three steps to English lessons for your child"
+steps_lead: "Send a marked essay if there's one to hand. You'll see profiles the next day."
+steps:
+  - title: "Tell us what's going wrong"
+    body: "A free call with Harry or Joe, about half an hour, on the set texts, the boards for Language and Literature, and whether reading, writing or time is the bigger problem."
+  - title: "See a few tutors"
+    body: "Two or three English tutors' profiles within 24 hours, and a free 15-minute video call so your child can meet your favourite before deciding."
+  - title: "Write a little, every week"
+    body: "Lessons on Lessonspace, planning and writing on a shared screen, with each lesson recorded. From £37 an hour, no contract."
+faqs:
+  - q: "What English grade do the Rochester sixth forms need?"
+    a: "For A-Levels at Rochester Grammar, at least a 5 in English Language or Literature and a 5 in Maths, within five or more GCSEs at grade 6 or above. Sir Joseph Williamson's asks for a 5 in English and Maths among five GCSEs at grade 5, with an average of 5.5. Individual courses can ask for more, so check each prospectus for the year your child applies."
+  - q: "Will it matter which exam board my child's English is with?"
+    a: "Yes, more than people expect. AQA, Edexcel, Eduqas and OCR choose different set texts and ask different kinds of question, most of all on the Language papers. A tutor who knows your child's board will practise the right question types and texts. If you're not sure which it is, it's printed on the front of a mock paper."
+  - q: "My son is dyslexic and hates writing. Can a tutor help with English?"
+    a: "Yes. The tutor will give him short, fixed structures for each type of answer, so less energy goes on deciding how to start, and keep lessons to manageable chunks of writing. Spelling gets practised in context rather than in lists. Tell us about any access arrangements, like extra time or a word processor, and the practice will match them."
+  - q: "Can we pause English lessons after the mocks?"
+    a: "Of course. Nothing is signed, so pausing takes a day or two's notice. Some families stop after the mocks and pick up again in the spring for the final run-in. Lessons start at £37 an hour and you only pay for the ones that happen."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E03, C09
+---

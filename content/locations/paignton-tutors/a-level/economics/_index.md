@@ -1,0 +1,56 @@
+---
+title: "Paignton A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "Economics answers that could be about anywhere? Online A-Level Economics tutoring for Paignton sixth formers, with real examples and essay technique. From £37."
+layout: "level-subject"
+location: "Paignton"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Paignton Students"
+hero_lead: "Your child knows the theory, and the essays still come back marked 'needs more application' because the examples could be from anywhere. Our A-Level Economics tutors for Paignton students show them how to use real cases, starting with the one outside the window."
+angle_eyebrow: "A CASE STUDY ON THE DOORSTEP"
+angle_heading: "How Torbay's Own Economy Can Earn Paignton Sixth Formers A-Level Economics Marks"
+angle_body_1: "Every A-Level Economics paper rewards application: using a real situation to show the theory at work, rather than describing the diagram. Answers that stay general tend to sit in the middle mark bands. Paignton offers better material than most textbooks. A seaside economy where jobs and prices rise and fall with the summer season is a ready-made example of seasonal unemployment and price elasticity. The photonics and electronics firms clustered at White Rock show what a cluster is, and what a skills gap does to the supply side. Your child just needs to know how to use them."
+angle_body_2: "So the tutor builds a small bank of examples with your child, local ones and national ones, each tied to a topic and a diagram. Then essays are written paragraph by paragraph: a claim, the steps that follow from it, the example, and a judgement that depends on something specific. Each paragraph is marked against the board's levels before whole essays go in under time. Torquay Girls' Grammar wants at least a 6 in GCSE Maths before Economics, since data questions need percentage changes and index numbers."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Demand and supply diagrams for an A-Level Economics essay"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander's Google review puts it simply: “Degree Gap helped my kid go from Cs to As.” It doesn't say which subjects."
+schools:
+  - "Torquay Girls' Grammar School"
+  - "Torquay Boys' Grammar School"
+  - "Churston Ferrers Grammar School"
+  - "South Devon College"
+  - "St Cuthbert Mayne School"
+  - "The Spires College"
+  - "Brixham College"
+steps_heading: "How A-Level Economics lessons get started"
+steps_lead: "If there's an essay with red ink on it, that's the best place to start."
+steps:
+  - title: "Free call"
+    body: "A free half-hour call with Harry or Joe about the exam board, the year group, and whether essays, diagrams or data questions cost your child most."
+  - title: "Your shortlist"
+    body: "Within a day you'll have profiles for two or three Economics tutors who teach that specification, and your child can meet your pick on a free 15-minute video call."
+  - title: "Weekly lessons"
+    body: "Then an hour each week on Lessonspace, with essay plans and diagrams built together on screen and every lesson recorded. From £37 an hour, and no contract."
+faqs:
+  - q: "Which GCSE grades does my child need for A-Level Economics around Paignton?"
+    a: "A good Maths grade matters most. Torquay Girls' Grammar currently wants a 6 in GCSE Maths for Economics, alongside its general entry of six GCSEs at grade 6 or better with 5s in English Language and Maths. It doesn't ask for GCSE Economics, so lots of sixth formers meet the subject for the first time in Year 12. South Devon College and other sixth forms publish their own grades, so check this year's."
+  - q: "How long should A-Level Economics lessons be, and how often?"
+    a: "Most families book one hour a week, which suits an essay subject, because a lot of the work is writing between lessons and getting it marked. Some sixth formers move to 90 minutes before the mocks, to fit in a timed essay and the feedback on it. Tell us about the timetable on the call and we'll suggest a rhythm."
+  - q: "Who would teach my child Economics if we're in Paignton?"
+    a: "Someone vetted by Harry or Joe, with two or more years of tutoring experience, matched to your child's exam board. Harry, one of our two founders, read Economics at the LSE and still takes A-Level students himself; four of the five reviews here are from his students or their parents."
+  - q: "Is there a cheaper way to do A-Level Economics tutoring?"
+    a: "Yes. Most sixth formers manage with one lesson a week, from £37 an hour, and some families only add a second in the run-up to mocks. Essays written between lessons and marked in the next one make each hour go further. There's no contract or joining fee; you pay only for lessons that happen."
+reviews:
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A15, E02, C04
+---

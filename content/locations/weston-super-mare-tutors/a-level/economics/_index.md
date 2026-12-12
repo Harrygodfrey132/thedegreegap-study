@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "New to Economics in Year 12 and stuck on the essays? Online A-Level Economics tutoring for Weston-super-Mare students, from diagrams to evaluation. From £37."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Weston-super-Mare Students"
+hero_lead: "Most Weston sixth formers meet Economics for the first time in Year 12, and the long essays arrive before the subject has properly clicked. The A-Level Economics tutors we find for Weston-super-Mare students build the diagrams first, then the judgement the top answers need."
+angle_eyebrow: "A NEW SUBJECT AT SIXTEEN"
+angle_heading: "Why A-Level Economics Asks So Much of Weston Sixth Formers in Year 12"
+angle_body_1: "Weston College wants at least a 6 in GCSE Maths from anyone starting A-Level Economics, and Churchill's sixth form teaches the subject too. The maths matters, with percentage changes, index numbers and data read under time pressure. But for most, the harder part is the writing. Economics wants a chain of reasoning: this causes that, which leads to this, unless something else gets in the way. Diagrams have to be drawn accurately and then used, not just included. And the longest questions reward evaluation, weighing which effect matters most, a skill GCSE essay subjects only begin to build."
+angle_body_2: "A tutor starts with the core diagrams, supply and demand first, and checks your child can shift a curve and explain the result in plain words. Essays come next, a paragraph at a time, each built around one argument and a real example, ending in a judgement that picks a side. Weston itself is a handy source of examples, from seasonal jobs on the seafront to the new estates at Locking Parklands and Haywood Village, and examiners like a real-world point. The aim, by the Year 12 exams, is a long answer planned in a few minutes."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Supply and demand diagrams sketched for an A-Level Economics essay"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "In Alexander's words on Google (listed as Parent), Degree Gap “helped my kid go from Cs to As”. Which subjects isn't said."
+schools:
+  - "Weston College"
+  - "Churchill Academy & Sixth Form"
+  - "Backwell School"
+  - "Winterstoke Hundred Academy"
+  - "Priory Community School"
+  - "Hans Price Academy"
+steps_heading: "How Economics tutoring starts for your child"
+steps_lead: "Say whether your child's board is AQA, Edexcel or OCR if you know it, and we'll send profiles within a day."
+steps:
+  - title: "A call with a founder"
+    body: "Thirty minutes on the phone with Harry or Joe, free. We'll want to hear how Year 12 is going, which questions your child skips, which board they're on, and what they'd like to do afterwards."
+  - title: "Two or three to choose from"
+    body: "Within a day you'll see two or three Economics profiles, all from tutors who know your child's specification. A short video call, free, lets your child meet your pick."
+  - title: "Weekly from then on"
+    body: "Then an hour a week on Lessonspace, where diagrams get drawn and essays drafted on the same screen, and each lesson is saved. It costs from £37 an hour, and there's no minimum number of lessons."
+faqs:
+  - q: "Is online Economics tutoring as good as having someone come to the house in Weston-super-Mare?"
+    a: "For Economics, often better. Your child and the tutor draw and redraw diagrams on the same whiteboard, essays can be marked on screen as they're written, and every lesson is recorded. Being online also means we can choose from Economics tutors across the UK rather than whoever lives near Weston, and nobody has to drive anywhere after college."
+  - q: "How much homework will the Economics tutor set?"
+    a: "Not much: about an hour a week, usually one essay paragraph or a data question, marked together at the start of the next lesson. Any more starts to crowd out your child's other subjects. As the exams get closer, a full practice paper every couple of weeks does more good than extra reading."
+  - q: "Who chooses the Economics tutors, and how?"
+    a: "Harry or Joe, personally, and Economics is close to home for both of them: they each had A-Level Economics tutoring, and Harry went on to study it at the LSE. Every tutor is interviewed by one of them, only about 3% of applicants are accepted, and each has at least two years of tutoring experience. For your child, we look for someone who can mark an essay the way an examiner would."
+  - q: "Can we keep Economics tutoring affordable?"
+    a: "Yes. One lesson a week is enough for most, from £37 an hour, and some families just book a short run of six or eight lessons on essay technique instead of a whole year. Nothing ties you in, and there's no joining fee, so you can add lessons before the exams and drop back afterwards."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G03, A09, E01, C04
+---

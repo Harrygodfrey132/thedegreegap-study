@@ -1,0 +1,56 @@
+---
+title: "Paignton GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Ratio and percentage questions catching your child out? Online GCSE Maths tutoring for Paignton students, matched to the board and tier. From £37 an hour."
+layout: "level-subject"
+location: "Paignton"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Paignton Students"
+hero_lead: "Your child can do the sums, but give them a recipe to scale up or a sale price to undo and they freeze. Our GCSE Maths tutors for Paignton students start by untangling ratio, proportion and percentages, the topics hiding inside so many questions."
+angle_eyebrow: "A QUARTER OF THE FOUNDATION PAPER"
+angle_heading: "Ratio, Proportion and Percentages: Where Paignton Students' GCSE Maths Marks Leak Away"
+angle_body_1: "Ratio, proportion and rates of change make up about a quarter of the Foundation marks and a fifth of Higher, and they hide inside questions that look like something else. Money shared in a ratio. A price increased by 15%, then worked back to the original. Best buys, exchange rates, speed and density, compound interest. Each one asks your child to spot that it's a proportion question before doing any arithmetic. When that spotting doesn't happen, a capable teenager reaches for the wrong operation, and the method marks go with it."
+angle_body_2: "So the tutor teaches one way of seeing these questions: what one unit is worth, and what stays fixed while everything else changes, using bar models or a simple table until your child can run the method in their head. Then it's mixed practice from Edexcel, the board Paignton Academy uses, or whichever board your child's school has chosen. The grade matters at sixteen. Every grammar sixth form around the bay asks for at least a 5 in Maths, and Torquay Girls' Grammar sets the bar at 7 for A-Level Maths. If a 4 is the target, the work starts in exactly the same place."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths worksheet with a ratio problem worked out in pencil"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From Chamarika's Trustpilot review, about Physics rather than Maths, since no review gives both grades in GCSE Maths: a son with “a predicted 4-5 in Physics” who “made it an 8”."
+schools:
+  - "Paignton Academy"
+  - "Churston Ferrers Grammar School"
+  - "Torquay Girls' Grammar School"
+  - "Torquay Boys' Grammar School"
+  - "The Spires College"
+  - "St Cuthbert Mayne School"
+  - "Brixham College"
+steps_heading: "How GCSE Maths lessons get started"
+steps_lead: "Dig out a recent Maths paper before the call, marks and all. It tells us more than a report does."
+steps:
+  - title: "Free call"
+    body: "Harry or Joe will ring for about half an hour, free. Higher or Foundation, the exam board, the last mock and the kind of question that makes your child freeze: that's what we'll cover."
+  - title: "Your shortlist"
+    body: "By the following day you'll have profiles for two or three Maths tutors who know that tier and board. Your child gets 15 minutes on video with your pick, at no charge, and you decide afterwards."
+  - title: "Weekly lessons"
+    body: "Lessons run weekly on Lessonspace, with your child's working and the tutor's on one whiteboard and a replay to rewatch. £37 an hour to start, no contract, and we'll swap tutors if it isn't clicking."
+faqs:
+  - q: "Which Maths grade will my child need for sixth form around Paignton?"
+    a: "It depends on the course. At Torquay Girls' Grammar the current bar is a 7 in GCSE Maths for A-Level Maths and an 8 for Further Maths, while Chemistry, Physics, Economics and Computer Science each need a 6 in Maths. Churston and Torquay Boys' Grammar both want at least a 5 in Maths as part of their general entry, and South Devon College sets its own grades course by course. Schools review these every year, so look again in Year 10."
+  - q: "Calculator or non-calculator: which paper should my child worry about?"
+    a: "Both matter, because all three papers count equally: one without a calculator, two with. The non-calculator paper tends to show the gaps first, since it tests whether fractions, percentages and algebra are automatic. The calculator papers lean harder on long, wordy problems near the end. Your child's tutor will see in the first lesson which paper is costing more."
+  - q: "Who chooses the Maths tutor, and how?"
+    a: "Every tutor has an interview with Harry or Joe first, and roughly 3% of applicants make the cut. In Maths we listen hardest for one thing: can they explain percentages to a fifteen-year-old who has decided they 'can't do maths'? All of them have two or more years of tutoring behind them, and we match on your child's board and tier."
+  - q: "How much is GCSE Maths tutoring for a Paignton family, and what's included?"
+    a: "Lessons start at £37 an hour, and the exact rate is agreed before anything is booked. That covers the live lesson, the tutor's preparation, any practice they set and the recording to watch back. No joining fee, no materials charge, no contract: you simply pay for each lesson."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E01, C02
+---

@@ -1,0 +1,55 @@
+---
+title: "Gillingham A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Long answers losing marks in A-Level Biology? Online A-Level Biology tutoring for Gillingham sixth formers, matched to their exam board. From £37 an hour."
+layout: "level-subject"
+location: "Gillingham"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Gillingham Students"
+hero_lead: "Year 12 Biology can feel like GCSE with more facts, right up until a long answer comes back with half marks. Our A-Level Biology tutors for Gillingham students show your child how to link topics and write answers the way the marks are given."
+angle_eyebrow: "FROM FACTS TO LINKED ANSWERS"
+angle_heading: "What Trips Up Gillingham Sixth Formers in A-Level Biology"
+angle_body_1: "A-Level Biology rewards linking more than remembering. The long questions expect your child to pull ideas together from different topics, such as how a change in one enzyme affects a whole pathway, or how a mutation shows up in the shape of a protein. Respiration and photosynthesis are where it bites hardest, with stages and molecules to keep in order. Then there's the maths: statistical tests, rates from graphs and percentage changes, which surprise teenagers who chose Biology to get away from numbers. The practical questions can ask about methods your child has only watched."
+angle_body_2: "The first lesson takes one marked long answer and rebuilds it with your child, point by point, so they can see where the marks were hiding. After that the tutor sets short linked questions each week, with a bit of maths alongside. For plenty of Gillingham sixth formers, Biology leads somewhere specific. The trust behind Medway Maritime Hospital offers apprenticeships in physiotherapy, occupational therapy and nursing associate roles, and health degrees usually ask for it. At Rainham Mark, the course itself needs a 7 in Biology and a 6 in Maths at GCSE."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, as studied in A-Level Biology"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira (A-Level Student) on Google: “Has definitely helped me increase my grades from an E to a B”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+steps_heading: "Getting A-Level Biology lessons started"
+steps_lead: "A marked long answer or a recent test is the best thing to bring. Expect profiles by the next day."
+steps:
+  - title: "Tell us about the course"
+    body: "A free call with Harry or Joe, usually 30 minutes. We'll ask which board your child's sixth form uses, Year 12 or 13, and which topics come back with the most red pen."
+  - title: "Choose a Biology tutor"
+    body: "Two or three profiles within 24 hours, each matched to the specification. Then your child has a free 15-minute video call with the tutor you liked most."
+  - title: "Weekly lessons online"
+    body: "An hour a week on Lessonspace, with pathways and diagrams drawn on a shared whiteboard and a recording of each lesson. From £37 an hour, no contract."
+faqs:
+  - q: "Can A-Level Biology lead to an NHS apprenticeship near Gillingham?"
+    a: "Yes. Medway NHS Foundation Trust, which runs Medway Maritime Hospital, offers apprenticeships from level 2 up to level 7, in areas including physiotherapy, occupational therapy and nursing associate roles. Each has its own entry rules and dates, and some fill quickly, so check early. A strong Biology grade helps with the health routes, and the tutor can keep the A-Level on track while your child applies."
+  - q: "Should Biology tutoring start in Year 12, or can it wait until Year 13?"
+    a: "Year 12, if you can. The Year 12 exams feed the predicted grade on UCAS, and Year 13 builds directly on Year 12 topics such as respiration and genetics, so gaps don't stay put. Starting in Year 13 still helps, though the plan has to be tighter. After Christmas of Year 13, it's mostly about the papers."
+  - q: "Who teaches A-Level Biology on the platform?"
+    a: "Graduates in Biology and related subjects, and some current students on science and medical degrees who sat the same papers recently. All have at least two years of tutoring experience and an interview with Harry or Joe behind them. We match on your child's board, since AQA, OCR and Edexcel each handle the practical work in their own way."
+  - q: "Is paying for Biology lessons worth it?"
+    a: "Honestly, that depends on how big the gap is, and we'll say so on the call. Tutoring earns its cost when one subject is holding back a university offer or an apprenticeship application. If your child is on track and just anxious, a handful of lessons on exam technique might be all they need. Lessons cost from £37 an hour and there's nothing to sign."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Nick|Parent of A-Level Student|Sandra Sabu has been tutoring our son for Psychology A Level. Sandra has provided a solid base of tutoring outside of school lessons and helped him to improve his latest grades."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A05, E02, C03
+---

@@ -1,0 +1,55 @@
+---
+title: "Eastbourne A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "New to Economics in Year 12 and stuck on the essays? Online A-Level Economics tutoring for Eastbourne students, diagrams to evaluation. From £37 an hour."
+layout: "level-subject"
+location: "Eastbourne"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Eastbourne Students"
+hero_lead: "Economics is new to most teenagers in Year 12, and the first long essay is usually when they find out how different it is from anything at GCSE. Our A-Level Economics tutors for Eastbourne students teach the diagrams and the judgement side by side."
+angle_eyebrow: "A NEW SUBJECT AT SIXTEEN"
+angle_heading: "Why A-Level Economics Essays Catch Out Eastbourne Students in Year 12"
+angle_body_1: "Most teenagers start A-Level Economics with no GCSE in it. Even at Eastbourne College, Business and Economics is a sixth-form-only department, and East Sussex College currently lists the A-Level at its Lewes and Hastings campuses, asking for a 6 in GCSE Maths. So the long essays come as a shock. Your child can define elasticity and draw a supply curve, then lose most of a 25-mark question by describing instead of weighing up, or by using a diagram without ever explaining it. Data questions bring their own trouble: percentage changes, index numbers and extracts packed with figures."
+angle_body_2: "So lessons work on both halves. Diagrams get practised until your child can sketch one quickly and correctly, then put it to work in the argument rather than leaving it beside the text. Each essay gets built the same way: make a point, follow its knock-on effects, back it with an example, then decide how much it really matters. Examples count, and some are close to home. What happened to Eastbourne's cafés and landlords when the University of Brighton moved its Eastbourne courses to Falmer? That's a multiplier question your child can actually picture. It's a subject close to our hearts, too: Harry studied it at the LSE."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Supply and demand diagrams for an A-Level Economics essay"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "“Degree Gap helped my kid go from Cs to As”, wrote Alexander, who is listed as Parent, on Google. The subjects aren't named, but the same review mentions help with “university choices and application”."
+schools:
+  - "Eastbourne College"
+  - "East Sussex College Lewes"
+  - "East Sussex College Hastings"
+  - "Bede's Senior School"
+  - "Seaford Head School"
+  - "Bexhill College"
+steps_heading: "How Economics tutoring gets started"
+steps_lead: "If there's a marked essay with comments on it, bring it along. Tutor profiles will be with you the day after we talk."
+steps:
+  - title: "Share your goals"
+    body: "A free half-hour call with Harry or Joe. They'll ask about the board, the year group, which half of the course feels shakier, and what keeps appearing in red at the bottom of your child's essays."
+  - title: "Meet your match"
+    body: "By the next day you'll have profiles for two or three tutors who teach your child's Economics course. Your child can meet the one you prefer on a short free video call before anything is booked."
+  - title: "Start the lessons"
+    body: "Lessons are weekly and live on Lessonspace, sketching diagrams and planning essays on one board, and you can replay any of them later. Prices begin at £37 an hour, and nothing is signed."
+faqs:
+  - q: "Is A-Level Economics taught anywhere in Eastbourne itself?"
+    a: "Yes. Eastbourne College teaches it in the sixth form, where its Business and Economics department only takes sixth formers. East Sussex College currently lists A-Level Economics at its Lewes and Hastings campuses rather than on Cross Levels Way, asking for a 6 in GCSE Maths and a 4 in English Language. Course lists change, so check the current ones before your child applies."
+  - q: "What does an hour of Economics tutoring actually look like?"
+    a: "It usually starts with a quick diagram from memory, because accurate diagrams save time in every paper. Then the tutor and your child work on one essay paragraph or one data question from your child's board, marked as they go, and the hour often ends with a plan for the next essay. Every lesson is recorded, so the explanations are there before a test."
+  - q: "Does anyone at The Degree Gap actually know Economics well?"
+    a: "Yes. Harry has an Economics degree from the LSE, and he and Joe were both tutored through A-Level Economics themselves, so they know how the subject feels from the student's side. Any tutor we suggest has tutored for two years or more and passed an interview with one of them, and roughly 3% of applicants are accepted. We match on your child's board."
+  - q: "What do we get for the money with Economics tutoring?"
+    a: "The rate starts at £37 an hour and is settled before you book. It pays for the live lesson, the tutor's preparation, practice questions between lessons and a recording of every session. No joining fee, no materials fee and no contract, so your child can stop whenever they like."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A08, E04, C02
+---

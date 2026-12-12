@@ -1,0 +1,55 @@
+---
+title: "Gillingham A-Level Chemistry Tuition | The Degree Gap"
+nav_title: "Chemistry"
+description: "Calculations or organic mechanisms costing marks? Online A-Level Chemistry tutoring for Gillingham sixth formers, matched to their exam board. From £37."
+layout: "level-subject"
+location: "Gillingham"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Gillingham Students"
+hero_lead: "Your child might be fine with the ideas in A-Level Chemistry and still lose marks the moment a calculation runs to four steps. Our A-Level Chemistry tutors for Gillingham students slow those calculations down and make the mechanisms make sense."
+angle_eyebrow: "THE MATHS INSIDE CHEMISTRY"
+angle_heading: "Why Rainham Mark Asks for a 7 in Maths Before A-Level Chemistry"
+angle_body_1: "Rainham Mark's sixth form wants a 7 in GCSE Maths as well as a 7 in Chemistry before the A-Level, and the course soon shows why. Moles, concentrations and gas volumes turn into multi-step problems in Year 12, then equilibrium constants, pH and rates in Year 13, each with units to track. Organic chemistry brings mechanisms, the curly arrows showing where electrons move, which your child has to understand rather than memorise. Marks often go less on the chemistry than on a rounding slip in step two, or an arrow that starts in the wrong place."
+angle_body_2: "So the tutor sets out calculations one line at a time, with units on every line, until the method runs without thinking. Mechanisms get drawn on the shared whiteboard until your child can explain each arrow out loud, and the practical questions get regular time too. Chemistry leads somewhere real in Medway. The pharmacy degree taught on the University of Greenwich's Medway campus at Chatham Maritime asks for A-Level Chemistry, and the trust behind Medway Maritime Hospital trains pharmacy apprentices."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Burettes and flasks set up for an A-Level Chemistry titration"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "Alexander, a parent, on Google: “Degree Gap helped my kid go from Cs to As.”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+steps_heading: "Three steps to A-Level Chemistry lessons"
+steps_lead: "If there's a test paper covered in red, that's the one we'd like to see. Profiles arrive within a day."
+steps:
+  - title: "A quick call"
+    body: "Free, with Harry or Joe, and around half an hour. We'll ask about the board, Year 12 or 13, and whether it's the calculations, the organic work or the practical questions that hurt most."
+  - title: "A tutor who fits"
+    body: "Two or three Chemistry tutors' profiles within 24 hours, matched to your child's specification, and a free 15-minute video call with the one you choose."
+  - title: "Lessons each week"
+    body: "One hour a week on Lessonspace, with mechanisms and working on a shared whiteboard and a recording to look back on. Prices start at £37 an hour, there's nothing to sign, and you can change tutor at any point."
+faqs:
+  - q: "What do sixth formers in Gillingham tend to find hardest in A-Level Chemistry?"
+    a: "Usually one of two things. Some find the calculations heavy going, equilibrium and pH in Year 13 above all, where several steps and units have to stay straight. Others are comfortable with numbers but find organic chemistry a wall of reactions, because they've learnt them as a list rather than understood the mechanisms. The first lesson works out which group your child is in, and the plan follows from that."
+  - q: "Does it matter whether my child sits AQA, OCR or Edexcel Chemistry?"
+    a: "For practice, yes. The core chemistry overlaps a lot, but the boards arrange their papers differently and word their questions in their own way, and OCR runs two different Chemistry courses. We confirm the specification on the call and choose a tutor who teaches it, so the past papers your child practises are the right ones."
+  - q: "How are Chemistry tutors vetted?"
+    a: "Every applicant has a subject check and an interview with Harry or Joe, where we see how clearly they explain something like a mechanism to a student who's lost. References are followed up, about 3% are accepted, and every tutor has at least two years of experience."
+  - q: "Once Chemistry is back on track, can we stop?"
+    a: "Yes, whenever you like. There's no contract and nothing paid in advance, so a day or two's notice is enough to pause or stop. Lessons start at £37 an hour. Plenty of families stop after a term and come back for a few weeks before the summer exams."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A02, E01, C09
+---

@@ -1,0 +1,56 @@
+---
+title: "Chatham GCSE English Tuition | The Degree Gap"
+nav_title: "English"
+description: "Psychology, Law or History at A-Level? Chatham sixth forms check GCSE English first. Online GCSE English tutoring for Chatham students. From £37 an hour."
+layout: "level-subject"
+location: "Chatham"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Chatham Students"
+hero_lead: "If your child is hoping to take Psychology, Law or History at A-Level, the sixth form will look at their English grade before anything else. Our GCSE English tutors for Chatham students work on the essays and reading answers that keep that grade down."
+angle_eyebrow: "THE GRADE OTHER A-LEVELS CHECK"
+angle_heading: "Why Chatham Sixth Forms Look at GCSE English for So Many A-Levels"
+angle_body_1: "Read the sixth form entry lists in Chatham and English turns up all over them. Holcombe asks for a 6 in English Language before Psychology, and a 6 in English before Economics, History, Law and Politics. Fort Pitt wants a 6 in English for subjects including Economics, Business and Psychology. So a teenager who's strong at Maths but stuck on a 5 in English can find a course they'd love closed to them. The marks usually go in the essays: Literature answers that retell the plot, and Language answers that name a technique and stop there."
+angle_body_2: "The tutor's first lesson puts one Literature essay next to one Language answer, because the same habit often spoils both. From there it's short, regular practice: planning an argument in five minutes, picking two quotations that prove it, and writing about what a writer's choice does rather than what it's called. Children who've always been told they 'write well' are often surprised by how many marks a clear plan adds. With English on so many A-Level entry lists, Year 10 is a good time to start."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A GCSE English Literature essay plan with quotations underlined"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "In Omo's Google review of her son's English lessons: “However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Holcombe Grammar School"
+  - "Fort Pitt Grammar School"
+  - "Chatham Grammar"
+  - "St John Fisher Catholic Comprehensive School"
+  - "The Victory Academy"
+  - "Walderslade School"
+  - "Greenacre School"
+steps_heading: "Getting English lessons going in three steps"
+steps_lead: "A marked essay tells the tutor more than a report does. You'll get profiles within a day."
+steps:
+  - title: "Start with a call"
+    body: "Harry or Joe, free, around 30 minutes. We'll ask about the set texts, the exam boards for Language and Literature, and which A-Levels your child has in mind."
+  - title: "Choose between two or three"
+    body: "English tutors' profiles, matched to the board, within 24 hours. Your child can meet the one you like on a free 15-minute video call."
+  - title: "Lessons from home"
+    body: "An hour a week on Lessonspace, annotating extracts on a shared screen, with each lesson recorded. From £37 an hour and no contract."
+faqs:
+  - q: "What do Chatham students find hardest in GCSE English Literature?"
+    a: "For most, it's the poetry: comparing poems from the anthology from memory, then writing about an unseen poem with nothing prepared. Close behind is learning enough quotations for the set texts, since the Literature exams are closed book. A tutor helps your child pick a small set of quotations that work for lots of questions, and practises the comparison until it has a shape."
+  - q: "My child reads all the time. Why are they struggling with GCSE English?"
+    a: "Reading a lot and analysing a text are different skills, and a keen reader can be thrown by the second. Many have never been shown how to plan an answer, so they write everything they notice and run out of time. Others summarise the story well but don't argue anything. The first lesson shows which it is, and it's usually quicker to fix than parents expect."
+  - q: "Are your English tutors qualified teachers?"
+    a: "Some are. Others are English graduates, or university students reading English or a related subject, many at Russell Group universities. All of them have tutored for two years or more, Harry or Joe has interviewed each one, and roughly 3% of the people who apply are accepted. We match on your child's boards for Language and Literature."
+  - q: "My daughter says she doesn't need help with English. Should we push?"
+    a: "Gently, if at all. Plenty of teenagers say no before they've met anyone, because they imagine an extra English lesson. That's why the first step is a free 15-minute video call, so she can see for herself what the tutor's like. If she still isn't keen after a couple of lessons, you stop, and you've only paid for the lessons she had."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A07, E02, C07
+---

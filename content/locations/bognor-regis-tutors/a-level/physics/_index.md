@@ -1,0 +1,55 @@
+---
+title: "Bognor Regis A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Is the maths in A-Level Physics costing your child marks? Online A-Level Physics tutoring for Bognor Regis sixth formers, by exam board. From £37 an hour."
+layout: "level-subject"
+location: "Bognor Regis"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Bognor Regis Students"
+hero_lead: "Your child follows the physics in class, then a question about a satellite or a capacitor needs three ideas in the right order, and the page stays blank. We find A-Level Physics tutors for Bognor Regis students who teach them where to start."
+angle_eyebrow: "WHERE TO START A LONG QUESTION"
+angle_heading: "Why Multi-Step Problems Cost Bognor Regis Sixth Formers A-Level Physics Marks"
+angle_body_1: "Felpham's sixth form teaches OCR's A-Level Physics, where the third paper deliberately mixes topics from across the course into single questions. That's where a lot of marks go. A problem about a satellite might need circular motion, gravitational fields and energy in one chain, and a student who grabs the first equation with the right letters gets stuck halfway. The maths demand is high on every board, at least 40% of the marks, but it's usually the choice of method that fails, not the algebra. The practical endorsement runs alongside, assessed across the two years."
+angle_body_2: "In lessons the tutor asks one question before any working starts: what's physically going on here? Your child sketches it, labels what stays constant, and only then picks an equation, with the tutor watching each line appear on the whiteboard. Within a few weeks that becomes habit, and practice moves to timed questions from your child's own course. There's a clear local reason to get this right. The University of Chichester teaches engineering at the Tech Park in Bognor Regis, and Rolls-Royce Motor Cars at Goodwood takes on apprentices up to degree level."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A labelled force diagram for an A-Level Physics mechanics problem"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "From Joanna's Google review (Parent of A-Level Student): “The A level tutoring made such a difference to my son”, “managing to turn E and U grades into 3 C grades”. The subjects aren't given."
+schools:
+  - "Felpham Community College"
+  - "Bishop Luffa School"
+  - "St Philip Howard Catholic School"
+  - "The Regis School"
+  - "Chichester High School"
+  - "Chichester College"
+steps_heading: "Starting A-Level Physics tutoring"
+steps_lead: "Mention whether your child takes A-Level Maths too, because some tutors teach both."
+steps:
+  - title: "A call with Harry or Joe"
+    body: "A free conversation of about half an hour. We'll want the board, the year group and the last test result, and whether engineering or an apprenticeship is on the cards."
+  - title: "Meet the tutor"
+    body: "A shortlist of two or three Physics tutors lands within 24 hours, each teaching your child's exact course. Your child meets your pick on a free 15-minute video meeting before you commit."
+  - title: "Weekly sessions"
+    body: "After that, one hour a week on Lessonspace, sketching diagrams and setting out working on a shared whiteboard, with every session saved. Lessons are from £37 an hour, there's no contract, and changing tutor is never a problem."
+faqs:
+  - q: "Can a Physics tutor help my child towards an apprenticeship at Rolls-Royce in Goodwood?"
+    a: "Yes, with the grades those schemes look at. Rolls-Royce Motor Cars offers apprenticeships from level 2 up to level 6, across engineering, manufacturing, IT and more, and says young people can start after GCSEs, A-Levels or a T Level. Each scheme sets its own entry requirements, so check the current adverts in Year 12. A tutor works on the Physics, and the Maths underneath it, that engineering routes lean on."
+  - q: "Can one tutor cover A-Level Physics and Maths for a Bognor Regis sixth former?"
+    a: "Often, yes, and it can be a real help. A tutor who teaches both spots the moment a Physics mark is actually lost to Maths, such as rearranging an exponential or reading a log graph, and fixes it in the same hour. Where one subject is far shakier than the other, separate tutors can make more sense. Tell us about both on the call and we'll suggest the best fit."
+  - q: "How are the Physics tutors for Bognor Regis sixth formers chosen?"
+    a: "It starts with a subject test and an interview with Harry or Joe, where candidates explain something like electric fields as they would to a struggling sixth former. References come next. Roughly 3% of applicants get through, all with two or more years of tutoring, and we look hardest at whether they can say why a method works. You'll see each shortlisted tutor's profile before choosing."
+  - q: "Can we stop or pause Physics lessons around exams?"
+    a: "Yes, whenever you like. There's no contract, so a day or two's notice pauses lessons, and you can restart the following term. Some families do the reverse and add a lesson a week in the run-up to the Year 13 mocks. Prices start at £37 an hour, and you only ever pay for lessons that happen. Nothing is paid upfront."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A13, E01, C09
+---

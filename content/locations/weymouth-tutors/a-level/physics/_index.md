@@ -1,0 +1,55 @@
+---
+title: "Weymouth A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Mixing up gravitational and electric fields in Year 13? Online A-Level Physics tutoring for Weymouth sixth formers, matched to the board they sit. From £37."
+layout: "level-subject"
+location: "Weymouth"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Weymouth Students"
+hero_lead: "Gravitational and electric fields look so alike in Year 13 that your child starts swapping the formulas and the signs. We find A-Level Physics tutors for Weymouth students who keep the two apart until each one makes sense on its own."
+angle_eyebrow: "TWO FIELDS THAT LOOK THE SAME"
+angle_heading: "Why Fields Catch Out Weymouth Sixth Formers in A-Level Physics"
+angle_body_1: "Budmouth teaches OCR's A-Level Physics, and its second year brings gravitational fields, electric fields and capacitors. The two fields chapters are built to mirror each other, with an inverse square law, a field strength and a potential in each. That makes them easy to learn and very easy to muddle. Gravitational potential is always negative, while electric potential can be either sign, and confusing field strength with potential costs marks in the calculation and again in the explanation after it. Capacitors then bring in exponential decay, which teenagers who aren't taking A-Level Maths may never have met."
+angle_body_2: "The tutor puts the two fields side by side on the shared whiteboard and has your child say which ideas carry over and which don't, before any numbers go in. Then come mixed past questions from your child's board, so the chapter heading doesn't give the answer away. If exponentials or logs are new, the tutor teaches that maths inside the Physics. Budmouth and Thomas Hardye both list a 6 in GCSE Maths among their Physics entry grades, and TKMS ATLAS UK at Winfrith, which builds sonar and underwater systems for the Royal Navy, takes on engineering apprentices close to home."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "Diagram work for an A-Level Physics fields question"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "“The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.” That's Joanna, a parent reviewing us on Google, and her review doesn't name the subjects."
+schools:
+  - "Budmouth Academy"
+  - "The Thomas Hardye School"
+  - "Coastland College"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+steps_heading: "How Physics lessons begin"
+steps_lead: "Mention whether your child takes A-Level Maths too. Tutor profiles usually arrive the next day."
+steps:
+  - title: "One free call"
+    body: "About 30 minutes with Harry or Joe, free of charge. We'll cover the board and year group, the test that went worst recently, and whether your child takes A-Level Maths too."
+  - title: "Two or three profiles"
+    body: "Profiles for Physics tutors who teach your child's specification, OCR or otherwise, arrive within 24 hours. Your child has a free 15-minute video meeting with your first choice before any payment."
+  - title: "Then weekly lessons"
+    body: "One hour a week on Lessonspace, field diagrams and working on a shared whiteboard, and a recording of each lesson. It's £37 an hour upwards, with no contract holding your child in if they want to stop."
+faqs:
+  - q: "My son wants to be an engineer. Can Physics tutoring help with apprenticeships near Weymouth?"
+    a: "It can help with the grades, which engineering schemes look at closely. TKMS ATLAS UK at Winfrith runs engineering apprenticeships, including a degree-level route in product design and development. Each scheme sets its own entry grades and closing dates, so check the current advert. Harry and Joe can help with the application side on the call."
+  - q: "Could one tutor cover both Physics and A-Level Maths?"
+    a: "Sometimes, yes. Some tutors on our platform teach both, and for a sixth former taking the pair there's an advantage in one person seeing how the maths and the physics connect. If your child's Maths needs a lot of work on its own, two tutors may suit better. We'll talk it through on the call."
+  - q: "Who would teach my child Physics?"
+    a: "They're a mix of qualified teachers and Physics graduates or undergraduates. All of them have tutored for two years or more, and Harry or Joe have interviewed each one, accepting about 3% of applicants. For Physics we want someone who'll sketch the situation with your child before writing a single equation."
+  - q: "What if my son doesn't get on with his Physics tutor?"
+    a: "Tell us and we'll suggest someone else at no cost, and nobody needs to have an awkward conversation. The free 15-minute video call before the first lesson catches most mismatches early, but a change a few lessons in is fine as well. You pay lesson by lesson, from £37 an hour."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A13, E02, C01
+---

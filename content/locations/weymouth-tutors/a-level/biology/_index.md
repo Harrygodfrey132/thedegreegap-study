@@ -1,0 +1,55 @@
+---
+title: "Weymouth A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Lost somewhere between the Krebs cycle and the Calvin cycle? Online A-Level Biology tutoring for Weymouth sixth formers, matched to their board. From £37."
+layout: "level-subject"
+location: "Weymouth"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Weymouth Students"
+hero_lead: "Your child can draw the respiration diagram from memory, then a question adds an inhibitor or takes the oxygen away and they can't say what happens next. We find A-Level Biology tutors for Weymouth students who teach the pathways as a chain of cause and effect."
+angle_eyebrow: "TWO CYCLES IN ONE YEAR"
+angle_heading: "Why the Year 13 Energy Topics Catch Out Weymouth Sixth Formers"
+angle_body_1: "Photosynthesis and respiration usually arrive in the second year, and every board examines them: glycolysis, the link reaction, the Krebs cycle and the electron transport chain on one side, the light-dependent reactions and the Calvin cycle on the other. Budmouth's course puts both in Year 13. Most teenagers learn them as diagrams to copy out. Then the paper asks what happens to ATP when oxygen runs out, or why a weedkiller that blocks one step starves the plant, and a memorised picture can't answer that. These questions often come with data attached, and at least 15% of the marks on the written papers test practical skills."
+angle_body_2: "The tutor teaches each pathway as a story your child can tell out loud: what goes in and comes out, and what would pile up if one step stopped. Then come past questions from your child's board that change the conditions, worked through out loud, which lets the tutor catch the exact step where the reasoning goes wrong. Budmouth and Thomas Hardye both ask for a 6 in GCSE Biology or 6-6 in Combined Science to start, so your child arrived knowing plenty. Budmouth's recent Biology leavers have gone on to courses such as Medicine at Nottingham and Pharmacy at Bath."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Plant cells under a microscope, for A-Level Biology photosynthesis"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "In Keira's words on Google (she's listed as A-Level Student): “Has definitely helped me increase my grades from an E to a B”. Her subjects aren't named."
+schools:
+  - "Budmouth Academy"
+  - "The Thomas Hardye School"
+  - "Coastland College"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+steps_heading: "How A-Level Biology lessons begin"
+steps_lead: "If nursing, medicine or another health route is the plan, mention it on the call. You'll have profiles within a day."
+steps:
+  - title: "First, a chat"
+    body: "A free call with Harry or Joe, about 30 minutes long. Tell us your child's sixth form and board, and what they're considering after Year 13. If a recent test went badly, we'll want to hear which topics."
+  - title: "Choose from a shortlist"
+    body: "Within a day we'll send two or three Biology tutors who teach that specification. Your child can meet whichever you prefer on a free 15-minute video meeting, and then you decide."
+  - title: "Lessons every week"
+    body: "A weekly hour on Lessonspace, drawing and redrawing the pathways on a shared screen, with each lesson recorded. From £37 an hour, no contract, and a change of tutor is no trouble."
+faqs:
+  - q: "Can Biology tutoring help with a nursing degree apprenticeship in Dorset?"
+    a: "It can help with the grades, which is where a tutor fits in. Dorset's NHS nursing degree apprenticeships, in adult or mental health nursing, are studied with Bournemouth University or Solent alongside paid work, and there are usually more applicants than places. Each employer publishes its own entry requirements, so read the current advert. Harry and Joe can talk through the application side on the call too."
+  - q: "Do A-Level Biology lessons ever run longer than an hour?"
+    a: "Sometimes, though an hour suits most weeks. It covers one topic and a set of exam questions on it. Some Year 13s move to 90 minutes in the spring, when there's a whole paper's worth of practice to get through. We'll settle the length on the call, and it can change later if an hour starts to feel short."
+  - q: "Are the Biology tutors teachers or students?"
+    a: "A mix of the two. The students and recent graduates often sat these exact papers not long ago, so they know how today's questions are worded, while the teachers bring years in a classroom. All of them have two years' tutoring experience or more, and Harry or Joe interviewed every one. Roughly 3% of the people who apply make the cut."
+  - q: "My daughter says she'll manage on her own. Should we push it?"
+    a: "Not hard. Plenty of sixth formers say no before they've met anyone. A free 15-minute video call with the tutor lets her see what it would be like first, and if she still doesn't want it after a couple of lessons, you stop. There's no contract, and you only pay for lessons she actually has."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. …"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A15, E02, C07
+---

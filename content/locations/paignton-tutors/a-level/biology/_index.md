@@ -1,0 +1,56 @@
+---
+title: "Paignton A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Chose Biology to escape maths, then met chi-squared? Online A-Level Biology tutoring for Paignton sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Paignton"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Paignton Students"
+hero_lead: "Your child picked Biology partly to get away from maths, and now the papers want percentage changes, standard deviations and a chi-squared test. Our A-Level Biology tutors for Paignton students make the numbers feel like part of the biology."
+angle_eyebrow: "THE MATHS INSIDE BIOLOGY"
+angle_heading: "Where the Numbers Catch Out Paignton's A-Level Biologists"
+angle_body_1: "At least a tenth of the marks in A-Level Biology test maths, and those questions rarely look like maths. A magnification calculation on a micrograph. A percentage change in mass from an osmosis practical. Mark-release-recapture to estimate a population. Then the statistical tests: chi-squared for a genetic cross, Spearman's rank for a correlation, a t-test to compare two means. Your child has to pick the right test, state a null hypothesis and say what the result means in a sentence, and that last part is where marks often go."
+angle_body_2: "The tutor starts from the biology question the numbers are answering, then sets out each calculation the same way, units and all, on the shared whiteboard. Statistical tests get a short routine your child can repeat: which test and why, the hypothesis, the critical value, then the conclusion in plain words. Practice comes from your child's board's past papers, mixed in with the long written answers. Torquay Girls' Grammar asks for a 5 in GCSE Maths before A-Level Biology, a fair clue that maths is part of the course, and nursing, physiotherapy and medicine courses tend to look closely at the Biology grade."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, the kind of image used in A-Level Biology magnification questions"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "From Keira's Google review (A-Level Student), which doesn't name a subject: “Has definitely helped me increase my grades from an E to a B”."
+schools:
+  - "Torquay Girls' Grammar School"
+  - "Churston Ferrers Grammar School"
+  - "Torquay Boys' Grammar School"
+  - "South Devon College"
+  - "St Cuthbert Mayne School"
+  - "The Spires College"
+  - "Brixham College"
+steps_heading: "How A-Level Biology lessons get started"
+steps_lead: "If a health course is the plan, mention it on the call, as it shapes what we focus on. Profiles follow within 24 hours."
+steps:
+  - title: "Free call"
+    body: "Harry or Joe will spend half an hour getting to know your child's course, free: the exam board, the year, the shakiest topics, and whether nursing or medicine is the goal."
+  - title: "Your shortlist"
+    body: "Within a day, two or three Biology tutors to choose between. Your child can talk to your favourite for 15 minutes on video before you commit, at no cost."
+  - title: "Weekly lessons"
+    body: "Weekly lessons on Lessonspace follow, with graphs, data and calculations worked through on one screen and each lesson recorded. £37 an hour to start, nothing signed, and a different tutor any time the fit feels wrong."
+faqs:
+  - q: "Can A-Level Biology tutoring help my child towards a health career near Paignton?"
+    a: "Yes, mainly through the grade, which healthcare courses look at closely. Torbay and South Devon NHS Foundation Trust advertises apprenticeships up to degree level, and the universities of Exeter and Plymouth both teach health degrees within an hour or so of Paignton. Medicine and dentistry usually mean sitting the UCAT as well. The lessons target whichever part of Biology is dragging the grade down, and the personal statement can be part of the work too."
+  - q: "How much Biology work should happen between lessons?"
+    a: "About an hour a week is usually plenty: a short set of past-paper questions on that lesson's topic, plus a few minutes of recall most days. Little and often works better than a long Sunday session, because Biology has so much to remember. The tutor sets the work, checks it at the next lesson and eases off if Year 13 deadlines start to pile up."
+  - q: "My child has ADHD. Can a Biology tutor help them keep on top of the content?"
+    a: "Yes. Tell us on the call and we'll suggest tutors who've worked with ADHD before. Lessons can be broken into short, varied tasks, and on Lessonspace the tutor builds diagrams step by step rather than talking over a page of text. Every lesson is recorded, so a missed point can be watched again rather than lost."
+  - q: "Is A-Level Biology tutoring for Paignton students worth it if my child is only a grade off?"
+    a: "Often, if that grade decides a place. Most families need one lesson a week, from £37 an hour, and some only for a term before the mocks. There's no contract, so you can stop once the gap has closed. On the call we'll give you an honest view, including if we think practice at home would be enough."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Serena|Student|Malvina is a very intuitive and superb teacher. She listened acutely to my specific concerns and bolstered my confidence in answering the questions. She taught me how to think critically and helped me through this highly demanding and complex course.\nI will happily recomend her without a second thought!"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A09, E03, C03
+---

@@ -1,0 +1,55 @@
+---
+title: "Gillingham A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Strong at GCSE Maths but struggling in Year 12? Online A-Level Maths tutoring for Gillingham sixth formers in pure, statistics and mechanics. From £37."
+layout: "level-subject"
+location: "Gillingham"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Gillingham Students"
+hero_lead: "A good GCSE grade doesn't always prepare a teenager for A-Level Maths, where the algebra has to be quick and questions stop saying which method to use. Our A-Level Maths tutors for Gillingham students fill in the GCSE gaps first, then build up."
+angle_eyebrow: "THE GCSE-TO-A-LEVEL JUMP"
+angle_heading: "Why A-Level Maths Feels Like a Different Subject to Gillingham Year 12s"
+angle_body_1: "Rainham Mark's sixth form asks for a 7 in GCSE Maths before A-Level Maths and an 8 before Further Maths, so everyone in that class did well at GCSE. Year 12 still catches them out. Pure maths assumes the algebra is automatic: indices, surds, completing the square, factorising without a second thought. Calculus arrives within weeks. Statistics comes with a large data set your child is expected to know, and mechanics turns forces into equations. A small weakness at GCSE, such as fractions inside algebra, becomes a lost mark on almost every question."
+angle_body_2: "So the first lesson is often about GCSE algebra, not calculus. The tutor finds the step that slows your child down, drills it for a few weeks, then moves on to proof, differentiation and mechanics with that step secure. Past paper questions come in early, so your child learns to spot what a question wants. Maths opens doors close to home, too: BAE Systems near Rochester Airport has run degree apprenticeships in software and hardware engineering, and the University of Greenwich teaches engineering at Chatham Maritime."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Calculus and algebra working for A-Level Maths"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "From Alexander's review on Google: “Degree Gap helped my kid go from Cs to As.”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+steps_heading: "How A-Level Maths tutoring gets going"
+steps_lead: "A marked test or mock is the most useful thing to share. We'll send profiles by the following day."
+steps:
+  - title: "We ask, you tell us"
+    body: "A free call with Harry or Joe, about half an hour. Which board, Year 12 or 13, whether Further Maths is in the picture, and which of pure, statistics or mechanics is dragging."
+  - title: "See who's available"
+    body: "Within 24 hours, two or three Maths tutors who know your child's specification. Your child has a free 15-minute video call with your pick."
+  - title: "A steady hour a week"
+    body: "Online on Lessonspace, where every line of working appears for both of them as it's written, and the lesson is saved for later. From £37 an hour, no contract."
+faqs:
+  - q: "What do Gillingham sixth forms ask for before A-Level Maths and Further Maths?"
+    a: "Rainham Mark currently asks for a 7 in GCSE Maths for A-Level Maths and an 8 for Further Maths. Other sixth forms in Gillingham and Rainham set their own grades, so ask each one, and check the figures for the year your child applies. If your child is in Year 11 and close, the Higher paper's algebra questions are usually where the extra marks are."
+  - q: "How long are A-Level Maths lessons?"
+    a: "Usually an hour, once a week. Some Year 12 and 13 students prefer 90 minutes, because a long proof or a mechanics question takes time to work through properly. We'll ask what suits your child, and it's easy to change once lessons start."
+  - q: "Will my child's Maths tutor be a teacher or a student?"
+    a: "Some of each. There are qualified teachers, graduates in Maths, Physics or Engineering, and university students who sat A-Level Maths recently. All of them have tutored for at least two years, and Harry or Joe has interviewed each one. For Further Maths, we look for tutors who've taught the optional papers your child's school has chosen."
+  - q: "If we got in touch today, when could Maths lessons begin?"
+    a: "Within a few days, in most cases. Once we've talked, two or three profiles reach you by the next day. Your child meets the tutor you like on a short free video call, then the two of them agree a time. Mention any mock that's coming up and the tutor will start there."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A15, E02, C10
+---

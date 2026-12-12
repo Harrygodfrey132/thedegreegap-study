@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "A 6 at GCSE got your child onto A-Level Maths, and Year 12 algebra feels like a new subject? Online A-Level Maths tutoring for Weston-super-Mare students."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Weston-super-Mare Students"
+hero_lead: "Your child was solid at GCSE, then Year 12 opened with surds, indices and proof, all at once and all assumed. The A-Level Maths tutors we find for Weston-super-Mare students rebuild the algebra underneath, so the calculus has somewhere to stand."
+angle_eyebrow: "FROM A GCSE 6 TO YEAR 12"
+angle_heading: "Why the Step From GCSE to A-Level Maths Feels So Steep for Weston Sixth Formers"
+angle_body_1: "Weston College asks for a 6 in GCSE Maths before A-Level Maths, and Winterstoke Hundred's sixth form asks for a 6 in the subject too. That's a fair bar, but a 6 can be earned while the algebra still takes careful thought, and A-Level assumes it's automatic. So the first term moves fast: indices and surds, completing the square, then differentiation built straight on top. Later come trigonometric identities, statistics questions set around a large data set your child's board publishes, and mechanics problems where the hard part is drawing the forces correctly."
+angle_body_2: "A tutor starts with a short algebra check, because that's where most Year 12 slips begin, and fixes whatever it shows before moving on. After that, lessons follow the order your child is taught, ending each week with one past-paper question so the habit of writing out full working builds early. If your child also takes A-Level Physics at Weston College, where Maths has to be studied alongside it, the same algebra carries both. All three papers come at the end of Year 13, so a steady Year 12 saves a lot of panic later."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Calculus and algebra worked through for an A-Level Maths question"
+angle_stat_from: "E"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna, Parent of A-Level Student, on Google: a son who “had left studying until the final hour”, yet was “managing to turn E and U grades into 3 C grades”. The subjects aren't named."
+schools:
+  - "Weston College"
+  - "Winterstoke Hundred Academy"
+  - "Churchill Academy & Sixth Form"
+  - "Backwell School"
+  - "Priory Community School"
+  - "Hans Price Academy"
+steps_heading: "How A-Level Maths tutoring gets started"
+steps_lead: "Tell us the board if your child knows it, and whether Physics or Further Maths sits alongside, and you'll have profiles within a day."
+steps:
+  - title: "One conversation first"
+    body: "Roughly 30 minutes with Harry or Joe, free, about the course, the year group, the last test that went badly, and whether your child is at Loxton Campus, Winterstoke Hundred or another sixth form."
+  - title: "A shortlist of two or three"
+    body: "Within a day you'll have profiles of two or three tutors, matched to the board if your child knows it. Before you pay a penny, your child can talk to your preferred tutor on a quick video call, free."
+  - title: "Lessons that fit round college"
+    body: "Lessons on Lessonspace, with the working written out on a whiteboard you both see and every lesson recorded for the night before a test. Lessons cost from £37 an hour; there's no contract, and switching tutor is easy if the fit's wrong."
+faqs:
+  - q: "Which part of A-Level Maths do Weston sixth formers find hardest?"
+    a: "Usually the first term, more than any single topic. Year 12 assumes algebra is fluent, so a student whose GCSE 6 took careful working finds indices, surds and rearranging slowing them down just as differentiation arrives. Later on, trigonometric identities and mechanics, especially resolving forces on a slope, cause the most trouble. A tutor can tell within a lesson or two which of these is behind your child's marks."
+  - q: "Is it better to start A-Level Maths tutoring in Year 12, or leave it until Year 13?"
+    a: "Year 12, if anything's wobbling. Year 12 results feed the predicted grades that go on UCAS forms and apprenticeship applications in the autumn of Year 13, and a gap in Year 12 algebra widens once Year 13 calculus lands on it. Starting after Christmas in Year 13 still helps with the final exams. It's just late to change a prediction."
+  - q: "Who exactly would be teaching my child A-Level Maths?"
+    a: "A maths graduate, a university student who took the course recently, or sometimes a qualified teacher, depending on what suits your child. Each has two or more years of tutoring experience and got through an interview with Harry or Joe. For a child aiming at a maths-heavy degree, a recent graduate who sat the same papers can be a good fit; for a child who's lost confidence, we'd look for patience first."
+  - q: "Is paying for A-Level Maths lessons worth it?"
+    a: "Honestly, that depends on the size of the gap, and we'll tell you straight on the call. It's usually worth it when the grade matters for something specific, a university offer or a degree apprenticeship, or when Maths is dragging down Physics or Economics as well. If your child is on track and coping, a few lessons before the Year 13 mocks might be all they need. If you do go ahead, it's from £37 an hour with nothing to sign."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A05, E02, C03
+---

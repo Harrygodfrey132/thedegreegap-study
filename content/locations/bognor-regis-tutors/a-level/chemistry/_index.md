@@ -1,0 +1,55 @@
+---
+title: "Bognor Regis A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Lost in moles, equilibria or organic mechanisms? Online A-Level Chemistry tutoring for Bognor Regis sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Bognor Regis"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Bognor Regis Students"
+hero_lead: "GCSE Chemistry felt manageable. Then Year 12 put moles into almost every topic and brought in mechanisms with curly arrows, and your child's confidence dipped. We find A-Level Chemistry tutors for Bognor Regis students who slow both of those right down."
+angle_eyebrow: "WHEN EVERY TOPIC NEEDS MOLES"
+angle_heading: "Why the Jump From GCSE Catches Out Bognor Regis Students in A-Level Chemistry"
+angle_body_1: "At A-Level the mole stops being one topic and turns up everywhere: titrations, equilibrium constants, enthalpy changes, pH. A slip in the first line of a long calculation drags the rest of the marks down with it, and at least a fifth of the course's marks test maths. Organic chemistry brings a new language as well, with curly arrows showing where electrons move, and mechanisms that only make sense once your child sees why each step happens. On AQA, which Felpham's sixth form uses, the third paper mixes everything together, practical skills included."
+angle_body_2: "For calculations, the tutor drills a single routine until it's automatic, with each step on its own line and units beside every number, so a slip is easy to spot and costs one mark rather than five. Mechanisms are learnt as a few patterns instead of dozens of separate reactions, drawn on the shared whiteboard until your child can predict the next arrow. Practice then moves to timed questions from your child's own board. Felpham asks for a 6 in Chemistry and one other science, or a 6-6 in Combined Science, before the course, and Chemistry is usually needed for medicine, pharmacy and plenty of biomedical degrees."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Titration glassware set up for an A-Level Chemistry practical"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "“Degree Gap helped my kid go from Cs to As”, says Alexander's Google review (listed as Parent). It doesn't name the subjects."
+schools:
+  - "Felpham Community College"
+  - "Bishop Luffa School"
+  - "St Philip Howard Catholic School"
+  - "The Regis School"
+  - "Chichester College"
+  - "Chichester High School"
+steps_heading: "From a marked test to weekly Chemistry lessons"
+steps_lead: "A marked test from this term is the most useful thing to bring. Tutor profiles normally follow within 24 hours."
+steps:
+  - title: "One free call"
+    body: "Around 30 minutes with Harry or Joe covering the board, the year group, and whether it's the calculations or the organic chemistry that keeps going wrong."
+  - title: "Choose a tutor"
+    body: "Two or three Chemistry tutors' profiles within 24 hours, all teaching your child's specification. The one you prefer meets your child on a free 15-minute video call first."
+  - title: "Weekly from home"
+    body: "An hour a week on Lessonspace, with mechanisms and calculations laid out on a shared whiteboard and every lesson recorded. It costs from £37 an hour, and there's no contract."
+faqs:
+  - q: "Which GCSE grades do Bognor Regis sixth forms want before A-Level Chemistry?"
+    a: "Usually a 6 in the science and a decent Maths grade. Felpham's sixth form currently asks for a 6 in Chemistry plus Biology or Physics, or a 6-6 in Combined Science, alongside a 5 in English and Maths. Bishop Luffa's general rule is five GCSEs at 5 or above, usually with a 6 in each A-Level subject. These change, so check the current prospectus in Year 10 or early in Year 11."
+  - q: "Does it matter whether my child's A-Level Chemistry is AQA or OCR?"
+    a: "For practice, yes. The chemistry overlaps a lot, but the boards lay their papers out differently and word their questions in their own way. OCR runs two Chemistry courses, A and B, while AQA has one, and the practical skills turn up in different places. We confirm the board on the call, so every past paper your child practises looks like the real thing."
+  - q: "Who teaches A-Level Chemistry to Bognor Regis sixth formers?"
+    a: "A mix of qualified teachers, graduates and university students who sat these papers recently, each with at least two years of tutoring behind them. Harry or Joe interview every one, and about 3% of applicants make it onto the platform. For Chemistry we look for tutors who can explain why a reaction happens, not just which arrow goes where. You'll see each profile before your child meets anyone."
+  - q: "How quickly can Chemistry lessons start if mocks are close?"
+    a: "Usually within a few days. Book the free call, and two or three profiles follow within 24 hours. Your child meets the tutor you like on a free 15-minute video call, then the first lesson goes in whenever suits. Tell us the mock dates and the early lessons will go on the topics that carry the most marks. There's no contract, so you can stop once the mocks are done."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E02, C10
+---

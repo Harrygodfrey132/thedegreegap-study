@@ -1,0 +1,55 @@
+---
+title: "Rochester GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "From a 4 for an apprenticeship to an 8 for Further Maths: online GCSE Maths tutoring for Rochester and Strood students, Foundation or Higher. From £37."
+layout: "level-subject"
+location: "Rochester"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Rochester Students"
+hero_lead: "The Maths grade your child needs depends on what comes next: often a 4 for an apprenticeship, a 5 for a Rochester grammar sixth form, a 7 or more for A-Level Maths. Our GCSE Maths tutors for Rochester students find where the marks are going and aim for that grade."
+angle_eyebrow: "A 5, A 7 OR AN 8"
+angle_heading: "How Much the GCSE Maths Grade Decides for Rochester and Strood Teenagers"
+angle_body_1: "At Sir Joseph Williamson's Mathematical School, A-Level Maths needs a 7 and Further Maths an 8, Physics wants a 7 in Maths as well as in Physics, and Biology and Chemistry ask for a 6. Rochester Grammar wants a 5 in Maths before any A-Level at all. So the same paper can decide very different things. For a child near a 5, the marks are usually in number and early algebra: fractions, percentages, solving equations. Near a 7 or an 8 they're in the longer Higher questions, like proof, functions and vectors."
+angle_body_2: "The first lesson goes through a recent paper and sorts each lost mark into 'couldn't start', 'started wrong' and 'slipped at the end'. That tells the tutor whether to rebuild a topic or drill exam technique. Then it's steady practice on your child's own board, with the non-calculator paper getting extra time. Maths has a local pull too: BAE Systems, near Rochester Airport, takes on engineering and software apprentices, which makes it a subject well worth getting right."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Vectors and algebraic proof worked through for GCSE Maths"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "These grades come from Physics, not Maths. Chamarika on Trustpilot: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "The Rochester Grammar School"
+  - "Sir Joseph Williamson's Mathematical School"
+  - "The Thomas Aveling School"
+  - "King's School Rochester"
+  - "Leigh Academy Strood"
+  - "Maritime Academy"
+steps_heading: "Getting GCSE Maths lessons started in Rochester"
+steps_lead: "Bring the latest mock and the tier your child is entered for. Profiles come the day after the call."
+steps:
+  - title: "Free call with Harry or Joe"
+    body: "Around 30 minutes on the school, the board, Foundation or Higher, and what comes after Year 11, since that decides which grade to aim for."
+  - title: "Two or three Maths tutors"
+    body: "Profiles within a day, matched to the tier and board, and a free 15-minute video call with whoever you like the look of."
+  - title: "Steady weekly work"
+    body: "Lessons on Lessonspace, with each line of working visible to the tutor as it's written, and a replay saved afterwards. From £37 an hour, no contract."
+faqs:
+  - q: "What Maths grade do Sir Joseph Williamson's and Rochester Grammar ask for?"
+    a: "At Sir Joseph Williamson's, currently a 7 for A-Level Maths, an 8 for Further Maths, a 7 in Maths for Physics and a 6 for Biology or Chemistry, with at least a 5 in Maths for anything. Rochester Grammar asks for a 5 in Maths before any A-Level and publishes its course grades separately. Check the latest figures for the year your child applies."
+  - q: "Where exactly is my child losing marks in Maths?"
+    a: "The question numbers on a recent paper usually tell you. Early questions are mostly number skills, the middle ones ratio and geometry, and the later ones algebra and multi-step problems. If the marks vanish at the back of every paper, it's often time and technique rather than knowledge. A tutor reads the pattern in the first lesson."
+  - q: "Who would teach my child GCSE Maths?"
+    a: "Someone who knows your child's board and tier well: a qualified teacher, a Maths or Engineering graduate, or a university student who sat the same papers recently. Each one has tutored for at least two years and been interviewed by Harry or Joe, and about 3% of applicants get through."
+  - q: "Can we book extra Maths lessons over half-term?"
+    a: "Yes. Half-term is a good time for a longer lesson or two, especially before the mocks. You book what you need, from £37 an hour, and there's no contract, so the extra lessons don't commit you to anything after the break."
+reviews:
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E02, C05
+---

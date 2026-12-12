@@ -1,0 +1,55 @@
+---
+title: "Bognor Regis GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Combined or triple, will your child's Science grades keep A-Level options open? Online GCSE Science tutoring for Bognor Regis students. From £37 an hour."
+layout: "level-subject"
+location: "Bognor Regis"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Bognor Regis Students"
+hero_lead: "If your child takes Combined Science, the grade is a pair of numbers, and sixth forms here usually want a 6-6 before a science A-Level. We find GCSE Science tutors for Bognor Regis students who chase the practical and calculation marks, whatever the target."
+angle_eyebrow: "WHERE SCIENCE MARKS ACTUALLY GO"
+angle_heading: "What Costs Bognor Regis Teenagers Marks in GCSE Science"
+angle_body_1: "Facts are rarely the problem in GCSE Science. Marks go on the practicals instead, when a question asks your child to plan a method or explain an error in an experiment they did once in Year 10. Maths costs plenty more: it makes up at least 30% of the marks in Physics and 20% in Chemistry, so a badly rearranged equation or a missing unit hurts everywhere. Six-mark answers are the other leak, because they need the right order as well as the right words. Combined Science packs all of this into one double award, with less time on each topic."
+angle_body_2: "The tutor starts with a recent paper and sorts the lost marks by type. Practicals get talked through until your child can describe the method and the likely errors without notes, and calculations get a few minutes in every lesson, using questions from your child's own board. That feeds straight into sixteen. Felpham's sixth form asks Combined Science students for a 6-6 before Biology, Chemistry or Physics A-Level, with a 6 in Maths for Physics. And if an apprenticeship appeals more, Rolls-Royce Motor Cars at Goodwood takes on engineering apprentices too."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker beside a periodic table, for GCSE Chemistry practical questions"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika's Trustpilot review (Parent of GCSE Student) tells of a son with “a predicted 4-5 in Physics” who “managed to turn this around and made it an 8”."
+schools:
+  - "Felpham Community College"
+  - "The Regis School"
+  - "St Philip Howard Catholic School"
+  - "Bishop Luffa School"
+  - "Ormiston Six Villages Academy"
+  - "Chichester High School"
+steps_heading: "How Science tutoring starts for your child"
+steps_lead: "Combined or separate sciences? Tell us that, and which one feels weakest, and profiles follow the next day."
+steps:
+  - title: "Call us first"
+    body: "Half an hour on the phone with Harry or Joe, free. Tell us the board and tier, Combined or triple, and whether your child is thinking about a science A-Level or an apprenticeship."
+  - title: "Meet a shortlist"
+    body: "Within 24 hours, two or three profiles of tutors who teach your child's course. Your child chats to the one you like best on a free 15-minute video call, before you pay a penny."
+  - title: "Then weekly lessons"
+    body: "Each week, an hour on Lessonspace drawing graphs and setting out calculations on one shared whiteboard, with every lesson recorded. Prices start at £37 an hour, and you're never signed up for a term."
+faqs:
+  - q: "Can my child take Science A-Levels in Bognor Regis after Combined Science?"
+    a: "Yes, usually, if the grades are there. Felpham's sixth form currently asks Combined Science students for a 6-6 before Biology, Chemistry or Physics, plus a 6 in Maths for Physics. Bishop Luffa asks for a 6 in both science grades and in Maths before A-Level Physics. Requirements change from year to year, so check the current prospectus in Year 10, while there's still time to move a grade."
+  - q: "How do I find out which bits of Science are costing my child marks?"
+    a: "Take a recent marked paper and sort the lost marks into practical questions, calculations and long written answers. Most teenagers lose far more in one kind than the others, and that tells the tutor where to start. Your child's teacher can confirm the board and tier, which helps too. In a first lesson the tutor does this sorting with your child, then plans the next few weeks from it."
+  - q: "Are your Science tutors qualified teachers?"
+    a: "Some are, and others are graduates or university students who sat these papers recently. Every one has at least two years of tutoring, an interview with Harry or Joe, and a place among the roughly 3% of applicants we accept. For Combined Science we often suggest one tutor who's comfortable across all three sciences. For separate sciences with one weak subject, a tutor who teaches that subject every week can make more sense."
+  - q: "Can we book Science lessons in the holidays before the mocks?"
+    a: "Yes. Holidays are often when the most focused work happens, because there's no homework competing for the time. Some families keep one weekly lesson through term and add a couple over Christmas or half-term before mocks. You arrange times with the tutor, lessons start at £37 an hour, and there's no contract, so the extra lessons only last as long as they're useful."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E02, C05
+---

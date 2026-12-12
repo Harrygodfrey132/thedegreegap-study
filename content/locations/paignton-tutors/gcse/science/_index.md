@@ -1,0 +1,56 @@
+---
+title: "Paignton GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Combined Science now, and a science A-Level in mind? Online GCSE Science tutoring for Paignton students, matched to the board and tier. From £37 an hour."
+layout: "level-subject"
+location: "Paignton"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Paignton Students"
+hero_lead: "Your child is doing Combined Science, quite likes it, and has started talking about a science A-Level. Our GCSE Science tutors for Paignton students work on the six-mark answers and the maths, which is where double-award grades tend to slip."
+angle_eyebrow: "FOUR PAPERS, ONE DOUBLE GRADE"
+angle_heading: "How Paignton Teenagers Can Lift Both Halves of a Combined Science Grade"
+angle_body_1: "Paignton Academy teaches OCR Combined Science, sat as four papers: one each for Biology, Chemistry and Physics, then a combined paper that draws on all three. The grade comes out as a pair, such as 6-5 or 7-6. The lost marks cluster in a few places. Six-mark questions are marked on the quality of the explanation, so a list of facts in the wrong order scores low. Calculations need equations rearranged and units converted. And questions on the practicals, which OCR groups into Practical Activity Groups, ask your child to judge a method they may only have watched."
+angle_body_2: "So the tutor turns each six-mark answer into a short chain your child can rehearse, and gives the maths its own slot in every lesson, using OCR questions or whichever board your child sits. The stakes arrive at sixteen. Torquay Girls' Grammar, for example, asks anyone with Combined Science for 7-6 or above before an A-Level science, against a 7 for those who took the separate science, and Maths at grade 6 for Chemistry or Physics. If the aim is a 4-4 for a college course, the lessons start in the same place."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker in front of the periodic table, for a GCSE Combined Science practical question"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika's Trustpilot review is about a son with “a predicted 4-5 in Physics” who “made it an 8 within roughly two months of tutoring”."
+schools:
+  - "Paignton Academy"
+  - "Torquay Girls' Grammar School"
+  - "Torquay Boys' Grammar School"
+  - "Churston Ferrers Grammar School"
+  - "The Spires College"
+  - "St Cuthbert Mayne School"
+  - "Brixham College"
+steps_heading: "How GCSE Science lessons get started"
+steps_lead: "Find the last Science mock if you can. Which questions lost marks tells us which tutor to suggest."
+steps:
+  - title: "Free call"
+    body: "Thirty minutes or so on the phone with Harry or Joe, free. We'll want to know the board, the tier, and which science drags the double grade down."
+  - title: "Your shortlist"
+    body: "Two or three Science tutors' profiles land in your inbox within a day. Whichever looks best gets a free 15-minute video chat with your child first."
+  - title: "Weekly lessons"
+    body: "After that, a weekly hour on Lessonspace: diagrams, calculations and six-mark plans written out together, with a replay of every lesson. From £37 an hour, and no contract."
+faqs:
+  - q: "Does Combined Science rule out a science A-Level for my child in Paignton?"
+    a: "No, but check the grades early. Torquay Girls' Grammar asks for a 7-6 or better from anyone who took Combined Science, along with Maths at 6 for Chemistry or Physics, or 5 for Biology. South Devon College teaches the three sciences at A-Level as well, with its own entry grades. Knowing your child's target in Year 10 leaves time to work towards it. Requirements change, so look at the current ones."
+  - q: "Should my child sit Higher or Foundation Combined Science?"
+    a: "If a science A-Level is the plan, Higher, because Foundation stops at 5-5. Higher runs from 4-4 to 9-9, with 4-3 possible for a near miss, so it carries more risk if the basics are shaky. A recent mock, ideally from Year 10, usually makes the choice clear, and a tutor can talk it through with you before entries go in."
+  - q: "Who teaches GCSE Science to Paignton students?"
+    a: "Some of our tutors are qualified science teachers; others are graduates or university students who sat these exams recently and remember how the papers feel. All have tutored for at least two years and been interviewed by Harry or Joe, and around 3% of applicants are accepted. We'll suggest whoever fits your child's board and the science that's causing the most trouble."
+  - q: "My son says he's 'just not a science person'. Is a tutor worth trying?"
+    a: "Often, yes. Teenagers tend to decide that after one bad test, usually in the science with the most maths in it. A tutor goes back to the step that threw them, often rearranging an equation or converting a unit, and lets them get a few questions right before moving on. He'll meet the tutor on a free video call first, and there's no contract if it doesn't suit."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E02, C07
+---

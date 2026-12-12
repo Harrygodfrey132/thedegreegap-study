@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Edexcel at Priory and Worle, AQA at Hans Price and Broadoak. Online GCSE Maths tutoring for Weston-super-Mare students, on the right board. From £37 an hour."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Weston-super-Mare Students"
+hero_lead: "Your child follows the method in class, then opens the non-calculator paper and the first wordy question stops them dead. The GCSE Maths tutors we find for Weston-super-Mare students go straight to those questions, on the board your child actually sits."
+angle_eyebrow: "A 4 FOR COLLEGE, A 6 FOR A-LEVEL"
+angle_heading: "The Two GCSE Maths Grades That Shape What Weston Teenagers Do at 16"
+angle_body_1: "Two Maths grades decide a lot for Weston teenagers. A 4 means your child won't be resitting at college, because Weston College keeps anyone below it studying Maths alongside their course. A 6 is what the college asks for before A-Level Maths, Physics, Chemistry or Economics, and that means sitting Higher, since Foundation stops at a 5. The marks between those grades tend to sit in the same places: ratio and percentage change, rearranging formulas, fractions on the non-calculator paper, and the long problem-solving questions near the end of each paper, where nobody hands your child the method."
+angle_body_2: "In week one the tutor sits with a recent mock and sorts every lost mark into two piles: things your child didn't know, and things they knew but couldn't start. The second pile is usually bigger. After that it's a topic a week, practised on past papers from your child's own board, Edexcel at Priory and Worle Community School, AQA at Hans Price, Broadoak and Winterstoke Hundred. And if your child sits Foundation but has an A-Level at Loxton Campus in mind, say so early, as schools usually settle tier entries during Year 11, often after the mocks."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths student rearranging a formula on a worksheet"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika's son started from “a predicted 4-5 in Physics”, says the Trustpilot review, and “made it an 8”. That's Physics rather than Maths."
+schools:
+  - "Priory Community School"
+  - "Worle Community School"
+  - "Hans Price Academy"
+  - "Broadoak Academy"
+  - "Winterstoke Hundred Academy"
+  - "Churchill Academy & Sixth Form"
+steps_heading: "Getting GCSE Maths lessons started in three steps"
+steps_lead: "Most families have profiles the day after the call, which leaves time to get going before the mocks, or before a November resit at college."
+steps:
+  - title: "A chat with Harry or Joe"
+    body: "It's free and lasts around 30 minutes. Knowing your child's school tells us the board straight away, and we'll also ask about Higher or Foundation and what they'd like to do after Year 11."
+  - title: "Pick from two or three tutors"
+    body: "By the next day you'll have two or three Maths profiles, each matched to that board and tier. Your child gets a short free video call with the one you like before anything's agreed."
+  - title: "An hour a week at home"
+    body: "Lessons run on Lessonspace, where the tutor can follow every line of working, and each one is saved to watch back. Prices start at £37 an hour, nothing's signed, and you can swap tutors at any point."
+faqs:
+  - q: "Which GCSE Maths grade will my child need for A-Level Maths around Weston-super-Mare?"
+    a: "Weston College asks for a 6 before A-Level Maths, and a 6 in Maths also sits on its entry list for A-Level Physics, Chemistry and Economics, with a 5 for Biology. Further Maths there needs an 8. Winterstoke Hundred asks for a 6 in each A-Level subject, and Churchill's subject pages list their own grades. All of these change from year to year, so check the current pages before your child applies."
+  - q: "Higher or Foundation: which Maths paper should my child sit?"
+    a: "It depends on what comes next. Foundation runs from a 1 to a 5, so if your child needs a 6 for an A-Level, it has to be Higher, which goes as high as a 9 but usually no lower than a 4. For a child working towards a secure 4, Foundation can be the steadier choice. A tutor can look at a recent mock with you and say honestly which tier makes sense, and Year 10 is the best time to have that conversation."
+  - q: "Who would be tutoring my child?"
+    a: "A graduate or university student, sometimes a qualified teacher, picked to fit the board and tier your child sits. Every tutor on the platform has tutored for at least two years and has been interviewed by Harry or Joe, and only about 3% of applicants get through. For a child who's lost confidence in Maths, we'd put patience ahead of a long list of qualifications."
+  - q: "What if my child misses the 4 in the summer?"
+    a: "Then the work carries on into college. Weston College has students with a 3 resit the GCSE alongside their course, and some sit it again as early as November. A tutor can pick up from the summer paper, find the topics that cost the grade, and keep lessons going through the autumn. It's from £37 an hour, with no contract, so you only keep going while it's needed."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E02, C08
+---

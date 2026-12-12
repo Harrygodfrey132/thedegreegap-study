@@ -1,0 +1,55 @@
+---
+title: "Weymouth A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Losing marks on questions about errors and method? Online A-Level Chemistry tutoring for Weymouth sixth formers, matched to the board they sit. From £37."
+layout: "level-subject"
+location: "Weymouth"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Weymouth Students"
+hero_lead: "Your child did the titration in class without a hitch, then the exam asks for the percentage uncertainty in a burette reading and how to improve the method, and they're guessing. We find A-Level Chemistry tutors for Weymouth students who treat those practical questions as marks to be won."
+angle_eyebrow: "THE PRACTICAL ON THE WRITTEN PAPER"
+angle_heading: "Why Practical Questions Cost Weymouth Sixth Formers A-Level Chemistry Marks"
+angle_body_1: "At least 15% of the marks on the written Chemistry papers test practical skills, separately from the practical endorsement your child earns in the lab. The questions ask about apparatus they used months ago: the percentage uncertainty in a burette reading, say, or how to make a method more accurate. Budmouth runs the endorsement alongside three written exams, with analysis work such as tests for ions in Year 12 and chromatography and NMR in Year 13. Teenagers who enjoyed the experiments often never wrote down why each step mattered. That's exactly what the paper asks."
+angle_body_2: "So the tutor goes back through the practicals your child has done, one at a time, and asks the examiner's questions out loud. How big is the uncertainty? What would you change next time? Then come timed questions from your child's board, with calculations set out a line at a time. Organic and physical topics get their turn too, led by whatever the last test showed. Thomas Hardye's entry list pairs a 6 in Chemistry, or 6-6 in Science Trilogy, with a 6 in GCSE Maths, and the maths runs through the whole course."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker and periodic table, for an A-Level Chemistry practical"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "“Degree Gap helped my kid go from Cs to As.” Alexander, listed as Parent, on Google. The subjects aren't named in the review."
+schools:
+  - "Budmouth Academy"
+  - "The Thomas Hardye School"
+  - "Coastland College"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+steps_heading: "Chemistry lessons in three steps"
+steps_lead: "A marked practical write-up or a recent test helps most. Two or three profiles follow within 24 hours of the call."
+steps:
+  - title: "Tell us about your child"
+    body: "Half an hour on a free call with Harry or Joe. Tell us the board and year group, which practicals or topics have gone badly, and whether medicine, pharmacy or engineering is on your child's mind."
+  - title: "See who we'd suggest"
+    body: "Within a day, two or three Chemistry tutors' profiles, each someone who teaches your child's specification. Your child gets a free 15-minute video meeting with your favourite first, and nothing is paid until after that."
+  - title: "Lessons, weekly"
+    body: "An hour each week on Lessonspace, with every line of working on a shared whiteboard and a recording afterwards. Prices start at £37 an hour, and nothing's signed, so stopping is easy whenever your child wants to."
+faqs:
+  - q: "Which GCSE grades open A-Level Chemistry for a Weymouth teenager?"
+    a: "Budmouth asks for a 6 in GCSE Chemistry or a 6-6 in Combined Science. Thomas Hardye lists the same science grade and puts a 6 in GCSE Maths beside it. Coastland College's Weymouth campus teaches A-Levels as well, so check its course page. Entry rules change from year to year, so read this year's prospectus before your child applies."
+  - q: "Does the exam board make a difference in A-Level Chemistry?"
+    a: "It does for practice. The chemistry overlaps a lot, but each board builds its papers in its own way, from how the synthesis and practical questions are set to how much multiple choice there is. We confirm your child's board on the call and match a tutor who teaches it, so every practice question looks like the real thing."
+  - q: "My son has dyslexia. Will that hold him back in Chemistry?"
+    a: "Not if the lessons are set up for it. Tell us on the call and we'll suggest tutors who've worked with dyslexic sixth formers before. On Lessonspace the working sits on a shared whiteboard, the tutor can break a long calculation into small steps, and every lesson is recorded, so nothing depends on copying notes down quickly. If he has exam access arrangements, the tutor can practise with those in mind."
+  - q: "Is it fine to stop Chemistry lessons for the summer between Year 12 and 13?"
+    a: "Yes. Nothing is signed, so tell the tutor a day or two ahead and lessons stop until you're ready, usually September. Some families keep one going every week or two over the summer so organic chemistry stays fresh for Year 13. Lessons cost from £37 an hour, and you're only charged for the ones that happen."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E03, C09
+---

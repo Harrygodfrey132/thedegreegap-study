@@ -1,0 +1,55 @@
+---
+title: "Chatham GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Chatham sixth forms check the GCSE Maths grade for sciences, Economics and Psychology. Online GCSE Maths tutoring for Chatham students. From £37 an hour."
+layout: "level-subject"
+location: "Chatham"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Chatham Students"
+hero_lead: "At Chatham's sixth forms, the Maths grade decides more than A-Level Maths: it's on the list for Economics, the sciences and Psychology too. Our GCSE Maths tutors for Chatham students work on whatever's holding it back, from Year 8 number work to Higher algebra."
+angle_eyebrow: "MATHS ON EVERY ENTRY LIST"
+angle_heading: "Why the GCSE Maths Grade Reaches So Far Into Chatham's Sixth Form Choices"
+angle_body_1: "Fort Pitt asks for a 6 in GCSE Maths before A-Level Biology, Chemistry, Physics, Economics or Psychology, and a 7 before Maths itself. Holcombe wants a 7 in Maths for Economics and lists a 7 as desirable for the sciences. So a child who's set on Psychology or Chemistry can be held back by Maths without ever planning to study it. The marks between a 5 and a 6 tend to sit in algebra: expanding and factorising, equations with fractions in them, and straight-line graphs. Below that, it's often number work from Year 7 or 8."
+angle_body_2: "So the first lesson works through a recent paper with your child, noting which marks went on method and which on carelessness. Then the tutor builds up the weakest topic, practises it in mixed questions from your child's board, and keeps the non-calculator paper in view, since that's where shaky algebra shows itself. If your child sits between tiers, you'll get a straight answer on Foundation or Higher. And for teenagers heading to Waterfront UTC's engineering courses, the same Maths matters every bit as much."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths worksheet with straight-line graphs and algebra"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's figures are for English rather than Maths. From her Google review: “However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Fort Pitt Grammar School"
+  - "Holcombe Grammar School"
+  - "Chatham Grammar"
+  - "St John Fisher Catholic Comprehensive School"
+  - "The Victory Academy"
+  - "Waterfront UTC"
+steps_heading: "What happens once you get in touch about Maths"
+steps_lead: "Have your child's last test to hand. Profiles usually reach you within 24 hours."
+steps:
+  - title: "Tell us where things are"
+    body: "A free call with Harry or Joe, about 30 minutes. Tier, board, the latest mark, and the A-Levels or courses your child is considering, since those set the Maths grade they'll need."
+  - title: "Meet a couple of tutors"
+    body: "Two or three profiles within a day, all teaching your child's board and tier, and a free 15-minute video call with the tutor you'd like."
+  - title: "Settle into weekly lessons"
+    body: "An hour a week on Lessonspace, with the tutor following your child's working line by line and a replay of every lesson. From £37 an hour, no contract."
+faqs:
+  - q: "What Maths grade do Chatham sixth forms ask for?"
+    a: "It depends on the course. For A-Level Maths, Fort Pitt and Holcombe both currently ask for a 7, and an 8 for Further Maths, which Fort Pitt only offers as a fourth A-Level. Fort Pitt also wants a 6 in Maths for the sciences, Economics and Psychology, and Holcombe a 7 for Economics. These change, so check each sixth form's latest prospectus."
+  - q: "Calculator or non-calculator: which paper should my child focus on?"
+    a: "Both matter, since all three papers count equally: one non-calculator and two calculator. The non-calculator paper rewards quick, accurate arithmetic and algebra, while the calculator ones reward problem-solving over several steps. Most children drop marks early on the non-calculator paper and near the end of the last calculator one. A recent mock shows which pattern is your child's."
+  - q: "What credentials does The Degree Gap have?"
+    a: "We were voted GCSE Tutoring Specialists of the Year at the Prestige Awards in 2025 and 2026, and we have more than 100 five-star Google reviews. Harry and Joe, who run the company, interview every tutor themselves, and only about 3% of applicants are accepted."
+  - q: "How soon could Maths lessons start?"
+    a: "Usually within the week. After the call you'll see profiles by the following day, your child has a short free video call with the tutor you pick, and the first lesson goes in whenever suits the two of them. If a mock is close, tell us, and the tutor will start on whatever is most likely to come up."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+  - "Anders|iGCSE Student|I reached out to The Degree Gap to get some help to prepare for my iGCSE exams and was very impressed by their tutors and professionalism!"
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E04, C10
+---

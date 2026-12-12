@@ -1,0 +1,55 @@
+---
+title: "Bognor Regis A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Thinking of nursing, medicine or biomedical science? Online A-Level Biology tutoring for Bognor Regis sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Bognor Regis"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Bognor Regis Students"
+hero_lead: "Your child knows each Biology topic on its own, then a long answer asks them to connect several at once and the marks thin out. We find A-Level Biology tutors for Bognor Regis students who teach the joining-up those answers need."
+angle_eyebrow: "THE ESSAY THAT JOINS IT ALL UP"
+angle_heading: "The Joined-Up Answers Bognor Regis Sixth Formers Find Hardest in A-Level Biology"
+angle_body_1: "A-Level Biology rewards links. On AQA, the board Felpham's sixth form uses, the third paper finishes with a 25-mark essay on a broad title, and the best answers pull in biochemistry, genetics and ecology without drifting from the question. The same paper asks your child to make sense of data from an experiment nobody showed them in class. Then there's the maths, worth 10% of the marks or more, including statistical tests like chi-squared. Sixth formers who learnt each topic as its own chapter often find these harder than the content itself."
+angle_body_2: "So the tutor builds the links on purpose. Each week ends with a short plan connecting that week's topic to two others, written on the shared whiteboard and marked against the essay criteria for your child's board. Data questions get a routine too: what was changed, and what the results actually tell you. Health careers are a common reason to take Biology, and there's a route close by. The University of Chichester trains nurses on its Bishop Otter campus beside St Richard's Hospital, and if your child is thinking about medicine or dentistry, a high Biology grade is normally part of the offer."
+angle_image: "/images/human-anatomy-model.jpg"
+angle_image_alt: "A human anatomy model, as used for A-Level Biology topics on body systems"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "In Keira's own words on Google (A-Level Student): “Has definitely helped me increase my grades from an E to a B”. She doesn't say which subject it was."
+schools:
+  - "Felpham Community College"
+  - "Bishop Luffa School"
+  - "St Philip Howard Catholic School"
+  - "The Regis School"
+  - "Chichester High School"
+  - "Chichester College"
+steps_heading: "Getting A-Level Biology tutoring under way"
+steps_lead: "Nursing, medicine or something else in health? Tell us on the call, along with any deadlines you already know about."
+steps:
+  - title: "Tell us the course"
+    body: "Half an hour on the phone with Harry or Joe, at no cost. Expect questions about the board, whether it's Year 12 or 13, which topics went worst in the last test, and any health course on the horizon."
+  - title: "See who fits"
+    body: "By the next day you'll have a shortlist of two or three Biology tutors who teach that specification. Pick one, and your child says hello to them on a free 15-minute video meeting before anything's booked."
+  - title: "Lessons, weekly"
+    body: "Then a weekly hour on Lessonspace, with essay plans and graphs worked through on a shared screen and the whole lesson saved to replay. It's £37 an hour to start, and if the first tutor isn't right we'll find another."
+faqs:
+  - q: "My child in Bognor Regis wants to study nursing. Can a Biology tutor help?"
+    a: "Yes, with the grades and the personal statement. The University of Chichester teaches Adult Nursing on its Bishop Otter campus and asks for a 4 in GCSE English Language, Maths and Science alongside the A-Levels, preferring a science but not insisting on one. A tutor can lift the Biology grade, and we'll read statement drafts with your child, though every word stays theirs. Entry details change, so check the course page in Year 12."
+  - q: "What does an hour of A-Level Biology tutoring look like for a Bognor Regis sixth former?"
+    a: "It usually starts with last week's practice, marked together, to catch anything that didn't stick. Most of the hour then goes on the topic or question type costing your child the most marks, often an essay plan or a data question, worked through on the whiteboard. It tends to finish with one exam question against the clock. The recording is there afterwards if your child wants to hear an explanation again."
+  - q: "How can I be sure a Biology tutor knows their stuff?"
+    a: "Applicants are tested on Biology itself, then interviewed by Harry or Joe, who listen for how clearly they can explain something like protein synthesis to a teenager. References are followed up. About 3% of applicants are accepted, each with two years' tutoring or more, and we match on your child's board so the mark schemes are familiar too. You can read each tutor's profile before choosing."
+  - q: "Can we pause A-Level Biology lessons over the summer?"
+    a: "Yes. There's no contract, so a day or two's notice is enough to pause, and you can restart when it suits. Some families keep lessons going in the summer between Year 12 and 13, because it's a quiet stretch to fix the weakest topics before predicted grades are written. Prices begin at £37 an hour, and you only pay for the lessons that happen."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A08, E01, C09
+---

@@ -1,0 +1,55 @@
+---
+title: "Chatham A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Engineering in mind? Online A-Level Physics tutoring for Chatham sixth formers, from mechanics and circuits to fields. Matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Chatham"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Chatham Students"
+hero_lead: "If your child is thinking about engineering, A-Level Physics is the subject most courses will look at beside Maths, and it's the one where a single weak topic spreads furthest. Our A-Level Physics tutors for Chatham students find that topic first."
+angle_eyebrow: "THE ENGINEERING SUBJECT"
+angle_heading: "What Chatham Sixth Formers Heading for Engineering Need From A-Level Physics"
+angle_body_1: "Engineering is close at hand in Medway. The University of Greenwich teaches it at Chatham Maritime, Waterfront UTC builds its sixth form around it, and BAE Systems makes aircraft displays and flight controls a few miles away by Rochester Airport. Almost every route asks for Physics. The A-Level is where its maths gets serious: vectors and resolving forces, exponential decay with logarithms, and graphs whose gradients and areas mean something. Fields and circular motion in Year 13 depend on all of it, and so do the practical questions on uncertainty."
+angle_body_2: "The first lesson gives your child a mechanics question and an electricity question and asks them to talk through the physics before calculating anything. That shows quickly whether the gap is the idea or the maths. The tutor then works on whichever it is, with practice on your child's board's past questions. Sixth forms set a high bar to begin with: Fort Pitt wants a 7 in Physics, or 7-7 in Combined Science, and a 6 in Maths, so the class is strong, and lost marks tend to be about technique."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "Resolving forces on a slope for A-Level Physics"
+angle_stat_from: "E"
+angle_stat_to: "C"
+angle_stat_detail: "From Joanna, on Google, about her son: “The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.”"
+schools:
+  - "Fort Pitt Grammar School"
+  - "Holcombe Grammar School"
+  - "Chatham Grammar"
+  - "Waterfront UTC"
+  - "St John Fisher Catholic Comprehensive School"
+  - "Brompton Academy"
+steps_heading: "Physics lessons, from first call to weekly hour"
+steps_lead: "Tell us if there's an engineering application in the plan. Profiles come within a day."
+steps:
+  - title: "Free call, half an hour"
+    body: "Harry or Joe will ask about the board, Year 12 or 13, any university or apprenticeship plans, and the topics that keep coming back marked wrong."
+  - title: "Pick a Physics tutor"
+    body: "Two or three profiles within 24 hours, each teaching your child's specification, followed by a free 15-minute video call with the tutor you'd like."
+  - title: "Weekly, from home"
+    body: "Lessons on Lessonspace, sketching force diagrams and circuits on a shared whiteboard, recorded so your child can watch again. From £37 an hour, no contract."
+faqs:
+  - q: "Which engineering routes near Chatham look for A-Level Physics?"
+    a: "Most of them. The University of Greenwich's engineering degrees at Chatham Maritime, and engineering degrees generally, tend to ask for Maths and often Physics. BAE Systems near Rochester Airport has recruited engineering apprentices, including on degree apprenticeships, and each scheme sets its own grades. Check the entry requirements for the courses your child is considering early in Year 12."
+  - q: "What does an hour of A-Level Physics tutoring actually involve?"
+    a: "It usually starts with the questions your child tried since last time, marked together so mistakes get caught early. Then the tutor teaches or re-teaches the topic that's costing the most marks, and finishes with an exam question on it, checked against the mark scheme. There's a recording afterwards if your child wants to go over anything again."
+  - q: "How are Physics tutors chosen?"
+    a: "Each one has a subject check and an interview with Harry or Joe, where we look at how clearly they explain an idea like resolving forces. References are followed up, and about 3% of applicants are accepted. Everyone on the platform has tutored for two years or more."
+  - q: "Is Physics tutoring worth it if my child is coping?"
+    a: "Sometimes not, and we'll say so. It's worth it when Physics is the subject standing between your child and an engineering offer or apprenticeship, or when one topic is dragging everything down. Lessons start from £37 an hour with no contract, so you can stop once the gap has closed."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Nick|Parent of A-Level Student|Sandra Sabu has been tutoring our son for Psychology A Level. Sandra has provided a solid base of tutoring outside of school lessons and helped him to improve his latest grades."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A08, E01, C03
+---

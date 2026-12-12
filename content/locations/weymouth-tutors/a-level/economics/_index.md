@@ -1,0 +1,55 @@
+---
+title: "Weymouth A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "New to Economics in Year 12 and short of real examples? Online A-Level Economics tutoring for Weymouth sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Weymouth"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Weymouth Students"
+hero_lead: "Economics usually arrives in Year 12 as a brand-new subject, and the essays want real examples from the start. We find A-Level Economics tutors for Weymouth students who show your child how to turn what they see around them into analysis."
+angle_eyebrow: "EXAMPLES FROM THE SEAFRONT"
+angle_heading: "How Weymouth Sixth Formers Can Use Their Own Town in A-Level Economics Essays"
+angle_body_1: "Budmouth's 2027-28 course list doesn't include A-Level Economics, and Budmouth doesn't offer it at GCSE either, while Thomas Hardye in Dorchester teaches it and asks for a 6 in English and a 5 in Maths. That entry list says a lot. The marks go on written argument, with a chain of reasoning from cause to effect and a judgement at the end. Most new economists can define elasticity quickly enough. Far fewer can apply it to a real case in the time allowed, and the long essays reward examples that feel lived in rather than lifted from a textbook."
+angle_body_2: "Weymouth hands your child examples. Cruise ships calling at Portland bring a burst of spending into town, which is a multiplier question waiting to happen. Seafront jobs that stop when the summer season ends show what seasonal unemployment looks like. The tutor takes one example a week, draws the diagram with your child on the shared whiteboard, then builds a paragraph that analyses it and weighs it up. Harry, one of our two founders, read Economics at the LSE, and A-Level Economics is still a subject he teaches."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Supply and demand diagrams for an A-Level Economics essay"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna, Parent of A-Level Student, on Google: “The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.” The subjects aren't named."
+schools:
+  - "The Thomas Hardye School"
+  - "Budmouth Academy"
+  - "Coastland College"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+steps_heading: "Starting Economics lessons with us"
+steps_lead: "The more recent the marked essay you can show us, the better. You'll see who we'd suggest by the following day."
+steps:
+  - title: "Start with a call"
+    body: "Book a free half-hour with Harry or Joe. We'll want to hear which half of the course feels shakier, micro or macro, and what the teacher's comments keep saying."
+  - title: "Meet a few tutors"
+    body: "Within a day, profiles for two or three tutors who teach your child's Economics specification. Before anything's booked, your child talks to the one you like on a free 15-minute video meeting."
+  - title: "A lesson each week"
+    body: "Weekly lessons on Lessonspace, with diagrams sketched and essay plans built on the same screen, and a recording of each one to go back to. Prices begin at £37 an hour, with no contract to sign."
+faqs:
+  - q: "Where can my child study A-Level Economics near Weymouth, and what grades are needed?"
+    a: "Thomas Hardye in Dorchester teaches it, and its entry list for 2027 asks for a 6 in English and a 5 in Maths, on top of five grade 5s overall. Budmouth's 2027-28 course list doesn't include A-Level Economics, though it does offer vocational Business and Accounting and Finance courses. Coastland College's Weymouth campus teaches A-Levels too, so check its list. Requirements change, so read the current prospectus."
+  - q: "My child has never studied Economics. Will they be behind?"
+    a: "Not really, because most of the class starts from scratch as well. The bigger difference is the writing. Teenagers who are used to short-answer subjects tend to explain a theory well and then stop, when the marks are for weighing it up. The tutor teaches the core diagrams early, then works on one essay paragraph at a time until your child can carry an argument through to a judgement."
+  - q: "Who would teach my child Economics?"
+    a: "People who studied Economics at university, some of them qualified teachers, and every one with two or more years of tutoring. Each has been interviewed by Harry or Joe, who take on roughly 3% of applicants. Harry tutors it himself too, and a few of the reviews below are about his lessons."
+  - q: "Can we keep Economics tutoring affordable?"
+    a: "Yes. For most sixth formers one lesson a week is plenty, at £37 an hour upwards, and some families add a second only in the run-up to the mocks in Year 13. There's no contract and no joining fee. If the problem is just essay technique, a short block of lessons may be all your child needs."
+reviews:
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Lucas|A-Level Student|I was having trouble with some areas of my economics a level course before getting in contact with Harry. He walked me through everything I needed help with, from content I was weak with to exam technique that I was lacking. His insight, examples and willingness to go the extra step really helped me to regain my confidence in economics, having achieved a predicted a* with his help."
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E02, C04
+---

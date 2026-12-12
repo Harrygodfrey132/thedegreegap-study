@@ -1,0 +1,55 @@
+---
+title: "Bognor Regis GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Is your child chasing a 5 in Maths, or a 6 for A-Level? Online GCSE Maths tutoring for Bognor Regis students, matched to board and tier. From £37 an hour."
+layout: "level-subject"
+location: "Bognor Regis"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Bognor Regis Students"
+hero_lead: "If your child sits Foundation Maths, a 5 is the top grade on offer, and it's also the grade many sixth form courses ask for. We find GCSE Maths tutors for Bognor Regis students who close the gap to that 5, or to Higher if it's within reach."
+angle_eyebrow: "THE TOP OF THE FOUNDATION PAPER"
+angle_heading: "Why the Step From a 4 to a 5 in GCSE Maths Matters So Much for Bognor Regis Students"
+angle_body_1: "Foundation Maths tops out at a 5, so a child sitting it has no spare marks on a bad day. Higher runs from a 4 up to a 9, but even its early questions assume a lot. On either paper, the marks between a 4 and a 5 tend to go in the same places: fractions and percentages buried in wordy problems, ratio questions with two steps, rearranging a formula, and anything with negative numbers. They're Year 7 and 8 ideas. When they wobble, every topic built on them wobbles too, and it's easy to decide your child just isn't a 'maths person'."
+angle_body_2: "In the first lesson, the tutor works through a recent mock one question at a time, marking which methods hold up and which fall apart once a question is worded differently. The shaky ones get rebuilt first, then mixed into timed questions from your child's board. If Higher looks realistic, they'll say so, with reasons, well before entries are made in Year 11. The grade reaches beyond Maths here. Felpham's sixth form asks for a 5 in Maths as part of its general entry and a 6 for A-Level Maths, while Bishop Luffa and St Philip Howard both look for a 7 before A-Level Maths."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths worksheet with fractions and ratio questions worked through in pencil"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Physics, not Maths, though it's the most maths-heavy science: Chamarika's Trustpilot review (Parent of GCSE Student) describes a son who “had a predicted 4-5 in Physics” and “made it an 8”."
+schools:
+  - "Felpham Community College"
+  - "The Regis School"
+  - "St Philip Howard Catholic School"
+  - "Ormiston Six Villages Academy"
+  - "Bishop Luffa School"
+  - "Chichester High School"
+steps_heading: "Three steps to a weekly Maths lesson at home"
+steps_lead: "Tell us which tier your child is entered for and when the next mock is. We'll have profiles to you by the following day."
+steps:
+  - title: "Talk it through"
+    body: "You book a free call of about 30 minutes with Harry or Joe, who'll want to know the school, the board, Foundation or Higher, and what happens at home when the Maths homework comes out."
+  - title: "Pick a tutor"
+    body: "Within 24 hours you get two or three Maths profiles, all tutors who teach that board and tier. Whoever you like best has a free 15-minute video call with your child, and only then do you decide."
+  - title: "Every week, at home"
+    body: "Then it's an hour a week on Lessonspace, an online whiteboard they can both write on, and each lesson can be replayed later. Lessons cost from £37 an hour with no contract, and if the pairing doesn't work we'll find someone else."
+faqs:
+  - q: "What Maths grade will my child need for sixth form courses around Bognor Regis?"
+    a: "It depends on the course, so start with the subject your child wants. Felpham's sixth form currently asks for a 5 in Maths as part of its general entry and a 6 for A-Level Maths. Bishop Luffa and St Philip Howard both ask for a 7 before A-Level Maths, and Further Maths needs an 8 at both. Science and Economics courses often want a solid Maths grade too. Requirements change every year, so check the current prospectus in Year 10."
+  - q: "Which GCSE Maths paper should my child worry about, calculator or non-calculator?"
+    a: "Both, because all three papers count equally: one is non-calculator and two allow a calculator. The non-calculator paper rewards quick arithmetic and tidy algebra, and it's often where early marks slip for children who lean on their calculator. The calculator papers reward multi-step problem solving, and marks often drain away near the end of the last one, when your child is tired. A tutor compares a recent set of mocks to see which paper costs more, then splits the lessons to match."
+  - q: "Could my child's Maths tutor be a qualified teacher, or a student?"
+    a: "Some of each, and we choose between them for your child. The platform includes qualified teachers, graduates and university students who sat GCSE Maths recently, and every one has tutored for two years or more and been interviewed by Harry or Joe. For a child rebuilding confidence, patience usually matters more than a title. For a child pushing for Higher, someone who knows the mark scheme inside out often helps most."
+  - q: "How do we know if Maths tutoring is worth the money for our child?"
+    a: "Ask what the grade opens up. If a 5 decides whether your child can stay on at Felpham, or a 7 decides A-Level Maths at Bishop Luffa, a term of weekly lessons is easy to justify. If your child is comfortable and on track, it may not be needed, and we'll say so on the call. Lessons start at £37 an hour with no contract, so you can stop once the gap has closed."
+reviews:
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E02, C03
+---

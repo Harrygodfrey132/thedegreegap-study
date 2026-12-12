@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Taking A-Level Physics with A-Level Maths, as Weston College requires? Online A-Level Physics tutoring for Weston-super-Mare students, on the board. From £37."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Weston-super-Mare Students"
+hero_lead: "Your child is doing A-Level Physics and A-Level Maths side by side, and the two keep reaching vectors, forces and calculus in different words and different weeks. The A-Level Physics tutors we find for Weston-super-Mare students join them up, so each subject helps the other."
+angle_eyebrow: "PHYSICS WITH MATHS ALONGSIDE"
+angle_heading: "How A-Level Physics and A-Level Maths Pull Together for Weston Sixth Formers"
+angle_body_1: "Weston College only takes A-Level Physics students who study A-Level Maths alongside it, and it asks for a 6 in GCSE Physics, the other sciences and Maths first. That pairing helps, but the two courses rarely line up week by week. Physics might need vectors resolved or logarithms used before Maths has reached them. Then there are the topics that catch out strong mathematicians anyway: circular motion and momentum, where choosing the right principle is the hard part, the practical work assessed across the two years, and explain questions where a correct number with a vague sentence still loses marks."
+angle_body_2: "In week one the tutor lines up your child's Physics topics against where Maths has reached, and teaches any missing maths in Physics terms, so nothing waits for the other course to catch up. After that, each problem opens with one question, what's conserved here, answered out loud before a formula goes down. Practice papers come from your child's board, with topics shuffled together the way the real exam serves them. And if engineering appeals, University Centre Weston runs an Engineering degree in town, and Weston College Group's new training centre sits at Airbus Filton."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A force diagram drawn for an A-Level Physics mechanics problem"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "In a Google review listed as A-Level Student, Keira writes that it “helped me increase my grades from an E to a B”, without naming a subject."
+schools:
+  - "Weston College"
+  - "Winterstoke Hundred Academy"
+  - "Churchill Academy & Sixth Form"
+  - "Backwell School"
+  - "Worle Community School"
+  - "Broadoak Academy"
+steps_heading: "Starting A-Level Physics lessons, step by step"
+steps_lead: "Let us know where your child has got to in A-Level Maths as well, and profiles will be with you within a day."
+steps:
+  - title: "Start with a call"
+    body: "A free half-hour with Harry or Joe. Have the last marked test to hand if you can; we'll ask about the board, Year 12 or 13, and where A-Level Maths is up to."
+  - title: "Choose from a few profiles"
+    body: "By the next day, two or three profiles, all from tutors at ease with the maths in Physics. Your child talks to your favourite on a short free video call before you choose."
+  - title: "A steady weekly lesson"
+    body: "Lessons happen weekly on Lessonspace: diagrams, working and corrections on one shared board, all recorded. It's from £37 an hour, and you're free to pause, stop or change tutor."
+faqs:
+  - q: "Could A-Level Physics help my child into an engineering apprenticeship near Weston-super-Mare?"
+    a: "Yes, it's one of the subjects engineering employers look for. Weston College Group has opened a training centre for advanced manufacturing at Airbus Filton, set up with Airbus, Rolls-Royce and GKN Aerospace, with routes from Level 3 apprenticeships through to degree level. Each scheme sets its own entry grades and often adds aptitude tests and an interview, so check early. A tutor can help with the Physics, the Maths and the test practice."
+  - q: "Can one tutor help with both A-Level Physics and A-Level Maths?"
+    a: "Often, yes. Plenty of Physics tutors teach Maths too, which helps when the two courses reach the same idea from different directions. It's good value if both subjects are wobbling. If only one is the problem, a tutor who concentrates on that one usually gets further, faster. We'll talk it through on the call and suggest whichever makes more sense for your child."
+  - q: "What sort of person tutors A-Level Physics?"
+    a: "Usually a physics or engineering graduate, or a university student who sat the same course recently, and sometimes a qualified teacher. All have tutored for at least two years and passed an interview with Harry or Joe, and only about 3% of applicants are taken on. We look for someone who can explain why an equation works, not just which one to use."
+  - q: "If we book now, when could the first Physics lesson be?"
+    a: "Often within the week. The call comes first, then a shortlist of profiles the following day, then a brief free video call so your child can meet the tutor you've picked. You choose when the first lesson happens. If a test or mock is coming up, tell us the date and the early lessons will be planned around it."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A13, E02, C10
+---

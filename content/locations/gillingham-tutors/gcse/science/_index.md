@@ -1,0 +1,55 @@
+---
+title: "Gillingham GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Thinking of nursing, pharmacy or A-Level sciences? Online GCSE Science tutoring for Gillingham students, for Combined or separate Sciences. From £37 an hour."
+layout: "level-subject"
+location: "Gillingham"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Gillingham Students"
+hero_lead: "If your child has nursing, physiotherapy or an A-Level science in mind, GCSE Science is where it starts, and the six-mark questions are often where marks leak away. Our GCSE Science tutors for Gillingham students work on those and the practicals."
+angle_eyebrow: "WHERE HEALTH CAREERS BEGIN"
+angle_heading: "Why GCSE Science Matters for Gillingham Teenagers With a Hospital Job in Mind"
+angle_body_1: "Science marks tend to slip in three places. First, the six-mark answers, where your child knows the content but writes it in the order it comes to mind, so the marker can't find the steps. Then the questions on the required practicals, which ask how to make a test fair or what to do with an odd result rather than what happened. And the calculations, where a rearranged equation or a mass left in grams costs marks in Physics and Chemistry. In Combined Science that all arrives across three subjects at once."
+angle_body_2: "The tutor's first lesson sorts a recent paper by question type rather than by subject, because the pattern usually holds across Biology, Chemistry and Physics. Then it's answer plans for the long questions and calculations set out one line at a time. The grades count locally. Medway Maritime Hospital's level 3 apprenticeships, in areas from healthcare support to pharmacy, ask for a 4 in English and Maths, and Rainham Mark wants a 7 in the science, or 7-7 in Combined Science, before its A-Level sciences."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set out for a GCSE Chemistry required practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From Chamarika's Trustpilot review, about her son's GCSE Physics: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+steps_heading: "How Science lessons begin for Gillingham families"
+steps_lead: "Let us know whether your child sits Combined or separate Sciences, and which one worries them. Profiles follow within 24 hours."
+steps:
+  - title: "A free call first"
+    body: "About 30 minutes with Harry or Joe. We'll ask about Combined or triple, Higher or Foundation, the exam board, and what your child hopes to do after Year 11."
+  - title: "Meet the tutor"
+    body: "Two or three profiles of Science tutors within 24 hours, matched to the board, then a free 15-minute video call with your favourite."
+  - title: "Lessons at home"
+    body: "An hour a week on Lessonspace, drawing diagrams and setting out calculations on a shared whiteboard, with a replay afterwards. From £37 an hour, no contract."
+faqs:
+  - q: "What do Gillingham sixth forms want in Science before my child can take it at A-Level?"
+    a: "At Rainham Mark it's currently a 7 in the science itself, or 7-7 in Combined Science, plus a Maths grade: a 6 for Biology and a 7 for Chemistry or Physics. Other sixth forms in Gillingham and Rainham set their own, so check each one for the year your child applies. If your child is close, Year 10 is the best time to start, while there's room to fix older topics."
+  - q: "Will one tutor teach all three sciences?"
+    a: "At GCSE, usually yes. Most Science tutors teach all three, and one person can spot when the same habit, like skipping units or rushing six-mark answers, is costing marks across every paper. If one science is far behind the others, or your child is aiming high in Physics, a subject tutor for that one can make sense. We'll suggest what fits on the call."
+  - q: "My child has dyslexia. Can a tutor help with the long Science answers?"
+    a: "Yes, and it's something tutors plan for. Six-mark answers get broken into a short plan first, with key words listed before any sentences, so the writing has a frame. Diagrams on the shared whiteboard help too. Tell us on the call what works for your child, and we'll suggest tutors who've taught students with dyslexia before."
+  - q: "And if the first tutor doesn't suit my child?"
+    a: "Tell us, and we'll find someone else at no cost and with no awkward conversation. Your child meets the tutor on a free video call before the first lesson, which catches most mismatches early. And because you choose from two or three profiles, there's usually a second option ready."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A13, E03, C01
+---

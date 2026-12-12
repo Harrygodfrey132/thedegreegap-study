@@ -1,0 +1,55 @@
+---
+title: "Bognor Regis GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Is English Language the grade between your child and sixth form? Online GCSE English tutoring for Bognor Regis students, matched to board and texts. From £37."
+layout: "level-subject"
+location: "Bognor Regis"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Bognor Regis Students"
+hero_lead: "Your child reads the extract, has plenty to say, and then the clock runs out before the writing task gets going. We find GCSE English tutors for Bognor Regis students who share out the time so the writing gets the marks it's worth."
+angle_eyebrow: "THE WRITING TASK AT THE END"
+angle_heading: "Why the Writing Task Decides So Many GCSE English Grades for Bognor Regis Students"
+angle_body_1: "On AQA's English Language papers, the writing task at the end is worth as many marks as all the reading questions before it, 40 out of 80. Plenty of teenagers spend too long on the reading and leave a rushed page with no plan. Others plan well but lose control of punctuation and sentences under pressure, and 16 of those 40 marks are for exactly that. Literature brings a different problem. The exams are closed book, so your child can know a set text like An Inspector Calls inside out and still write a point with no quotation to back it up."
+angle_body_2: "So the tutor starts with timing. A recent paper gets marked against the mark scheme, with a note of where the minutes actually went. The writing then gets a routine your child can repeat on the day: a few minutes of planning, and an ending decided before the first line is written. For Literature, they build a short bank of quotations that fit several questions. It matters past English, too. Felpham's sixth form asks for a 5 in English Language for every Level 3 course and a 6 for A-Level English Language or Sociology, and Bishop Luffa wants a 5 before Economics."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "An essay plan and highlighted quotations for GCSE English Literature"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, Parent of GCSE Student, on Google: tutoring gave a Year 10 son “effective strategies that help him approach English”, and “he has improved from a grade 5 to a 6/7”."
+schools:
+  - "Felpham Community College"
+  - "The Regis School"
+  - "St Philip Howard Catholic School"
+  - "Ormiston Six Villages Academy"
+  - "Chichester High School"
+  - "Bishop Luffa School"
+steps_heading: "Starting English lessons, step by step"
+steps_lead: "Have your child's set texts to hand, and a recent essay if there's one. Profiles follow within 24 hours."
+steps:
+  - title: "A chat about your child"
+    body: "Book a free call with Harry or Joe, which usually takes about half an hour. Tell us the board, the novel, play and poems your child is studying, and whether Language or Literature worries you more."
+  - title: "Two or three profiles"
+    body: "By the next day you'll have profiles of tutors who know those texts and that board. The one you prefer meets your child on a free 15-minute video call, and nothing is booked until then."
+  - title: "Weekly, on Lessonspace"
+    body: "An hour a week on a shared online page, where the tutor comments on the writing as it appears, with a recording of each lesson. From £37 an hour, and no contract."
+faqs:
+  - q: "Does my child need a 5 in GCSE English to stay on in Bognor Regis?"
+    a: "At Felpham, yes. Its sixth form currently asks for a 5 in English Language as part of the general entry, a 6 for A-Level English Language or Sociology, and a 6 in Literature for English Literature. The Regis School asks for more than five grades from 9 to 4, and usually a 6 in any subject carried on to A-Level. Check the current prospectus in Year 10, as these can change."
+  - q: "Why does my child lose marks on the English Language writing task?"
+    a: "Usually time or planning, not a lack of ideas. Many teenagers spend too long on the reading questions and start writing with twenty minutes left, or launch in without a plan and run out of things to say halfway down the page. Accuracy counts as well, with marks for punctuation and sentence control. A tutor fixes the timing first, then gives your child a quick planning habit they can trust under pressure."
+  - q: "Dyslexia makes English hard for my child. Is a tutor worth it?"
+    a: "Often, yes. Plenty of tutors on the platform have taught dyslexic teenagers, so mention it on the call and we'll suggest one of them. On Lessonspace the tutor can lay a plan out visually, break an essay into short chunks and keep a running list of spellings worth learning. Recordings of each lesson mean your child can replay an explanation at their own pace instead of scribbling notes in a hurry."
+  - q: "How soon could GCSE English lessons start for our family in Bognor Regis?"
+    a: "Often within a few days. Once we've spoken, profiles come through within 24 hours, your child has a free 15-minute video call with the tutor you like, and you pick a lesson time that suits. If a mock is close, give us the date and the first lessons will go on whichever paper is costing the most. And if your child doesn't get on with the tutor, we'll find someone else."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E03, C10
+---

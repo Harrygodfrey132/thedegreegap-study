@@ -1,0 +1,56 @@
+---
+title: "Margate GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Combined or Triple, and a sixth form science course in mind? Online GCSE Science tutoring for Margate students, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Margate"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Margate Students"
+hero_lead: "Your child knows the science, then a six-mark question asks them to explain it in order and the marks drain away. Our job is to find GCSE Science tutors for Margate students who teach a way of planning long answers that holds up in the exam hall."
+angle_eyebrow: "SIX MARKS, ONE PLAN"
+angle_heading: "Where Margate Students Lose GCSE Science Marks on the Long Answers"
+angle_body_1: "The six-mark questions are where a lot of GCSE Science grades are decided. They ask your child to describe a method or explain a process step by step, and examiners mark the order as much as the facts. Teenagers who revise by rereading notes often know every point and still write them in the wrong order, or stop after two. The required practicals add another layer, since questions ask how your child would change a method or spot an error. And at least a fifth of the Chemistry marks test maths."
+angle_body_2: "The tutor gives your child a plan to use every time: jot the points down, number them in a sensible order, then write one sentence for each. They practise it on past questions from your child's board until it's quick, and talk through each practical as if your child were doing it. The grade matters at sixteen. Chatham and Clarendon asks for a 6 in a science, or 6-6 in Combined Science, plus a 6 in Maths before that A-Level, and Dane Court asks for a 7 to take Biology, Chemistry or Physics at Higher Level."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set out for a GCSE Chemistry practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Written on Trustpilot by Chamarika, Parent of GCSE Student: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Chatham and Clarendon Grammar School"
+  - "Dane Court Grammar School"
+  - "Ursuline College"
+  - "Hartsdown Academy"
+  - "King Ethelbert School"
+  - "St George's Church of England Foundation School"
+  - "The Royal Harbour Academy"
+steps_heading: "Three steps to weekly Science lessons from home in Margate"
+steps_lead: "Combined Science and the three separate sciences are taught differently, so tell us which your child takes."
+steps:
+  - title: "A free call"
+    body: "About half an hour with Harry or Joe, free, covering your child's board, tier and which of Biology, Chemistry or Physics is causing the most bother. If there's a sixth form science course in mind, mention it."
+  - title: "Two or three profiles"
+    body: "Profiles of two or three Science tutors arrive within 24 hours, each someone who teaches your child's board. A free 15-minute video meeting lets your child meet your first choice before you commit to anything."
+  - title: "Weekly lessons"
+    body: "An hour each week on Lessonspace, with long answers planned and calculations set out on a shared whiteboard, and a recording of every lesson. It's from £37 an hour, with no contract to sign."
+faqs:
+  - q: "What GCSE Science grades do Margate students need for A-Level sciences on Thanet?"
+    a: "It depends on the sixth form. Chatham and Clarendon currently asks for a 6 in the science your child wants to study, or 6-6 in Combined Science, plus a 6 in Maths. Dane Court's sixth form teaches the IB, where taking Biology, Chemistry or Physics at Higher Level needs a 7. Ursuline also teaches all three sciences at A-Level. Requirements change from year to year, so check each school's current figures."
+  - q: "Will the Science exam board change how the tutor teaches my child?"
+    a: "It matters more for practice than for the science itself. Each board words its long questions its own way and picks different experiments to ask about, so a past paper from the wrong board can mislead your child. We check the board on the call and suggest tutors who teach that exact course. If you're not sure which it is, your child's science teacher will know, or it's printed on old test papers."
+  - q: "How do you choose GCSE Science tutors?"
+    a: "Carefully. Every applicant has an interview with Harry or Joe, who check how clearly they explain things to a teenager as well as what they know, and only about 3% are accepted. None of them has fewer than two years of tutoring experience. For your child, we then look for someone who teaches their board and, if Physics is the worry, someone who's strong on the maths inside it."
+  - q: "How soon can my child in Margate start GCSE Science lessons?"
+    a: "Often the same week. The call comes first, then two or three profiles within a day. Once your child has met a tutor they like on a free 15-minute video meeting, you agree a lesson time between you. Starting before the Year 11 mocks gives the tutor room to work through the practicals as well as the long answers."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E01, C10
+---

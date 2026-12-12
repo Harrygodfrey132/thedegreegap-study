@@ -1,0 +1,56 @@
+---
+title: "Eastbourne GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Combined Science gives two grades, and a science A-Level may need both to be 6s. Online GCSE Science tutoring for Eastbourne students. From £37 an hour."
+layout: "level-subject"
+location: "Eastbourne"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Eastbourne Students"
+hero_lead: "Combined Science comes out as a pair of grades, like 6-5 or 5-5, and for a science A-Level the lower number can matter as much as the higher one. Our GCSE Science tutors for Eastbourne students find the science that's dragging the pair and start there."
+angle_eyebrow: "WHY 6-5 ISN'T 6-6"
+angle_heading: "What the Two Numbers in Combined Science Mean for Eastbourne Students"
+angle_body_1: "Combined Science is worth two GCSEs and comes out as two grades, from 9-9 at the very top to 1-1 at the bottom. On most boards it's six papers, two in each science, and the pair reflects your child's marks across all of them, so a good Biology score can't fully hide a weak Physics one. The marks usually leak in the same places: equations that need rearranging, calculations in Chemistry, and questions about practicals your child did once in Year 10 and hasn't thought about since."
+angle_body_2: "First, the tutor takes your child's last mock and adds up the marks science by science, so you can see which one is costing the pair. The weakest science gets the lion's share of the lessons, with calculations worked out loud and practicals talked through step by step. It matters locally. Before A-Level Biology, Chemistry or Physics, East Sussex College's Eastbourne campus wants 6-6 in Combined Science, or a 6 in that science taken on its own, plus a 5 in Maths. Even the health T Level asks for a 4 in science."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A periodic table and a beaker, the kit behind GCSE Chemistry calculations"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika (Parent of GCSE Student) on Trustpilot, about a son with “a predicted 4-5 in Physics” who “managed to turn this around and made it an 8”."
+schools:
+  - "The Cavendish School"
+  - "Ratton School"
+  - "St Catherine's College"
+  - "Willingdon Community School"
+  - "The Eastbourne Academy"
+  - "The Turing School"
+  - "Gildredge House"
+steps_heading: "Starting Science lessons, step by step"
+steps_lead: "Tell us if it's Combined or Triple Science and which tier your child is entered for. A shortlist follows within a day."
+steps:
+  - title: "Share your goals"
+    body: "Around 30 minutes on the phone with Harry or Joe, at no cost. Board, tier and which science feels shakiest are the main questions, along with whether a science A-Level or the health T Level is on the cards."
+  - title: "Meet your match"
+    body: "A day later you'll see profiles for two or three Science tutors who teach your child's board. If one science is far weaker, we'll lean towards someone strongest in that one, and your child meets them on a short free video call first."
+  - title: "Start the lessons"
+    body: "A weekly hour on Lessonspace, drawing diagrams and working through calculations together, and every session can be watched again. Prices begin at £37 an hour and you can stop at any point."
+faqs:
+  - q: "What Science grades does East Sussex College in Eastbourne ask for?"
+    a: "At the Eastbourne campus, each science A-Level currently comes with the same ask: 6-6 in Combined Science, or a 6 in that science on its own, and a 5 in Maths. Geography A-Level asks for a 5 in a science, Psychology a 4, and the health T Level a 4 in science alongside English and Maths. Requirements change, so check the course pages in Year 10."
+  - q: "My child has been entered for Foundation Science. Does that limit them?"
+    a: "It can. Foundation Combined Science tops out at 5-5, so it can't reach the 6-6 the college lists for its A-Level sciences. Higher runs up to 9-9 but expects more, and a child who's shaky on the basics can come out with a lower grade, or none. If a science A-Level is the plan, talk to the school early in Year 11, and a tutor can tell you from a recent mock whether Higher looks realistic."
+  - q: "How do you choose tutors for GCSE Science?"
+    a: "Each applicant's subject knowledge is tested, then Harry or Joe interview them, and their references are followed up. Roughly 3% are accepted, and every one has tutored for two years or more. For Science we also want someone who can make a calculation feel routine, because that's where so many marks go."
+  - q: "What if the Science tutor and my child just don't click?"
+    a: "Then we find someone else, free, and nobody has to have an awkward conversation. Most mismatches show up in the short video call before anything is booked, but if it only becomes clear a few lessons in, that's fine too. You pay lesson by lesson, so there's never a block of lessons left to use up."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E01, C01
+---

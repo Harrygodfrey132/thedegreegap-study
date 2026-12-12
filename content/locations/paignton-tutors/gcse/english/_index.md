@@ -1,0 +1,56 @@
+---
+title: "Paignton GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Good ideas, but marks lost on spelling and punctuation? Online GCSE English tutoring for Paignton students, matched to the board and texts. From £37 an hour."
+layout: "level-subject"
+location: "Paignton"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Paignton Students"
+hero_lead: "Your child's ideas are good, and the essay still comes back covered in corrections to commas, spellings and sentences that never end. Our GCSE English tutors for Paignton students fix those habits, because accuracy carries a fifth of the English Language marks."
+angle_eyebrow: "THE MARKS FOR GETTING IT RIGHT"
+angle_heading: "Why Spelling and Punctuation Matter More Than Paignton Families Expect in GCSE English"
+angle_body_1: "Paignton Academy sits AQA for both English GCSEs, and on each Language paper the final writing task is worth half the marks. Of those 40, 16 go on technical accuracy: spelling, punctuation, and how well your child controls and varies a sentence. That's 32 marks across the two papers. Literature adds a few more on its Shakespeare and modern text questions. Teenagers tend to lose them in the same ways: comma splices, run-on sentences, homophones, and ambitious words spelt wrong. In a single essay it doesn't look like much, so it's easy to leave until the exam."
+angle_body_2: "So the tutor turns accuracy into a routine. Your child learns a few different ways to open a sentence, where a semicolon goes and where it doesn't, and a short checklist to run through in the last five minutes. The writing gets planned too, so there's time left to check it. Every paragraph is marked on a shared whiteboard against the board's mark scheme. And the grade travels: every grammar sixth form around the bay asks for at least a 5 in English Language, and Torquay Girls' Grammar asks for 5s in both English GCSEs before A-Level English Literature."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Highlighted corrections on a GCSE English Language writing answer"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, Parent of GCSE Student, on Google, about a son who was “completely disengaged from the subject”: “he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Paignton Academy"
+  - "Torquay Girls' Grammar School"
+  - "Churston Ferrers Grammar School"
+  - "Torquay Boys' Grammar School"
+  - "St Cuthbert Mayne School"
+  - "The Spires College"
+  - "Brixham College"
+steps_heading: "How GCSE English lessons get started"
+steps_lead: "Have a marked essay or a piece of creative writing nearby when we talk, and the names of the set texts."
+steps:
+  - title: "Free call"
+    body: "A half-hour chat with Harry or Joe that costs nothing. Tell us the set texts, the board, and whether it's the creative writing, the reading questions or the essays that worry you."
+  - title: "Your shortlist"
+    body: "Within 24 hours of the call, profiles of two or three English tutors who know those texts. Your child gets 15 minutes on video with your choice, free, before anything's booked."
+  - title: "Weekly lessons"
+    body: "Then one lesson a week on Lessonspace, where your child's paragraphs are marked up live and every session is saved to replay. From £37 an hour, with nothing to sign and a different tutor if needed."
+faqs:
+  - q: "What English grades do sixth forms near Paignton look for?"
+    a: "At least a 5 in English Language at Churston and both Torquay grammars, as part of their general entry. Torquay Girls' Grammar also asks for 5s in English Language and Literature before A-Level English Literature or Media Studies, and a 6 in English Language for Drama. South Devon College and the school sixth forms set their own grades by course. Requirements change, so check the current ones in Year 10."
+  - q: "Why does my child lose so many marks on spelling and punctuation?"
+    a: "Usually because the habits were never fixed, not because your child can't spell. Under time pressure everyone falls back on what's automatic: commas instead of full stops, the same sentence opening, a long word guessed at. A tutor spots your child's three or four repeat errors in the first lesson, then drills those, little and often, until the right version is the automatic one."
+  - q: "Can an English tutor help if my child is dyslexic?"
+    a: "Yes, and plenty of the tutors on our platform have taught dyslexic teenagers. Mention it on the call so we can suggest the right person. On Lessonspace, the tutor can lay out an essay plan your child can see, use colour and short steps, and every lesson is recorded, so nothing depends on copying notes fast. With technical accuracy worth 32 marks across the Language papers, the tutor also builds a short checklist your child can rely on."
+  - q: "Can my child in Paignton have GCSE English lessons in the school holidays?"
+    a: "Yes. Easter of Year 11 is a popular time, when there's room to go through a whole Literature text or a full Language paper. Lessons are online, so they can carry on if you're away, as long as there's wifi. You agree the times with the tutor, from £37 an hour, and there's no contract."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. …"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E03, C05
+---

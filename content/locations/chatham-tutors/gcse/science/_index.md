@@ -1,0 +1,55 @@
+---
+title: "Chatham GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Combined or triple Science, and hoping for A-Level sciences? Online GCSE Science tutoring for Chatham students, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Chatham"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Chatham Students"
+hero_lead: "Combined or triple, your child can still take a science at A-Level in Chatham, but the grade they need is high, and six-mark answers are usually where it slips. Our GCSE Science tutors for Chatham students go after those marks first, then the calculations."
+angle_eyebrow: "COMBINED OR TRIPLE?"
+angle_heading: "What Chatham Sixth Forms Want From GCSE Science, and Where the Marks Go"
+angle_body_1: "Parents often worry that Combined Science shuts the door on A-Level sciences. At Fort Pitt and Holcombe it doesn't: both accept a 7 in the separate science or 7-7 in Combined Science, with a Maths grade alongside. What matters is the grade itself. And the marks between a 6 and a 7 tend to go in the same places: six-mark explanations with no clear order, practical questions that ask how a method could be improved, and calculations where a unit or a rearrangement slips."
+angle_body_2: "In lesson one, the tutor and your child go through a recent mock looking for the kind of question that cost most, whichever science it came from. Next comes a simple routine for the long answers that works in Biology, Chemistry and Physics alike, and calculations written out a line at a time, units included. If your child is working towards a 4 or a 5 rather than a 7, those same habits are still the place to start. Science has a strong local pull, too: the University of Greenwich teaches pharmacy, engineering and science at Chatham Maritime, and Waterfront UTC builds its courses around engineering."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope for a GCSE Biology practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika's Trustpilot review, on her son's Physics: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Fort Pitt Grammar School"
+  - "Holcombe Grammar School"
+  - "Chatham Grammar"
+  - "Waterfront UTC"
+  - "St John Fisher Catholic Comprehensive School"
+  - "The Victory Academy"
+steps_heading: "Starting GCSE Science lessons for your child"
+steps_lead: "Tell us which sciences your child takes and which paper went worst. Profiles come within a day."
+steps:
+  - title: "A free first conversation"
+    body: "Around half an hour with Harry or Joe. Combined or separate Sciences, Higher or Foundation, the board, and whether an A-Level science is on the cards."
+  - title: "Tutors to choose from"
+    body: "Two or three Science tutors' profiles within 24 hours. Your child meets the one you prefer on a free 15-minute video call, so the first lesson isn't with a stranger."
+  - title: "Science, once a week"
+    body: "Lessons online on Lessonspace, with diagrams, graphs and working on a shared whiteboard, and a recording of each one. From £37 an hour, no contract."
+faqs:
+  - q: "Can my child take A-Level sciences in Chatham with Combined Science?"
+    a: "Yes, at Fort Pitt and Holcombe, as long as the grade is high enough. Both currently accept a 7 in the separate science or 7-7 in Combined Science. Fort Pitt also asks for a 6 in Maths, and Holcombe lists a 7 in Maths as desirable. Both can change their figures, so look at the newest prospectus before applying."
+  - q: "Higher or Foundation tier in Science: which is right for my child?"
+    a: "Foundation papers can't go above a 5, while Higher papers start at a 4 and go up to a 9. So if your child needs a 6 or above, or wants a science at A-Level, Higher is the only option. If they're unsure of the basics and need a 4, Foundation can be safer. A tutor can look at a Year 10 mock with you and give an honest view before entries are made."
+  - q: "How do you pick Science tutors?"
+    a: "Each applicant answers subject questions and has an interview with Harry or Joe, where we see how they'd explain something like a six-mark answer to a student who's lost. We follow up references, and about 3% are taken on. Every tutor has at least two years of experience, and we match on your child's board and tier."
+  - q: "How much does GCSE Science tutoring cost, and what does that include?"
+    a: "From £37 an hour, with the rate agreed before anything's booked. That covers the live lesson, the tutor's preparation and the recording afterwards. There's no joining fee, no charge for materials and no contract, and you pay for lessons as they happen."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E01, C02
+---

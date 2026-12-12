@@ -1,0 +1,56 @@
+---
+title: "Paignton A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Can do the methods, but stuck on how to start a problem? Online A-Level Maths tutoring for Paignton sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Paignton"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Paignton Students"
+hero_lead: "Give your child a worked example and they can follow it, but a question that doesn't say which method to use leaves the page blank. Our A-Level Maths tutors for Paignton students teach how to get going on problems that aren't signposted."
+angle_eyebrow: "WHEN THE QUESTION DOESN'T SAY HOW"
+angle_heading: "Why A-Level Maths Problems Are Harder for Paignton Sixth Formers to Start Than to Finish"
+angle_body_1: "About half the marks in A-Level Maths go on reasoning and problem-solving rather than routine methods. That's where the step from GCSE really shows. Questions stop breaking themselves into parts. A 'show that' wants every line justified. Proof by contradiction, a situation to model in words before any algebra, a choice between integration by parts and a substitution: your child has to decide, not follow. Torquay Girls' Grammar wants a 7 or better in GCSE Maths for the course, so these are able mathematicians, and they still stall on the first line."
+angle_body_2: "In lessons, the tutor asks your child to talk before they write: what's given, what's wanted, and which topic it seems to belong to. Unstructured past-paper questions get worked through out loud on the shared whiteboard, and the tutor only steps in when the reasoning stalls. Algebra that's still slow gets a few minutes of drill to open each lesson. If Further Maths is in the plan, including the AS Further Maths extension at Torquay Boys' Grammar, we'll find a tutor who knows its papers. Engineering degrees and apprenticeships usually ask for A-Level Maths too, and Paignton has its own photonics and electronics cluster at White Rock."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "An A-Level Maths proof worked through line by line"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "Joanna's Google review, which doesn't name the subjects: “managing to turn E and U grades into 3 C grades”."
+schools:
+  - "Torquay Girls' Grammar School"
+  - "Torquay Boys' Grammar School"
+  - "Churston Ferrers Grammar School"
+  - "South Devon College"
+  - "The Spires College"
+  - "St Cuthbert Mayne School"
+  - "Torquay Academy"
+steps_heading: "How A-Level Maths lessons get started"
+steps_lead: "Plenty of families get in touch after the first Year 12 assessment comes back, which is a good moment to start."
+steps:
+  - title: "Free call"
+    body: "A free call with Harry or Joe, normally about 30 minutes. We'll ask which board and year your child is in, and whether Pure, Statistics or Mechanics feels weakest."
+  - title: "Your shortlist"
+    body: "Profiles for two or three tutors who know your child's specification follow within a day. A free 15-minute video meeting with your favourite comes next."
+  - title: "Weekly lessons"
+    body: "Then lessons once a week on Lessonspace. Your child's working and the tutor's sit on the same board, and the whole lesson is saved to rewatch. From £37 an hour, no contract."
+faqs:
+  - q: "What GCSE Maths grade do sixth forms near Paignton want for A-Level Maths?"
+    a: "At Torquay Girls' Grammar, currently a 7, with an 8 for Further Maths. Torquay Boys' Grammar offers AS Further Maths as an extension alongside its A-Levels. Other sixth forms and South Devon College publish their own grades, so check this year's prospectus. A child a grade short in Year 11 can often get there with regular work on the toughest Higher questions."
+  - q: "Is the start of Year 12 too soon for A-Level Maths tutoring in Paignton?"
+    a: "No, it's often the best moment. The first few months show whether the GCSE algebra is quick enough, and fixing it then is far easier than in Year 13, when everything builds on it. Year 12 exams also feed the predicted grade on UCAS. Starting later still helps, but the lessons lean more towards past papers than rebuilding."
+  - q: "How do you know a tutor can really teach A-Level Maths?"
+    a: "Applicants sit a subject test at the level they want to teach, then an interview with Harry or Joe where they explain a method out loud, as they would to a stuck sixth former. References are checked as well. Only around 3% of applicants are taken on, all with two years' tutoring or more."
+  - q: "What happens if my child doesn't get on with the Maths tutor?"
+    a: "Just say, and we'll put forward someone else, free and without any awkwardness. Your child meets the tutor on a free 15-minute video call before the first lesson, which catches most mismatches, but changing a few weeks in is fine too. You pay lesson by lesson, so nothing's wasted."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A05, E01, C01
+---

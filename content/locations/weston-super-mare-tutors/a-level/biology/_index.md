@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Data questions, stats tests and long answers in one subject? Online A-Level Biology tutoring for Weston-super-Mare students, matched to the board. From £37."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Weston-super-Mare Students"
+hero_lead: "Your child revises Biology for hours and knows the content, then loses marks when a question brings in an unfamiliar experiment or a statistics test. The A-Level Biology tutors we find for Weston-super-Mare students teach them to use what they know."
+angle_eyebrow: "KNOWING IT, THEN USING IT"
+angle_heading: "Where A-Level Biology Marks Slip for Weston Sixth Formers, and How a Tutor Finds Them"
+angle_body_1: "Weston College asks for a 6 in Biology or Core Science and a 5 in Maths before A-Level Biology, and both grades turn out to matter. The content is huge, from biological molecules to whole ecosystems, but the exam rarely asks your child simply to recall it. It describes an experiment they've not met and asks what the results show, or hands over data and expects the right statistics test. One mark in every ten, at least, depends on maths. And the long answers reward linking ideas across topics, which is hard to practise alone with a revision guide."
+angle_body_2: "In the first lesson, the tutor gives your child a data question from an unfamiliar practical and listens to how they reason it through. That usually shows whether the gap is knowledge, method or nerves. Lessons then mix topic work with exam questions every week, with statistics practised little and often rather than left until the end. For a child drawn to healthcare, University Hospitals Bristol and Weston, which runs Weston General, trains apprentices with Weston College and UCW, and UWE and the University of Bristol are close by for degrees such as nursing, biomedical science or medicine."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Cells under a microscope, the kind of image an A-Level Biology question asks about"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira's whole Google review is one line: it “helped me increase my grades from an E to a B”. She's listed as A-Level Student and doesn't name the subjects."
+schools:
+  - "Weston College"
+  - "Winterstoke Hundred Academy"
+  - "Churchill Academy & Sixth Form"
+  - "Backwell School"
+  - "Hans Price Academy"
+  - "Broadoak Academy"
+steps_heading: "Getting A-Level Biology lessons going"
+steps_lead: "Tell us the board and the topic that's worrying your child, and you'll have profiles to look at the next day."
+steps:
+  - title: "We listen first"
+    body: "Around 30 minutes with Harry or Joe, free. We'll ask about the board, recent marks, how your child copes with the statistics and essay questions, and what they'd like to do after Year 13."
+  - title: "You see who fits"
+    body: "Two or three Biology tutors' profiles within 24 hours, picked for the specification and the way your child likes to learn. Next, your child has a short free video call with the one you like most."
+  - title: "Then a lesson a week"
+    body: "One-to-one lessons on Lessonspace each week, with diagrams, data and model answers on a shared whiteboard and a recording of every lesson. Prices begin at £37 an hour, with no contract."
+faqs:
+  - q: "My daughter wants to work in healthcare. Do her A-Level Biology grades matter if she goes for an apprenticeship?"
+    a: "Yes. Healthcare apprenticeships and degrees both set entry requirements, and Biology is often one of the subjects they look at. University Hospitals Bristol and Weston, which runs Weston General, offers apprenticeships in partnership with Weston College and University Centre Weston, usually with a day a week of study, and UWE in Bristol runs nursing degrees. Each route publishes its own grades, so check them during Year 12."
+  - q: "Does my son need a Biology tutor, or would more revision do?"
+    a: "Look at a recent paper with him. If the working is there but marks go on the longer answers, it's exam technique, and a tutor fixes that fastest. If data and statistics questions are blank or crossed out, it's confidence with the method, and that's where a tutor helps most. If he's already scoring well, targeted practice may be all he needs, and we'll tell you so on the call."
+  - q: "My son has ADHD. Will online Biology lessons hold his attention?"
+    a: "Usually, yes, and one-to-one helps. Let us know on the call what works for him, whether that's shorter tasks, visual notes or more checking in, and we'll put forward people who've taught neurodivergent teenagers before. Biology lends itself to a visual approach: processes drawn step by step on the whiteboard, and recordings to rewatch instead of rushed note-taking."
+  - q: "Could I sit in when my son has his first Biology lesson?"
+    a: "Of course. Plenty of parents sit in for the first lesson, or the first ten minutes, to get a feel for it. Most then leave them to it, since teenagers usually open up more with nobody else listening. Every lesson is recorded anyway, so you can see what was covered, and you can ask the tutor or us how things are going at any point."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Raj|Parent of A-Level Student|Brilliant support and communication. We had the best tutor for history and sociology, Jacob, and this definitely influenced my son's amazing A level grades. Would not hesitate to recommend. Jacob also took account of and understood my son's struggles with dyslexia and how this affected his ability to study and get all the (vast) knowledge he has in his head into the paper. Such a struggle for these SEN children but they can achieve. We are so proud of our son and thank you Degree Gap for helping us!"
+  - "Alison|Parent of A-Level Student|My son has been receiving tutor lessons with Jacob Berry in A level History and subsequently A level Sociology since the beginning of this year.\nJacob has been such a tremendous support for my son, teaching him content as well as exam technique, with which, as a dyslexic, he really has needed additional support.\nJacob also sets him weekly essays as homework, marks and returns them which is just invaluable. …"
+  - "Nick|Parent of A-Level Student|Sandra Sabu has been tutoring our son for Psychology A Level. Sandra has provided a solid base of tutoring outside of school lessons and helped him to improve his latest grades."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A10, E03, C06
+---

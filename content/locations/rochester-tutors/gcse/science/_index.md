@@ -1,0 +1,55 @@
+---
+title: "Rochester GCSE Science Tuition | The Degree Gap"
+nav_title: "Science"
+description: "Science calculations costing marks? Online GCSE Science tutoring for Rochester and Strood students, for Combined or separate Sciences, by exam board. From £37."
+layout: "level-subject"
+location: "Rochester"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Rochester Students"
+hero_lead: "A lot of GCSE Science marks are really Maths marks: rearranging an equation, converting units, reading a gradient. Our GCSE Science tutors for Rochester students make those routine for your child, then work on the six-mark answers and the practicals."
+angle_eyebrow: "THE MATHS HIDING IN SCIENCE"
+angle_heading: "Why Rochester Teenagers Lose Science Marks on the Maths"
+angle_body_1: "Physics and Chemistry papers are full of maths: rearranging equations, converting grams to kilograms or cubic centimetres to cubic decimetres, standard form, and reading values off a graph. Biology has its share too, from percentage change to magnification. Your child might understand the science and still drop several marks a paper this way, especially if they're confident enough to skip the working. Six-mark answers and the required practicals account for most of the rest."
+angle_body_2: "So the tutor gives your child a short routine for every calculation: write the equation, rearrange before substituting, units on every line. Once that's automatic, lessons move on to long answers and practical questions. It matters for what comes next. At Sir Joseph Williamson's, A-Level Physics needs a 7 in Physics and a 7 in Maths, and Biology and Chemistry a 7 in the science with a 6 in Maths."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Measuring cylinders and a balance for a GCSE Chemistry calculation"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika's son sat GCSE Physics. From her Trustpilot review: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "The Rochester Grammar School"
+  - "Sir Joseph Williamson's Mathematical School"
+  - "The Thomas Aveling School"
+  - "King's School Rochester"
+  - "Leigh Academy Strood"
+  - "Maritime Academy"
+steps_heading: "Starting GCSE Science lessons in three steps"
+steps_lead: "Tell us which science feels weakest, and whether it's Combined or triple. You'll have profiles within a day."
+steps:
+  - title: "A chat with a founder"
+    body: "Harry or Joe rings for a free half-hour chat. Which board, which tier, whether it's Combined or triple, and which paper went worst in the mocks."
+  - title: "Choose who teaches"
+    body: "By the next day you'll have two or three Science tutors to read about. Pick one, and they'll meet your child on a free 15-minute video call first."
+  - title: "Lessons with a replay"
+    body: "Weekly hour-long lessons online, with equations and diagrams worked through together on Lessonspace and saved to replay. Prices from £37 an hour, and nothing to sign."
+faqs:
+  - q: "What do Rochester sixth forms ask for before A-Level sciences?"
+    a: "At Sir Joseph Williamson's, currently a 7 in the science itself, plus a 6 in Maths for Biology or Chemistry and a 7 for Physics. Rochester Grammar asks for at least five GCSEs at grade 6 or above, with a 5 in English and Maths, and lists the grades for each course in its prospectus. Requirements change, so check the latest before your child applies."
+  - q: "How long before Science lessons show in my child's marks?"
+    a: "Calculations often improve within a few weeks, because a routine is quick to learn. Six-mark answers take longer, usually a term of regular practice. If a whole topic is missing, like electricity or chemical calculations, the tutor rebuilds it first, which adds time but makes everything after it easier."
+  - q: "Are your Science tutors teachers or students?"
+    a: "Both. Some are qualified science teachers, some are science graduates, and some are university students who sat the same GCSEs not long ago. They've all tutored for two years or more and been through an interview with Harry or Joe, and we choose between them on board and tier."
+  - q: "How do we pause or stop Science lessons?"
+    a: "Just tell us, or the tutor, a day or two before the next lesson. Nothing is paid in advance and there's no contract to end. Plenty of families pause over the summer and start again in September."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+  - "Anders|iGCSE Student|I reached out to The Degree Gap to get some help to prepare for my iGCSE exams and was very impressed by their tutors and professionalism!"
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A01, E02, C09
+---

@@ -1,0 +1,55 @@
+---
+title: "Gillingham A-Level Physics Tuition | The Degree Gap"
+nav_title: "Physics"
+description: "Mechanics or fields questions going wrong? Online A-Level Physics tutoring for Gillingham sixth formers, matched to their exam board. From £37 an hour."
+layout: "level-subject"
+location: "Gillingham"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Gillingham Students"
+hero_lead: "In A-Level Physics the trouble is rarely the formula sheet. It's knowing which idea a question is about before reaching for an equation. Our A-Level Physics tutors for Gillingham students practise exactly that, in mechanics, electricity and fields."
+angle_eyebrow: "IDEA FIRST, EQUATION SECOND"
+angle_heading: "Where Gillingham Sixth Formers Drop Marks in A-Level Physics"
+angle_body_1: "Rainham Mark asks for a 7 in Physics and a 7 in Maths before A-Level Physics, and the maths shows up in the first week: rearranging, vectors, logarithms for exponential decay, and graphs where the gradient means something. Mechanics questions mix ideas, such as energy and momentum in one collision. Electricity brings potential dividers and internal resistance, which are easy to learn and easy to get wrong. Fields and capacitors in Year 13 lean on all of it. Marks go when your child grabs an equation before working out what's actually happening."
+angle_body_2: "The tutor's first lesson takes a few past questions and asks your child to explain the physics before writing down a number. Where the idea is shaky, they go back to it. Where the maths is the problem, it's a few weeks of rearranging and graph work. Physics leads somewhere close to home: BAE Systems beside Rochester Airport makes head-up displays and flight controls for aircraft and takes on engineering apprentices, and the University of Greenwich teaches engineering on its Medway campus."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A force diagram for an A-Level Physics mechanics question"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, listed as an A-Level Student, on Google: “Has definitely helped me increase my grades from an E to a B”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+steps_heading: "Three steps to Physics lessons at home"
+steps_lead: "A marked test is a good place to start. You'll have tutor profiles the day after the call."
+steps:
+  - title: "Talk it through"
+    body: "A free call of around 30 minutes with Harry or Joe. We'll ask about the board, Year 12 or 13, and whether mechanics, electricity or the maths underneath is giving your child the most trouble."
+  - title: "Find the right person"
+    body: "Profiles of two or three Physics tutors within 24 hours, each matched to the specification, and a free 15-minute video call with your first choice."
+  - title: "Lessons go weekly"
+    body: "An hour a week online on Lessonspace, with diagrams and working on a shared whiteboard and a recording afterwards. From £37 an hour. No contract, and we'll swap the tutor if it isn't working."
+faqs:
+  - q: "Could A-Level Physics lead to an engineering apprenticeship at BAE Systems in Rochester?"
+    a: "It can. BAE Systems' site near Rochester Airport makes head-up displays and flight controls, and it has recruited engineering apprentices at several levels, including degree apprenticeships. Each scheme sets its own grades and has its own application window, so check the current ones. A tutor can keep Physics and Maths on track while your child applies."
+  - q: "How many lessons does it take to see a difference in Physics?"
+    a: "Often a term of weekly lessons for a grade to move, with practice in between. If the problem is exam technique, like setting out working or reading what the question wants, it can be quicker. If it's a gap in the maths, it takes longer, because the tutor fixes that first. You'll know the plan after the first lesson."
+  - q: "My son has ADHD. Can a Physics tutor keep him focused for an hour?"
+    a: "Usually, yes, and we'll ask about it on the call. One-to-one, there's little room to drift, and tutors break long questions into short steps on the whiteboard so everything stays visible. Some families find two shorter lessons a week work better than one long one. Tell us what helps your son and we'll choose tutors with that in mind."
+  - q: "Am I allowed to watch my child's first Physics lesson?"
+    a: "Of course. Plenty of parents watch the first one, then step back once their child is settled. You can also see what was covered in the recording of each lesson, and ask the tutor or us how it's going at any point. It's £37 an hour upwards, with no contract."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A01, E03, C06
+---

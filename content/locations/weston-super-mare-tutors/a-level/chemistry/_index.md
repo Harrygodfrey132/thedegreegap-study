@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Organic mechanisms blurring together, or the calculations? Online A-Level Chemistry tutoring for Weston-super-Mare students on your child's board. From £37."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Weston-super-Mare Students"
+hero_lead: "By the spring of Year 12, organic chemistry can feel like a list of reactions your child is memorising rather than understanding. The A-Level Chemistry tutors we find for Weston-super-Mare students teach why each step happens, then the calculations around it."
+angle_eyebrow: "WHY, NOT JUST WHAT"
+angle_heading: "What Gets in the Way of A-Level Chemistry Marks for Weston Sixth Formers"
+angle_body_1: "Weston College asks for a 6 in Maths as well as Core Science before A-Level Chemistry, and the reason shows up quickly: at least 20% of the marks involve maths. Moles and concentrations come first, then equilibrium constants, pH and energetics, where a mistake in the second line follows the answer all the way down. Organic chemistry is the other wall. Mechanisms look like arrows to learn by heart until your child sees why the electrons move. And spectroscopy, which the college lists in its course, asks your child to read a spectrum and work out a structure, which takes practice on real exam questions rather than a revision guide."
+angle_body_2: "A tutor starts by asking your child to explain one mechanism out loud, which shows straight away whether it's understood or memorised. From there, organic chemistry gets rebuilt around a few big ideas, like nucleophiles and electrophiles, so each new reaction has somewhere to fit. Calculations are set out the same way every time, units written in. Most medicine, dentistry, pharmacy and veterinary degrees ask for A-Level Chemistry, so for a child with one of those in mind this is often the grade that matters most, and Year 12 results feed straight into the predictions."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A periodic table and beaker on a desk for A-Level Chemistry revision"
+angle_stat_from: "E"
+angle_stat_to: "C"
+angle_stat_detail: "From Joanna's Google review (Parent of A-Level Student): A-Level tutoring that helped “turn E and U grades into 3 C grades”. Which A-Levels they were isn't said."
+schools:
+  - "Weston College"
+  - "Churchill Academy & Sixth Form"
+  - "Winterstoke Hundred Academy"
+  - "Backwell School"
+  - "Priory Community School"
+  - "Worle Community School"
+steps_heading: "Three steps to weekly A-Level Chemistry lessons"
+steps_lead: "Mention any medicine, pharmacy or vet school plans on the call, and we'll send profiles within a day."
+steps:
+  - title: "A first conversation"
+    body: "A free call of about half an hour with Harry or Joe: the board, Year 12 or 13, the topics your child dreads, and the course they're aiming at after A-Levels."
+  - title: "Profiles the next day"
+    body: "Two or three Chemistry tutors, each experienced with your child's specification, sent within 24 hours. Your child talks to your top choice on a quick free video call before any lesson is booked."
+  - title: "Weekly lessons online"
+    body: "Mechanisms drawn and calculations laid out on a shared whiteboard in Lessonspace, with each lesson recorded to watch back. It's from £37 an hour, without a contract, and a new tutor any time the match isn't right."
+faqs:
+  - q: "Can A-Level Chemistry really be tutored online, without a lab?"
+    a: "Yes, because the tutoring is about the thinking, not the practicals themselves. Your child does the experiments at school or college, and the tutor helps with what the exam asks about them: the method, the errors, and what the results show. Mechanisms, spectra and calculations all work well on a shared whiteboard. Being online also lets us choose from Chemistry tutors anywhere in the UK, not only the few near Weston-super-Mare."
+  - q: "Is there a way to see which Chemistry topics are behind my child's lost marks?"
+    a: "Yes: sit down with a recent marked test and go through it question by question. Marks lost on calculations usually point to method and layout. Marks lost on 'explain' questions point to understanding. Whole sections left blank mean a topic that never went in. That's the first thing a tutor does with your child, and you'll get a summary afterwards."
+  - q: "How are your Chemistry tutors checked?"
+    a: "Each one passes a subject check and an interview with Harry or Joe, which tests how clearly they can explain something tricky to someone who isn't getting it yet. References are followed up, and about 3% of applicants make it onto the platform. Every tutor has at least two years of tutoring behind them, and for A-Level Chemistry we match on the specification your child sits."
+  - q: "My daughter isn't clicking with her Chemistry tutor. Can we change?"
+    a: "Yes. Just say, and we'll put forward someone new without any extra charge. The free video call before the first paid lesson catches most mismatches, but not all, and it's no reflection on her. If it isn't working after a lesson or two, there's no awkward conversation to have: changing is simple, and far better than sitting through lessons that aren't helping."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G03, A06, E01, C01
+---

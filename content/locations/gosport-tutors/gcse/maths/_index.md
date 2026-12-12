@@ -1,0 +1,55 @@
+---
+title: "Gosport GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Fine on the short questions, stuck on the wordy ones? Online GCSE Maths tutoring for Gosport students, matched to the board and tier. From £37 an hour."
+layout: "level-subject"
+location: "Gosport"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Gosport Students"
+hero_lead: "Your child gets the short questions right, then a paragraph about phone tariffs or a ferry timetable appears and the page stays blank. We find GCSE Maths tutors for Gosport students who teach them how to start a question that doesn't say what it's testing."
+angle_eyebrow: "THE QUESTIONS WRITTEN AS A STORY"
+angle_heading: "Why the Wordy Questions Cost Gosport Students the Most GCSE Maths Marks"
+angle_body_1: "The short questions at the front of a GCSE Maths paper tell your child what to do. The longer ones further back don't. A best-buy question hides a percentage, a recipe hides a ratio, and a speed question quietly switches from minutes to hours halfway through. Then there are area questions that end in a cost, and exchange rates that are really proportion in disguise. Children who know every method still drop these marks, because nothing in the wording says which method it wants. It's the same hurdle whether your child is fighting for a 4 or reaching for a 7."
+angle_body_2: "So the first lesson uses a recent paper, and the tutor listens while your child starts each long question out loud. Usually the trouble is in the first line, not the arithmetic. Lessons then build a habit: underline what's given, name what's wanted, choose the topic, and only then calculate. It matters at 16. St Vincent's Level 3 courses ask for a 4 in Maths, Barton Peveril asks for a 7 before A-Level Maths and a 6 before its sciences, and the engineering apprenticeships around the harbour look hard at the Maths grade."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A GCSE Maths word problem with the key numbers underlined in pencil"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "This one's Physics, not Maths. Chamarika, Parent of GCSE Student, on Trustpilot: “My son had a predicted 4-5 in Physics … made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "King's Academy Bay House"
+  - "King's Academy Brune Park"
+  - "Bridgemary School"
+  - "Crofton School"
+  - "Meoncross School"
+  - "St Vincent College"
+steps_heading: "How GCSE Maths lessons get going for Gosport families"
+steps_lead: "Have a recent Maths paper handy if you can, and tell us the tier. Tutor profiles tend to reach you the day after we talk."
+steps:
+  - title: "A chat about your child"
+    body: "It starts with Harry or Joe on the phone, free, for about 30 minutes. We'll ask about the school, the exam board, Higher or Foundation, and which questions keep coming back with crosses."
+  - title: "A shortlist to choose from"
+    body: "Two or three Maths tutors' profiles land within 24 hours, each familiar with your child's board. Before you commit to anything, your child meets the one you like best on a free 15-minute video call."
+  - title: "An hour a week at home"
+    body: "Lessons run on Lessonspace, where the tutor watches every line of working appear, and each one is recorded for later. From £37 an hour, no contract, and a different tutor at no cost if the first doesn't click."
+faqs:
+  - q: "My Gosport teenager wants A-Level Maths at Barton Peveril. What Maths grade is that?"
+    a: "At the moment, a 7 in GCSE Maths, along with an average GCSE score of at least 5.5. That means sitting the Higher paper, since Foundation stops at a 5. St Vincent's Level 3 courses ask for a 4 in Maths as part of their general entry, and Bay House sets its own sixth form requirements. Colleges can change these from year to year, so check the current pages before your child applies."
+  - q: "Should my child practise the non-calculator paper more than the others?"
+    a: "Often, yes, at least at first. Your child sits three papers, and all three papers count equally. One is non-calculator and two allow a calculator, so two-thirds of the grade comes from the calculator papers. But slips in fractions, negatives and mental arithmetic cost marks on all three, and the non-calculator paper shows them up fastest. The tutor checks which paper lost more marks in your child's last mock, then splits the practice to match."
+  - q: "How do you check a Maths tutor can actually explain things?"
+    a: "Every applicant sits a subject test, then an interview with Harry or Joe where they have to explain a topic clearly, as if to a stuck teenager. References are followed up too. Only about 3% of applicants get through, and every tutor has at least two years of tutoring experience. Then we match on your child's board and tier, as well as personality."
+  - q: "How soon could GCSE Maths lessons start for my child in Gosport?"
+    a: "Usually within a few days of talking to us. Profiles arrive within 24 hours of the call, your child meets the tutor you like on a free 15-minute video call, and the first lesson goes in whenever suits you both. If a mock is coming up, tell us the date and the tutor will start with the topics that carry the most marks."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E01, C10
+---

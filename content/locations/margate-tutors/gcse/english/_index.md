@@ -1,0 +1,56 @@
+---
+title: "Margate GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Half a page, then nothing? Online GCSE English tutoring for Margate students, matched to the exam board and set texts. From £37 an hour, no contract."
+layout: "level-subject"
+location: "Margate"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Margate Students"
+hero_lead: "Your child reads the question, writes a few lines and stops, sure there's nothing more to say. The GCSE English tutors we find for Margate students show them how to get more out of a quotation, and how to plan so there's always a next paragraph."
+angle_eyebrow: "WHEN THE ANSWER RUNS OUT EARLY"
+angle_heading: "The Half-Page Answer, and What It Costs Margate Students in GCSE English"
+angle_body_1: "A lot of teenagers who struggle with GCSE English aren't short of ideas. They run out of things to say about them. The Literature questions reward a quotation picked apart, a word at a time, and linked to what the writer was trying to do. Unseen poetry gives them nothing familiar to lean on. On the Language papers, the longer writing task wants a plan, varied sentences and an ending they've thought about, all inside the time. A child who writes half a page and stops usually knows more than the page shows."
+angle_body_2: "So the tutor teaches one habit above all: after every point, ask 'so what?' and write the answer down. Your child practises it on short extracts first, with the tutor marking each paragraph on the shared whiteboard, then on full questions against the clock. Five minutes of planning goes in before every long answer. The grade travels, too. King Ethelbert asks for a 5 in English for its sixth form and Hartsdown for at least a 4, and IB Diploma students at Dane Court write a 4,000-word extended essay."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Highlighted quotations and planning notes for a GCSE English answer"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, Parent of GCSE Student, on Google, writing about English: “he has improved from a grade 5 to a 6/7”."
+schools:
+  - "Ursuline College"
+  - "Hartsdown Academy"
+  - "King Ethelbert School"
+  - "Dane Court Grammar School"
+  - "Chatham and Clarendon Grammar School"
+  - "St George's Church of England Foundation School"
+  - "The Charles Dickens School"
+steps_heading: "The three steps to GCSE English lessons for your child in Margate"
+steps_lead: "Bring the titles of the novel and play your child is studying, and we'll look for tutors who know them well."
+steps:
+  - title: "A free call"
+    body: "A free call with Harry or Joe, around 30 minutes, about your child's school, the exam board and whether Language or Literature feels harder. We'll also ask how your child feels about writing, because that changes who we'd suggest."
+  - title: "Two or three profiles"
+    body: "Within a day, two or three English tutors' profiles, all familiar with your child's board. Your child gets a free 15-minute video meeting with your favourite before anything's booked."
+  - title: "Weekly lessons"
+    body: "One hour a week on Lessonspace, with paragraphs written and marked on the same screen, and a replay of each lesson for revision. It costs from £37 an hour, there's nothing to sign, and if the match isn't working we'll find another tutor."
+faqs:
+  - q: "My child in Margate dreads GCSE English. Which parts usually cause the trouble?"
+    a: "In our experience, unseen poetry and the long writing task. With an unseen poem there's nothing to revise, so your child needs a routine: read it twice, find the moment something changes, then pick the words that show it. The writing task is about planning and control under time pressure, which takes practice more than talent. A tutor can tell which one is costing more within a lesson or two."
+  - q: "Why is my child struggling with English when they read so much?"
+    a: "Because reading well and writing about reading are different skills. Plenty of keen readers can tell you what a novel's about but find it hard to explain how one sentence works, and that's what the marks are for. Others were never shown how to plan an essay, so they start writing and hope. A tutor works out which it is in the first lesson."
+  - q: "My child is dyslexic. Can English tutoring still work?"
+    a: "Yes. Tell us on the call what helps your child and what doesn't, and we'll suggest tutors who've worked with dyslexic students before. On Lessonspace the tutor can break an answer into small steps on the whiteboard and slow right down, and every lesson is recorded, so nothing relies on memory. Extra time or a reader in the exams is something to raise with the school's SENCo."
+  - q: "If GCSE English lessons in Margate aren't helping, can we stop?"
+    a: "Yes, any time. There's no contract, so you pay for each lesson as you go and can pause or stop with a day or two's notice. If it's the tutor rather than the lessons, tell us and we'll suggest someone else at no extra cost. It's worth giving it half a term before judging, though."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A07, E03, C09
+---

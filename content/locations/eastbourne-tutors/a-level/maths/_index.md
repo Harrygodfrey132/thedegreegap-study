@@ -1,0 +1,55 @@
+---
+title: "Eastbourne A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "A 6 at GCSE, then a hard first term of A-Level Maths? Online A-Level Maths tutoring for Eastbourne students, matched to the exam board. From £37 an hour."
+layout: "level-subject"
+location: "Eastbourne"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Eastbourne Students"
+hero_lead: "A good GCSE got your child onto A-Level Maths, then the first Year 12 test showed the old algebra slowing everything down. Our A-Level Maths tutors for Eastbourne students make that algebra quick and sure, so calculus has firm ground under it."
+angle_eyebrow: "THE SEPTEMBER TEST"
+angle_heading: "Why the Step Up From GCSE Catches Out Eastbourne Students in A-Level Maths"
+angle_body_1: "East Sussex College's Eastbourne campus asks for a 6 in GCSE Maths, sets work over the summer and tests it in September, and says plainly that the jump from GCSE is a big one. It's right. Most of what goes wrong in the first term isn't new content. It's GCSE algebra that was fine at GCSE speed: indices, surds, completing the square. At A-Level it has to be automatic, because every calculus or trig question leans on it, and a teenager still working it out step by step runs out of time. On Edexcel, the board the college uses, a third of the marks come from statistics and mechanics as well."
+angle_body_2: "In the first lesson your child does a ten-minute quiz of GCSE algebra, built around the mistakes in their last test, and the tutor watches where it slows down. Those skills then get five minutes at the top of every lesson until they're instant, and the remainder of each lesson follows whatever the class is doing. Statistics and mechanics get regular time rather than a cram in Year 13, including Edexcel's large data set questions. If Further Maths is the plan, the college currently lists it at Lewes and Hastings, asking for a 7 at GCSE, and Eastbourne College teaches it in the sixth form."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Close-up of A-Level Maths algebra and calculus worked out on paper"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, put it simply in her Google review: “Has definitely helped me increase my grades from an E to a B”. She doesn't say which subject."
+schools:
+  - "East Sussex College Eastbourne"
+  - "Eastbourne College"
+  - "Bede's Senior School"
+  - "Seaford Head School"
+  - "Bexhill College"
+  - "East Sussex College Lewes"
+steps_heading: "How A-Level Maths tutoring starts"
+steps_lead: "If your child is also thinking about Further Maths, mention it on the call. Profiles follow within 24 hours."
+steps:
+  - title: "Share your goals"
+    body: "Half an hour on the phone with Harry or Joe, free. The board, the year group, how the September test went and whether pure or applied maths is the bigger worry are what we'll cover."
+  - title: "Meet your match"
+    body: "Within a day you'll get two or three profiles of tutors who teach your child's board. Your child talks to the one you prefer on a short free video call, and only then do you decide."
+  - title: "Start the lessons"
+    body: "Weekly lessons on Lessonspace, where your child's working appears on the tutor's screen as they write it, plus a recording of each lesson. From £37 an hour, nothing to sign, and we'll suggest someone new if the match is wrong."
+faqs:
+  - q: "What does East Sussex College in Eastbourne ask for before A-Level Maths?"
+    a: "A 6 in GCSE Maths, on top of its general A-Level entry of five GCSEs at 4 or above with a 5 in English Language or Maths. The college also sets work over the summer and tests it in September, which it says is there to check your child is prepared to work hard, not to catch them out. Further Maths is currently listed at Lewes and Hastings and asks for a 7. Check the course pages in Year 11, as they change."
+  - q: "My child understands it in class but can't do the test. What's going on?"
+    a: "Usually one of two things. Either the method only works when a teacher has just shown it, so a question set out differently throws them, or the algebra underneath is slow and the test runs out before they do. A tutor can tell which in a lesson or two by watching your child try a past question without help. Then the practice changes: fewer worked examples, more questions where your child has to decide how to start."
+  - q: "Do your A-Level Maths tutors know the Edexcel papers?"
+    a: "Yes. Edexcel is the board at East Sussex College's Eastbourne campus, and we match on board, so your child's tutor will know its papers and its large data set. If your child is at a school using AQA, OCR or OCR MEI, we'll match to that instead. The statistics and mechanics differ most between boards, so it matters more than families expect."
+  - q: "Two years of A-Level Maths tutoring sounds expensive. Is there a cheaper way to do it?"
+    a: "The cheapest plan is usually the steadiest one: a single lesson a week from £37, started early, rather than a rush of extra lessons in Year 13. Some families pause over the summer and pick up again in September. There's no contract and no joining fee, and the rate is agreed before you book."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E02, C04
+---

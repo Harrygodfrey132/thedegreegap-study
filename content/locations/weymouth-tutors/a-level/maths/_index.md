@@ -1,0 +1,55 @@
+---
+title: "Weymouth A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Onto A-Level Maths with a 6, then lost by October? Online A-Level Maths tutoring for Weymouth sixth formers, matched to the board they sit. From £37 an hour."
+layout: "level-subject"
+location: "Weymouth"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Weymouth Students"
+hero_lead: "A 6 at GCSE gets your child onto A-Level Maths, but it often means the hardest Higher topics never quite went in, and Year 12 starts right there. We find A-Level Maths tutors for Weymouth students who fill those gaps alongside the new work."
+angle_eyebrow: "IN WITH A 6"
+angle_heading: "Why a 6 in GCSE Maths Can Leave Weymouth Sixth Formers Playing Catch-Up"
+angle_body_1: "Budmouth and Thomas Hardye both ask for a 6 in GCSE Maths before A-Level Maths, which is a fair bar. But a 6 usually means marks were dropped on the last questions of the Higher papers: surds, algebraic fractions, completing the square, the equation of a circle. Those are exactly the topics the first weeks of Year 12 take for granted. So a teenager who felt confident at GCSE meets quadratics and indices again at speed, and can't tell whether the trouble is the new idea or the old one underneath. Budmouth's course is two Pure papers and one on Statistics and Mechanics, two hours each, so a shaky Pure base shows up on two of the three."
+angle_body_2: "The tutor runs a short check in the first lesson, built from the GCSE topics Year 12 leans on, and fixes whatever turns up in short bursts to open each lesson. The remainder of the hour stays with the current topic, so your child keeps pace with the class. Statistics and Mechanics get their own practice once the algebra holds. If Further Maths is on the table, it needs a 7 at both sixth forms, and at Thomas Hardye it takes up one Pure option pool and one Applied."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "A-Level Maths working on completing the square and surds"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "“Has definitely helped me increase my grades from an E to a B”, from Keira's Google review. The review is listed under A-Level Student, and it doesn't say which subjects."
+schools:
+  - "Budmouth Academy"
+  - "The Thomas Hardye School"
+  - "Coastland College"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+steps_heading: "Getting A-Level Maths lessons under way"
+steps_lead: "Have your child's latest marked test nearby when we talk, because it tells us more than a report does."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "It's free and lasts about half an hour. We'll ask which sixth form and board, which year your child is in, the grade they got in GCSE Maths, and whether it's the Pure papers or the applied one that's going wrong."
+  - title: "Meet the shortlist"
+    body: "The next day you'll get profiles for two or three Maths tutors who teach your child's specification. Before you pay for anything, your child has a free 15-minute video meeting with the tutor you'd pick."
+  - title: "Weekly, one-to-one"
+    body: "One hour each week on Lessonspace, with all the working on screen for both of them and a recording kept afterwards. It's £37 an hour upwards, nothing's signed, and changing tutor is easy if it isn't working."
+faqs:
+  - q: "Can my child take A-Level Maths in Weymouth with a 6 at GCSE?"
+    a: "Yes, at both sixth forms as things stand. Budmouth and Thomas Hardye each ask for a 6 in GCSE Maths for A-Level Maths, and a 7 for Further Maths. Coastland College's Weymouth campus teaches A-Levels too, so check its course pages for Maths. A 6 is enough to start, and the first term usually shows which Higher topics need shoring up."
+  - q: "When in Year 12 or 13 should A-Level Maths lessons start?"
+    a: "Year 12, ideally in the first term, while the GCSE gaps are still small and before the end-of-year exams that feed the predicted grade on the UCAS form. Leaving it until Year 13 can still work, though the lessons then lean on past papers more than rebuilding. If your child is struggling now, now is the moment."
+  - q: "What kind of tutor would my child get for A-Level Maths?"
+    a: "It could be a qualified teacher, a Maths graduate or a university student who sat these papers recently, depending on your child. Whoever it is will have tutored for two years or more and been through an interview with Harry or Joe, which only about 3% of applicants pass. We match on the specification, since boards set out Statistics and Mechanics in their own way."
+  - q: "Is A-Level Maths tutoring worth it if my child is just about coping?"
+    a: "Sometimes not, and we'll say so if we think that. It earns its cost when one area is dragging the whole grade down, or when a predicted grade sits short of an offer. Lessons start at £37 an hour, the rate's agreed before booking, and with no contract you can stop once the gap has closed."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Leo|Student|The time I have spent with my tutor here has  really valuable.  He has helped so much with a range of topics across economics and maths. He explains things really clearly and makes the sessions enjoyable."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A05, E02, C03
+---

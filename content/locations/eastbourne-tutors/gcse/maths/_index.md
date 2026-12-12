@@ -1,0 +1,56 @@
+---
+title: "Eastbourne GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Homework done, mock still low? Online GCSE Maths tutoring for Eastbourne students, from a secure 4 to the 6 that A-Level Maths needs. From £37 an hour."
+layout: "level-subject"
+location: "Eastbourne"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Eastbourne Students"
+hero_lead: "The Maths homework gets done every week, and the mock still comes back lower than anyone expected. That gap between homework and exam is what our GCSE Maths tutors for Eastbourne students work on: picking a method when the question doesn't say which."
+angle_eyebrow: "HOMEWORK DONE, MOCK STILL LOW"
+angle_heading: "Why Eastbourne Students Who Keep Up With Maths Homework Still Lose Marks in Mocks"
+angle_body_1: "Ratton and Willingdon both set Maths homework on Sparx, and it's useful practice: one skill at a time, checked straight away. A GCSE paper works the other way round. It hides the skill inside a paragraph of words, mixes ratio with area or percentages with algebra, and gives marks for working that a lot of teenagers keep in their heads. So your child can be sure of fractions and rearranging formulae on a Tuesday evening and still drop marks when the two arrive together in a long problem near the end of a paper. Underneath, there's often an older gap too, like negative numbers from Year 8."
+angle_body_2: "The first lesson goes question by question through your child's last mock, and at each lost mark the tutor asks one thing: what made you choose that? The answers show whether it's a topic that never went in or a method your child knows but couldn't spot. Gaps get taught again, then practice moves to mixed questions against the clock, with your child naming the method out loud before writing anything. It matters at sixteen. East Sussex College's Eastbourne campus lists a 5 in Maths for A-Level Biology, Chemistry, Physics and Psychology, and a 6 for A-Level Maths."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "Working for a mixed GCSE Maths exam question, set out line by line"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Physics rather than Maths: Chamarika, listed as Parent of GCSE Student, describes on Trustpilot a son with “a predicted 4-5 in Physics” who “made it an 8”."
+schools:
+  - "Ratton School"
+  - "Willingdon Community School"
+  - "The Cavendish School"
+  - "St Catherine's College"
+  - "The Eastbourne Academy"
+  - "The Turing School"
+  - "Gildredge House"
+steps_heading: "How GCSE Maths lessons get going for your child"
+steps_lead: "Have the last mock to hand if you can, and tell us whether it's Higher or Foundation. Tutor profiles follow the day after we speak."
+steps:
+  - title: "Share your goals"
+    body: "Half an hour on the phone with Harry or Joe, and it's free. Tell us the school, the tier and how the homework's going, and whether a 4, a 5 or a 6 is the grade your child's next step depends on."
+  - title: "Meet your match"
+    body: "The next day, a shortlist of two or three Maths tutors arrives, chosen for your child's board and tier. Your child meets the one you like best on a short free video call before you commit to anything."
+  - title: "Start the lessons"
+    body: "Lessons run weekly on Lessonspace, where the tutor sees your child's working appear as it's written, and each one can be replayed. Before the mocks, some families book an extra hour. It's from £37 an hour, there's no contract, and if the first tutor isn't right we'll find another."
+faqs:
+  - q: "What Maths grade does East Sussex College in Eastbourne ask for?"
+    a: "It depends on the course. A-Level Maths currently needs a 6 in GCSE Maths, and A-Level Biology, Chemistry, Physics and Psychology each list a 5. For three A-Levels in general, the college wants five GCSEs at 4 or above with a 5 in English Language or Maths. Further Maths is listed at the Lewes and Hastings campuses and asks for a 7. Without a 4, your child keeps studying Maths at college. The lists change, so check the course pages again in Year 10."
+  - q: "My child is on Foundation tier. Is that a problem?"
+    a: "Not in itself. Foundation papers top out at a grade 5, enough for many courses, and the questions are gentler on a child who isn't yet sure of the basics. But the cap matters if A-Level Maths is on the cards, because the college asks for a 6, and only Higher reaches that. Higher covers grades 4 to 9, and a candidate who just misses a 4 can be awarded a 3. A tutor can look at a recent mock with you and give a straight opinion, ideally before entries are made in Year 11."
+  - q: "My child has dyscalculia. Can a Maths tutor help?"
+    a: "Yes, and it's worth telling us on the call so we suggest tutors who've worked with children who find numbers hard. On Lessonspace the tutor can slow a method right down, draw it and break it into small steps your child can repeat. Every lesson is recorded, so nothing depends on remembering it first time. We can't promise a grade, but Maths can start to feel a lot less frightening."
+  - q: "Can my child in Eastbourne have GCSE Maths lessons over the Easter holidays?"
+    a: "Yes. Easter is when plenty of Year 11s add lessons, because it's the last long stretch before the summer exams. Lessons are online, so they carry on even if you're away, and you agree the times with the tutor. Some families keep one lesson a week through the year and add a couple at Easter, rather than paying for extra lessons all year."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E03, C05
+---

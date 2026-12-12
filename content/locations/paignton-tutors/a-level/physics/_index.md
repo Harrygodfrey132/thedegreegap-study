@@ -1,0 +1,56 @@
+---
+title: "Paignton A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Waves and light questions costing your child marks? Online A-Level Physics tutoring for Paignton sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Paignton"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Paignton Students"
+hero_lead: "Your child can quote the photoelectric equation, then a long-answer question asks why brighter light doesn't give faster electrons and the answer falls apart. Our A-Level Physics tutors for Paignton students make light and waves make sense, not just the formulas."
+angle_eyebrow: "LIGHT, WAVES AND PHOTONS"
+angle_heading: "Why Waves and Light Catch Out Paignton Sixth Formers in A-Level Physics"
+angle_body_1: "Waves and light make up a good chunk of A-Level Physics, and they're where calculation and explanation collide. Interference needs path difference and phase understood, not memorised. Stationary waves and diffraction gratings come with their own equations and their own traps. The photoelectric effect asks your child to explain why brighter light frees more electrons but not faster ones, which only works once the photon model clicks. And no less than 40% of the available marks are maths, from rearranging an equation to finding a gradient on a graph with error bars."
+angle_body_2: "Lessons slow each idea down. Your child sketches what the waves or photons are doing on screen and explains it out loud, and the tutor interrupts at the step that's missing. Then it's exam questions from their board, mixed so the topic isn't given away. There's a local reason to care, too. Paignton has its own photonics and electronics cluster at White Rock, around the EPIC centre, and degrees in engineering or physics usually ask for Physics alongside Maths. Torquay Girls' Grammar wants Maths at grade 6 or better before a student starts Physics there."
+angle_image: "/images/physics-calculator-reflection-diagram.jpg"
+angle_image_alt: "A reflection diagram and calculator for an A-Level Physics waves question"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, on Google, with no subject named: “Has definitely helped me increase my grades from an E to a B”."
+schools:
+  - "Torquay Boys' Grammar School"
+  - "Torquay Girls' Grammar School"
+  - "Churston Ferrers Grammar School"
+  - "South Devon College"
+  - "The Spires College"
+  - "St Cuthbert Mayne School"
+  - "Torquay Academy"
+steps_heading: "How A-Level Physics lessons get started"
+steps_lead: "Bring the last Physics test if you can, mistakes and all."
+steps:
+  - title: "Free call"
+    body: "Half an hour on the phone with Harry or Joe, and it costs nothing. Expect questions about the exam board, how the last test went and whether your child takes Maths too."
+  - title: "Your shortlist"
+    body: "Within a day, the profiles of two or three tutors who teach Physics on your child's board. Pick one, and your child can talk to them for 15 minutes on video, free, before anything is booked."
+  - title: "Weekly lessons"
+    body: "An hour each week on Lessonspace, with ray and wave diagrams drawn together on one whiteboard and a recording saved after every lesson. It's £37 an hour to start, and you won't sign anything."
+faqs:
+  - q: "Could A-Level Physics lead to work with the tech firms in Paignton?"
+    a: "It can help. The photonics and electronics companies around the EPIC centre at White Rock have apprenticeship and graduate links with colleges and universities, and South Devon College runs engineering T Levels and degree-level courses. Physics and Maths are the usual starting point for those routes. Each employer sets its own requirements, so look at current schemes during Year 12."
+  - q: "Will Physics be harder if my child isn't taking A-Level Maths?"
+    a: "A little, in places. Physics papers lean hard on maths, which carries 40% or more of the marks on every board. Without A-Level Maths alongside, your child may meet logarithms and exponential decay for the first time in Physics, so the tutor teaches that maths as it comes up. Plenty of sixth formers manage it well, and some tutors cover both subjects, which helps if Maths needs attention too."
+  - q: "Who will be teaching my child A-Level Physics?"
+    a: "A tutor who knows your child's specification inside out. Some are qualified teachers, some are graduates, and some are at university and sat these papers recently. Each has two or more years of tutoring behind them and got through an interview with Harry or Joe, which only around 3% of applicants do. You'll see two or three profiles and pick the one that looks right."
+  - q: "What does A-Level Physics tutoring cost for a Paignton family?"
+    a: "Prices start at £37 an hour, and we agree the rate with you before booking. That pays for the live lesson, the tutor's preparation and feedback, and the recording your child can replay. There's no joining fee or contract, and you can stop with a day or two's notice."
+reviews:
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+  - "Charlotte|Student|I cannot recommend Harry enough. He was helpful welcoming and helped me achieve a grade higher than I was expected!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A13, E02, C02
+---

@@ -1,0 +1,55 @@
+---
+title: "Gillingham GCSE Maths Tuition | The Degree Gap"
+nav_title: "Maths"
+description: "A 4 for an apprenticeship or a 7 for A-Level Maths? Online GCSE Maths tutoring for Gillingham students, on Foundation or Higher and the right board. From £37."
+layout: "level-subject"
+location: "Gillingham"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Gillingham Students"
+hero_lead: "Some Gillingham families need Maths over the line to a 4; others need a 7 before Rainham Mark will take their child for A-Level Maths. Our GCSE Maths tutors for Gillingham students start from a recent paper and work towards whichever your child needs."
+angle_eyebrow: "A 4 OR A 7, AND WHAT EACH OPENS"
+angle_heading: "Where a GCSE Maths Tutor Finds the Missing Marks for Gillingham Teenagers"
+angle_body_1: "The marks between a 3 and a 4 tend to go on number work your child met years ago: percentages of amounts, ratio, negative numbers and fractions, usually tucked inside a wordy question. Higher up, between a 6 and a 7, it's more often algebra and trigonometry: changing the subject of a formula, solving a quadratic, a pair of simultaneous equations, or a missing side that needs the cosine rule. Both groups tend to drop more than they should on the non-calculator paper, where a slip early in a long question can't be rescued later. Different targets, then. Underneath, usually a method that never quite settled."
+angle_body_2: "In the first lesson, the tutor and your child go through a recent paper one question at a time, sorting 'didn't know how' from 'knew how and slipped'. The tutor works on the topics that came up most, on your child's own exam board, and helps you decide between Foundation and Higher before entries go in. Locally, a 4 is what Medway Maritime Hospital asks for before its level 3 apprenticeships. At Rainham Mark's sixth form, A-Level Maths needs a 7, Further Maths an 8, and Chemistry and Physics want a 7 in Maths as well."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Algebra and ratio working on a GCSE Maths paper"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "Chamarika's grades are for Physics, not Maths. From her Trustpilot review: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+steps_heading: "Starting GCSE Maths lessons: how it works"
+steps_lead: "Have the tier and the date of the next mock handy when we talk. Profiles reach you the following day."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "A free call, about half an hour. We'll ask whether your child sits Foundation or Higher, which board the school uses, and what the grade needs to open up, whether that's a college course, an apprenticeship or A-Level Maths."
+  - title: "Pick from a shortlist"
+    body: "By the next day you'll have two or three Maths tutors to look at, each one teaching your child's tier and board. Whoever you like best then meets your child on a free 15-minute video call."
+  - title: "Weekly Maths lessons"
+    body: "Lessons run on Lessonspace, where the tutor watches each line of working as your child writes it, and every lesson is recorded. From £37 an hour, no contract."
+faqs:
+  - q: "Which Maths topics lose Gillingham teenagers the most marks?"
+    a: "Rarely the hardest ones. Tutors usually find the marks going on older topics used inside longer questions: percentage change, sharing in a ratio, rearranging a formula. On Higher papers, questions that combine two topics, like algebra inside an area problem, catch out plenty of able students too. A recent mock shows which of these belongs to your child, and that's where the first few lessons go."
+  - q: "Foundation or Higher: which Maths paper should my child sit?"
+    a: "That depends on the grade they need and how secure the basics are. On Foundation, the best possible grade is a 5. Higher covers 4 to 9, and a 3 is allowed for a near miss. So a child who needs a 6, or wants A-Level Maths, has to sit Higher. One working at a 3 who needs a 4 may be safer on Foundation. The tutor can look at a mock with you and give an honest view, ideally before entries are made in Year 11."
+  - q: "How do you choose the people who tutor Maths?"
+    a: "Every applicant takes a subject test and has an interview with Harry or Joe, where we watch how they explain an idea to someone who's stuck. We follow up references, and only about 3% get through. They've all tutored for two years or more, and we choose between them on tier and exam board."
+  - q: "Is there a cheaper way to do GCSE Maths tutoring?"
+    a: "Usually, yes. Lessons start at £37 an hour, and most families book just one a week, adding a second only when a mock is close. You pay as each lesson happens, with no joining fee and no contract. And if the tutor finds the problem is one topic, they'll say so, and a few weeks might do."
+reviews:
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Nikola|iGCSE Student|The Degree Gap paired me with a great tutor for my igcse exams. Harry was eager and really knew his stuff about Maths. It was nice that i got a free trial call first, so i could see if it was a good match. Would highly recommend to a friend."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G05, A12, E01, C04
+---

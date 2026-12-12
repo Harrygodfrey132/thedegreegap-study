@@ -1,0 +1,55 @@
+---
+title: "Weymouth GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Foundation or Higher? Online GCSE Maths tutoring for Weymouth students, matched to their board and tier before the school's entry decision. From £37 an hour."
+layout: "level-subject"
+location: "Weymouth"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Weymouth Students"
+hero_lead: "Foundation or Higher sounds like a detail until you learn Foundation stops at a 5 and A-Level Maths needs a 6. We find GCSE Maths tutors for Weymouth students who get your child ready for the right paper, whether that means a solid 4 or a move up to Higher."
+angle_eyebrow: "THE TIER DECISION IN YEAR 11"
+angle_heading: "Why the Maths Tier Decision Matters So Much to Weymouth Families"
+angle_body_1: "GCSE Maths is sat at one of two tiers. Foundation covers grades 1 to 5 and Higher covers 4 to 9, so a child entered for Foundation can't reach the 6 that Budmouth and Thomas Hardye both ask for before A-Level Maths. Budmouth's options booklet explains that set 1 sits Higher while the other sets study Foundation, that children can still move sets and tiers during the course, and that the final entry is made in February of Year 11. For a child close to the line, the gap tends to be specific: algebraic fractions, the quadratic formula, and the sine and cosine rules that only Higher papers ask about."
+angle_body_2: "The first lesson goes through a recent paper with your child, and the tutor sorts the lost marks into Foundation topics that need tightening and Higher topics that need teaching from scratch. That gives you an honest picture of whether Higher looks realistic by February, which is worth sharing with your child's Maths teacher, since the school makes the call. If it does, lessons build the Higher content one topic at a time. If Foundation is the right paper, the aim becomes the best grade possible on it. A 4 still matters a great deal: below it, Maths carries on after 16, and Thomas Hardye's Core Maths course asks for one."
+angle_image: "/images/student-completing-maths-worksheet.jpg"
+angle_image_alt: "A Higher-tier GCSE Maths question on quadratics worked through in pencil"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "These grades are from English, not Maths, in a Google review by Omo (Parent of GCSE Student): “However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Budmouth Academy"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+  - "The Thomas Hardye School"
+  - "Coastland College"
+steps_heading: "How GCSE Maths lessons get started"
+steps_lead: "Tell us which tier your child is on now and when the next mock falls. We'll have profiles with you the day after we speak."
+steps:
+  - title: "Talk it through with us"
+    body: "It's a free call with Harry or Joe, normally about 30 minutes. We'll want to know the set and tier your child is in now, and what they'd like to study after Year 11, since that decides which Maths grade is worth chasing."
+  - title: "Pick from two or three tutors"
+    body: "By the next day you'll have a shortlist of two or three Maths tutors who teach Edexcel, or whichever board your child sits, at the right tier. Before you book, your child can meet the one you like on a free 15-minute video meeting."
+  - title: "An hour a week, online"
+    body: "Lessons are one-to-one on Lessonspace, and every line of working lands on a whiteboard you can both see, with a replay saved afterwards. It's £37 an hour upwards, there's no contract, and if the first tutor doesn't suit, we'll find another."
+faqs:
+  - q: "What GCSE Maths grade do sixth forms around Weymouth ask for?"
+    a: "For A-Level Maths, Budmouth and Thomas Hardye both ask for a 6 at the moment, and Further Maths needs a 7 at both. The Maths grade turns up on other lists too. Thomas Hardye puts a 6 in Maths beside the science grade for Biology, Chemistry and Physics, and Budmouth wants a 6 in Maths and English Language before Psychology. Without a 4, your child carries on with Maths after 16 wherever they go. Each sixth form reviews its list every year, so look at this year's prospectus too."
+  - q: "Who decides whether my child sits Higher or Foundation, and can it still change?"
+    a: "The school decides, and the entry usually isn't final until late in Year 11. Budmouth's options booklet, for example, says the last tiering decision comes in February of Year 11, with room to move sets and tiers before then. Teachers go on mocks and classwork, so steady progress on Higher topics in the autumn gives them something to go on. If Foundation turns out to be right, a strong 5 is still well worth having."
+  - q: "Who would teach my child Maths, a qualified teacher or a student?"
+    a: "That depends on your child. The tutors on our platform include qualified teachers as well as graduates and undergraduates who sat these exact papers a few years back, and all of them have tutored for at least two years. Harry or Joe have interviewed each one, and only about 3% of the people who apply get that far. For a child stepping up to Higher, a recent graduate who knows today's question styles can be the stronger match."
+  - q: "How soon can Maths lessons start if the tier decision is close?"
+    a: "Often in less than a week. Profiles come the day after our call, your child has a free 15-minute video meeting with the tutor you pick, and the first lesson goes in at a time that suits you. If February is close, tell us. The tutor will begin with the Higher topics most likely to turn up on the next mock. Lessons are priced from £37 an hour, with no contract."
+reviews:
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E02, C10
+---

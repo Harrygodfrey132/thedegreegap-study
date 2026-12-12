@@ -1,0 +1,55 @@
+---
+title: "Bognor Regis A-Level Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Good at GCSE Maths but finding A-Level a different subject? Online A-Level Maths tutoring for Bognor Regis sixth formers, matched to the board. From £37."
+layout: "level-subject"
+location: "Bognor Regis"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Bognor Regis Students"
+hero_lead: "A good GCSE grade doesn't always survive the first term of A-Level Maths, when the algebra speeds up and calculus arrives. We find A-Level Maths tutors for Bognor Regis students who make the algebra automatic, so the new topics have something firm to stand on."
+angle_eyebrow: "THE ALGEBRA UNDER THE CALCULUS"
+angle_heading: "Why Bognor Regis Students Find the Step Up to A-Level Maths So Steep"
+angle_body_1: "Every A-Level Maths course covers the same core of pure maths, statistics and mechanics, sat as three papers at the end of Year 13. What changes from GCSE is the speed. A differentiation question might need indices, surds and factorising before any calculus starts, and a slip in that algebra costs the method marks after it. Proof appears for the first time, mechanics needs careful diagrams, and the statistics questions expect your child to know the large data set their board uses. No surprise, then, that Bishop Luffa and St Philip Howard ask for a 7 at GCSE before the course, and Felpham a good 6."
+angle_body_2: "So the tutor starts underneath, with algebra drawn from your child's own course, until indices, surds and rearranging feel automatic. The calculus and mechanics then get built on top, with every line of working visible on the shared whiteboard. The board matters more than families expect: Felpham's sixth form moved its A-Level Maths from OCR to Edexcel between the 2024 and 2025 intakes, so we always check the exact specification. And it's a subject with somewhere to go locally. The University of Chichester's Mechanical Engineering degree, taught at the Tech Park in Bognor Regis, asks for Maths or Physics at A-Level."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Calculus and algebra worked through line by line for A-Level Maths"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira, an A-Level Student, wrote on Google: “Has definitely helped me increase my grades from an E to a B”. Her review doesn't say which subjects."
+schools:
+  - "Bishop Luffa School"
+  - "St Philip Howard Catholic School"
+  - "Felpham Community College"
+  - "The Regis School"
+  - "Chichester College"
+  - "Chichester High School"
+steps_heading: "Getting A-Level Maths help started"
+steps_lead: "Tell us the exam board if you know it, or your child's teacher will, and expect profiles the next day."
+steps:
+  - title: "A quick free call"
+    body: "About half an hour with Harry or Joe: Year 12 or 13, the board, and whether it's pure, statistics or mechanics that's wobbling."
+  - title: "Your shortlist"
+    body: "Two or three Maths tutors' profiles within a day, all teaching your child's specification. Your child has a free 15-minute video call with your favourite before you commit."
+  - title: "Weekly lessons online"
+    body: "An hour a week on Lessonspace, where each line of working appears for both of them, plus a replay. Lessons cost from £37 an hour, and you can stop by simply letting us know."
+faqs:
+  - q: "My child wants engineering at the Tech Park in Bognor Regis. Does A-Level Maths matter?"
+    a: "Yes, a lot. The University of Chichester's Mechanical Engineering degree, taught on its Bognor Regis campus, asks for Maths or Physics at A-Level, and its manufacturing engineering degree apprenticeship asks for three A-Levels including Maths. For an apprenticeship you apply to an employer, not the university. Entry requirements change, so read the course pages early in Year 12, then a tutor can focus on whichever grade matters most."
+  - q: "We've left it until Year 13. Is that too late for A-Level Maths help?"
+    a: "No, though the focus changes. In Year 12 there's room to rebuild algebra and fill gaps before the end-of-year exams that feed predictions. In Year 13 the work leans towards mixed past papers, timing and the topics that still lose marks, often proof and mechanics. Even a term before the summer exams can help, as long as lessons are weekly and your child does the practice in between."
+  - q: "Who teaches A-Level Maths to Bognor Regis sixth formers?"
+    a: "Some are qualified teachers, and others are graduates or university students who sat A-Level Maths recently. All of them have tutored for at least two years and been interviewed by Harry or Joe, and about 3% of applicants are accepted. For A-Level Maths we look for tutors who show every step of their working and expect the same of your child, since that's where method marks come from."
+  - q: "What does an hour of A-Level Maths tutoring cost, and what's in it?"
+    a: "From £37 an hour, with the rate depending on the tutor and agreed before anything's booked. That covers the live lesson, the tutor's preparation, practice questions between lessons and a recording of every session. There's no joining fee, no materials fee and no contract, so you can pause around exams or stop once the gap has closed. Some families add a second weekly lesson only in the run-up to the Year 13 mocks."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Marfa|Student|very engaging lessons that helped me improve my grade in maths and successfully get admitted to university"
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A05, E02, C02
+---

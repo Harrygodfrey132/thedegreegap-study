@@ -1,0 +1,55 @@
+---
+title: "Weymouth GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "One named poem, then a second your child picks from memory? Online GCSE English tutoring for Weymouth students, matched to board and texts. From £37 an hour."
+layout: "level-subject"
+location: "Weymouth"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Weymouth Students"
+hero_lead: "Your child can talk about the set play for ages, then the poetry question names one poem, asks for a comparison with another of their choosing, and the answer goes vague. We find GCSE English tutors for Weymouth students who make that comparison feel rehearsed."
+angle_eyebrow: "ONE NAMED POEM, ONE YOUR CHILD PICKS"
+angle_heading: "Why the Poetry Comparison Costs Weymouth Teenagers GCSE English Marks"
+angle_body_1: "Budmouth teaches AQA, and its second Literature paper runs for 2 hours 15 minutes and holds three things: An Inspector Calls, the Power and Conflict anthology, and unseen poetry. In the anthology question your child is given one poem and picks a second from the rest of the fifteen-poem cluster, all from memory, because the exam is closed book. Plenty of teenagers who know each poem well on its own freeze at that choice. Then they'll write two separate mini-essays instead of a comparison. And the unseen poems come straight after, when the clock's already tight."
+angle_body_2: "So the tutor builds pairs in advance. For each poem that might be named, your child keeps two good partners in mind, with a reason for each pairing and a handful of short quotations they can actually recall. Then they practise one comparison paragraph a week, point against point, under time, with the tutor marking it on a shared whiteboard. It's a grade that matters beyond English, too. Budmouth and Thomas Hardye both ask for a 6 in English before A-Level English, and Thomas Hardye wants a 6 in English for Economics, Psychology and Film Studies as well."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "Annotated poems and highlighted quotations for a GCSE English Literature comparison"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "From a Google review by Omo, Parent of GCSE Student, about English: “However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "Budmouth Academy"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+  - "The Thomas Hardye School"
+  - "Coastland College"
+steps_heading: "Getting GCSE English lessons going"
+steps_lead: "Have the list of set texts handy if you can, along with a recent marked essay. Expect tutor profiles within a day of our chat."
+steps:
+  - title: "First, a free call"
+    body: "About half an hour with Harry or Joe, and it costs nothing. Tell us which texts and which poetry cluster your child is studying, and which of the two English GCSEs is worrying you, so we know where to start."
+  - title: "A shortlist of tutors"
+    body: "Two or three English tutors who have taught those texts for that board. Your child gets a free 15-minute video meeting with the one you prefer, and you take it from there."
+  - title: "Weekly lessons"
+    body: "One lesson a week on Lessonspace, with poems annotated side by side on a shared whiteboard and a replay saved each time. Prices start at £37 an hour, nothing is signed, and a tutor who doesn't click can be swapped."
+faqs:
+  - q: "What English grade does my child need for A-Levels around Weymouth?"
+    a: "That varies by course. Budmouth asks for a 6 in English Language before A-Level English Language, and a 6 in English Literature before English Literature, while Thomas Hardye wants a 6 in one English and at least a 5 in the other. A 6 in English is also on the list for Psychology at both. Without a 4 in English, your child carries on studying it after 16. Check each prospectus, as these change."
+  - q: "Is GCSE English the same whichever board my child's school picked?"
+    a: "Not quite, and it matters for practice. On AQA, which Budmouth teaches, the poetry anthology comparison and two unseen poems share a paper with the modern text. Other boards set their texts and poems out differently, and schools choose their own texts within a board. We check the board and the texts on the call and only suggest tutors who know them, so the practice questions look like the real ones."
+  - q: "My daughter has ADHD and loses focus halfway through an essay. Will one-to-one English lessons work?"
+    a: "Often very well. We'll ask how she works best on the call and suggest tutors who've taught teenagers with ADHD before. Lessons can be broken into short timed bursts, a plan first, then one paragraph, then a break to talk it over. Everything that's written on the whiteboard is kept, and each lesson is recorded, so she can look back at a plan rather than rely on remembering it."
+  - q: "Can I sit in on the first English lesson?"
+    a: "Yes, most tutors are happy for a parent to watch the first one. After that, most parents step out, because teenagers tend to admit they don't get a poem more freely without an audience. And each lesson is recorded, so you can catch up on what was covered whenever you like. Lessons cost from £37 an hour, and you won't sign anything."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. …"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E03, C06
+---

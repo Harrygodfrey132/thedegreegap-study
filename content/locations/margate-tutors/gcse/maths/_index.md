@@ -1,0 +1,57 @@
+---
+title: "Margate GCSE Maths Tutors | The Degree Gap"
+nav_title: "Maths"
+description: "Foundation or Higher, and which grade does the sixth form need? Online GCSE Maths tutoring for Margate students, matched to the exam board. From £37 an hour."
+layout: "level-subject"
+location: "Margate"
+level: "GCSE"
+subject: "Maths"
+hero_h1: "GCSE Maths Tutors for Margate Students"
+hero_lead: "Your child works hard in Maths, but the grade has sat still since Year 9, and sixth form applications open in the autumn. The GCSE Maths tutors we match with Margate students trace that back to the topic where it began, then practise forward on your child's own exam board's papers."
+angle_eyebrow: "ONE GRADE, SEVERAL DOORS"
+angle_heading: "Why the GCSE Maths Grade Shapes the Sixth Form Choice for Margate Students"
+angle_body_1: "On Thanet, the Maths grade your child needs depends on where they're heading. King Ethelbert's sixth form asks for a 5. Chatham and Clarendon wants a 6 before A-Level sciences and a 7 for A-Level Maths, and Higher Level Analysis and Approaches on Dane Court's IB Diploma needs an 8. Foundation tier stops at a 5, so the tier decision matters early. The marks between a 4 and a 6 usually sit in a few places: fractions and negatives on the non-calculator paper, rearranging formulae, solving quadratics, and the wordy ratio questions near the end of a paper."
+angle_body_2: "So the first lesson starts with a recent paper, marked question by question, to sort topics your child has never really understood from ones they know but rush. The first kind gets taught again from the beginning, slowly, with the working on a shared whiteboard. The second gets timed practice. If your child sits Foundation and hopes for a 6, ask the tutor for an honest view on switching to Higher while there's time to prepare. And if a 4 is the aim, that counts too: without it, Maths carries on at college or sixth form."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Algebra written out line by line for a GCSE Maths question"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "These grades are from Physics, not Maths. Chamarika, listed as Parent of GCSE Student, on Trustpilot: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Hartsdown Academy"
+  - "Ursuline College"
+  - "King Ethelbert School"
+  - "Chatham and Clarendon Grammar School"
+  - "Dane Court Grammar School"
+  - "St George's Church of England Foundation School"
+  - "The Charles Dickens School"
+  - "The Royal Harbour Academy"
+steps_heading: "Starting GCSE Maths tutoring for your child in Margate"
+steps_lead: "If sixth form applications are due this year, mention the deadline, and we'll keep it in view from the first lesson."
+steps:
+  - title: "A free call"
+    body: "It starts with a free half-hour chat with Harry or Joe. They'll want to know your child's school, Higher or Foundation, and how the last test went. If a sixth form course needs a particular Maths grade, tell them which."
+  - title: "Two or three profiles"
+    body: "The next day you'll see two or three Maths tutors who know that exam board and tier. Pick a favourite together, and your child meets them on a free 15-minute video meeting. Nothing is booked until you're happy."
+  - title: "Weekly lessons"
+    body: "Lessons run weekly on Lessonspace, an online classroom where both of them write on one whiteboard, and each one is recorded. Prices start at £37 an hour, there's no contract, and a different tutor is always an option."
+faqs:
+  - q: "Which sixth forms near Margate need a 6 or more in GCSE Maths?"
+    a: "It depends on the course. Chatham and Clarendon currently asks for a 7 in Maths before A-Level Maths, and a 6 before A-Level Biology, Chemistry or Physics. At Dane Court, Higher Level Analysis and Approaches on the IB Diploma needs an 8, and Applications and Interpretation a 7. King Ethelbert's IB Career-related Programme asks for a 5. These figures move from year to year, so ask each school for the current ones."
+  - q: "Calculator or non-calculator: which paper should my child practise most?"
+    a: "Both, but the non-calculator paper often shows the gaps first. All three papers count equally, one without a calculator and two with one, so two-thirds of the grade comes from calculator papers. On the non-calculator paper, marks tend to go on fractions and negative numbers. On the calculator papers they go on the long, wordy problems near the end. A tutor checks which paper is costing your child more before deciding where to start."
+  - q: "Is my child's Maths tutor likely to be a teacher, or a student themselves?"
+    a: "A mix, and we'll suggest whoever suits your child best. Some are qualified teachers, some are graduates, and some are university students who sat these papers recently. Every one has tutored for two years or more and got through an interview with Harry or Joe, which only about 3% of applicants do. For a child rebuilding the basics, an experienced teacher often works best."
+  - q: "Can we do GCSE Maths tutoring in Margate on a tight budget?"
+    a: "Yes. Most children do well on a single weekly hour, from £37, and a few families double up only in the run-up to mocks. If the problem is one or two topics, a short run of lessons on just those might be enough. There's no contract, so you're never paying for weeks you don't use."
+reviews:
+  - "Ellen|Parent of GCSE Student|My daughter was struggling with confidence in Maths GCSE and we decided to get a tutor. After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors. We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams. Highly recommend Degree Gap and will be back again in September with my youngest embarking on her GCSEs"
+  - "Hermione|GCSE Student|Came here to search for a GCSE maths tutor and was recommended Rebecca Hanna by the very helpful Harry. Rebecca was nothing but helpful and comforting. I highly recommend her, especially since she helped me pass the GCSE! Thank you."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Isabel|Parent of iGCSE Student|Harry helped our son enormously with his maths and economics iGCSE prep. He was patient, fun and engaging - just what we needed. Highly recommended."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A11, E02, C04
+---

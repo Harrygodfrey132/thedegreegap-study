@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Combined or Triple, AQA or Edexcel? Online GCSE Science tutoring for Weston-super-Mare students, matched to the course and board your child sits. From £37."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Weston-super-Mare Students"
+hero_lead: "Your child learnt the facts and revised the diagrams, yet still dropped marks on the six-mark questions and the calculations. The GCSE Science tutors we find for Weston-super-Mare students show them how those answers are marked, on the right board."
+angle_eyebrow: "TWO GCSES, SIX PAPERS"
+angle_heading: "What Weston Teenagers Need From GCSE Science Before Any Science A-Level"
+angle_body_1: "Most Weston teenagers sit Combined Science, which counts as two GCSEs and means six papers, two each in Biology, Chemistry and Physics. The board depends on the school: Edexcel at Hans Price, Broadoak and Winterstoke Hundred, AQA Trilogy at Priory and Worle Community School, where only some pupils are offered Triple. Whichever it is, marks tend to go in the same places. Six-mark answers that list facts without linking them. Questions about a practical your child did once, months ago. And the maths, since at least a fifth of Combined Science marks test it: rearranging equations, converting units, reading a graph."
+angle_body_2: "The first lesson takes one recent paper and sorts the lost marks into missing knowledge and missing technique. Then the tutor teaches the six-mark structure your child's board rewards and practises equations until rearranging them happens without thinking. It matters at 16. Weston College lists a 6 in Core Science and Maths before A-Level Chemistry, and a 6 in Biology or Core Science plus a 5 in Maths before A-Level Biology. Combined Science grades come as a pair, such as 6-5, so it's worth asking the college how it reads yours."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set up for a GCSE Science required practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "A Physics result, from Chamarika's Trustpilot review: a son who began with “a predicted 4-5 in Physics” and “made it an 8”."
+schools:
+  - "Priory Community School"
+  - "Worle Community School"
+  - "Hans Price Academy"
+  - "Broadoak Academy"
+  - "Winterstoke Hundred Academy"
+  - "Churchill Academy & Sixth Form"
+steps_heading: "Three steps from a phone call to weekly Science lessons"
+steps_lead: "We'll ask whether it's Combined or Triple, and which board, then send profiles within a day, so lessons can start well ahead of the next mock."
+steps:
+  - title: "Tell us where Science stands"
+    body: "Half an hour or so with Harry or Joe, free. Tell us the school, whether your child sits Combined or Triple, which of the three sciences worries them most, and whether an A-Level science is on the cards."
+  - title: "See who we suggest"
+    body: "Two or three profiles within 24 hours, picked for the board and for the science your child finds hardest. Your child then has a 15-minute video call, free of charge, with the tutor you like best, so you can judge the fit first."
+  - title: "Settle into a weekly hour"
+    body: "Online lessons on Lessonspace, sketching graphs and setting out calculations on one whiteboard you can both write on, and each lesson is kept as a recording. Prices start at £37 an hour, nothing is signed, and a different tutor is always an option."
+faqs:
+  - q: "What GCSE Science grades does Weston College ask for before an A-Level science?"
+    a: "It depends on the science. For A-Level Biology, Weston College lists a 6 in Biology or Core Science and a 5 in Maths. For Chemistry, it's a 6 in Core Science and Maths, or in Chemistry and Maths if your child takes separate sciences. Physics asks for a 6 in Physics, the other sciences and Maths, with A-Level Maths taken alongside. Each also needs five GCSEs at grade 4 or above, including English. These are for September 2027, so check again each year."
+  - q: "Does it matter whether my child sits AQA or Edexcel Combined Science?"
+    a: "For practice it does, even though the science is largely the same. Both boards set six papers, but AQA Trilogy papers last 1 hour 15 minutes and carry 70 marks, while Edexcel's last 1 hour 10 minutes and carry 60, and they word their longer questions differently. Priory and Worle Community School use AQA; Hans Price, Broadoak and Winterstoke Hundred use Edexcel. A tutor who knows your child's board practises on the right papers."
+  - q: "How do you choose the Science tutors?"
+    a: "Harry or Joe interviews every applicant, and the interview tests how clearly they can explain a topic to someone who doesn't get it yet. Subject knowledge and references are checked too. Roughly 3% of the people who apply are accepted, and every one has tutored for two years or more. For your child, we then put forward tutors who know the board and can teach the science that's causing the trouble."
+  - q: "How much do GCSE Science lessons cost, and what's included?"
+    a: "Lessons start from £37 an hour, and you'll know the exact figure before booking. The fee pays for the lesson itself and the tutor's planning, plus practice questions set between lessons and the recording. There's no joining fee, no charge for materials and no contract, and both the first call and the video meeting with the tutor are free."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. …"
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Nazrul|Parent of GCSE Student|My daughter found the tutors were very helpful for her GCSE thank you"
+  - "Anders|iGCSE Student|I reached out to The Degree Gap to get some help to prepare for my iGCSE exams and was very impressed by their tutors and professionalism!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E01, C02
+---

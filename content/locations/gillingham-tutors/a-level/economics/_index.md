@@ -1,0 +1,55 @@
+---
+title: "Gillingham A-Level Economics Tutors | The Degree Gap"
+nav_title: "Economics"
+description: "New to Economics in Year 12? Online A-Level Economics tutoring for Gillingham sixth formers, from accurate diagrams to long essays. From £37 an hour."
+layout: "level-subject"
+location: "Gillingham"
+level: "A-Level"
+subject: "Economics"
+hero_h1: "A-Level Economics Tutors for Gillingham Students"
+hero_lead: "Most sixth formers start A-Level Economics without a GCSE in it, so Year 12 brings new words, new diagrams and a kind of essay they haven't written before. Our A-Level Economics tutors for Gillingham students take each of those in turn."
+angle_eyebrow: "A NEW SUBJECT AT SIXTEEN"
+angle_heading: "What A-Level Economics Asks of Gillingham Sixth Formers Who've Never Studied It"
+angle_body_1: "Rainham Mark asks for a 6 in English and a 6 in Maths before A-Level Economics, and the course uses both. On the maths side there are percentage changes, index numbers and elasticity calculations, plus diagrams that have to be accurate, with the right labels on the right axes. On the writing side, the long essays need a chain of reasoning, then evaluation that weighs it up and comes to a judgement. Teenagers who arrive strong in one half often lose marks in the other, and the vocabulary alone can slow down anyone who skipped GCSE Economics."
+angle_body_2: "The first lesson puts one essay and one data question from school side by side. If the essay lists points without explaining them, the tutor works on building a chain: cause, effect, then what it means for prices, jobs or growth, with a diagram to back it up. If the numbers are the problem, it's short, regular practice until the calculations stop being frightening. Some sixth formers need both, and the lessons split the time accordingly."
+angle_image: "/images/economics-equations-on-chalkboard.jpg"
+angle_image_alt: "Supply and demand diagrams for A-Level Economics on a board"
+angle_stat_from: "E"
+angle_stat_to: "C"
+angle_stat_detail: "From Joanna's Google review about her son: “The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades.”"
+schools:
+  - "Rainham Mark Grammar School"
+  - "The Howard School"
+  - "Rainham School for Girls"
+  - "The Robert Napier School"
+  - "Leigh Academy Rainham"
+  - "Brompton Academy"
+steps_heading: "Starting Economics lessons, step by step"
+steps_lead: "Have a marked essay to hand if you can. We'll send profiles within 24 hours of talking."
+steps:
+  - title: "A conversation first"
+    body: "Harry or Joe will ring for a free chat of about 30 minutes. We'll ask about the board, Year 12 or Year 13, and whether it's micro, macro or the essays that feel shakiest."
+  - title: "Two or three to pick from"
+    body: "Profiles of Economics tutors who teach your child's specification, within a day, and a free 15-minute video call with whoever you choose."
+  - title: "Lessons that fit the week"
+    body: "An hour online on Lessonspace each week, sketching diagrams and planning essays on a shared whiteboard, with every lesson recorded. From £37 an hour, no contract."
+faqs:
+  - q: "What do Gillingham sixth forms ask for before A-Level Economics?"
+    a: "Rainham Mark currently asks for a 6 in English Language or Literature and a 6 in Maths, and doesn't need GCSE Economics, so most of the class starts from scratch. Other sixth forms in Gillingham and Rainham publish their own requirements. Check them for the year your child applies, as they change."
+  - q: "How do I work out where the Economics marks are going?"
+    a: "Look at a marked essay. If the comments say 'explain' or 'develop', the chains of reasoning are too short. If they say 'evaluate', your child is describing without weighing anything up. Marks lost on the short questions usually point to definitions or calculations. A tutor reads a few pieces of marked work in the first lesson and tells you which it is."
+  - q: "Do you know A-Level Economics well yourselves?"
+    a: "It's the subject we know best. Harry studied Economics at the LSE, and both of us were tutored in A-Level Economics ourselves and beat the grades we'd been predicted, which is a big part of why we started this. Every tutor on the platform has been interviewed by one of us, and about 3% of applicants are taken on."
+  - q: "Can my child have extra Economics lessons in the holidays?"
+    a: "Yes. Holidays suit essay practice, because there's time to write a full answer and get feedback before term starts again. You book what you need, from £37 an hour, and there's no contract, so a few extra lessons at Easter don't commit you to anything afterwards."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Cat|Parent of A-Level Student|My 18 year old son had A-level Economics tutoring with Harry.  He was excellent, knew exactly what he needed to learn and was able to explain in terms which made it simple to understand.  The online platform was convenient and easy to use."
+  - "Sarom|Parent of A-Level Student|Harry has been very helpful in tutoring my son for his economics A Level. He has lots of patience, keeps lessons interesting and is a good motivator. Needless to say his subject matter is expertise is excellent."
+  - "Binh|A-Level Student|I was very fortunate enough to encounter Harry during my time taking A level economics. I really struggled a lot with long 30 marked essays as well as evaluation and learning the graphs as for at the time it was really hard and I didn’t understand. However the way how Harry taught me was super simple compared to other teachers from school. I really enjoyed my time when Harry taught me and I would highly recommend it to people!"
+  - "Matthew|A-Level Student|My tutor was very helpful leading to the result that I wanted, giving helpful tips and techniques to get the most out of my Economics. I used Sayyeda-Zainab Rajabali for A Level Economics and she was always very helpful and taught at a high level."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E04, C05
+---

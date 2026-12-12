@@ -1,0 +1,55 @@
+---
+title: "Gosport GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "Losing marks on practicals your child did a year ago? Online GCSE Science tutoring for Gosport students, Combined or Triple, matched to the board. From £37."
+layout: "level-subject"
+location: "Gosport"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Gosport Students"
+hero_lead: "The exam asks your child to improve a method or spot the anomaly in an experiment they did back in Year 9, and they can barely remember it. We find GCSE Science tutors for Gosport students who make the required practicals stick."
+angle_eyebrow: "THE PRACTICAL FROM YEAR 9"
+angle_heading: "Why the Practicals Catch Out Gosport Students in GCSE Science"
+angle_body_1: "Every GCSE Science course comes with a set list of practicals (required practicals on AQA, core practicals on Edexcel), and at least 15% of the exam marks test them. The catch is timing. Osmosis in potato cylinders or the rate of a reaction might have been done once, in Year 9 or 10, in a group, with someone else holding the stopwatch. Then the paper asks which variable was controlled, why one result is an anomaly, how to make the method more accurate, or for a graph drawn from a table. Those are marks your child can learn to collect, even if the lab day is a blur."
+angle_body_2: "So the tutor turns each practical into a short story your child can retell: what changed, what was measured, what stayed the same and what could go wrong. Then come exam questions on that practical from your child's board, marked on the shared whiteboard. It pays off at 16. Barton Peveril currently asks for a 6 in Combined Science or the separate science, plus a 6 in Maths, before A-Level Biology, Chemistry or Physics, and the engineering apprenticeships around the harbour usually want a Science grade too."
+angle_image: "/images/periodic-table-and-beaker.jpg"
+angle_image_alt: "A beaker in front of a periodic table, as used in GCSE Science practicals"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "In a Trustpilot review, Chamarika (listed as Parent of GCSE Student) wrote: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "King's Academy Bay House"
+  - "King's Academy Brune Park"
+  - "Bridgemary School"
+  - "Crofton School"
+  - "Meoncross School"
+  - "St Vincent College"
+steps_heading: "GCSE Science lessons for a Gosport teenager, from first call to first lesson"
+steps_lead: "Let us know if your child sits Combined Science or all three separate sciences. Profiles normally come through the following day."
+steps:
+  - title: "A free first call"
+    body: "Half an hour or so with Harry or Joe. We'll ask about the board, the tier, Combined or Triple, and which practicals or topics went worst in the last test."
+  - title: "You choose the tutor"
+    body: "Within 24 hours, two or three Science tutors' profiles, each matched to your child's board. A free 15-minute video call lets your child meet your favourite first."
+  - title: "Lessons at the kitchen table"
+    body: "Weekly on Lessonspace, drawing graphs and labelling apparatus on one shared screen, with a recording of every lesson. It's £37 an hour to start, and nothing's signed."
+faqs:
+  - q: "My Gosport teenager does Combined Science. Can they still take A-Level sciences?"
+    a: "Yes, if the grades are in place by the summer. Barton Peveril currently accepts a 6 in Combined Science or in the separate science for A-Level Biology, Chemistry or Physics, alongside a 6 in Maths, a 5 in English and an average GCSE score of 5.5. Bay House publishes its own sixth form requirements, so check those too. If your child is borderline in Year 10 or 11, the tutor works on the science that's furthest behind."
+  - q: "Will one tutor manage all three sciences, or will my child need more than one?"
+    a: "Usually one is enough, especially for Combined Science. Most children have one science that's dragging, so we'd suggest a tutor who's strongest in that one and comfortable with the other two. For Triple, if two sciences are slipping, some tutors cover Biology and Chemistry, or Physics with Maths. We'll talk it through on the call."
+  - q: "What makes The Degree Gap a safe pair of hands for GCSE Science?"
+    a: "Mostly, how choosy we are about who teaches. Each tutor has a proper interview with Harry or Joe, and around 3% of the people who apply are taken on. We were also named GCSE Tutoring Specialists of the Year at the Prestige Awards in both 2025 and 2026. You can read what other parents say in the reviews on this page."
+  - q: "Can my child in Gosport have extra GCSE Science lessons over the Easter holidays?"
+    a: "Yes. Easter is when a lot of Year 11s add a second lesson a week, with the exams a few weeks off and time to go back over a whole topic or a set of practicals. Because it's online, lessons carry on even if you're away. Just agree the times with the tutor. From £37 an hour, and you only pay for the lessons your child has."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. The website is easy to use and effective, I had no disappointment in scheduling lessons for my son. Tutors were polite and on time for their lessons."
+  - "Philippa|Parent of GCSE Student|I was really pleased to discover the Degree Gap when my daughter needed help getting the grades she needed for GCSEs. The team offer a really personalised service and I felt really well looked after and supported from the start. There are lots of tutors to choose from and all subjects are catered for, with great flexibility on timings to fit around school lessons. The tutors we have used are lovely.  The Degree Gap use an advanced online platform which enables interactive tuition. We also attended a free webinar from the Degree Gap which was very informative and added value. I highly recommend them."
+  - "Anders|iGCSE Student|I reached out to The Degree Gap to get some help to prepare for my iGCSE exams and was very impressed by their tutors and professionalism!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A13, E04, C05
+---

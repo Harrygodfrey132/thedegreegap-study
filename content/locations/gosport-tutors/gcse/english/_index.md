@@ -1,0 +1,55 @@
+---
+title: "Gosport GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Strong reader, but the writing task always gets rushed? Online GCSE English tutoring for Gosport students, matched to the board and texts. From £37 an hour."
+layout: "level-subject"
+location: "Gosport"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Gosport Students"
+hero_lead: "Your child spends so long on the reading questions that the writing task, half the marks on an AQA Language paper, gets twenty rushed minutes. We find GCSE English tutors for Gosport students who sort out the timing and the planning behind it."
+angle_eyebrow: "THE QUESTION WRITTEN IN A HURRY"
+angle_heading: "Why the Writing Task Costs Gosport Students So Many GCSE English Marks"
+angle_body_1: "AQA splits each English Language paper down the middle: 40 marks for reading, then 40 for a single piece of writing at the end. The paper suggests about 45 minutes for that writing. Plenty of teenagers spend far longer on the reading, especially Paper 1's 20-mark question asking them to evaluate the extract, and start writing with half the time they need. What comes out has no plan, an ending that stops mid-thought, and spelling and punctuation that slip as the clock runs down. It's a timing problem more than a talent problem."
+angle_body_2: "So the tutor times your child section by section, then teaches a five-minute plan for the writing: an opening image, a shift in the middle, an ending that circles back. Practice pieces are marked against your child's own board's mark scheme in the same week, while they still remember what they meant. The grade reaches well beyond English here. St Vincent's Level 3 courses ask for a 4 in it, and Barton Peveril wants a 5 in English before A-Level Biology, Chemistry or Physics."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A quick plan for a GCSE English Language writing task, picked out in highlighter"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo, Parent of GCSE Student, on Google, about her son in Year 10: “after six months of working with Malvina, he has improved from a grade 5 to a 6/7.”"
+schools:
+  - "King's Academy Bay House"
+  - "King's Academy Brune Park"
+  - "Bridgemary School"
+  - "Crofton School"
+  - "Meoncross School"
+  - "St Vincent College"
+steps_heading: "Three steps between a worried phone call and a weekly English lesson"
+steps_lead: "It helps to know the exam board and the set texts. The tutor profiles land in your inbox the day after we've talked."
+steps:
+  - title: "Talk to Harry or Joe"
+    body: "A free call of around half an hour. We'll ask which board your child sits, which novel, play and poetry cluster they're studying, and whether Language or Literature is the bigger worry."
+  - title: "Pick from two or three"
+    body: "Profiles of two or three English tutors within 24 hours, each someone who knows that board. Your child has a free 15-minute video call with your first choice before anything's paid for."
+  - title: "Weekly lessons online"
+    body: "An hour a week on Lessonspace, with timed writing marked up on the shared screen and a recording of each lesson. Lessons cost from £37 an hour, and you're never signed up for a term."
+faqs:
+  - q: "Does the English grade matter for Gosport teenagers heading to St Vincent or Barton Peveril?"
+    a: "More than most families expect, even for courses with no essays in sight. St Vincent asks for five GCSEs at 4 or above, English among them, for its Level 3 courses. Barton Peveril asks every student for at least a 4 in English, and a 5 before A-Level Economics or the sciences. Requirements can change, so check each college's site in Year 10 or early in Year 11."
+  - q: "Why is my child's English grade stuck when they read so much?"
+    a: "Because reading for pleasure and answering an English paper use different muscles. The exam rewards explaining how a writer creates an effect, and producing a planned piece of writing against the clock. Keen readers often summarise what happens instead. A tutor shows your child how to zoom in on a word or a sentence choice and say why it's there, then practises it until it's automatic."
+  - q: "My child is dyslexic. Can GCSE English tutoring in Gosport still help?"
+    a: "Yes. Say so when we speak, and every profile we send will be from a tutor who's taught dyslexic teenagers. Lessons can break the writing task into small, planned chunks, and the shared whiteboard on Lessonspace keeps everything visual. Each lesson is recorded, so nothing depends on copying notes at speed. Extra time or a reader in the exam is arranged by the school, so it's worth asking them early."
+  - q: "My daughter says she's 'just bad at English'. Will she even engage with a tutor?"
+    a: "Usually, once she's met them. Lots of teenagers decide they're bad at English after a few low marks, when the real issue is one skill nobody has had time to practise with them. That's why there's a free 15-minute video call before anything's booked, so she can see what the tutor's like. If she still hates it after a couple of lessons, you stop."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him. …"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A07, E03, C07
+---

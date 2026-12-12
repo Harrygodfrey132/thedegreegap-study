@@ -1,0 +1,56 @@
+---
+title: "Paignton A-Level Chemistry Tutors | The Degree Gap"
+nav_title: "Chemistry"
+description: "Moles and titration sums unravelling in Year 12? Online A-Level Chemistry tutoring for Paignton sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Paignton"
+level: "A-Level"
+subject: "Chemistry"
+hero_h1: "A-Level Chemistry Tutors for Paignton Students"
+hero_lead: "Your child sailed through GCSE Science, then the first A-Level Chemistry test came back full of mole calculations gone wrong. Our A-Level Chemistry tutors for Paignton students make amount of substance automatic, because so much of the course leans on it."
+angle_eyebrow: "THE CHAPTER EVERYTHING ELSE LEANS ON"
+angle_heading: "Why Mole Calculations Decide So Much of A-Level Chemistry for Paignton Sixth Formers"
+angle_body_1: "Amount of substance usually arrives in the first term of Year 12, and it turns up again in almost every topic after it. Moles from masses and from concentrations. Titration calculations with a ratio from the equation. The ideal gas equation, where volumes in cubic centimetres and pressures in kilopascals have to be converted first. Percentage yield and atom economy. A fifth or more of the marks are maths, and a slip in the first line takes every mark after it. If your child took Combined Science at GCSE, some of this will be newer to them than to classmates who did separate Chemistry."
+angle_body_2: "Lessons fix a layout first. Your child writes down the quantities they have, the one they need and the equation that links them, then works one line at a time with the units carried along. Once that's routine, the questions get harder and more mixed, from your child's own board's past papers, so the method holds when the topic changes. Organic and inorganic chemistry get their turn as the year goes on. Torquay Girls' Grammar wants Maths at grade 6 and Chemistry at 7, or 7-6 in Combined Science, before the course, and pharmacy, medicine and dentistry degrees generally want Chemistry."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set up for an A-Level Chemistry titration"
+angle_stat_from: "E/U"
+angle_stat_to: "C"
+angle_stat_detail: "In Joanna's Google review, a son who “had left studying until the final hour” ended up “managing to turn E and U grades into 3 C grades”. No subjects are named."
+schools:
+  - "Torquay Girls' Grammar School"
+  - "Torquay Boys' Grammar School"
+  - "Churston Ferrers Grammar School"
+  - "South Devon College"
+  - "The Spires College"
+  - "St Cuthbert Mayne School"
+  - "Torquay Academy"
+steps_heading: "How A-Level Chemistry lessons get started"
+steps_lead: "Tell us which topic your child dreads most. That's usually where the first lesson goes."
+steps:
+  - title: "Free call"
+    body: "Around 30 minutes with Harry or Joe, free. The exam board, Year 12 or 13, the last test and any plans for after A-Levels all help us choose."
+  - title: "Your shortlist"
+    body: "Two or three Chemistry tutors' profiles reach you the next day. Your child meets your favourite on a short free video call, and you only pay once lessons begin."
+  - title: "Weekly lessons"
+    body: "One hour a week on Lessonspace, with every calculation laid out step by step on screen and a replay saved each time. From £37 an hour, and stop whenever you like."
+faqs:
+  - q: "My daughter wants A-Level Chemistry at Churston or Torquay Girls' Grammar. What does she need?"
+    a: "A strong science grade and a solid Maths grade. Torquay Girls' Grammar currently asks for a 7 in GCSE Chemistry, or 7-6 in Combined Science, plus a 6 in Maths, on top of its general entry of six GCSEs at 6 or above. Churston asks for at least five 6s with 5s in English Language and Maths, and some of its subjects add their own grades. Check each school's current page before applying."
+  - q: "My child understands Chemistry in class. Why are the test marks so low?"
+    a: "Usually because a test needs it on paper, fast, in the examiner's terms. A mechanism might be right in your child's head but miss a lone pair or a charge when drawn, and a calculation might be right but lose marks for missing units or rounding too early. The tutor reads recent tests to see which it is, then practises those exact habits against the clock."
+  - q: "Who tutors A-Level Chemistry for Paignton students?"
+    a: "Someone who knows your child's exam board well: a qualified teacher, a graduate, or a university student who sat A-Level Chemistry recently. All of them have two or more years of tutoring behind them and an interview with Harry or Joe, which only about 3% of applicants pass. You'll see two or three profiles and choose."
+  - q: "Can Paignton families pause Chemistry lessons around exams or holidays?"
+    a: "Of course. You're never tied in: tell the tutor a day or two ahead and the next lesson simply doesn't happen. Plenty of families do the opposite at Easter in Year 13 and add lessons, since that's when whole topics can be revisited. It's £37 an hour to start, paid lesson by lesson rather than up front."
+reviews:
+  - "Joanna|Parent of A-Level Student|The A level tutoring made such a difference to my son, who had left studying until the final hour, managing to turn E and U grades into 3 C grades. Amazing"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Bryan|Student|Helped me a lot and really showed me what i need to improve on"
+  - "Theresa|Parent|Harry and Joe were extremely helpful with a wealth of knowledge and contacts that helped my son to follow the right path."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A14, E02, C09
+---

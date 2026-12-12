@@ -1,0 +1,55 @@
+---
+title: "Rochester A-Level Biology Tutors | The Degree Gap"
+nav_title: "Biology"
+description: "Medicine, dentistry or a life science in mind? Online A-Level Biology tutoring for Rochester and Strood sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Rochester"
+level: "A-Level"
+subject: "Biology"
+hero_h1: "A-Level Biology Tutors for Rochester Students"
+hero_lead: "If your child is hoping for medicine or another health degree, A-Level Biology is likely to be one of the grades the offer depends on. Our A-Level Biology tutors for Rochester students work on the long answers and data questions, and on any basics underneath."
+angle_eyebrow: "WHEN BIOLOGY IS PART OF THE OFFER"
+angle_heading: "A-Level Biology for Rochester Sixth Formers Aiming at Medicine and Health Degrees"
+angle_body_1: "At Sir Joseph Williamson's, A-Level Biology needs a 7 in GCSE Biology and a 6 in Maths, so the class arrives strong. Year 13 is where it tests that. The long answers pull together respiration, genetics and homeostasis, the data questions use statistical tests, and the practical questions ask why a method works rather than what it was. For a child applying for medicine, dentistry or veterinary science, Biology is often one of the subjects the offer names, so a single weak topic can matter a lot."
+angle_body_2: "The tutor's first lesson takes a long answer your child has written and rebuilds it beside the mark scheme, so they see how examiners reward linked points. Then it's regular practice on unfamiliar data and synoptic questions from your child's board. Medicine applicants usually sit the UCAT in the summer before Year 13, and Kent and Medway Medical School in Canterbury sets its own entry rules, so it helps to plan lessons around both."
+angle_image: "/images/fluorescent-cells-under-microscope.jpg"
+angle_image_alt: "Fluorescent cells under a microscope for A-Level Biology"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "In a Google review, Alexander wrote: “Degree Gap helped my kid go from Cs to As.”"
+schools:
+  - "Sir Joseph Williamson's Mathematical School"
+  - "The Rochester Grammar School"
+  - "King's School Rochester"
+  - "The Thomas Aveling School"
+  - "St John Fisher Catholic Comprehensive School"
+  - "Leigh Academy Strood"
+steps_heading: "How A-Level Biology tutoring starts"
+steps_lead: "If a medicine application is planned, mention it on the call. Profiles follow within 24 hours."
+steps:
+  - title: "Talk to us first"
+    body: "A free call of around 30 minutes with Harry or Joe, covering the board, Year 12 or 13, and any plans for medicine or other health courses."
+  - title: "Meet the tutor"
+    body: "Two or three Biology tutors' profiles within a day, matched to the specification, then a free 15-minute video call with the one you prefer."
+  - title: "One lesson a week"
+    body: "An hour on Lessonspace, with diagrams and data on a shared whiteboard and a replay of each lesson. From £37 an hour, no contract."
+faqs:
+  - q: "Can online tutoring help my child apply for medicine from a Rochester sixth form?"
+    a: "It can help with the parts that need practice. The A-Level grades come first, usually Biology and Chemistry, so that's where most lessons go. Around that, there's the UCAT, taken the summer before Year 13, and interviews later on. Harry and Joe can talk you through the application itself. Kent and Medway Medical School in Canterbury is one option close to home, with its own published requirements."
+  - q: "Why is my child's predicted Biology grade lower than we expected?"
+    a: "Usually because predictions are based on timed assessments, and those test something slightly different from knowing the course. A student who understands Biology in class can still lose marks on unfamiliar data or run out of time on long answers. The tutor reads the last few marked papers, finds which it is, and works on that before the next assessment."
+  - q: "Who tutors A-Level Biology, and how are they chosen?"
+    a: "Biology and life science graduates, and some current students on science or medical degrees. Each has at least two years of tutoring experience, and each was interviewed by Harry or Joe on how clearly they explain things. About 3% of applicants are accepted, and we match on your child's specification."
+  - q: "How quickly could Biology lessons start?"
+    a: "Usually within a week of the call. Profiles reach you by the next day, your child meets the tutor you prefer on a free video call, and the first lesson goes in at a time that suits. If a mock or UCAT date is close, tell us and the plan will start there."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Kasia|Parent|Harry is a great tutor. He's very helpful and knowledgeable. He's git goid understanding of student's needs as well as current situation when it comes to university education in the UK. His experience and expertise helped my son make some decisions about choosing A level subject and university course. I highly recommend Harry and Degree Gap."
+  - "Nick|Parent of A-Level Student|Sandra Sabu has been tutoring our son for Psychology A Level. Sandra has provided a solid base of tutoring outside of school lessons and helped him to improve his latest grades."
+  - "Alison|Parent of A-Level Student|My son has been receiving tutor lessons with Jacob Berry in A level History and subsequently A level Sociology since the beginning of this year.\nJacob has been such a tremendous support for my son, teaching him content as well as exam technique, with which, as a dyslexic, he really has needed additional support.\nJacob also sets him weekly essays as homework, marks and returns them which is just invaluable.\nHarry at The Degree Gap has also been outstanding - from day one when I first got in touch to now, when we are about to end our tutor sessions.  When I communicate his responses to me have always been immediate and highly supportive, plus credit to Harry for matching us with Jacob.\nI would not hesitate to recommend The Degree Gap and absolutely to recommend Jacob."
+  - "Daljit|Parent of A-Level Student|My son gained almost two grades higher than jis year 13 mock paper. His tutor Jacob was excellent"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A14, E02, C10
+---

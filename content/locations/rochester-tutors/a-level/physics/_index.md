@@ -1,0 +1,55 @@
+---
+title: "Rochester A-Level Physics Tutors | The Degree Gap"
+nav_title: "Physics"
+description: "Waves, electricity or fields causing trouble? Online A-Level Physics tutoring for Rochester and Strood sixth formers, matched to the exam board. From £37."
+layout: "level-subject"
+location: "Rochester"
+level: "A-Level"
+subject: "Physics"
+hero_h1: "A-Level Physics Tutors for Rochester Students"
+hero_lead: "A-Level Physics expects your child to use maths fluently and explain ideas in words, often in the same question. Our A-Level Physics tutors for Rochester students work on whichever of the two is letting them down."
+angle_eyebrow: "PHYSICS ON YOUR DOORSTEP"
+angle_heading: "What A-Level Physics Asks of Rochester Sixth Formers, and Where It Leads Locally"
+angle_body_1: "Sir Joseph Williamson's asks for a 7 in GCSE Physics and a 7 in Maths before A-Level Physics, which tells you how mathematical the course is. Waves and optics bring interference and diffraction to calculate and explain. Electricity adds internal resistance and potential dividers. In Year 13, gravitational and electric fields, capacitors and nuclear decay all rest on algebra, logarithms and graphs. The written explanation questions trip up even strong mathematicians, because a correct number with no reason earns little."
+angle_body_2: "The tutor's first lesson mixes one calculation with one 'explain' question, which shows quickly which side needs the work. Calculations get a fixed layout; explanations get a structure built around cause and effect. And Physics leads to real jobs a short way from home: BAE Systems' site by Rochester Airport makes head-up and helmet-mounted displays for aircraft, and takes on engineering apprentices."
+angle_image: "/images/physics-mechanics-force-diagram.jpg"
+angle_image_alt: "A circuit and force diagram worked through for A-Level Physics"
+angle_stat_from: "C"
+angle_stat_to: "A"
+angle_stat_detail: "From a Google review by Alexander: “Degree Gap helped my kid go from Cs to As.”"
+schools:
+  - "Sir Joseph Williamson's Mathematical School"
+  - "The Rochester Grammar School"
+  - "King's School Rochester"
+  - "The Thomas Aveling School"
+  - "St John Fisher Catholic Comprehensive School"
+  - "Leigh Academy Strood"
+steps_heading: "How Physics lessons begin for your child"
+steps_lead: "If there's a marked test, keep it handy. You'll have profiles by the next day."
+steps:
+  - title: "A free chat first"
+    body: "Around half an hour with Harry or Joe about the board, Year 12 or 13, and whether the calculations or the explanations lose more marks."
+  - title: "Two or three to choose from"
+    body: "Physics tutors' profiles within 24 hours, matched to the specification, then a free 15-minute video call with the one you like."
+  - title: "Weekly, recorded lessons"
+    body: "An hour on Lessonspace, with circuit diagrams and graphs drawn on a shared whiteboard, and a recording each time. From £37 an hour, no contract."
+faqs:
+  - q: "Which grades do Rochester sixth forms want before A-Level Physics?"
+    a: "At Sir Joseph Williamson's, it's currently a 7 in GCSE Physics and a 7 in Maths. Rochester Grammar wants at least five GCSEs at grade 6 or above, with a 5 in English and Maths, and you'll find its Physics grade in the prospectus. They're updated most years, so it's worth checking before your child applies."
+  - q: "Does the exam board matter for A-Level Physics?"
+    a: "Yes. AQA, Edexcel, Eduqas and OCR cover similar physics, but OCR alone runs two different courses, and each board's got its own optional topics and style of question. We'll check which one your child's sixth form uses, then pick a tutor who teaches it, so the practice papers match what they'll sit."
+  - q: "Are Physics tutors graduates?"
+    a: "Most are. They're Physics, Engineering or Maths graduates, or qualified teachers, plus a few university students who sat the A-Level recently. Every one's tutored for at least two years, and Harry or Joe has interviewed them all."
+  - q: "How much does A-Level Physics tutoring cost, and what does it include?"
+    a: "It's from £37 an hour, and we'll agree the rate with you first. That pays for the live lesson, the tutor's preparation and a recording you can rewatch. There's no joining fee and no contract, and you'll only pay for lessons as they happen."
+reviews:
+  - "Alexander|Parent|Degree Gap helped my kid go from Cs to As. They have a great selection of tutors who not only assist with the curriculum but also helped with university choices and application."
+  - "Sureet|Parent of A-Level Student|Haneet has really helped my son in navigating his A level Physics all whilst being kind and supportive."
+  - "Mahir|A-Level Student|Harry was an excellent teacher that helped me gain real grip of the complicated areas in my subjects like economics - I'd highly recommend for anyone looking to consistently perform at their best."
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A02, E02, C02
+---

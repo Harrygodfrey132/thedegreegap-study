@@ -1,0 +1,55 @@
+---
+title: "Weymouth GCSE Science Tutors | The Degree Gap"
+nav_title: "Science"
+description: "On Combined Science and hoping for A-Level Biology or Chemistry? Online GCSE Science tutoring for Weymouth students, by board and tier. From £37 an hour."
+layout: "level-subject"
+location: "Weymouth"
+level: "GCSE"
+subject: "Science"
+hero_h1: "GCSE Science Tutors for Weymouth Students"
+hero_lead: "On Combined Science your child's result comes as a pair, like 5-5 or 6-6, and around Weymouth it's that pair A-Level Biology and Chemistry ask about. We find GCSE Science tutors for Weymouth students who look at all three sciences and lift the one holding the pair down."
+angle_eyebrow: "TWO GRADES FROM THREE SCIENCES"
+angle_heading: "Why Weymouth Teenagers on Combined Science Need to Watch Their Tier"
+angle_body_1: "Many children take Combined Science, which awards a double grade from 1-1 up to 9-9. At Budmouth it's AQA Trilogy: six papers of 1 hour 15 minutes, two each for Biology, Chemistry and Physics, all sat at the same tier. On Foundation the top result is 5-5, so a child entered there can't reach the 6-6 that Budmouth and Thomas Hardye list for A-Level Biology and Chemistry. The pair also reflects all three sciences together. One weak science, often the Physics equations or a Chemistry calculation, pulls both grades down with it."
+angle_body_2: "The tutor starts by splitting a recent mock into its three sciences, because the overall grade hides which one is costing most. The weakest then gets most of the time, with the required practicals and six-mark answers worked through on questions from your child's board. If your child is near the tier line, the tutor will tell you plainly what moving to Higher would take, so you can talk it over with the school before entries are made. For children on separate sciences the bar is a 6 in the science they want to carry on, and Thomas Hardye adds a 6 in Maths to its list."
+angle_image: "/images/chemistry-lab-glassware.jpg"
+angle_image_alt: "Glassware set out for a GCSE Chemistry required practical"
+angle_stat_from: "4-5"
+angle_stat_to: "8"
+angle_stat_detail: "From a Trustpilot review by Chamarika, Parent of GCSE Student: “My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring.”"
+schools:
+  - "Budmouth Academy"
+  - "The Thomas Hardye School"
+  - "All Saints' Church of England Academy"
+  - "Wey Valley Academy"
+  - "Atlantic Academy Portland"
+  - "Coastland College"
+steps_heading: "Starting GCSE Science lessons"
+steps_lead: "Tell us whether your child sits Combined or separate sciences, and at which tier. We'll send profiles the day after the call."
+steps:
+  - title: "A free call to begin"
+    body: "Roughly half an hour on the phone with Harry or Joe, at no charge. We'll ask whether your child sits Combined or separate sciences, at which tier, and which science went worst in the last mock."
+  - title: "Choose a Science tutor"
+    body: "Profiles for two or three tutors arrive within 24 hours, all teaching your child's board. Some cover all three sciences and some stick to Physics or Chemistry, and we'll say which we'd suggest. Your child can meet your first choice in a free 15-minute video meeting before anything's booked."
+  - title: "Lessons each week"
+    body: "An hour a week on Lessonspace, where calculations and practical write-ups go on a shared whiteboard and each lesson is saved as a replay. Lessons are £37 an hour upwards, and you're free to stop at any point."
+faqs:
+  - q: "Can my child take A-Level sciences in Weymouth after Combined Science?"
+    a: "Yes, if the grades are there. Budmouth asks for a 6 in the separate science or a 6-6 in Combined Science before A-Level Biology or Chemistry, and Thomas Hardye lists the same, with a 6 in Maths alongside. For Physics, both include a 6 in Maths on their lists. Each list is reviewed yearly, so check the latest prospectus during Year 10."
+  - q: "Should my child be entered for Higher or Foundation in Combined Science?"
+    a: "If A-Level sciences are a possibility, Higher, because Foundation Combined Science stops at 5-5. Higher runs from 4-4 up to 9-9, so a child who struggles on it risks ending up lower than Foundation might have given. Schools decide entries from mocks and classwork, and a tutor can help your child show what they can do before that decision is made."
+  - q: "Who teaches GCSE Science, and do they know the practicals?"
+    a: "Qualified teachers, graduates and undergraduates, none of them with less than two years of tutoring. Harry or Joe have interviewed them all, and roughly 3% of the people who apply are accepted. For Science we check they can explain a required practical properly, from the variables to what could go wrong, because the exam questions lean on exactly that."
+  - q: "Can we fit in extra Science lessons over Easter?"
+    a: "Yes. Plenty of families add a short block at Easter in Year 11, when there's time to work through whole papers for each science. Lessons are online, so a few days away doesn't have to mean missing one. Agree the times with the tutor, and pay lesson by lesson from £37 an hour."
+reviews:
+  - "Chamarika|Parent of GCSE Student|Good tutoring platform. I did have some initial issues with a couple of tutors but Joe is very responsive and works to swiftly resolve things. My son had a predicted 4-5 in Physics and he managed to turn this around and made it an 8 within roughly two months of tutoring. We were very last minute to tutoring only started two months before the exams and managed to improve on all 3 x subjects and get 8s. Thank you to all the 3x tutors."
+  - "Sam|Parent of GCSE Student|Excellent experience. Founders are accessible, hands on, responsive and flexible. As are the tutors - quality all round. It was great to be able to trial a few to find the right fit, who my daughter felt most comfortable with. She got at least a grade higher in GCSEs because of the tuition which helped her get into a top school (grammar) for As."
+  - "Gilmoore|Parent of GCSE Student|Initially I was hesitant to enrol my son for online lessons. However, the company has well experienced, knowledgeable and helpful tutors. There is also flexibility around booking of lessons. At the end of the day, my son achieved the next top grade than what had been predicted in his mid-year school GCSE exams. I am forever indebted to The Degree Gap."
+  - "Augusta|Parent of GCSE Student|The support given to my son by The Degree Gap's tutors was fabulous and he passed all his GCSE subjects. The Degree Gap provide experienced and organised tutors. To improve my son's grades, the tutors provided resources, targeting specific areas of difficulties. …"
+  - "Lisa|Parent of Two Students|Joe and Harry at The Degree Gap have exceeded all my expectations.  They have gone above and beyond to pair both my sons with the appropriate tutors, all of whom have been exceptional.  Both my sons exceeded well above their expected grades in their GCSE's and A Levels and got into their first choice Universities. I cannot recommend them highly enough."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A12, E02, C05
+---

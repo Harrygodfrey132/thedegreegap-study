@@ -1,0 +1,55 @@
+---
+title: "Weston-super-Mare GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "The long writing question left half-done again? Online GCSE English tutoring for Weston-super-Mare students, on AQA Language and Literature. From £37 an hour."
+layout: "level-subject"
+location: "Weston-super-Mare"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Weston-super-Mare Students"
+hero_lead: "Your child reads the extract, writes pages on the first questions, and has fifteen minutes left for the writing task worth half the paper. The GCSE English tutors we find for Weston-super-Mare students fix the timing first, then the writing itself."
+angle_eyebrow: "HALF THE MARKS, LAST ON THE PAPER"
+angle_heading: "Why the Writing Section Decides So Many GCSE English Grades for Weston Teenagers"
+angle_body_1: "Hans Price, Broadoak, Winterstoke Hundred, Priory and Worle Community School all teach AQA English, so most Weston teenagers face the same two Language papers. Each one ends with a 40-mark writing task, half the paper, and that's where marks drain away: a story with no shape, a speech that runs out of points, twenty minutes where there should have been forty-five. Before it come the structure question on Paper 1 and the comparison question on Paper 2, which reward a few sharp points over a page of retelling. Literature brings its own problem, because every quotation has to come from memory."
+angle_body_2: "The tutor's first job is the clock. Your child plans a writing task in five minutes and writes it in forty, then does it again the following week with a fresh prompt, until finishing feels normal. Reading answers get trimmed to the points the mark scheme rewards, and Literature quotations go in little and often, a handful a week, tested out loud. It matters past the exam, too. Without a 4 in English, Weston College keeps your child studying it alongside whatever course they choose, so a secure pass in Year 11 means one less thing to carry into September."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A GCSE English student annotating an extract with highlighters"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's son “really struggled with English and was completely disengaged from the subject”, according to a Google review listed as Parent of GCSE Student, and has since “improved from a grade 5 to a 6/7”."
+schools:
+  - "Hans Price Academy"
+  - "Broadoak Academy"
+  - "Priory Community School"
+  - "Worle Community School"
+  - "Winterstoke Hundred Academy"
+  - "Churchill Academy & Sixth Form"
+steps_heading: "What happens between your first call and the first English lesson"
+steps_lead: "Tutor profiles usually land the day after we speak, so even a Year 11 starting after the mocks has time to change how the writing questions go."
+steps:
+  - title: "Talk it through with us"
+    body: "Roughly half an hour on the phone with Harry or Joe. We'll ask about the latest English mock, the parts your child dreads, and the Literature texts they're studying, so the tutor can start with the right book."
+  - title: "Meet the shortlist"
+    body: "Within a day you'll get profiles for two or three English tutors who know AQA's papers well. Your child spends 15 minutes on a free video call with your favourite, and you decide from there."
+  - title: "Lessons each week"
+    body: "An hour a week on Lessonspace, writing, crossing out and rewriting on a whiteboard you can both see, with every lesson saved to look back on. Lessons cost from £37 an hour, there's no contract, and you can change tutor whenever you like."
+faqs:
+  - q: "Does the GCSE English grade matter for an apprenticeship around Weston-super-Mare?"
+    a: "Usually, yes, as much as Maths does. Most apprenticeships put English and Maths in their entry requirements. Around Weston, one of the bigger routes is through University Hospitals Bristol and Weston, which runs Weston General and trains apprentices in partnership with Weston College and University Centre Weston. Each scheme publishes its own grades, so look them up early in Year 11, and the tutor can then aim at the right one."
+  - q: "Why does my child do fine in English lessons but lose marks in the exam?"
+    a: "Very often it's planning, or the lack of it. In class there's time to think and talk an idea through; in the exam there are 45 minutes for the writing task, and the first five should go on a plan. Plenty of teenagers have never been shown how to plan quickly, so they start writing and hope. A tutor teaches a short plan your child can use every time, then practises it until it's automatic."
+  - q: "My daughter has dyslexia, and English is the subject she finds hardest. What can a tutor do?"
+    a: "Quite a lot. Tell us on the call how dyslexia affects her reading and writing, and whether she has access arrangements such as extra time, and we'll suggest tutors who've worked with dyslexic teenagers. Lessons can lean on short, structured plans, colour-coded quotations and reading aloud. The whiteboard is visual, and every lesson is recorded, so nothing has to be copied down in a rush."
+  - q: "My son says English is pointless and he doesn't want a tutor. What then?"
+    a: "That's a really common starting point, especially with English. He can meet the tutor first on a short video call, which is free and commits you to nothing, and lots of teenagers soften once they see it's one person looking at their own work, not another lesson. If he still hates it after a couple of lessons, you stop. Nothing is owed beyond the lessons he's had."
+reviews:
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|Hi Emir,\n\nAll the English exams have now finished 😊 My son came out after each one saying they were okay 😊👍 Fingers crossed he passes.\n\nThank you again for supporting him, keeping him calm, focused and motivated throughout. We really appreciate everything you’ve done. it’s definitely been a challenging few months.\n\nAs you know, my son is autistic and has ADHD, and he struggles to revise independently. During sessions, you got him answering past paper questions, discussing the answers together, setting work between sessions, and marking it together in class, which really helped him.\n\nI would highly recommend your services to others.\n\nWishing you a lovely summer, and I’ll update you with the results in August 🤞\n\nSimone"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G04, A07, E03, C07
+---

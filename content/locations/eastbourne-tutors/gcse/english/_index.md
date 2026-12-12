@@ -1,0 +1,56 @@
+---
+title: "Eastbourne GCSE English Tutors | The Degree Gap"
+nav_title: "English"
+description: "Half the English Language marks are for writing. Online GCSE English tutoring for Eastbourne students, Language and Literature, by board. From £37 an hour."
+layout: "level-subject"
+location: "Eastbourne"
+level: "GCSE"
+subject: "English"
+hero_h1: "GCSE English Tutors for Eastbourne Students"
+hero_lead: "Your child spends most of the paper on the reading questions and has ten minutes left for the writing, even though writing carries half the English Language marks. We find GCSE English tutors for Eastbourne students who give the writing the practice it needs."
+angle_eyebrow: "HALF THE MARKS ARE WRITING"
+angle_heading: "Why the Writing Questions Decide GCSE English Language for Eastbourne Students"
+angle_body_1: "Willingdon and The Eastbourne Academy both teach AQA English, where the last question on each Language paper is a piece of writing worth 40 marks, as much as all the reading questions put together. Plenty of teenagers treat it as an afterthought. They spend too long on the reading, then rush a story or an article with no plan, few paragraphs and the same sentence shape over and over. Sixteen of those 40 marks are for accuracy alone: spelling, punctuation and varied sentences. Literature brings its own pressure, with closed-book exams on texts like An Inspector Calls and A Christmas Carol, which Willingdon studies alongside Romeo and Juliet."
+angle_body_2: "So the tutor protects the writing time. Your child learns to plan in five minutes, try three openings and keep the best, and vary sentences on purpose, with each attempt marked against the board's criteria on a shared whiteboard. For Literature they build a short list of quotations that work across several questions. The grade matters beyond English: at East Sussex College's Eastbourne campus, A-Level History, Law and English Literature each ask for a 5 in English Language, and three A-Levels need a 5 in English Language or Maths."
+angle_image: "/images/handwriting-study-notes-with-highlighters.jpg"
+angle_image_alt: "A plan for a GCSE English Language writing task, with paragraphs numbered in the margin"
+angle_stat_from: "5"
+angle_stat_to: "6/7"
+angle_stat_detail: "Omo's son was in Year 10 and “completely disengaged from the subject”, and the review goes on: “he has improved from a grade 5 to a 6/7.” From Google, where Omo is listed as Parent of GCSE Student."
+schools:
+  - "Willingdon Community School"
+  - "The Eastbourne Academy"
+  - "Ratton School"
+  - "The Cavendish School"
+  - "St Catherine's College"
+  - "The Turing School"
+  - "Gildredge House"
+steps_heading: "What happens after you get in touch about English"
+steps_lead: "Tell us the set texts if you know them, and send a marked essay if there's one to hand. Profiles usually come the next day."
+steps:
+  - title: "Share your goals"
+    body: "A free conversation with Harry or Joe, normally about half an hour. Expect questions about the board, the set texts and whether Language or Literature is the bigger worry, since each needs different work."
+  - title: "Meet your match"
+    body: "By the following day you'll have a shortlist of English tutors, two or three of them, all good at marking writing. Your child has a free quarter-hour video chat with your favourite before anything's booked."
+  - title: "Start the lessons"
+    body: "Once a week on Lessonspace, paragraphs get drafted and marked up on one shared screen, and the recording stays available afterwards. Prices begin at £37 an hour, nothing is signed, and the tutor can be changed if the fit's wrong."
+faqs:
+  - q: "Which courses at East Sussex College in Eastbourne need a good English grade?"
+    a: "More than you'd guess. A-Level History, Law and English Literature each ask for a 5 in English Language at the Eastbourne campus, and Psychology, Sociology, Geography and English Language A-Level ask for at least a 4. For three A-Levels overall, the college wants five GCSEs at 4 or above with a 5 in English Language or Maths. The lists change, so check them again in Year 10."
+  - q: "What are examiners looking for in the GCSE English writing task?"
+    a: "Control more than length. On AQA, the board Willingdon and The Eastbourne Academy use, 24 of the 40 marks go on content and organisation, and 16 on technical accuracy: spelling, punctuation and sentence variety. So a shorter piece that's planned, paragraphed and checked usually beats two rushed pages. A tutor works on that with short timed tasks, marked straight away."
+  - q: "Who would mark my child's English work?"
+    a: "Someone who has tutored for two years or more and got through an interview with one of us, Harry or Joe. Roughly 3% of applicants are accepted. For English we care most about feedback: can they read a paragraph and tell your child, in plain words, the one change that would lift it? We'll pick someone who knows your child's board and texts."
+  - q: "My son says he hates English. Won't tutoring make it worse?"
+    a: "Usually the opposite happens. A lot of the dislike comes from feeling stuck, and one person going at your child's pace takes much of that away. Before anything is booked, he gets a short free video chat with the tutor to see what they're like. If, after two or three lessons, he's still dead set against it, you can call it a day, and you only ever pay for lessons that have happened."
+reviews:
+  - "Omo|Parent of GCSE Student|My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7.\n\nI honestly can’t believe I’m saying this, but he now looks forward to his lessons. Through one-to-one tutoring, he has learned effective strategies that help him approach English in a way that actually resonates with his mathematical mindset.\n\nThank you to Degree Gap Tutoring!"
+  - "Simone|Parent of GCSE Student|My son has just passed his English GCSE with a Grade 5 — he only needed a Grade 4, so we are absolutely over the moon and incredibly proud! 🎉👏 With all of my son SEN needs and the challenges he has faced throughout his education, there were times when we genuinely weren't sure he would get here. But today he has proved that anything is achievable with the right support, belief and determination. A huge thank you to Emir, Your encouragement and motivation has meant so much. We are so grateful for everything you have done. 🙏"
+  - "Jo|Parent of GCSE Student|We got in touch with The Degree Gap to help support our son to pass his English Language GCSE. Although we were close to the exam period when we started, his weekly tutor sessions made such a difference. He passed and has gained entrance to college without need for any re-sits. Thank you!"
+  - "Jessica|Student|I highly recommend Harry – he was excellent in helping me with both Maths and English for my GCSEs. Thanks to his support, I passed both subjects with great results, which gave me the foundation and confidence to go on to succeed in my A-levels and complete my degree!!"
+  - "Chris|Parent of GCSE Student|Very good tutoring for my daughter and good communication with parents.\n\nUPDATE: My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects. Considering she missed a large chunk of the last 3 years at school due to a social anxiety illness, this is an amazing achievement for her."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A06, E02, C07
+---

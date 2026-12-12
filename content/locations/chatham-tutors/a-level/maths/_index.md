@@ -1,0 +1,55 @@
+---
+title: "Chatham A-Level Maths Tuition | The Degree Gap"
+nav_title: "Maths"
+description: "Maths and Further Maths, four A-Levels and no slack? Online A-Level Maths tutoring for Chatham sixth formers, matched to the board. From £37 an hour."
+layout: "level-subject"
+location: "Chatham"
+level: "A-Level"
+subject: "Maths"
+hero_h1: "A-Level Maths Tutors for Chatham Students"
+hero_lead: "Taking A-Level Maths, and perhaps Further Maths as a fourth subject, means a heavy timetable and very little slack when one topic doesn't land. Our A-Level Maths tutors for Chatham students help your child catch up before the next topic builds on it."
+angle_eyebrow: "MATHS, AND MAYBE FURTHER MATHS"
+angle_heading: "How A-Level Maths Tutoring Helps Chatham Sixth Formers Carrying Four Subjects"
+angle_body_1: "At Fort Pitt, Further Maths can only be taken as a fourth A-Level, and it needs an 8 in GCSE Maths, against a 7 for Maths alone. Holcombe asks for the same two grades. So the teenagers doing both are able, and busy. The pressure points are predictable: proof and algebraic fractions early in Year 12, then integration techniques, parametric equations and trigonometry in Year 13, and statistics questions on the large data set. Mechanics catches out anyone who learnt the formulas without the diagrams."
+angle_body_2: "The tutor doesn't reteach the course. The first lesson finds the one or two methods costing marks across several topics, often algebraic manipulation or picking the wrong integration technique, and fixes those. Then it's exam-style questions where your child decides the method themselves. For Chatham teenagers thinking about engineering, the University of Greenwich teaches it at Chatham Maritime, with labs for CNC machining and 3D printing."
+angle_image: "/images/maths-equations-close-up.jpg"
+angle_image_alt: "Integration working for A-Level Maths on squared paper"
+angle_stat_from: "E"
+angle_stat_to: "B"
+angle_stat_detail: "Keira's Google review, left as an A-Level Student: “Has definitely helped me increase my grades from an E to a B”"
+schools:
+  - "Fort Pitt Grammar School"
+  - "Holcombe Grammar School"
+  - "Chatham Grammar"
+  - "St John Fisher Catholic Comprehensive School"
+  - "Brompton Academy"
+  - "Waterfront UTC"
+steps_heading: "Starting A-Level Maths tutoring for your child"
+steps_lead: "If Further Maths is in the mix, tell us on the call. Expect profiles within 24 hours."
+steps:
+  - title: "Your free call"
+    body: "About 30 minutes with Harry or Joe. We'll ask about the board, Further Maths, and which of pure, statistics or mechanics is causing trouble right now."
+  - title: "Two or three Maths tutors"
+    body: "Profiles within a day, all teaching your child's specification, and with Further Maths experience if it's needed. Then a free 15-minute video call with your choice."
+  - title: "Lessons around the timetable"
+    body: "An hour a week on Lessonspace, fitted around four subjects' worth of homework, with every lesson recorded. From £37 an hour, no contract."
+faqs:
+  - q: "Can my child take Further Maths at a Chatham sixth form?"
+    a: "Usually, if their GCSE Maths is strong enough. Fort Pitt and Holcombe both currently ask for an 8 in GCSE Maths for Further Maths, and at Fort Pitt it has to be a fourth A-Level alongside Maths. Check each sixth form's prospectus for the year your child applies, since requirements change."
+  - q: "Does my child need a Maths tutor, or would more practice do?"
+    a: "Start with the working on a recent test. Neat working that loses marks at the end of long questions usually means exam technique, which a tutor can fix fairly quickly. Blank spaces or lots of crossing out on multi-step questions mean a method isn't secure. If your child is scoring well throughout, more practice papers may be all they need, and we'll say so."
+  - q: "Do you have tutors for Further Maths?"
+    a: "Yes. Further Maths has optional papers, and schools choose different ones, so we ask which your child is taking and match on that. Every tutor has at least two years of tutoring experience and an interview with Harry or Joe, and some have taken Further Maths to degree level."
+  - q: "Can we pause Maths lessons around exams or the holidays?"
+    a: "Yes. Nothing is signed, so a day or two's notice is enough to pause, and you can start again whenever suits. Lessons start from £37 an hour and you only pay for the ones that happen."
+reviews:
+  - "Keira|A-Level Student|Has definitely helped me increase my grades from an E to a B!!"
+  - "John|Parent of A-Level Student|Freddie really enjoyed his time with The Degree Gap. He got help with his three A levels (maths, computer science and business) and managed to get his number one choice attending Liverpool Uni to study a masters in Maths. The tutors were organised, supportive and spent time understanding where the knowledge gaps where to ensure best chance of success in exams! Highly recommended"
+  - "Abby|Parent of A-Level Student|Harry has tutored my son in both maths and economics A-levels and has been fantastic. Harry has been professional, approachable and engaging, he has explained things clearly and has fully supported my son through the last 2 years. We are absolutely delighted with the results. Thank you!"
+  - "Leo|A-Level Student|The Degree Gap tutored me throughout my A level journey and helped boost my grades to the highest grades. The flexibility of timing was the most helpful thing. My tutor, Harry, found time whenever I needed him to help me on any topic. This involved question run through, marking of questions and general support throughout my 2 years of studying. Overall, the degree gap gave me excellent tutoring over a flexible time period."
+  - "Dan|A-Level Student|Really helped me get through my A-levels and made a massive difference when helping me get into my first choice of university."
+sitemap:
+  priority: 0.7
+  changefreq: monthly
+# FAQ picks: G01, A10, E02, C09
+---
