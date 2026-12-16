@@ -333,7 +333,7 @@
       facts: [
         ['What a school sees', 'A form with nothing about tutoring on it. The easiest version for a school to share.'],
         ['What a parent is asked', 'One question after they\'ve signed up, next to the replay: not right now, maybe in the future, or yes, we\'re looking now.'],
-        ['What Joe gets', 'Looking now (with a subject and a mobile), maybe in the future (and when), or not right now, from every parent who answers.'],
+        ['What Joe gets', 'Looking now, maybe in the future (and when) or not right now, from every parent who answers, plus a mobile from the top of the form if they gave one.'],
         ['Who Joe rings', 'Only parents who say they\'re looking now. They asked.'],
         ['Future tutoring', 'Yes. Each "maybe in the future" parent gets one email at the time they chose.'],
         ['The catch', 'Some parents will watch and never answer. They get the same question in the replay email as three links, one click each.', true],
@@ -356,8 +356,8 @@
       promise: 'We only get in touch about tutoring if a parent ticks the box asking us to.',
       facts: [
         ['What a school sees', 'One clearly worded, optional tick-box. Honest, and calm enough not to look like an advert.'],
-        ['What a parent is asked', 'To tick if they\'d like to be contacted about 1-1 tutoring. If they tick, when would suit them, and the subject if they like.'],
-        ['What Joe gets', 'Who wants to be contacted, when, and often the subject. It\'s also the clearest consent to be contacted.'],
+        ['What a parent is asked', 'To tick if they\'d like to be contacted about 1-1 tutoring, and if they tick, when would suit them.'],
+        ['What Joe gets', 'Who wants to be contacted and when, plus a mobile from the top of the form if they gave one. It\'s also the clearest consent to be contacted.'],
         ['Who Joe rings', 'Parents who chose "As soon as possible". Everyone else gets an email from Joe at the time they picked.'],
         ['Future tutoring', 'Yes, through "When would suit you?"'],
         ['The catch', 'Parents who don\'t tick aren\'t asked anything else, so a few "maybe one day" parents go unrecorded.', true],
@@ -401,8 +401,6 @@
     ['A tutoring-led page: "Free masterclass and a free call with Joe".'],
   ];
 
-  var SUBJECTS = ['Maths', 'English Language', 'English Literature', 'Combined Science', 'Biology', 'Chemistry', 'Physics', 'History', 'Geography', 'French', 'Spanish', 'Computer Science', 'Religious Studies', 'Business', 'Another subject'];
-  var subjectOptions = function (blank) { return '<option value="" selected' + (blank === 'Please choose' ? ' disabled' : '') + '>' + blank + '</option>' + SUBJECTS.map(function (s) { return '<option>' + s + '</option>'; }).join(''); };
   var WHEN_FUTURE = [['mocks', 'After the mocks'], ['exams', 'Closer to the exams'], ['nextyear', 'Next school year'], ['unsure', 'Not sure yet']];
   var WHEN_TICK = [['asap', 'As soon as possible'], ['mocks', 'After the mocks'], ['exams', 'Closer to the exams'], ['nextyear', 'Next school year']];
   var LATER = { mocks: 'after the mocks', exams: 'closer to the exams', nextyear: 'at the start of the new school year', unsure: 'in the new year' };
@@ -410,10 +408,12 @@
   var state = { v: 1, step: 'form', a: {}, asked: false, booked: null, day: null, time: null };
 
   // ── Pieces of the form ──
-  function basics() {
+  // Name, email and mobile up front (Harry, 16 Dec 2026), then the year group. The mobile stays optional.
+  function basics(v) {
     return '' +
       '<div class="field"><label class="label" for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" data-req="text"><p class="err" data-err="name" hidden>Please add your name.</p></div>' +
       '<div class="field"><label class="label" for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" data-req="email"><p class="hint">Please use your own email, not your child\'s school one.</p><p class="err" data-err="email" hidden>That email doesn\'t look right.</p></div>' +
+      '<div class="field"><label class="label" for="f-mob">Your mobile <span>(optional)</span></label><input id="f-mob" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="07XXX XXX XXX" data-req="mobile-optional"><p class="hint">' + (v >= 3 ? 'We\'ll only ring you if you tick the box below.' : 'We\'ll only ring you if you ask us to.') + '</p><p class="err" data-err="mobile" hidden>That number doesn\'t look right. Leave it blank if you\'d rather.</p></div>' +
       '<div class="field"><label class="label" for="f-year">Your child\'s year group</label><select id="f-year" name="year" data-req="select"><option value="" selected disabled>Please choose</option><option>Year 9</option><option>Year 10</option><option>Year 11</option><option>Year 11 resit</option><option value="Other">Other, or not sure</option></select><p class="err" data-err="year" hidden>Please choose a year group.</p></div>';
   }
   function chips(name, list) {
@@ -425,31 +425,24 @@
         [['no', 'Not right now'], ['future', 'Maybe in the future'], ['now', 'Yes, we\'re looking now']].map(function (o) { return '<label class="opt"><input type="radio" name="tutoring" value="' + o[0] + '"><span class="opt__dot" aria-hidden="true"></span><span class="opt__t">' + o[1] + '</span></label>'; }).join('') +
       '</div><p class="hint">There\'s no wrong answer. It just tells us whether to get in touch, and when.</p><p class="err" data-err="tutoring" hidden>Pick one. Not right now is fine.</p></fieldset>' +
       '<div class="branch" data-show="tutoring=future" hidden><p class="branch__lead"><b>We won\'t call.</b> We\'ll send one email around the time you choose, to see how things are going.</p>' +
-        '<fieldset data-req="radio" data-name="when"><legend>When might it help?</legend>' + chips('when', WHEN_FUTURE) + '<p class="err" data-err="when" hidden>Pick one, or Not sure yet.</p></fieldset>' +
-        '<div class="field"><label class="label" for="f-sf">Which subject? <span>(optional)</span></label><select id="f-sf" name="subject">' + subjectOptions('Not sure yet') + '</select></div></div>' +
-      '<div class="branch" data-show="tutoring=now" hidden><p class="branch__lead"><b>Joe will ring you within a working day</b> to talk it through and suggest a tutor for your child\'s subject and exam board.</p>' +
-        '<div class="field"><label class="label" for="f-sn">Which subject?</label><select id="f-sn" name="subject" data-req="select">' + subjectOptions('Please choose') + '</select><p class="hint">Just the main one. Joe can talk about others on the call.</p><p class="err" data-err="subject" hidden>Please choose a subject.</p></div>' +
-        '<div class="field"><label class="label" for="f-mob">Your mobile</label><input id="f-mob" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="07XXX XXX XXX" data-req="mobile"><p class="err" data-err="mobile" hidden>Please add a UK mobile number.</p></div>' +
+        '<fieldset data-req="radio" data-name="when"><legend>When might it help?</legend>' + chips('when', WHEN_FUTURE) + '<p class="err" data-err="when" hidden>Pick one, or Not sure yet.</p></fieldset></div>' +
+      '<div class="branch" data-show="tutoring=now" hidden><p class="branch__lead"><b>Joe will be in touch within a working day</b> to talk it through and suggest a tutor for your child\'s subject and exam board.</p>' +
         '<p class="note">Lessons are one-to-one and online, from £37 an hour, with no contract.</p></div>';
-  }
-  function mobileOptional(hint) {
-    return '<div class="field"><label class="label" for="f-mob">Your mobile <span>(optional)</span></label><input id="f-mob" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="07XXX XXX XXX" data-req="mobile-optional"><p class="hint">' + hint + '</p><p class="err" data-err="mobile" hidden>That number doesn\'t look right. Leave it blank if you\'d rather.</p></div>';
   }
   function tickBox(kind, words, hint, more, tag) {
     return '<div class="tick tick--' + kind + '">' + (tag ? '<p class="tick__tag">' + tag + '</p>' : '') +
       '<label class="tick__row"><input type="checkbox" name="tick" value="yes"><span class="tick__label">' + words + '</span></label>' +
       (hint ? '<p class="tick__hint">' + hint + '</p>' : '') +
-      '<div class="tick__more" data-show="tick=yes" hidden>' + more + '</div></div>';
+      (more ? '<div class="tick__more" data-show="tick=yes" hidden>' + more + '</div>' : '') + '</div>';
   }
   function formFor(v) {
     var extra = '';
     if (v === 2) extra = threeWay();
-    if (v === 3) extra = tickBox('calm', YOUR_WORDS, '', '<fieldset data-req="radio" data-name="when"><legend>When would suit you?</legend>' + chips('when', WHEN_TICK) + '<p class="err" data-err="when" hidden>Pick one.</p></fieldset>' +
-      '<div class="field"><label class="label" for="f-sf">Which subject? <span>(optional)</span></label><select id="f-sf" name="subject">' + subjectOptions('Not sure yet') + '</select></div>' + mobileOptional('If you\'d rather Joe rang than emailed.'));
-    if (v === 4) extra = tickBox('bright', YOUR_WORDS, TODAY_HINT, mobileOptional('If you\'d rather Joe rang than emailed.'), '1-1 tutoring');
-    if (v === 5) extra = tickBox('bright', TODAY_WORDS + ' <span>Optional.</span>', TODAY_HINT, mobileOptional('So Joe can ring you.'), '1-1 tutoring');
+    if (v === 3) extra = tickBox('calm', YOUR_WORDS, '', '<fieldset data-req="radio" data-name="when"><legend>When would suit you?</legend>' + chips('when', WHEN_TICK) + '<p class="err" data-err="when" hidden>Pick one.</p></fieldset>');
+    if (v === 4) extra = tickBox('bright', YOUR_WORDS, TODAY_HINT, '', '1-1 tutoring');
+    if (v === 5) extra = tickBox('bright', TODAY_WORDS + ' <span>Optional.</span>', TODAY_HINT, '', '1-1 tutoring');
     return '<div class="card__head"><p class="card__t">Watch the free replay</p><p class="card__s">One form per family. It takes about a minute.</p></div>' +
-      '<form class="card__body" id="form" novalidate>' + basics() + extra +
+      '<form class="card__body" id="form" novalidate>' + basics(v) + extra +
       '<button type="submit" class="btn">Send me the replay</button>' +
       '<p class="fine">By signing up, you confirm you are 18 or over and agree to our <a href="/study/webinar-terms/" target="_blank" rel="noopener">terms and conditions</a> and to receive our emails, including our weekly newsletter. Unsubscribe any time.</p></form>';
   }
@@ -523,7 +516,7 @@
     var rest = '';
     if (v === 1) rest = state.asked ? afterAnswer(state.ask) : '<form class="ask" id="askform" novalidate><p class="ask__t">One quick question, if that\'s OK</p>' + threeWay() + '<button type="submit" class="btn btn--ghost">Save my answer</button></form>';
     if (v === 2) rest = afterAnswer(a);
-    if (v === 3) rest = !a.tick ? quiet() : a.when === 'asap' ? callBox(a) : '<div class="box"><p>Thanks for ticking the box. Joe will email you ' + LATER[a.when] + ' about 1-1 tutoring, as you asked.</p></div>';
+    if (v === 3) rest = !a.tick ? quiet() : a.when === 'asap' ? callBox(a) : '<div class="box"><p>Thanks for ticking the box. Joe will be in touch ' + LATER[a.when] + ' about 1-1 tutoring, as you asked.</p></div>';
     if (v === 4 || v === 5) rest = a.tick ? callBox(a) : quiet();
     return '<div class="card__body">' + top + rest + '<div id="diary-slot"></div></div>';
   }
@@ -596,7 +589,7 @@
     e.preventDefault();
     var f = e.target, bad = checkAll(f, false);
     if (bad.length) { bad[0].focus(); return; }
-    if (f.id === 'askform') { state.ask = Object.assign({ name: state.a.name, email: state.a.email }, read(f)); state.asked = true; draw(); return; }
+    if (f.id === 'askform') { state.ask = Object.assign({ name: state.a.name, email: state.a.email, mobile: state.a.mobile }, read(f)); state.asked = true; draw(); return; }
     state.a = read(f); state.step = 'done'; draw(true);
     card.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
@@ -614,7 +607,7 @@
     pick('tutoring', 'future'); pick('tick', 'yes');
     syncShow(f);
     pick('when', 'mocks');
-    set('#f-sf', 'Maths'); set('#f-mob', '07700 900123');
+    set('#f-mob', '07700 900123');
     syncShow(f); checkAll(f, true);
     f.querySelector('.btn').focus();
   });
