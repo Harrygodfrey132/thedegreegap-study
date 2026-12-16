@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Masterclass replay: five versions (preview)</title>
+<link rel="icon" type="image/svg+xml" href="/study/images/favicon.svg?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="/study/images/favicon-32.png?v=2">
+<!-- A preview for Harry and Joe, not a public page: noindex, not linked from the site, not in the sitemap.
+     The forms on it don't send anything. Five versions of the replay sign-up for the GCSE Revision
+     Masterclass, from least to most direct about tutoring, to choose one before it's built for real. -->
+<style>
+  @font-face { font-family: 'Poppins'; font-weight: 400; font-display: swap; src: url('/study/fonts/poppins/poppins-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 600; font-display: swap; src: url('/study/fonts/poppins/poppins-latin-600-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 700; font-display: swap; src: url('/study/fonts/poppins/poppins-latin-700-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 800; font-display: swap; src: url('/study/fonts/poppins/poppins-latin-800-normal.woff2') format('woff2'); }
+  :root {
+    --burgundy: #800020; --burgundy-dark: #5A001F; --tint: #fdf3f5; --tint-line: #e9c3cc;
+    --cream: #fbf7ef; --ink: #1f1b18; --muted: #5f5a54; --line: #ece4d4;
+    --green: #1e6b45; --green-bg: #e8f4ec; --amber: #8a5a00; --amber-bg: #fbf0d9;
+    --bright: #fff3bf; --bright-line: #e3a900;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; line-height: 1.55; }
+  img { max-width: 100%; display: block; }
+  button, input, select { font: inherit; color: inherit; }
+  a { color: var(--burgundy); }
+  :focus-visible { outline: 3px solid rgba(128,0,32,.35); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+
+  /* Preview bar and switcher (not part of the real page) */
+  .pv { position: sticky; top: 0; z-index: 30; background: var(--amber-bg); border-bottom: 1px solid #ecd9ae; }
+  .pv__in { max-width: 1120px; margin: 0 auto; padding: 8px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+  .pv__label { font-size: .78rem; color: #5b4300; margin-right: auto; }
+  .pv__label b { color: #3d2d00; }
+  .pv__tabs { display: flex; gap: 6px; }
+  .pv__tab { min-width: 40px; min-height: 40px; padding: 0 10px; border: 1.5px solid #d9bf85; border-radius: 999px; background: #fff; font-weight: 700; font-size: .88rem; cursor: pointer; color: #5b4300; }
+  .pv__tab[aria-pressed="true"] { background: var(--burgundy); border-color: var(--burgundy); color: #fff; }
+  .pv__tab .star { color: #e3a900; }
+  .pv__tab[aria-pressed="true"] .star { color: #ffd34d; }
+  .pv__nav { display: flex; gap: 6px; }
+  .pv__nav button { min-height: 40px; padding: 0 12px; border: 1px solid #d9bf85; border-radius: 8px; background: #fff; font-weight: 700; font-size: .8rem; cursor: pointer; color: #5b4300; }
+  .pv__nav button[disabled] { opacity: .4; cursor: default; }
+  .pv__ctrl { display: flex; align-items: center; gap: 10px; }
+  @media (max-width: 600px) {
+    .pv__in { padding: 6px 12px 8px; gap: 4px 10px; }
+    .pv__label { flex-basis: 100%; margin-right: 0; font-size: .72rem; }
+    .pv__ctrl { width: 100%; justify-content: space-between; }
+    .pv__tab { min-width: 38px; padding: 0 8px; }
+    .pv__nav button { min-width: 40px; padding: 0 10px; }
+    .pv__navtext { display: none; }
+  }
+  .strip { background: #fffaf0; border-bottom: 1px solid #f0e3c4; }
+  .strip__in { max-width: 1120px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+  .strip__t { margin: 0; font-size: 1.02rem; font-weight: 800; letter-spacing: -.01em; }
+  .strip__t .rec { display: inline-block; margin-left: 8px; font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #7a5300; background: var(--bright); border: 1px solid var(--bright-line); border-radius: 999px; padding: 2px 8px; vertical-align: 2px; }
+  .strip__d { margin: 0; font-size: .86rem; color: #5b4300; }
+  .pv-note { margin: 12px 0 0; padding: 10px 12px; border: 1.5px dashed #d9bf85; border-radius: 10px; background: #fffaf0; font-size: .78rem; line-height: 1.5; color: #5b4300; }
+  .pv-note b { display: block; font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; color: var(--amber); margin-bottom: 2px; }
+  .sample { display: block; margin: 12px auto 0; background: none; border: 0; font-size: .8rem; font-weight: 700; color: #8a5a00; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+  /* Site header */
+  .site-head { border-bottom: 1px solid var(--line); background: #fff; }
+  .site-head__in { max-width: 1120px; margin: 0 auto; padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; }
+  .site-head img { height: 40px; width: auto; }
+  .site-head__nav { display: none; gap: 22px; font-size: .88rem; font-weight: 600; }
+  @media (min-width: 860px) { .site-head__nav { display: flex; } }
+
+  /* Hero */
+  .hero { background: linear-gradient(180deg, var(--cream) 0%, #fff 100%); border-bottom: 1px solid var(--line); }
+  .hero__in { max-width: 1120px; margin: 0 auto; padding: 34px 16px 44px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  @media (min-width: 940px) { .hero__in { grid-template-columns: minmax(0, 1fr) 470px; gap: 52px; align-items: start; padding: 56px 24px 64px; } }
+  .eyebrow { font-size: .7rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--burgundy); margin: 0 0 12px; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; letter-spacing: -.03em; margin: 0 0 16px; font-weight: 800; }
+  .lead { font-size: 1.06rem; color: #3a3530; margin: 0 0 22px; max-width: 34em; }
+  .facts { list-style: none; margin: 0 0 24px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; max-width: 520px; }
+  .facts li { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: .84rem; color: var(--muted); }
+  .facts b { display: block; color: var(--ink); font-size: .92rem; }
+  .speaker { display: flex; align-items: center; gap: 14px; }
+  .speaker img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; box-shadow: 0 2px 10px rgba(35,23,17,.12); }
+  .speaker b { display: block; font-size: .95rem; }
+  .speaker span { font-size: .84rem; color: var(--muted); }
+
+  /* The card */
+  .card { background: #fff; border-radius: 14px; box-shadow: 0 18px 44px rgba(35,23,17,.13), 0 2px 8px rgba(35,23,17,.06); overflow: hidden; scroll-margin-top: 130px; }
+  .card__head { padding: 18px 22px 15px; background: var(--cream); border-bottom: 1px solid var(--line); text-align: center; }
+  .card__t { margin: 0 0 2px; font-size: 1.16rem; font-weight: 700; letter-spacing: -.02em; }
+  .card__s { margin: 0; font-size: .84rem; color: var(--muted); }
+  .card__body { padding: 20px 22px 22px; }
+  fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+  legend, .label { display: block; font-size: .84rem; font-weight: 700; color: #171717; margin: 0 0 8px; padding: 0; }
+  .label span { color: var(--muted); font-weight: 500; }
+  .field { margin-bottom: 16px; }
+  .field input, .field select { width: 100%; min-height: 48px; padding: 11px 14px; border: 1.5px solid #ddd3c2; border-radius: 10px; background: #fff; font-size: 1rem; }
+  .field select { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235f5a54' stroke-width='2'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 38px; }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--burgundy); box-shadow: 0 0 0 4px rgba(128,0,32,.10); }
+  [aria-invalid="true"] { border-color: #b3261e !important; }
+  .hint { margin: 6px 0 0; font-size: .79rem; color: var(--muted); line-height: 1.5; }
+  .err { margin: 6px 0 0; font-size: .8rem; color: #b3261e; font-weight: 600; }
+
+  .choice { display: grid; gap: 8px; }
+  .opt { position: relative; display: flex; gap: 12px; align-items: center; min-height: 50px; padding: 10px 14px 10px 12px; border: 1.5px solid #ddd3c2; border-radius: 12px; background: #fff; cursor: pointer; }
+  .opt input { position: absolute; opacity: 0; pointer-events: none; }
+  .opt__dot { flex: 0 0 auto; width: 22px; height: 22px; border: 2px solid #b9ab95; border-radius: 50%; display: grid; place-items: center; background: #fff; }
+  .opt__dot::after { content: ""; width: 10px; height: 10px; border-radius: 50%; }
+  .opt__t { font-weight: 600; font-size: .95rem; line-height: 1.3; }
+  .opt:has(input:checked) { border-color: var(--burgundy); background: var(--tint); }
+  .opt:has(input:checked) .opt__dot { border-color: var(--burgundy); }
+  .opt:has(input:checked) .opt__dot::after { background: var(--burgundy); }
+  .opt:has(input:focus-visible) { outline: 3px solid rgba(128,0,32,.35); outline-offset: 2px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { position: relative; }
+  .chip input { position: absolute; opacity: 0; pointer-events: none; }
+  .chip span { display: inline-flex; align-items: center; min-height: 42px; padding: 8px 14px; border: 1.5px solid #ddd3c2; border-radius: 999px; font-size: .86rem; font-weight: 600; cursor: pointer; background: #fff; }
+  .chip input:checked + span { border-color: var(--burgundy); background: var(--tint); color: var(--burgundy); }
+  .chip input:focus-visible + span { outline: 3px solid rgba(128,0,32,.35); outline-offset: 2px; }
+  .branch { margin: -4px 0 18px; padding: 16px 14px 2px; border-radius: 12px; background: #fcfaf6; border: 1px solid var(--line); }
+  .branch__lead { margin: 0 0 14px; font-size: .84rem; color: #3a3530; }
+  .branch__lead b { color: var(--ink); }
+  .note { margin: -4px 0 14px; font-size: .8rem; color: var(--muted); }
+
+  /* Tick-boxes: calm (version 3) and bright (versions 4 and 5) */
+  .tick { margin: 0 0 18px; border-radius: 12px; }
+  .tick__row { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+  .tick__row input { flex: 0 0 auto; width: 24px; height: 24px; margin: 1px 0 0; accent-color: var(--burgundy); cursor: pointer; }
+  .tick__label { font-size: .92rem; line-height: 1.45; }
+  .tick__label span { color: var(--muted); font-weight: 500; }
+  .tick__hint { margin: 8px 0 0 36px; font-size: .79rem; color: var(--muted); line-height: 1.5; }
+  .tick__more { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid rgba(0,0,0,.08); }
+  .tick__more .field:last-child, .tick__more fieldset:last-child { margin-bottom: 4px; }
+  .tick--calm { padding: 14px; background: var(--tint); border: 1.5px solid var(--tint-line); }
+  .tick--calm .tick__label { font-weight: 600; }
+  .tick--bright { padding: 16px; background: var(--bright); border: 2.5px solid var(--bright-line); box-shadow: 0 4px 14px rgba(227,169,0,.22); }
+  .tick--bright .tick__label { font-weight: 700; font-size: .98rem; }
+  .tick--bright .tick__hint { color: #5b4300; }
+  .tick--bright input[type="checkbox"] { width: 26px; height: 26px; accent-color: #b07d00; }
+  .tick__tag { display: inline-block; margin: 0 0 8px; font-size: .66rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #7a5300; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 52px; padding: 12px 18px; border: 0; border-radius: 10px; background: var(--burgundy); color: #fff; font-weight: 700; font-size: 1rem; cursor: pointer; }
+  .btn:hover { background: var(--burgundy-dark); }
+  .btn[disabled] { background: #cdbfc2; cursor: not-allowed; }
+  .btn--ghost { background: #fff; color: var(--burgundy); border: 1.5px solid var(--tint-line); min-height: 46px; font-size: .92rem; }
+  .btn--ghost:hover { background: var(--tint); }
+  .fine { margin: 14px 0 0; font-size: .78rem; line-height: 1.5; color: var(--muted); text-align: center; }
+  .fine a { font-weight: 700; }
+  .linkbtn { background: none; border: 0; padding: 0; color: var(--burgundy); font-weight: 700; font-size: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+  /* Thank-you */
+  .done-ico { width: 52px; height: 52px; border-radius: 50%; background: var(--green-bg); color: var(--green); display: grid; place-items: center; margin: 0 0 12px; }
+  .steph { font-size: 1.32rem; line-height: 1.2; letter-spacing: -.02em; margin: 0 0 6px; font-weight: 700; }
+  .stepp { margin: 14px 0 0; color: #3a3530; font-size: .95rem; }
+  .video { aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; margin: 12px 0 8px; background: linear-gradient(135deg, #f6e9dc 0%, #f3dfe3 100%); border: 1px solid var(--line); display: grid; place-items: center; text-align: center; }
+  .video__play { width: 64px; height: 64px; border-radius: 50%; background: var(--burgundy); display: grid; place-items: center; box-shadow: 0 8px 22px rgba(128,0,32,.25); margin: 0 auto 10px; }
+  .video__t { font-weight: 700; font-size: .95rem; }
+  .video__s { font-size: .78rem; color: var(--muted); }
+  .box { margin-top: 16px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--cream); }
+  .box p { margin: 0 0 12px; font-size: .92rem; }
+  .box p:last-child { margin-bottom: 0; }
+  .ask { margin-top: 16px; padding: 16px 14px 14px; border: 1.5px solid var(--tint-line); border-radius: 12px; background: #fff; }
+  .ask__t { margin: 0 0 12px; font-weight: 700; font-size: .95rem; }
+  .booked { margin-top: 16px; padding: 14px; border-radius: 12px; background: var(--green-bg); color: #164d32; font-size: .92rem; }
+  .booked b { color: #0f3a25; }
+  .quiet { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: .86rem; color: var(--muted); }
+
+  /* Joe's diary (stands in for Cal.com) */
+  .cal { margin-top: 14px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+  .cal__head { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+  .cal__head img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+  .cal__head b { display: block; font-size: .9rem; }
+  .cal__head span { font-size: .78rem; color: var(--muted); }
+  .cal__days { display: flex; gap: 6px; padding: 12px; overflow-x: auto; background: #fcfbf8; border-bottom: 1px solid var(--line); }
+  .day { flex: 0 0 auto; min-width: 66px; min-height: 58px; padding: 6px 8px; border: 1.5px solid #ddd3c2; border-radius: 10px; background: #fff; cursor: pointer; text-align: center; line-height: 1.2; }
+  .day b { display: block; font-size: 1.05rem; }
+  .day span { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+  .day[aria-pressed="true"] { border-color: var(--burgundy); background: var(--tint); }
+  .slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; padding: 12px; }
+  .slot { min-height: 44px; border: 1.5px solid #ddd3c2; border-radius: 9px; background: #fff; font-weight: 600; font-size: .9rem; cursor: pointer; }
+  .slot[aria-pressed="true"] { border-color: var(--burgundy); background: var(--burgundy); color: #fff; }
+  .cal__foot { padding: 0 12px 12px; }
+
+  /* Below the hero */
+  .covers { max-width: 1120px; margin: 0 auto; padding: 46px 16px 30px; }
+  .covers h2, .schools h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -.02em; margin: 0 0 18px; }
+  .covers ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+  @media (min-width: 820px) { .covers ol { grid-template-columns: 1fr 1fr; gap: 16px 28px; } }
+  .covers li { padding: 14px 0 0; border-top: 1px solid var(--line); font-size: .93rem; color: #3a3530; }
+  .covers li b { color: var(--ink); }
+  .schools { max-width: 1120px; margin: 0 auto; padding: 10px 16px 56px; }
+  .schools__box { background: var(--cream); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+  .schools__box .eyebrow { margin-bottom: 8px; }
+  .schools__box h2 { font-size: 1.3rem; margin: 0 0 8px; }
+  .schools__box p { margin: 0; color: #3a3530; max-width: 46em; }
+
+  /* Notes and comparison: for Harry and Joe */
+  .notes { background: #f6f4f0; border-top: 2px dashed #cfc5b3; }
+  .notes__in { max-width: 1120px; margin: 0 auto; padding: 36px 16px 56px; }
+  .notes__tag { display: inline-block; font-size: .68rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); border: 1px solid #cfc5b3; border-radius: 999px; padding: 3px 10px; margin: 0 0 12px; }
+  .notes h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); letter-spacing: -.02em; margin: 0 0 16px; }
+  .notes h3 { font-size: 1.05rem; margin: 0 0 12px; }
+  .facts-list { margin: 0 0 34px; display: grid; gap: 10px; }
+  @media (min-width: 820px) { .facts-list { grid-template-columns: 1fr 1fr; } }
+  .facts-list div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .facts-list dt { font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 3px; }
+  .facts-list dd { margin: 0; font-size: .9rem; color: #3a3530; }
+  .facts-list .catch { border-color: #ecd9ae; background: #fffaf0; }
+  .tablewrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; margin: 0 0 30px; }
+  table.cmp { width: 100%; border-collapse: collapse; font-size: .86rem; min-width: 680px; }
+  .cmp th, .cmp td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #f1ece2; vertical-align: top; }
+  .cmp thead th { font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: #fcfbf8; }
+  .cmp tbody tr:last-child td, .cmp tbody tr:last-child th { border-bottom: 0; }
+  .cmp tr.is-rec { background: #fffaf0; }
+  .cmp .lvl { display: inline-block; font-weight: 700; padding: 2px 8px; border-radius: 999px; font-size: .78rem; }
+  .lvl--good { background: var(--green-bg); color: var(--green); }
+  .lvl--mid { background: var(--amber-bg); color: var(--amber); }
+  .lvl--bad { background: #f8e3e3; color: #9a2020; }
+  .ten { margin: 0 0 30px; padding: 0; list-style: none; display: grid; gap: 8px; counter-reset: ten; }
+  .ten li { counter-increment: ten; position: relative; padding: 10px 14px 10px 48px; background: #fff; border: 1px solid var(--line); border-radius: 10px; font-size: .9rem; color: #3a3530; }
+  .ten li::before { content: counter(ten); position: absolute; left: 14px; top: 10px; width: 24px; height: 24px; border-radius: 50%; background: var(--cream); border: 1px solid var(--line); display: grid; place-items: center; font-size: .76rem; font-weight: 700; color: var(--muted); }
+  .ten li.built { border-color: var(--tint-line); }
+  .ten .built-tag { display: inline-block; margin-left: 6px; font-size: .72rem; font-weight: 700; color: var(--burgundy); }
+  .rec-box { background: #fff; border: 2px solid var(--burgundy); border-radius: 12px; padding: 16px 18px; }
+  .rec-box p { margin: 0 0 10px; font-size: .92rem; color: #3a3530; }
+  .rec-box p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+
+<div class="pv">
+  <div class="pv__in">
+    <span class="pv__label"><b>Preview for Harry and Joe.</b> Not a public page, and the forms don't send anything.</span>
+    <div class="pv__ctrl">
+      <div class="pv__tabs" role="group" aria-label="Choose a version" id="tabs"></div>
+      <div class="pv__nav"><button type="button" id="prev" aria-label="Previous version">‹<span class="pv__navtext"> Back</span></button><button type="button" id="next" aria-label="Next version"><span class="pv__navtext">Next </span>›</button></div>
+    </div>
+  </div>
+</div>
+<div class="strip"><div class="strip__in"><p class="strip__t" id="strip-t"></p><p class="strip__d" id="strip-d"></p></div></div>
+
+<header class="site-head">
+  <div class="site-head__in">
+    <img src="/study/images/final-logo.svg" alt="The Degree Gap" width="153" height="40">
+    <nav class="site-head__nav" aria-label="Site"><span>Tutors</span><span>Webinars</span><span>Resources</span><span>About us</span></nav>
+  </div>
+</header>
+
+<main id="site">
+  <section class="hero">
+    <div class="hero__in">
+      <div>
+        <p class="eyebrow">Free replay · Year 10 and 11 families</p>
+        <h1>The GCSE Revision Masterclass</h1>
+        <p class="lead">Harry and Joe's 30-minute masterclass on mocks, revision at home and burnout, with the live Q&amp;A that followed. It ran on Tuesday 1 December, and you can watch it free whenever suits you.</p>
+        <ul class="facts">
+          <li><b>Free</b>The replay costs nothing</li>
+          <li><b>About an hour</b>The talk, then the Q&amp;A</li>
+          <li><b>For parents</b>Of Year 10 and 11</li>
+        </ul>
+        <div class="speaker">
+          <img src="/study/images/harry-and-joe-square.jpg" alt="Harry Godfrey and Joe Clark" width="64" height="64">
+          <div><b>Harry Godfrey and Joe Clark</b><span>Co-founders of The Degree Gap</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="card" id="card"></div>
+        <button type="button" class="sample" id="sample">Preview shortcut: fill in sample answers</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="covers" aria-labelledby="covers-h">
+    <h2 id="covers-h">What the masterclass covers</h2>
+    <ol>
+      <li><b>Use mocks as a starting point</b> so a disappointing paper turns into one or two clear goals, not a panic. One question after each mock does most of the work: what is one thing that worked, and one thing you will change next time?</li>
+      <li><b>Sort revision into red, amber and green</b> using your child's exam board specification (AQA, Edexcel or OCR), so the hours go on the topics that need them most.</li>
+      <li><b>See what good revision looks like at home</b> and why rereading, highlighting and summarising feel productive but rarely stick. We show the active methods that do: past papers, mark schemes, flashcards spaced across the week and short timed blocks with proper breaks.</li>
+      <li><b>Spot the early signs of burnout</b> and the simple things that protect focus: enough sleep, a phone-free zone while revising, a short to-do list each day and keeping hobbies going until at least Easter.</li>
+      <li><b>Support your child without adding pressure</b> by swapping "Have you done any revision?" for questions that get a real answer, and praising effort and strategy rather than cleverness.</li>
+    </ol>
+  </section>
+
+  <section class="schools" aria-labelledby="schools-h">
+    <div class="schools__box">
+      <p class="eyebrow">For schools</p>
+      <h2 id="schools-h">Sharing this with your families?</h2>
+      <p>Thank you. It's free for every family and there's nothing for the school to organise. <span id="schools-promise"></span></p>
+    </div>
+  </section>
+</main>
+
+<section class="notes" aria-labelledby="notes-h">
+  <div class="notes__in">
+    <p class="notes__tag">For Harry and Joe · not on the real page</p>
+    <h2 id="notes-h">How this version works</h2>
+    <dl class="facts-list" id="facts"></dl>
+
+    <h2>How the five compare</h2>
+    <div class="tablewrap">
+      <table class="cmp">
+        <thead><tr><th scope="col">Version</th><th scope="col">Looks commercial to a school</th><th scope="col">Clear to parents</th><th scope="col">Quality of the yeses</th><th scope="col">Captures future tutoring</th></tr></thead>
+        <tbody id="cmp"></tbody>
+      </table>
+    </div>
+
+    <h3>The ten options I weighed, least to most direct</h3>
+    <ol class="ten" id="ten"></ol>
+
+    <h3>My pick</h3>
+    <div class="rec-box">
+      <p><b>Version 3.</b> It uses your wording, so it's honest and it's clear consent to be contacted. The calm box means parents can't miss it, without the page looking like an advert to a school.</p>
+      <p>Asking "When would suit you?" only after someone ticks is what keeps the quality up. Joe rings the "As soon as possible" parents, and everyone else becomes the future list, with a time to get back in touch.</p>
+      <p>If schools sharing it matters most, version 1 keeps the page a school sees completely free of tutoring and asks after sign-up instead. Versions 4 and 5 will get the most ticks, but a tick on its own doesn't tell Joe who wants a tutor now, which is the problem you had last time.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var card = $('card');
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var first = function (n) { return (n || '').split(/\s+/)[0]; };
+
+  var YOUR_WORDS = 'Please tick this box if you would like to be contacted about 1-1 online tutoring sessions from The Degree Gap';
+  var TODAY_WORDS = 'I would consider online tutoring this academic year for my child.';
+  var TODAY_HINT = "If you tick this, we'll call you and may text or WhatsApp you about it. You can opt out at any time.";
+
+  var VERSIONS = [
+    { n: 1, short: 'Ask after sign-up', title: 'Ask after they sign up',
+      desc: 'The form is just name, email and year group. The tutoring question appears on the thank-you screen, after they have the replay.',
+      promise: 'We only get in touch about tutoring if a parent asks us to.',
+      facts: [
+        ['What a school sees', 'A form with nothing about tutoring on it. The easiest version for a school to share.'],
+        ['What a parent is asked', 'One question after they\'ve signed up, next to the replay: not right now, maybe in the future, or yes, we\'re looking now.'],
+        ['What Joe gets', 'Looking now (with a subject and a mobile), maybe in the future (and when), or not right now, from every parent who answers.'],
+        ['Who Joe rings', 'Only parents who say they\'re looking now. They asked.'],
+        ['Future tutoring', 'Yes. Each "maybe in the future" parent gets one email at the time they chose.'],
+        ['The catch', 'Some parents will watch and never answer. They get the same question in the replay email as three links, one click each.', true],
+      ],
+      cmp: ['Low|good', 'Clear|good', 'High|good', 'Yes|good'] },
+    { n: 2, short: 'Question in the form', title: 'The question in the form',
+      desc: 'The same three answers, asked in the form itself, with "Not right now" first.',
+      promise: 'We only get in touch about tutoring if a parent asks us to.',
+      facts: [
+        ['What a school sees', 'One gentle tutoring question in the form, with "Not right now" as the first answer.'],
+        ['What a parent is asked', 'Not right now, maybe in the future, or yes, we\'re looking now, before they get the replay.'],
+        ['What Joe gets', 'The same as version 1, from every parent, because it\'s part of the form.'],
+        ['Who Joe rings', 'Only parents looking now.'],
+        ['Future tutoring', 'Yes, with a time for each "maybe in the future" parent.'],
+        ['The catch', 'A school reading the page sees a tutoring question, even if it\'s a gentle one.', true],
+      ],
+      cmp: ['Medium|mid', 'Clear|good', 'High|good', 'Yes|good'] },
+    { n: 3, short: 'Your box, calm', title: 'Your tick-box in a calm box', rec: true,
+      desc: 'Your wording, in a soft box parents can\'t miss. Once ticked, it asks when would suit them.',
+      promise: 'We only get in touch about tutoring if a parent ticks the box asking us to.',
+      facts: [
+        ['What a school sees', 'One clearly worded, optional tick-box. Honest, and calm enough not to look like an advert.'],
+        ['What a parent is asked', 'To tick if they\'d like to be contacted about 1-1 tutoring. If they tick, when would suit them, and the subject if they like.'],
+        ['What Joe gets', 'Who wants to be contacted, when, and often the subject. It\'s also the clearest consent to be contacted.'],
+        ['Who Joe rings', 'Parents who chose "As soon as possible". Everyone else gets an email from Joe at the time they picked.'],
+        ['Future tutoring', 'Yes, through "When would suit you?"'],
+        ['The catch', 'Parents who don\'t tick aren\'t asked anything else, so a few "maybe one day" parents go unrecorded.', true],
+      ],
+      cmp: ['Low to medium|good', 'Very clear|good', 'High|good', 'Yes|good'] },
+    { n: 4, short: 'Your box, bright', title: 'Your tick-box in a bright box',
+      desc: 'Your wording again, in a bright box nobody can miss. No follow-up question.',
+      promise: 'We only get in touch about tutoring if a parent ticks the box asking us to.',
+      facts: [
+        ['What a school sees', 'A bright tutoring box near the top of the form. Very hard to miss, and it looks more like an advert.'],
+        ['What a parent is asked', 'To tick if they\'d like to be contacted about 1-1 tutoring.'],
+        ['What Joe gets', 'Who wants to be contacted, and a mobile if they gave one.'],
+        ['Who Joe rings', 'Everyone who ticks, as now.'],
+        ['Future tutoring', 'No. A tick doesn\'t say when.'],
+        ['The catch', 'More ticks than version 3, but no way to tell "now" from "one day", so Joe still rings some people who aren\'t ready.', true],
+      ],
+      cmp: ['High|bad', 'Very clear|good', 'Medium|mid', 'No|bad'] },
+    { n: 5, short: 'Today\'s box, bright', title: 'Today\'s tick-box in a bright box',
+      desc: 'The tick-box you use now, word for word, moved into a bright box so nobody misses it.',
+      promise: 'We only get in touch about tutoring if a parent ticks the box.',
+      facts: [
+        ['What a school sees', 'Today\'s tick-box, now in a bright box. The most commercial-looking of the five.'],
+        ['What a parent is asked', 'Whether they would consider online tutoring this academic year.'],
+        ['What Joe gets', 'Who would consider it.'],
+        ['Who Joe rings', 'Everyone who ticks.'],
+        ['Future tutoring', 'No.'],
+        ['The catch', 'Expect the most ticks and last time\'s problem. "Consider" isn\'t a request, so many ticks will be maybes.', true],
+      ],
+      cmp: ['High|bad', 'Unclear|bad', 'Low|bad', 'No|bad'] },
+  ];
+  var TEN = [
+    ['Just the replay. Tutoring isn\'t mentioned anywhere.'],
+    ['A worry question with no tutoring in it, such as "What\'s on your mind most?"'],
+    ['The tutoring question after sign-up, on the thank-you screen.', 1],
+    ['Today\'s tick-box, exactly as it is now.'],
+    ['The three-answer question in the form, with "Not right now" first.', 2],
+    ['Your tick-box in a calm box, asking when once it\'s ticked.', 3],
+    ['Your tick-box in a bright box.', 4],
+    ['Today\'s tick-box in a bright box.', 5],
+    ['Tutoring as one of two choices at the top of the form, with the price.'],
+    ['A tutoring-led page: "Free masterclass and a free call with Joe".'],
+  ];
+
+  var SUBJECTS = ['Maths', 'English Language', 'English Literature', 'Combined Science', 'Biology', 'Chemistry', 'Physics', 'History', 'Geography', 'French', 'Spanish', 'Computer Science', 'Religious Studies', 'Business', 'Another subject'];
+  var subjectOptions = function (blank) { return '<option value="" selected' + (blank === 'Please choose' ? ' disabled' : '') + '>' + blank + '</option>' + SUBJECTS.map(function (s) { return '<option>' + s + '</option>'; }).join(''); };
+  var WHEN_FUTURE = [['mocks', 'After the mocks'], ['exams', 'Closer to the exams'], ['nextyear', 'Next school year'], ['unsure', 'Not sure yet']];
+  var WHEN_TICK = [['asap', 'As soon as possible'], ['mocks', 'After the mocks'], ['exams', 'Closer to the exams'], ['nextyear', 'Next school year']];
+  var LATER = { mocks: 'after the mocks', exams: 'closer to the exams', nextyear: 'at the start of the new school year', unsure: 'in the new year' };
+
+  var state = { v: 1, step: 'form', a: {}, asked: false, booked: null, day: null, time: null };
+
+  // ── Pieces of the form ──
+  function basics() {
+    return '' +
+      '<div class="field"><label class="label" for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" data-req="text"><p class="err" data-err="name" hidden>Please add your name.</p></div>' +
+      '<div class="field"><label class="label" for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" data-req="email"><p class="hint">Please use your own email, not your child\'s school one.</p><p class="err" data-err="email" hidden>That email doesn\'t look right.</p></div>' +
+      '<div class="field"><label class="label" for="f-year">Your child\'s year group</label><select id="f-year" name="year" data-req="select"><option value="" selected disabled>Please choose</option><option>Year 9</option><option>Year 10</option><option>Year 11</option><option>Year 11 resit</option><option value="Other">Other, or not sure</option></select><p class="err" data-err="year" hidden>Please choose a year group.</p></div>';
+  }
+  function chips(name, list) {
+    return '<div class="chips">' + list.map(function (o) { return '<label class="chip"><input type="radio" name="' + name + '" value="' + o[0] + '"><span>' + o[1] + '</span></label>'; }).join('') + '</div>';
+  }
+  function threeWay() {
+    return '' +
+      '<fieldset data-req="radio" data-name="tutoring"><legend>Is tutoring something you\'re thinking about?</legend><div class="choice">' +
+        [['no', 'Not right now'], ['future', 'Maybe in the future'], ['now', 'Yes, we\'re looking now']].map(function (o) { return '<label class="opt"><input type="radio" name="tutoring" value="' + o[0] + '"><span class="opt__dot" aria-hidden="true"></span><span class="opt__t">' + o[1] + '</span></label>'; }).join('') +
+      '</div><p class="hint">There\'s no wrong answer. It just tells us whether to get in touch, and when.</p><p class="err" data-err="tutoring" hidden>Pick one. Not right now is fine.</p></fieldset>' +
+      '<div class="branch" data-show="tutoring=future" hidden><p class="branch__lead"><b>We won\'t call.</b> We\'ll send one email around the time you choose, to see how things are going.</p>' +
+        '<fieldset data-req="radio" data-name="when"><legend>When might it help?</legend>' + chips('when', WHEN_FUTURE) + '<p class="err" data-err="when" hidden>Pick one, or Not sure yet.</p></fieldset>' +
+        '<div class="field"><label class="label" for="f-sf">Which subject? <span>(optional)</span></label><select id="f-sf" name="subject">' + subjectOptions('Not sure yet') + '</select></div></div>' +
+      '<div class="branch" data-show="tutoring=now" hidden><p class="branch__lead"><b>Joe will ring you within a working day</b> to talk it through and suggest a tutor for your child\'s subject and exam board.</p>' +
+        '<div class="field"><label class="label" for="f-sn">Which subject?</label><select id="f-sn" name="subject" data-req="select">' + subjectOptions('Please choose') + '</select><p class="hint">Just the main one. Joe can talk about others on the call.</p><p class="err" data-err="subject" hidden>Please choose a subject.</p></div>' +
+        '<div class="field"><label class="label" for="f-mob">Your mobile</label><input id="f-mob" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="07XXX XXX XXX" data-req="mobile"><p class="err" data-err="mobile" hidden>Please add a UK mobile number.</p></div>' +
+        '<p class="note">Lessons are one-to-one and online, from £37 an hour, with no contract.</p></div>';
+  }
+  function mobileOptional(hint) {
+    return '<div class="field"><label class="label" for="f-mob">Your mobile <span>(optional)</span></label><input id="f-mob" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="07XXX XXX XXX" data-req="mobile-optional"><p class="hint">' + hint + '</p><p class="err" data-err="mobile" hidden>That number doesn\'t look right. Leave it blank if you\'d rather.</p></div>';
+  }
+  function tickBox(kind, words, hint, more, tag) {
+    return '<div class="tick tick--' + kind + '">' + (tag ? '<p class="tick__tag">' + tag + '</p>' : '') +
+      '<label class="tick__row"><input type="checkbox" name="tick" value="yes"><span class="tick__label">' + words + '</span></label>' +
+      (hint ? '<p class="tick__hint">' + hint + '</p>' : '') +
+      '<div class="tick__more" data-show="tick=yes" hidden>' + more + '</div></div>';
+  }
+  function formFor(v) {
+    var extra = '';
+    if (v === 2) extra = threeWay();
+    if (v === 3) extra = tickBox('calm', YOUR_WORDS, '', '<fieldset data-req="radio" data-name="when"><legend>When would suit you?</legend>' + chips('when', WHEN_TICK) + '<p class="err" data-err="when" hidden>Pick one.</p></fieldset>' +
+      '<div class="field"><label class="label" for="f-sf">Which subject? <span>(optional)</span></label><select id="f-sf" name="subject">' + subjectOptions('Not sure yet') + '</select></div>' + mobileOptional('If you\'d rather Joe rang than emailed.'));
+    if (v === 4) extra = tickBox('bright', YOUR_WORDS, TODAY_HINT, mobileOptional('If you\'d rather Joe rang than emailed.'), '1-1 tutoring');
+    if (v === 5) extra = tickBox('bright', TODAY_WORDS + ' <span>Optional.</span>', TODAY_HINT, mobileOptional('So Joe can ring you.'), '1-1 tutoring');
+    return '<div class="card__head"><p class="card__t">Watch the free replay</p><p class="card__s">One form per family. It takes about a minute.</p></div>' +
+      '<form class="card__body" id="form" novalidate>' + basics() + extra +
+      '<button type="submit" class="btn">Send me the replay</button>' +
+      '<p class="fine">By signing up, you confirm you are 18 or over and agree to our <a href="/study/webinar-terms/" target="_blank" rel="noopener">terms and conditions</a> and to receive our emails, including our weekly newsletter. Unsubscribe any time.</p></form>';
+  }
+
+  // ── Reading and checking answers ──
+  function read(root) {
+    var a = {};
+    root.querySelectorAll('input, select').forEach(function (el) {
+      if (el.closest('[hidden]')) return;
+      if ((el.type === 'radio' || el.type === 'checkbox') && !el.checked) return;
+      a[el.name] = (el.value || '').trim();
+    });
+    return a;
+  }
+  function syncShow(root) {
+    var a = read(root);
+    root.querySelectorAll('[data-show]').forEach(function (el) {
+      var kv = el.getAttribute('data-show').split('=');
+      var on = root.querySelector('input[name="' + kv[0] + '"][value="' + kv[1] + '"]');
+      el.hidden = !(on && on.checked);
+    });
+    return a;
+  }
+  var OK = {
+    text: function (v) { return !!v; }, select: function (v) { return !!v; }, radio: function (v) { return !!v; },
+    email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v || ''); },
+    mobile: function (v) { return /^(\+447|07)\d{9}$/.test((v || '').replace(/\s/g, '')); },
+    'mobile-optional': function (v) { return !v || /^(\+447|07)\d{9}$/.test(v.replace(/\s/g, '')); },
+  };
+  function itemValue(root, el) {
+    if (el.tagName === 'FIELDSET') { var c = root.querySelector('input[name="' + el.getAttribute('data-name') + '"]:checked'); return c ? c.value : ''; }
+    return (el.value || '').trim();
+  }
+  function itemName(el) { return el.tagName === 'FIELDSET' ? el.getAttribute('data-name') : el.name; }
+  // Errors show on submit (live = false) and clear as soon as the answer is fixed (live = true).
+  // Fields inside a hidden branch are skipped. Each name has at most one error message per form.
+  function checkAll(root, live) {
+    var bad = [];
+    root.querySelectorAll('[data-req]').forEach(function (el) {
+      if (el.closest('[hidden]')) return;
+      var errEl = root.querySelector('[data-err="' + itemName(el) + '"]');
+      var good = OK[el.getAttribute('data-req')](itemValue(root, el));
+      var isField = el.tagName !== 'FIELDSET';
+      if (live) {
+        if (good && errEl && !errEl.hidden) { errEl.hidden = true; if (isField) el.setAttribute('aria-invalid', 'false'); }
+        return;
+      }
+      if (errEl) errEl.hidden = good;
+      if (isField) el.setAttribute('aria-invalid', good ? 'false' : 'true');
+      if (!good) bad.push(isField ? el : el.querySelector('input'));
+    });
+    return bad;
+  }
+
+  // ── Thank-you screens ──
+  var VIDEO = '<div class="video" role="img" aria-label="The masterclass replay"><div><div class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div><div class="video__t">The GCSE Revision Masterclass</div><div class="video__s">Replay, with the live Q&amp;A</div></div></div>';
+  function quiet() { return '<p class="quiet">If you\'d ever like to talk it through, you can <button type="button" class="linkbtn" data-diary>book a free call with Joe</button>.</p>'; }
+  function callBox(a) {
+    var who = 'Thanks, ' + esc(first(a.name)) + '. ';
+    var how = a.mobile ? 'Joe will ring you on <span style="white-space:nowrap">' + esc(a.mobile) + '</span> within a working day' : 'Joe will be in touch by email within a working day';
+    return '<div class="box"><p>' + who + how + ' about 1-1 tutoring' + (a.subject && a.subject !== 'Another subject' ? ' for ' + esc(a.subject) : '') + '.</p><button type="button" class="btn btn--ghost" data-diary>Rather pick a time? See Joe\'s diary</button></div>';
+  }
+  function afterAnswer(a) {
+    if (a.tutoring === 'now') return callBox(a);
+    if (a.tutoring === 'future') return '<div class="box"><p>Thanks. We\'ll send you one email ' + LATER[a.when] + ' to see how things are going. No phone calls.</p></div>';
+    return '<div class="box"><p>Thanks. We won\'t get in touch about tutoring.</p></div>' + quiet();
+  }
+  function thanksFor(v, a) {
+    var top = '<div class="done-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>' +
+      '<h2 class="steph" tabindex="-1" id="done-h">Here\'s your replay</h2>' + VIDEO + '<p class="hint">The link is in your inbox too, so you can come back to it.</p>';
+    var rest = '';
+    if (v === 1) rest = state.asked ? afterAnswer(state.ask) : '<form class="ask" id="askform" novalidate><p class="ask__t">One quick question, if that\'s OK</p>' + threeWay() + '<button type="submit" class="btn btn--ghost">Save my answer</button></form>';
+    if (v === 2) rest = afterAnswer(a);
+    if (v === 3) rest = !a.tick ? quiet() : a.when === 'asap' ? callBox(a) : '<div class="box"><p>Thanks for ticking the box. Joe will email you ' + LATER[a.when] + ' about 1-1 tutoring, as you asked.</p></div>';
+    if (v === 4 || v === 5) rest = a.tick ? callBox(a) : quiet();
+    return '<div class="card__body">' + top + rest + '<div id="diary-slot"></div></div>';
+  }
+
+  // ── Joe's diary ──
+  var SLOTS = ['4pm', '4:30pm', '5pm', '5:30pm', '6pm', '6:30pm', '7pm', '7:30pm'];
+  var DAYS = (function () {
+    var out = [], d = new Date(); d.setHours(12, 0, 0, 0);
+    while (out.length < 5) {
+      d.setDate(d.getDate() + 1);
+      var md = (d.getMonth() + 1) + '-' + d.getDate();
+      if (d.getDay() === 0 || d.getDay() === 6 || md === '12-25' || md === '12-26' || md === '1-1') continue;
+      out.push(new Date(d));
+    }
+    return out;
+  })();
+  var long = function (d) { return d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); };
+  function diary() {
+    var free = state.day == null ? [] : SLOTS.filter(function (_, j) { return (state.day * 3 + j) % 4 !== 1; });
+    var ready = state.day != null && state.time;
+    return '<div class="cal"><div class="cal__head"><img src="/study/images/harry-and-joe-square.jpg" alt="" width="40" height="40"><div><b>Free call with Joe Clark</b><span>Phone call · Joe rings you</span></div></div>' +
+      '<div class="cal__days" role="group" aria-label="Choose a day">' + DAYS.map(function (d, i) { return '<button type="button" class="day" data-day="' + i + '" aria-pressed="' + (state.day === i) + '" aria-label="' + long(d) + '"><span>' + d.toLocaleDateString('en-GB', { weekday: 'short' }) + '</span><b>' + d.getDate() + '</b><span>' + d.toLocaleDateString('en-GB', { month: 'short' }) + '</span></button>'; }).join('') + '</div>' +
+      '<div class="slots" role="group" aria-label="Choose a time">' + (state.day == null ? '<p class="hint" style="grid-column:1/-1;margin:0">Choose a day to see Joe\'s times.</p>' : free.map(function (t) { return '<button type="button" class="slot" data-time="' + t + '" aria-pressed="' + (state.time === t) + '">' + t + '</button>'; }).join('')) + '</div>' +
+      '<div class="cal__foot"><button type="button" class="btn" data-book' + (ready ? '' : ' disabled') + '>' + (ready ? 'Book ' + long(DAYS[state.day]) + ' at ' + state.time : 'Choose a time') + '</button></div></div>' +
+      '<p class="pv-note"><b>Preview note</b>On the real page this is Joe\'s Cal.com calendar (cal.com/thedegreegap/consultation), with the parent\'s details already filled in. Here nothing is booked.</p>';
+  }
+
+  // ── Drawing the page for a version ──
+  function draw(focusDone) {
+    var v = state.v, meta = VERSIONS[v - 1];
+    if (state.step === 'form') {
+      card.innerHTML = formFor(v);
+      syncShow($('form'));
+    } else {
+      card.innerHTML = thanksFor(v, state.a);
+      if ($('askform')) syncShow($('askform'));
+      if (state.booked) $('diary-slot').innerHTML = '<div class="booked"><b>You\'re booked in with Joe on ' + esc(state.booked.day) + ' at ' + esc(state.booked.time) + '.</b> He\'ll ring you then. The invite is in your inbox.</div>';
+      else if (state.diaryOpen) $('diary-slot').innerHTML = diary();
+      if (focusDone) $('done-h').focus({ preventScroll: true });
+    }
+    $('sample').hidden = state.step !== 'form';
+  }
+  function drawMeta() {
+    var meta = VERSIONS[state.v - 1];
+    $('tabs').innerHTML = VERSIONS.map(function (x) { return '<button type="button" class="pv__tab" data-v="' + x.n + '" aria-pressed="' + (x.n === state.v) + '" title="' + esc(x.title) + '">' + x.n + (x.rec ? ' <span class="star" aria-label="recommended">★</span>' : '') + '</button>'; }).join('');
+    $('strip-t').innerHTML = 'Version ' + meta.n + ' of 5: ' + esc(meta.title) + (meta.rec ? '<span class="rec">My pick</span>' : '');
+    $('strip-d').textContent = meta.desc;
+    $('prev').disabled = state.v === 1; $('next').disabled = state.v === 5;
+    $('schools-promise').textContent = meta.promise;
+    $('facts').innerHTML = meta.facts.map(function (f) { return '<div' + (f[2] ? ' class="catch"' : '') + '><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>'; }).join('');
+    $('cmp').innerHTML = VERSIONS.map(function (x) { return '<tr' + (x.rec ? ' class="is-rec"' : '') + '><th scope="row">' + x.n + '. ' + esc(x.title) + (x.rec ? ' ★' : '') + '</th>' + x.cmp.map(function (c) { var p = c.split('|'); return '<td><span class="lvl lvl--' + p[1] + '">' + p[0] + '</span></td>'; }).join('') + '</tr>'; }).join('');
+    $('ten').innerHTML = TEN.map(function (t) { return '<li' + (t[1] ? ' class="built"' : '') + '>' + esc(t[0]) + (t[1] ? '<span class="built-tag">Built as version ' + t[1] + (t[1] === 3 ? ' ★' : '') + '</span>' : '') + '</li>'; }).join('');
+  }
+  function setVersion(v, scroll) {
+    state = { v: v, step: 'form', a: {}, asked: false, ask: {}, booked: null, day: null, time: null, diaryOpen: false };
+    if (location.hash !== '#v' + v) history.replaceState(null, '', '#v' + v);
+    drawMeta(); draw();
+    if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // ── Events ──
+  $('tabs').addEventListener('click', function (e) { var b = e.target.closest('[data-v]'); if (b) setVersion(+b.getAttribute('data-v'), true); });
+  $('prev').addEventListener('click', function () { if (state.v > 1) setVersion(state.v - 1, true); });
+  $('next').addEventListener('click', function () { if (state.v < 5) setVersion(state.v + 1, true); });
+  window.addEventListener('hashchange', function () { var m = /^#v([1-5])$/.exec(location.hash); if (m && +m[1] !== state.v) setVersion(+m[1], true); });
+
+  card.addEventListener('change', function (e) { var f = e.target.closest('form'); if (!f) return; syncShow(f); checkAll(f, true); });
+  card.addEventListener('input', function (e) { var f = e.target.closest('form'); if (f) checkAll(f, true); });
+  card.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, bad = checkAll(f, false);
+    if (bad.length) { bad[0].focus(); return; }
+    if (f.id === 'askform') { state.ask = Object.assign({ name: state.a.name, email: state.a.email }, read(f)); state.asked = true; draw(); return; }
+    state.a = read(f); state.step = 'done'; draw(true);
+    card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  card.addEventListener('click', function (e) {
+    if (e.target.closest('[data-diary]')) { state.diaryOpen = true; state.day = null; state.time = null; draw(); var d = card.querySelector('.day'); if (d) d.focus(); return; }
+    var day = e.target.closest('[data-day]'); if (day) { state.day = +day.getAttribute('data-day'); state.time = null; draw(); return; }
+    var slot = e.target.closest('[data-time]'); if (slot) { state.time = slot.getAttribute('data-time'); draw(); return; }
+    if (e.target.closest('[data-book]')) { state.booked = { day: long(DAYS[state.day]), time: state.time }; state.diaryOpen = false; draw(); }
+  });
+  $('sample').addEventListener('click', function () {
+    var f = $('form'); if (!f) return;
+    var set = function (sel, val) { var el = f.querySelector(sel); if (el) { el.value = val; } };
+    set('#f-name', 'Sarah Jones'); set('#f-email', 'sarah@example.com'); set('#f-year', 'Year 11');
+    var pick = function (name, val) { var el = f.querySelector('input[name="' + name + '"][value="' + val + '"]'); if (el) el.checked = true; };
+    pick('tutoring', 'future'); pick('tick', 'yes');
+    syncShow(f);
+    pick('when', 'mocks');
+    set('#f-sf', 'Maths'); set('#f-mob', '07700 900123');
+    syncShow(f); checkAll(f, true);
+    f.querySelector('.btn').focus();
+  });
+
+  var m = /^#v([1-5])$/.exec(location.hash);
+  setVersion(m ? +m[1] : 1, false);
+})();
+</script>
+</body>
+</html>
