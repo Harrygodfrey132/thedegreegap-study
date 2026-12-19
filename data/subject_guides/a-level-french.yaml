@@ -1,0 +1,138 @@
+# Subject guide: A-Level French. Shown on the national A-Level French page
+# (content/subjects/a-level-french-tutor/_index.md) by layouts/partials/subject-guide.html:
+# every board card, the first 6 marks, the first 6 topics, the path, and up to 6 FAQs after
+# the page's own (subject-guide-picks.html drops a FAQ when one of its "avoid" phrases is in
+# the page's own FAQ questions). Every item has to stand on its own and be true for every
+# board unless it names one.
+#
+# Sources. Paper structures, timings, marks and weightings, the AQA and Edexcel essay mark
+# splits, the essay word counts, the speaking test, the AQA card-question cap and the IRP
+# marks: the planner's research note (~/degree-gap-planner/docs/research/languages.md,
+# section 1.4 "A-level": AQA 7652 specification at a glance, Paper 2 commentaries and Paper 3
+# mark scheme June 2022; Pearson 9FR0 specification Issue 4). AQA's serious and minor errors:
+# the paragraph under that table. Where marks go: section 2 items 5, 6, 7, 13, 17 and 18, and
+# section 4 "A-level B versus A*" (AQA 7652/2 reports June 2022, 2023 and 2025; AQA 7652/3
+# reports June 2023 and 2024; Pearson 9FR0 Paper 2 and Paper 3 reports, summer 2024).
+# Edexcel's "invariably do not do themselves any favours" (9FR0/02 2024), listening as the
+# slowest skill, shadowing and spaced practice: sections 3.1 and 7. Boards, spec
+# codes, paper and component names, Eduqas's history theme, the set texts and films and the
+# two-works rule: the planner's verified catalogue (src/data/catalogue/alevel/more-arts.ts,
+# checked against each specification on 29 Nov 2026, see AUDIT.md). Languages among the more
+# severely graded A-Levels (Ofqual): content/blog/hardest-a-levels.md. Language degrees
+# usually asking for the language: content/blog/how-to-choose-a-level-subjects.md. Joint
+# degrees, starting a language from scratch, the year abroad, and the French grammar examples
+# (subjunctive triggers, agreements, pronoun order, liaison and elision): general knowledge,
+# hedged where it varies.
+#
+# Left out because the sources don't give it: Edexcel's Paper 1 length; the length of each
+# Edexcel speaking task and the IRP's share of Edexcel's 72 marks (the research note's 7 to 8
+# and 8 to 9 minutes add up to more than its own 21 to 23 minute total, and its 42-mark IRP
+# figure is marked unverified); Eduqas's timings, marks and weightings; A-Level speaking
+# windows; university offers and grades.
+
+boards_heading: "How AQA, Edexcel and Eduqas set A-Level French"
+boards_lead: "All three boards test listening, reading, writing and speaking, and all three build a research project into the speaking. They differ in how the marks are split, where the translations sit and which books and films they set."
+boards:
+  - name: "AQA"
+    spec: "7652"
+    papers: "Paper 1 is 2 hours 30 minutes and 100 marks, half the A-Level: listening, reading, and a translation each way of at least 100 words, at 10 marks each. Paper 2 is two essays in 2 hours, worth 20%. The speaking test lasts 21 to 23 minutes, including 5 minutes' preparation, and is worth 30%."
+    watch: "the research project. Its presentation and discussion carry 35 of the speaking test's 60 marks, more than the card discussion that comes first."
+  - name: "Edexcel"
+    spec: "9FR0"
+    papers: "Paper 1 covers listening, reading and a translation into English, for 80 marks and 40%. Paper 2, 2 hours 40 minutes, has a translation into French and two essays worth 50 marks each: 120 marks and 30% in all. The speaking test is 21 to 23 minutes, 72 marks and 30%."
+    watch: "essay length. Edexcel suggests 300 to 350 words, and its examiners say students who write long essays \"invariably do not do themselves any favours\"."
+  - name: "Eduqas"
+    spec: "A800QS"
+    papers: "Component 2 is listening, reading and translation. Component 3 is a critical and analytical response in writing, on the two works your child has studied. A speaking test, with the research project, makes up the rest."
+    watch: "the history theme. It's France from 1940 to 1950: life under the Occupation and the Resistance, theatre and cinema in occupied France, and rebuilding society after the war."
+boards_note: "Whichever the board, your child writes in French about two works, either two books or a book and a film. The speaking test always includes a research project on a subject your child chooses, linked to a French-speaking country or community."
+boards_also: "If your child sits a different course, such as WJEC's A-Level in Wales or an international A-Level, tell us on the call and we'll look for a tutor who knows it."
+
+marks_heading: "Where A-Level French marks are lost, according to the examiners"
+marks_lead: "AQA and Edexcel write a report on every paper. These points come from their recent reports on A-Level French and from their mark schemes, and each one names the board it comes from."
+marks:
+  - id: narrate
+    title: "Retelling the film or book"
+    body: "AQA's examiners keep reading essays that \"summarise the narrative with little commentary\", and in 2025 they flagged answers that \"relied too much on narration\". A scene or a quotation earns its place only when it backs up a point about the question, and your child explains how it does."
+  - id: learnt
+    title: "A learned essay bent to fit"
+    body: "In 2025, AQA's examiners saw students rework \"a previously written answer\" to fit the question in front of them. In 2022 they noted that long pre-learned introductions and checklists of structures earned nothing. Preparing ideas, quotations and phrases is fine, but each essay has to be planned for the title on the paper."
+  - id: serious
+    title: "The errors AQA counts as serious"
+    body: "AQA's mark scheme treats wrong verb forms, especially irregular ones, wrong pronouns, and missing or wrong agreements as serious errors. A near-miss spelling, a wrong gender or a missing accent is minor. So the checking time at the end is best spent on verbs, pronouns and agreements, like the past participle after être."
+  - id: structure
+    title: "A structure your child has never met"
+    body: "Edexcel marks its translation into French out of 20, a point for each section that's right. In 2024 its examiners found that almost no one knew \"passer leur temps à\" with an infinitive, which is how French says \"spend their time doing\". Verb patterns like that one are as worth learning as new words."
+  - id: irp
+    title: "A research presentation that's all plan"
+    body: "On AQA, the research project opens with a 2-minute presentation, and examiners have heard students rush it or spend it \"outlining what they intended to discuss later\". Those two minutes should already show what your child found out: facts, examples and a view of their own, ready for the discussion that follows."
+  - id: depth
+    title: "Name-dropping instead of knowledge"
+    body: "AQA's examiners have flagged \"name-dropping\" in the speaking test: a name or an event mentioned with no real knowledge behind it. The marks for knowledge of French-speaking society need facts your child can explain and use. Basics slip too: AQA's examiners have heard students mix up cent, mille and million."
+  - id: english
+    title: "English words passed off as French"
+    body: "Edexcel's examiners found essays using \"group\", \"equipment\", \"success\" and \"risk\" as though they were French. Each one counts against accuracy, and together they make an essay read like translated English. A word list for each theme and each work, learned with genders and checked at home against a dictionary, helps."
+
+topics_heading: "The parts of A-Level French that take the most practice"
+topics_lead: "Each of these needs more than knowing the rule. Here's what makes them hard."
+topics:
+  - id: subjunctive
+    title: "The subjunctive."
+    body: "It follows il faut que, bien que and verbs of wanting or doubting, and forms like soit, fasse and puisse need learning by heart."
+  - id: agreements
+    title: "Agreements and pronouns."
+    body: "Past participles agree after être, and with a direct object placed before the verb, and pairs of pronouns, like le lui, go in a fixed order."
+  - id: translation
+    title: "Translation into French."
+    body: "Every part of the English has to come across, tenses included, and verbs need the right preposition, like commencer à or décider de."
+  - id: essay
+    title: "The essay on the film or book."
+    body: "An argument in French that answers the exact question, about a work such as La Haine or L'Étranger."
+  - id: irp
+    title: "The research project."
+    body: "Picking a subject narrow enough to research properly in French sources, then discussing it with the examiner without a script."
+  - id: listening
+    title: "Listening at full speed."
+    body: "Liaison and elision blur where one French word ends and the next begins, so recordings feel faster than they are."
+  - id: speaking
+    title: "Speaking on the spot."
+    body: "The card discussion needs opinions, reasons and examples on demand, and the examiner's follow-up questions can't be learned in advance."
+
+path_heading: "Where A-Level French can lead at university"
+path:
+  - "French degrees usually ask for A-Level French, but studying French on its own is only one route. Plenty of students take it as half of a joint degree, alongside subjects such as history, politics, economics or law, and many universities let students start a second language from scratch, so French could sit beside Italian or Russian."
+  - "Many language degrees take four years, with the third usually spent abroad: studying at a university in a French-speaking country, working, or teaching English in a school. Entry requirements and year-abroad arrangements differ between universities, so it's worth looking at course pages during Year 12."
+
+faqs:
+  - id: translation
+    q: "How is translation marked in A-Level French?"
+    avoid: ["translation", "translate"]
+    a: "AQA and Edexcel both set it in each direction. On AQA, Paper 1 has two passages of at least 100 words, one into English and one into French, each worth 10 marks. Edexcel puts a 20-mark translation into English in Paper 1 and a 20-mark translation into French in Paper 2, marked a point for each correct section. Precision decides the marks, so a tutor drills the tenses, small words and verb patterns that lose them."
+  - id: speaking
+    q: "What happens in the A-Level French speaking exam?"
+    avoid: ["speaking exam", "speaking test", "oral"]
+    a: "On both AQA and Edexcel it's worth 30% and lasts 21 to 23 minutes. AQA gives your child 5 minutes to prepare a card, then a discussion of it, then the research project: a 2-minute presentation and a longer conversation about it. On AQA your child should also ask the examiner questions about the card, as asking only one, or none, caps part of the mark. It's easy to forget under pressure, so tutors rehearse it."
+  - id: astar
+    q: "How hard is it to get an A* in A-Level French?"
+    avoid: ["a*", "top grade"]
+    a: "Hard, and the grading doesn't help: Ofqual's research puts languages among the more severely graded A-Levels. The gap between a B and an A* is less about fluency than parents expect. AQA's examiners have described B-grade essays as \"generally accurate\" but anglicised, and Edexcel's say the best answer the precise question with accurate references. In the speaking, top students lead the conversation. Nobody can promise an A*, but those are the habits tutoring works on."
+  - id: works
+    q: "Which books and films can my child study for A-Level French?"
+    avoid: ["set text", "which books", "set work"]
+    a: "Two works, usually chosen by the school, and only one of them can be a film. AQA's list has 10 books and 6 films, Edexcel's has 13 books and 12 films, and Eduqas's has 6 of each. La Haine, Au revoir les enfants, L'Étranger and No et moi appear on all three. Each work has its own themes and quotations to learn, so we look for a tutor who knows your child's two."
+  - id: listening
+    q: "How can my child get better at A-Level French listening?"
+    avoid: ["listening"]
+    a: "Little and often. Listening is worth 30 marks in Paper 1 on both AQA and Edexcel, and it's one of the slowest skills to build. Ten minutes a day of French news, podcasts or YouTube, with a transcript to check what was missed, works better than a burst of past papers in May. Repeating short clips aloud, known as shadowing, helps your child hear where words run together. A tutor can find material on the course themes."
+  - id: home
+    q: "My child speaks French at home. Will A-Level French be easy?"
+    avoid: ["at home", "bilingual", "native"]
+    a: "Easier in places, but not easy. Fluency is a big help in the listening and the speaking. The essays, though, give a lot of their marks to analysis of the book or film, half of them on AQA, and the research project needs proper reading and evidence. Written French is marked closely for accuracy too, agreements and all, and speaking well doesn't always mean writing accurately. A tutor can find the gaps and work on those."
+  - id: practice
+    q: "How much French should my child do between lessons?"
+    avoid: ["between lessons", "outside lessons", "homework"]
+    a: "A little every day beats one long session a week. New words stick when they're tested again after a gap, and listening and speaking fade without use. A good routine is ten minutes of vocabulary a day, some French news or a podcast on the course themes, and one timed task a week, such as a translation or an essay plan. The tutor can set this up and check it in lessons."
+  - id: start
+    q: "When should my child start A-Level French tutoring?"
+    avoid: ["start", "when should"]
+    a: "Year 12 is ideal, while the gaps from GCSE are small and there's time to fix them. A lot of families call after the first marked essays come back, or after the Year 12 mocks. Starting in Year 13 still helps, especially with the speaking test, essay timing and translation, but there's less room to go back over grammar. If French is worrying your child now, that's usually the best time to call."

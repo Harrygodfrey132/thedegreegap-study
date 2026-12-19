@@ -1,0 +1,131 @@
+# Subject guide: A-Level Sociology. Shown on the A-Level Sociology subject page
+# (content/subjects/a-level-sociology-tutor/_index.md) by layouts/partials/subject-guide.html,
+# called from layouts/partials/ads-subject-body.html.
+#
+# Sources. AQA 7192 papers, marks per section (education 4, 6, 10 and 30, methods in context
+# 20, theory and methods 10 and 30, Paper 2 sections of 10, 10 and 20), assessment objective
+# weightings, the 30-mark top band, the two kinds of 10-mark question and the "no evaluation
+# marks" rule: the planner's research note (~/degree-gap-planner/docs/research/social.md,
+# Part C "A-level Sociology", sources S70 to S72: the AQA 7192 scheme of assessment,
+# specification at a glance and 7192/1 specimen mark scheme). OCR H580 weightings and
+# Paper 2 carrying the most evaluation: S73 (OCR specification). Where marks go: the same
+# section's list (S74 to S76, AQA 7192 examiners' reports, June 2023). The minute and a half
+# a mark, the 45-minute essay, two touches a week and the sociologist cards: Parts D and F.
+# Boards, spec codes, paper names, compulsory topics and options: the planner's verified
+# catalogue (src/data/catalogue/alevel/more-social.ts and AUDIT.md). No coursework on AQA or
+# OCR, theory and methods content (consensus, conflict and action theories, Sociology as a
+# science, positivism and interpretivism) and topic outlines: the specifications, general
+# knowledge. Left out as unverified: OCR H580's paper lengths and marks, and anything on
+# Eduqas beyond the fact that it offers the subject.
+# Degree entry: content/blog/how-to-choose-a-level-subjects.md (the Russell Group retired its
+# facilitating subjects list in 2019) plus general knowledge, hedged. The 2026 results and
+# the point that top-grade rates reflect who takes a subject: content/blog/hardest-a-levels.md
+# (JCQ, summer 2026).
+#
+# The page shows every board, the first 6 marks, the first 6 topics and up to 6 FAQs, leaving
+# out any FAQ whose "avoid" phrase is already in the page's own FAQ questions
+# (layouts/partials/subject-guide-picks.html). Every item has to stand on its own and be true
+# for every board unless it names one.
+
+boards_heading: "The A-Level Sociology exam boards, paper by paper"
+boards_lead: "On AQA and OCR, your child sits three exams at the end of Year 13. What changes from board to board is which topics are compulsory, which are options and where research methods is examined."
+boards:
+  - name: "AQA"
+    spec: "7192"
+    papers: "Three 2-hour papers of 80 marks each. Paper 1 is education, methods in context, and theory and methods. Paper 2 is two option topics of 40 marks each, such as families and households or the media. Paper 3 is crime and deviance plus 30 marks of theory and methods."
+    watch: "theory and methods. With methods in context, it's worth 60 of the 240 marks, spread across Papers 1 and 3, so it needs steady work from Year 12 rather than a late push."
+  - name: "OCR"
+    spec: "H580"
+    papers: "Three papers. Paper 1 is socialisation, culture and identity, with one option from families and relationships, youth subcultures and media. Paper 2 is research methods and social inequalities by class, gender, ethnicity and age. Paper 3 is globalisation and the digital social world, plus one option from crime and deviance, education, and religion, belief and faith."
+    watch: "Paper 2, researching and understanding social inequalities. It leans harder on evaluation than either of the other papers, so it's where weighing up evidence counts most."
+boards_note: "On AQA, 44% of the marks are for knowledge (AO1), 31% for applying it (AO2) and 25% for analysing and evaluating it (AO3), and OCR's split is similar. Knowledge carries the most weight, but the long answers only reach the top levels when it's applied to the question and weighed up as well."
+boards_also: "If your child's school uses Eduqas, or WJEC in Wales, say so on the call so we can look for tutors who know that course."
+
+marks_heading: "What costs marks in A-Level Sociology"
+marks_lead: "These are drawn from AQA's examiners' reports and mark schemes. If your child sits OCR, the same skills are being marked, so most of them still apply."
+marks:
+  - id: learned
+    title: "Learned criticisms instead of a debate"
+    body: "AQA's examiners give more credit to evaluation that weighs arguments and reaches a reasoned judgement than to a criticism learned by heart. On the 30-mark essays, the top level wants evaluation through a debate between perspectives. Examiners have also flagged bolt-on evaluation: a criticism tacked onto the end of a paragraph instead of shaping the argument."
+  - id: hooks
+    title: "Item hooks that never get used"
+    body: "AQA's examiners say the hooks in an item have to be used to get the application marks. Your child can show it by quoting, by a reference in brackets or through their own wording. In 2023, answers that ignored the item couldn't reach the 4 to 7 mark level, however much sociology they had in them."
+  - id: vague
+    title: "Vague references to \"some sociologists\""
+    body: "AQA's examiners say lines such as \"some sociologists argue that\" add little unless the answer builds on them. A reference earns its place when the next sentence does something with it: explains the argument, links it to the question or sets it against another view."
+  - id: context
+    title: "Methods in context answers about schools in general"
+    body: "Methods in context answers need to fit the specifics of the issue in the question, not schools in general, AQA's examiners say. A point about questionnaires that would fit any research in any school earns little. Each strength or limitation should say why it matters for this issue and the people involved."
+  - id: list
+    title: "Leaning on the item without developing anything"
+    body: "Some 2023 answers leaned so heavily on the item that none of their points got developed, AQA's examiners found, which left a list-like essay. On the 10-mark questions, more than two points rarely leaves room to develop two of them properly. Fewer points, explained in depth, score better."
+  - id: nomarks
+    title: "Evaluating where there are no marks for it"
+    body: "AQA's \"outline and explain\" questions carry no marks for evaluation, and examiners have seen students write it anyway. They've also seen essay-length answers to the 4 and 6-mark questions. At a minute and a half a mark, a 4-marker is worth about 6 minutes and a 30-mark essay about 45, so time spent there comes out of the essays."
+  - id: linked
+    title: "Factors set side by side"
+    body: "In 2023, AQA's examiners saw answers that set factors next to each other, such as material factors in education, without linking them. Analysis means showing how the factors connect: how one leads to another, or how they combine. Words like \"because\", \"so\" and \"which means\" help your child build those links into each paragraph."
+
+topics_heading: "A-Level Sociology topics that take the most practice"
+topics_lead: "These are the parts of the course where good notes aren't enough on their own. Here's what makes each one hard to write about well."
+topics:
+  - id: education
+    title: "Education."
+    body: "Why achievement differs by class, gender and ethnicity, and how schools and government policy affect it. Compulsory on AQA, and an option on OCR."
+  - id: crime
+    title: "Crime and deviance."
+    body: "Theories of crime, patterns by class, gender and ethnicity, and areas such as green crime, globalisation and the media. Compulsory on AQA."
+  - id: methods
+    title: "Research methods."
+    body: "Interviews, questionnaires, observation and official statistics, judged on practical, ethical and theoretical grounds, with positivism and interpretivism behind most of the arguments."
+  - id: theory
+    title: "Sociological theory."
+    body: "On AQA, consensus, conflict and social action theories, and the debate over whether Sociology can be scientific or free of values."
+  - id: families
+    title: "Families and households."
+    body: "On AQA, marriage, divorce, childhood and who does the housework, and whether changes to family life help or harm society."
+  - id: beliefs
+    title: "Beliefs in society."
+    body: "On AQA, religion, science and ideology, churches, sects and New Age movements, and the long argument over whether religion is in decline."
+  - id: digital
+    title: "Globalisation and the digital social world."
+    body: "Compulsory on OCR's Paper 3. It deals with a world that changes fast, so your child's examples need to keep up."
+
+path_heading: "A-Level Sociology for criminology, social science and other degrees"
+path:
+  - "Students who enjoy A-Level Sociology often go on to sociology, criminology, social policy or social work degrees, and it's useful background for law, education and politics. You won't find many courses that require it, sociology included. On AQA, crime and deviance is a compulsory topic, so it's a strong fit for criminology."
+  - "You may hear Sociology called a soft subject. That idea often leans on the Russell Group's old list of facilitating subjects, which it retired in 2019. What universities look at is the grade, and whether a course needs particular subjects, which each course page spells out."
+
+faqs:
+  - id: topics
+    q: "What topics are in A-Level Sociology?"
+    avoid: ["topics"]
+    a: "On AQA, everyone studies education, crime and deviance, and theory and methods. Schools then pick one option from culture and identity, families and households, health, and work, poverty and welfare, and one from beliefs in society, global development, the media, and stratification and differentiation. On OCR, the core is socialisation, culture and identity, research methods, social inequalities, and globalisation and the digital social world, with an option in Papers 1 and 3."
+  - id: astar
+    q: "Is it hard to get an A* in A-Level Sociology?"
+    avoid: ["a*", "top grade"]
+    a: "It takes more than knowing the content. In summer 2026, just under one in five of the 43,000-plus UK entries got an A or A*, JCQ's figures show, though top-grade rates reflect who takes a subject as well as how hard it is. What lifts an essay into the top band is a proper debate between perspectives, good use of the item, and a judgement that follows from the argument. No tutor can promise a grade, but those skills improve with practice."
+  - id: tenmark
+    q: "How do the 10-mark questions work in A-Level Sociology?"
+    avoid: ["10-mark", "10 mark"]
+    a: "On AQA, there are two kinds. \"Outline and explain two\" questions want two points explained in depth, with no evaluation needed. The other kind gives an item and asks your child to analyse two points, each tied to a hook in the item and developed with sociology. Two points done well beat four done quickly. At AQA's pace of a minute and a half a mark, each is worth about 15 minutes."
+  - id: names
+    q: "Does my child need to learn the names of sociologists?"
+    avoid: ["sociologists", "names"]
+    a: "Yes, but a name on its own scores little. What counts is knowing what each sociologist argued, which perspective they belong to and what their research found, so the name works as evidence. A card for each one, with name, perspective, study and finding, keeps revision quick. Testing those cards both ways, from name to idea and back again, helps your child pull the right one into an essay under pressure."
+  - id: coursework
+    q: "Is there any coursework in A-Level Sociology?"
+    avoid: ["coursework"]
+    a: "No. On AQA and OCR, the whole grade comes from three written exams at the end of Year 13. That's two years of theories, studies and methods to hold at once, and exam technique counts for a lot: using the item, pacing each paper and writing essays to time. Regular timed practice from Year 12 onwards does more good than a big push in the spring of Year 13."
+  - id: overlap
+    q: "Does A-Level Sociology overlap with Psychology?"
+    avoid: ["psychology"]
+    a: "A little. Both have research methods, but Sociology's centre on interviews, questionnaires, observation and official statistics, while Psychology leans on experiments and statistical tests. Some topics, such as crime, come up in both, from different angles. Psychology tends to look at what goes on in the individual. Sociology looks at groups, social class and the way society is organised, so the same question gets a very different kind of answer."
+  - id: revise
+    q: "How should my child revise for A-Level Sociology?"
+    avoid: ["revise", "revision"]
+    a: "Two shorter sessions a week usually work better than one long one, with one of them on an item question, because the skill fades faster than the knowledge. Flashcards on key terms and sociologists keep the content fresh. From the spring of Year 13, timed essays marked against the levels show where the marks are going, and rewriting the weakest paragraph the same day is a quick way to fix a habit."
+  - id: start
+    q: "Is Year 12 too early for A-Level Sociology tutoring?"
+    avoid: ["start", "too early"]
+    a: "No, it's often the easiest time, because theory and research methods sit under every topic that follows. Lots of families get in touch when the first item question or essay comes back with a disappointing mark. Starting in Year 13 still works, for essay planning and timing above all, though rebuilding the basics gets harder as the exams get closer."

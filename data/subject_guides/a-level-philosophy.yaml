@@ -1,0 +1,124 @@
+# Subject guide: A-Level Philosophy. Shown on the A-Level Philosophy subject page
+# (content/subjects/a-level-philosophy-tutor/_index.md) by layouts/partials/subject-guide.html:
+# the board card, the first 6 marks, the first 6 topics, the path and up to 6 FAQs, in this
+# order. subject-guide-picks.html leaves out any FAQ whose "avoid" phrases appear in the
+# page's own FAQ questions. None of these FAQs repeats a question the page already asks.
+#
+# Sources. AQA as the only board in England, the two papers and their four topics, the
+# 25-mark essays: the subject page's own front matter. The planner has no A-Level Philosophy
+# research or catalogue entry, so the rest is general knowledge of the AQA 7172 specification
+# that we're sure of: the spec code, two 3-hour papers of 100 marks, a 50-mark section per
+# topic with questions from 3 marks up to a 25-mark essay, the two skills the papers test
+# (understanding, and analysing and evaluating arguments), the four questions of the
+# epistemology topic, the four applied ethics issues, and the arguments and philosophers
+# named here. The 45-minute essay and 90-minute section are arithmetic from those figures.
+# A-Level Religious Studies papers and content (AQA 7062 and the other boards): the planner's
+# verified catalogue (src/data/catalogue/alevel/more-social.ts). Philosophy as preparation
+# for law, and law degrees requiring no particular A-Level: content/blog/a-levels-for-law.md.
+# Degree pathways, Oxford's joint courses and the books named: general knowledge, hedged.
+#
+# Left out because nothing here could confirm them: AQA's examiners' reports for Philosophy
+# (no research note covers them, so the marks below are drawn from how the papers are built,
+# not from examiner quotes), the tariffs between 3 and 25 marks, the assessment objective
+# weightings, AQA's list of key texts, and any grade statistics.
+
+boards_heading: "How A-Level Philosophy is examined, and what the papers ask of your child"
+boards_lead: "No board other than AQA sets A-Level Philosophy in England. Some schools teach philosophy through other courses instead, such as A-Level Religious Studies or the IB."
+# Only AQA sets it, so the template's line on checking your child's board is left off.
+boards_tail: ""
+boards:
+  - name: "AQA"
+    spec: "7172"
+    papers: "Two 3-hour papers of 100 marks each. Epistemology and moral philosophy share Paper 1, and the metaphysics of God and of mind share Paper 2. Each topic has its own 50-mark section, with questions that climb from 3 marks to a 25-mark essay."
+    watch: "the 25-mark essays. There's one at the end of every section, so they're half the marks on each paper, and at around 45 minutes each they decide how the 3 hours go."
+boards_note: "Both papers test the same two skills: understanding the ideas, and analysing and evaluating arguments to reach a judgement. The shorter questions lean on the first and the essays on the second, so your child needs precise knowledge and the nerve to argue with it."
+boards_also: "If your child's philosophy is part of A-Level Religious Studies, that's a different course, with its own boards and papers. Let us know on the call, and we'll suggest a tutor who knows that course."
+
+marks_heading: "How marks slip away in A-Level Philosophy"
+marks_lead: "AQA's papers reward precision at every length, from a 3-mark definition to a 25-mark essay. Each of these slips costs marks, and each one can be fixed with practice."
+marks:
+  - id: terms
+    title: "Mixing up terms that sound alike"
+    body: "A priori and analytic aren't the same thing. One is about how a claim is known, the other about why it's true, by meaning alone. Valid and sound differ too: a valid argument can still have a false premise. Mixing them up costs marks in short answers and weakens essays."
+  - id: premise
+    title: "Leaving out the premise that does the work"
+    body: "The premise students drop is often the one the whole argument rests on. In Descartes' trademark argument, it's the principle that a cause must have at least as much reality as its effect. Without it, nothing takes the argument from the idea of God to God itself."
+  - id: thought
+    title: "Thought experiments retold, not used"
+    body: "Mary the colour scientist, philosophical zombies and Gettier's cases are memorable stories, and it's tempting to retell them in full. The marks are in what each one is meant to show, and whether it shows it. Two lines of story and a paragraph of argument is a better balance than the other way round."
+  - id: versions
+    title: "Treating a theory as if it had one version"
+    body: "Utilitarianism isn't one theory. Bentham counts quantities of pleasure, Mill ranks higher pleasures above lower ones, and rule utilitarianism judges rules rather than single acts. An objection that sinks one version may miss another, so an essay that never says which kind it means loses precision the marks reward."
+  - id: applied
+    title: "Applied ethics answered with opinions"
+    body: "AQA asks how the theories apply to four issues: stealing, simulated killing, eating animals and telling lies. Asked how a Kantian would see lying, your child needs the categorical imperative and why a lie can't be universalised. Their own view can come at the end, but the marks come from applying the theory."
+  - id: question
+    title: "Answering the topic instead of the question"
+    body: "An essay asking whether we can know anything about the external world isn't an invitation to write everything about perception. The exact wording decides which arguments matter. A short plan that picks out the arguments bearing on that wording keeps every paragraph on the question."
+  - id: time
+    title: "Rushing the last essay"
+    body: "A 3-hour paper with 100 marks works out at under two minutes a mark, so each 25-mark essay needs around 45 minutes. A 3-mark definition needs a sentence or two, not a paragraph. Writing at length early on leaves the last essay rushed, and it's worth a quarter of the paper."
+
+topics_heading: "The A-Level Philosophy topics that take the most unpicking"
+topics_lead: "These are the debates that are easiest to follow in class and hardest to pin down on paper."
+topics:
+  - id: knowledge
+    title: "What knowledge is."
+    body: "Justified true belief looks solid until Gettier's cases. Then your child has to explain the proposed fixes and judge which, if any, works."
+  - id: metaethics
+    title: "Meta-ethics."
+    body: "Whether moral claims can be true at all. Naturalism, non-naturalism, error theory, emotivism and prescriptivism have similar-sounding names and very different answers."
+  - id: god
+    title: "Arguments for God's existence."
+    body: "Ontological, design and cosmological arguments each come in several versions, and many of the classic objections only hit one of them."
+  - id: mind
+    title: "Theories of mind."
+    body: "Substance and property dualism, then four physicalist theories, from behaviourism to eliminative materialism. Each faces objections, such as zombies, that need explaining precisely."
+  - id: perception
+    title: "Perception."
+    body: "Direct realism, indirect realism and Berkeley's idealism, with objections such as the argument from illusion that are easy to blur together."
+  - id: evil
+    title: "The problem of evil."
+    body: "Logical and evidential versions, and replies such as the free will defence. Strong essays judge whether each reply answers the version it's aimed at."
+  - id: reason
+    title: "Rationalism and empiricism."
+    body: "Whether any knowledge comes from reason alone. Plato, Leibniz and Descartes say yes, in different ways, while Locke and Hume push back."
+
+path_heading: "A-Level Philosophy for philosophy, PPE and joint degrees"
+path:
+  - "Philosophy degrees, and joint courses such as PPE (philosophy, politics and economics), are where A-Level Philosophy most often leads. Most philosophy courses don't ask for it, though, so a student whose school doesn't teach it can still apply. Because of the economics, some PPE courses look for A-Level Maths, so check entry requirements early if that's the plan."
+  - "Philosophy also turns up in joint degrees well beyond PPE. Oxford, for example, pairs philosophy with maths, physics, computer science, theology and modern languages, and many universities offer it alongside politics, English or psychology. Wherever your child applies, the A-Level's habits of reading an argument closely and deciding which side is stronger carry straight over."
+
+faqs:
+  - id: rs
+    q: "How is A-Level Philosophy different from Religious Studies?"
+    avoid: ["religious studies", "religious"]
+    a: "There's some overlap, but they're different courses. Both cover arguments for God's existence, the problem of evil and ethical theories such as Kant's. Philosophy also spends a whole topic on knowledge and another on the mind, and keeps religion to one of its four. Religious Studies adds the study of a religion. AQA's course, for example, has a paper on one faith and its dialogues with philosophy and ethics."
+  - id: philosophers
+    q: "Which philosophers does A-Level Philosophy cover?"
+    avoid: ["philosophers", "thinkers"]
+    a: "Quite a few, though their arguments matter far more than their lives. Descartes turns up in three of the four topics: knowledge, God and mind. Your child also meets Locke, Berkeley and Hume on knowledge, Bentham, Mill, Kant and Aristotle on ethics, Anselm, Aquinas and Paley on God, and Chalmers and Jackson on the mind. Knowing exactly who argued what saves marks and confusion."
+  - id: new
+    q: "Can my child take A-Level Philosophy without having studied it before?"
+    avoid: ["studied it before", "never studied", "gcse"]
+    a: "Yes, and nearly everyone does, because there's no Philosophy GCSE in England. GCSE Religious Studies touches on some of the same questions, such as arguments about God, which can help. The bigger adjustment is often the reading. Philosophers' own words, from Descartes to Hume, can be dense, and a tutor helps your child turn a hard passage into a clear argument they can use in an answer."
+  - id: epistemology
+    q: "What does epistemology cover in A-Level Philosophy?"
+    avoid: ["epistemology"]
+    a: "Four questions about knowledge. What is it? Can perception tell us what the world is like? Can reason alone give us knowledge? And can we know anything at all, given the sceptic's doubts? It's one of the two topics on Paper 1, and it's where your child meets Descartes' method of doubt, the famous Gettier cases and the long argument between rationalists and empiricists."
+  - id: law
+    q: "Is A-Level Philosophy good preparation for a law degree?"
+    avoid: ["law"]
+    a: "It can be. Law degrees don't require any particular A-Level, and our guide to A-Levels for law lists philosophy among the subjects that build the right skills. Law rewards close reading and clear argument, which is what a philosophy essay trains. The LNAT, which some leading law schools use, includes an essay that asks for an argument built under time pressure, much like a 25-mark answer."
+  - id: start
+    q: "When should my child start A-Level Philosophy tutoring?"
+    avoid: ["start", "when should"]
+    a: "The first term of Year 12 is a good time, while your child is still learning how philosophy is written. Both papers are sat at the end of Year 13 and each covers two big topics, so gaps left in the first year come back. If early essays are coming back lower than expected, or the definitions won't stick, that's a sensible moment to call. In Year 13, tutoring still helps with planning and timing."
+  - id: time
+    q: "How should my child use the time in a 3-hour Philosophy paper?"
+    avoid: ["time", "timing", "how long"]
+    a: "Each paper has two 50-mark sections, so roughly 90 minutes for each. Within a section, the 25-mark essay deserves about 45 minutes, which leaves 45 for the shorter questions. Students who polish their definitions for too long end up squeezing the essay, where most of the evaluation marks are. Timed practice on past papers is the best way to learn how much is enough."
+  - id: reading
+    q: "What should my child read alongside A-Level Philosophy?"
+    avoid: ["reading", "books"]
+    a: "The textbook their school uses comes first, because it follows the course. After that, Descartes' Meditations is short and is the source of several arguments your child will study, from the method of doubt to the trademark and ontological arguments. For a wider view, Nigel Warburton's Philosophy: The Basics is clear and readable. A tutor can point your child to the parts that matter most."

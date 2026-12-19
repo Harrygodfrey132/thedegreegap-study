@@ -1,0 +1,145 @@
+# Subject guide: GCSE Science, covering Combined Science and the separate sciences
+# (Biology, Chemistry, Physics). Shown on /study/subjects/gcse-science-tutor/ by
+# layouts/partials/subject-guide.html, and on /study/subjects/gcse-combined-science-tutor/,
+# which has its own papers and board points, so it shows only the topics, path and FAQs.
+#
+# Sources. Papers, timings, marks, the practical and maths minimums, the maths level on
+# Higher papers and the equation sheets: the planner's research note
+# (~/degree-gap-planner/docs/research/sciences.md, section 1 "GCSE", sources S1, S3, S4,
+# S6, S7, S8, S9, S10, S11, S12, S13, S21, S24). The Combined Science double grade and AQA's
+# June 2024 grade boundaries: the same note, section 4 (S4, S15, S18, S56). Where marks go:
+# section 2 (examiners' reports S16 to S33) and the planner's mark-losers lists
+# (src/data/catalogue/mark-losers.ts: biology, chemistry, physics and science). Boards, spec
+# codes, paper names and OCR's paper numbers: the planner's verified catalogue
+# (src/data/catalogue/gcse/sciences.ts).
+#
+# Checked against the site's board pages (content/subjects/gcse-biology-tutor/,
+# gcse-chemistry-tutor/ and gcse-physics-tutor/, each aqa, edexcel and ocr). They agree
+# with the note, with one correction: AQA Chemistry 8462 has 8 required practicals, not 10.
+# The note's "10 per separate science" holds for Biology and Physics only. Also from the
+# site, not the note: Topic 1 on both Edexcel papers and OCR's synoptic second papers (the
+# board pages), OCR J250's 1 hour 10 minutes and 60 marks
+# (content/subjects/gcse-combined-science-tutor/), and what sixth forms ask for and how
+# triple eases the start of Year 12, hedged as in content/blog/triple-vs-combined-science-gcse.md.
+# "Sixth forms read a 6-5 as one 6 and one 5" is from the same blog post.
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "How the GCSE Science exam boards set their papers"
+boards_lead: "GCSE Science means either Combined Science, worth two GCSEs, or Biology, Chemistry and Physics as three separate GCSEs. Each board sets its papers out differently, so the best practice looks different too."
+boards:
+  - name: "AQA"
+    spec: "8464, 8461, 8462, 8463"
+    papers: "Combined Science: Trilogy is six papers, two per science, each 1 hour 15 minutes and 70 marks, with 21 required practicals. Biology, Chemistry and Physics are two papers each, 1 hour 45 minutes and 100 marks, with 10 required practicals in Biology and Physics and 8 in Chemistry."
+    watch: "the required practicals. AQA says questions on them often come in new contexts, so learning each method by heart isn't enough."
+  - name: "Edexcel"
+    spec: "1SC0, 1BI0, 1CH0, 1PH0"
+    papers: "Combined Science is six papers, two per science, each 1 hour 10 minutes and 60 marks. Biology, Chemistry and Physics are two papers each, 1 hour 45 minutes and 100 marks, with eight core practicals per science and Topic 1, the key concepts, on both papers."
+    watch: "questions marked with an asterisk, like the six-markers. Edexcel gives credit for an answer that's logically structured, not just for correct points."
+  - name: "OCR Gateway"
+    spec: "J250, J247, J248, J249"
+    papers: "Combined Science A is six papers, two per science, each 1 hour 10 minutes and 60 marks, numbered 1 to 6 at Foundation and 7 to 12 at Higher. Biology A, Chemistry A and Physics A are two papers each (3 and 4 at Higher), 1 hour 45 minutes and 90 marks, opening with 15 marks of multiple choice."
+    watch: "the second paper in each separate science. It can bring back topics from the first, so revising one paper at a time leaves gaps."
+boards_note: "Whichever the board, at least 15% of the marks test practical skills. Maths is at least 10% of the marks in Biology, 20% in Chemistry and Combined Science, and 30% in Physics. The practicals happen in class, but the marks come from questions about them in the written papers."
+boards_also: "If your child sits AQA Synergy, OCR Twenty First Century or Eduqas, tell us on the call and we'll look for a tutor who knows that course."
+
+marks_heading: "Where GCSE Science marks are lost"
+marks_lead: "AQA, Edexcel and OCR publish reports on their papers every summer, and in all three sciences the same slips come up year after year. These are the habits that cost capable students marks they should have had."
+marks:
+  - id: explain
+    title: "Describing when the question says explain"
+    body: "Explain means saying why something happens, not only what happens. Edexcel's examiners showed a 2024 Biology answer that described a fall in cases without explaining it, and it got one mark. Edexcel says explain questions carry two marks or more, so a description alone won't get them all."
+  - id: evaluate
+    title: "Evaluating without a judgement"
+    body: "An evaluate question wants a judgement at the end, with a reason. In AQA's 2024 Chemistry report, plenty of students gave well-linked reasons and still missed the top level, because they didn't give a reasoned judgement. Finishing with a clear verdict is a habit a tutor can build."
+  - id: chain
+    title: "Six-mark answers that list instead of link"
+    body: "Six-mark questions are marked in levels, and the top level needs ideas that lead on from each other in a logical order. On a 2024 AQA Combined Science question about angina, fewer than 3% of students reached the top level. Even the middle level needed two ideas linked together."
+  - id: data
+    title: "Not using the numbers on the page"
+    body: "When a question gives a graph or table, the marks usually depend on quoting figures from it. AQA's 2023 Biology examiners flagged answers that repeated information from the question instead of using it, and answers that never quoted specific data from the graph."
+  - id: units
+    title: "Units that don't get converted"
+    body: "Calculation marks often go before the maths starts. On one question in a 2023 AQA Combined Science physics paper, 55% of students didn't convert a measurement into metres. Milliamps to amps, grams to kilograms and cm³ to dm³ trip students up in the same way."
+  - id: variables
+    title: "Vague variables in practical questions"
+    body: "Practical questions ask what was changed, what was measured and what was kept the same, and vague answers don't score. AQA's 2023 Biology examiners flagged control variables like 'the same living conditions', and OCR held a 2023 Biology method answer at Level 2 because it named no control variables at all."
+  - id: graphs
+    title: "Lines of best fit"
+    body: "Graph marks should be easy to bank. Examiners still see points joined dot to dot, lines with most of the points above or below them, and students thrown when the line of best fit should be a curve. Points go in pencil, as crosses, within half a small square."
+  - id: words
+    title: "Close-but-wrong words"
+    body: "A right idea in the wrong word can score nothing. Examiners' reports mention antigen written for antibody and chlorine for chloride, and AQA's Chemistry examiners say muddling bonds with the forces between molecules often leads to contradictions that lose marks."
+
+topics_heading: "GCSE Science topics our tutors help with most"
+topics_lead: "Across Biology, Chemistry and Physics, these come up again and again, in examiners' reports and when parents first call us."
+topics:
+  - id: sixmark
+    title: "Six-mark answers."
+    body: "Marked in levels, so a list of correct facts stalls in the middle. The top level needs each point to lead to the next."
+  - id: practicals
+    title: "The required practicals."
+    body: "Tested on paper, not in the lab: the method, the variables, the results table and how the experiment could be improved."
+  - id: equations
+    title: "Physics equations and rearranging."
+    body: "The equations come on a sheet, but choosing the right one, rearranging it and converting the units first are still down to your child."
+  - id: moles
+    title: "Moles and quantitative chemistry."
+    body: "Calculations in several steps, where a missed cm³ to dm³ conversion or the wrong mole ratio throws out the whole answer."
+  - id: bonding
+    title: "Bonding and structure."
+    body: "Properties have to be explained from the bonding, and mixing up bonds with the forces between molecules makes answers contradict themselves."
+  - id: cells
+    title: "Cells and transport."
+    body: "Diffusion, osmosis and active transport look simple, but an osmosis answer that leaves out water concentration misses the mark."
+  - id: genetics
+    title: "Genetics and inheritance."
+    body: "Meiosis is a topic examiners have flagged as answered badly, and genetic crosses need the working set out to get the probability right."
+  - id: electricity
+    title: "Electricity and circuits."
+    body: "Milliamps to convert, series and parallel rules to keep apart, and what a fuse actually does: examiners have seen it called a current regulator."
+  - id: energy
+    title: "Energy changes."
+    body: "Exothermic, endothermic and bond energy questions, where the direction gets muddled. Breaking bonds takes energy in, and making bonds gives it out."
+
+path_heading: "From GCSE Science to A-Level Biology, Chemistry or Physics"
+path:
+  - "Combined Science covers the core of all three sciences and counts as two GCSEs. Triple Science goes further, with longer papers, and gives each science its own grade. Some of that extra content comes back early in Year 12, so triple can make the start of A-Level a little smoother, but it usually isn't required."
+  - "Most sixth forms accept either route for science A-Levels, and many ask for a 6 or 7 in that science, or 6-6 or 7-7 in Combined. Physics and Chemistry often want a good Maths grade too. Foundation tops out at a 5, or 5-5, so your child will usually need Higher. Requirements vary, so check each sixth form you're looking at."
+
+faqs:
+  - id: papers
+    q: "How many GCSE Science exams will my child sit?"
+    avoid: ["how many gcse science exams", "how many exams", "how many papers"]
+    a: "Six, whether they take Combined Science or the separate sciences, with AQA, Edexcel or OCR Gateway. That's two papers per science. Combined papers are shorter: 1 hour 15 minutes and 70 marks each with AQA, or 1 hour 10 minutes and 60 marks with Edexcel and OCR. Separate science papers are 1 hour 45 minutes, out of 100 marks with AQA and Edexcel or 90 with OCR. They're spread across May and June."
+  - id: grade
+    q: "How does the Combined Science double grade work?"
+    avoid: ["double grade", "double award", "how does combined science work"]
+    a: "Combined Science is worth two GCSEs, so it's given as two grades side by side, on a scale from 9-9 down to 1-1. The two can differ by one step, like 6-5, but no more, and sixth forms read a 6-5 as one 6 and one 5. The grade comes from your child's total across all six papers, so a mark in physics counts exactly as much as one in biology."
+  - id: boundaries
+    q: "What percentage does my child need for a 7 or a 9 in GCSE Science?"
+    avoid: ["boundar", "percentage"]
+    a: "It moves every year, because boundaries are set after the papers are marked. As a guide, in June 2024 a 7 in AQA's separate sciences took 112 out of 200 in Biology and Chemistry and 122 in Physics, so 56 to 61%. A 9 took 141, 149 and 151, about 70 to 75%. In AQA's Combined Science, 7-7 needed 215 out of 420, about half the marks, and 9-9 needed 289, about 69%."
+  - id: equations
+    q: "Does my child need to learn the physics equations by heart?"
+    avoid: ["equation", "formula"]
+    a: "Not at the moment. For the 2025 to 2027 exams every board gives students a sheet with the physics equations, in Physics and in Combined Science, and Ofqual has decided the sheets carry on from 2028. Separate Biology and Chemistry don't get one. The sheet doesn't answer the question, though. Examiners still see students pick the wrong equation, rearrange it wrongly or skip the unit conversion, so that's what a tutor practises."
+  - id: sixmark
+    q: "Why does my child lose marks on the six-mark science questions?"
+    avoid: ["six-mark", "6-mark", "six mark"]
+    a: "Usually because the answer is a list of facts, not an explanation that builds. Six-markers are marked in levels, and the examiner picks the level by how well the ideas link up. Length doesn't rescue it: AQA has flagged answers with the wrong balance of depth and breadth, and OCR says to use the answer lines as a guide. A tutor gets your child planning three or four linked points first, joined with 'so' and 'because'."
+  - id: practicals
+    q: "How are the required practicals tested in GCSE Science?"
+    avoid: ["practical"]
+    a: "Through the written papers. At least 15% of the marks are for questions on practical work: the method, the variables, the results and how to improve the experiment. AQA calls them required practicals, Edexcel core practicals and OCR groups them into Practical Activity Groups. The key words matter as much as the method. In a 2023 AQA report, only 40% of students knew that precise readings are close together."
+  - id: maths
+    q: "How much maths is there in GCSE Science?"
+    avoid: ["maths"]
+    a: "More than most families expect. Ofqual sets a minimum share of the marks for maths skills: 10% in Biology, 20% in Chemistry, 30% in Physics and 20% in Combined Science. On Higher papers the maths is pitched no lower than Foundation GCSE Maths, standard form included. Examiners' reports flag the same slips every year, like rearranging, rounding and unit conversions, so a tutor practises them inside science questions."
+  - id: weakscience
+    q: "My child is strong in one science but weak in another. Where should a tutor start?"
+    avoid: ["strong in one", "weak in another", "one science"]
+    a: "On Combined Science, usually with the weak one. The double grade comes from the total across all six papers, so 20 marks gained in the weakest science count exactly as much as 20 in the strongest, and there's normally more room to gain them there. On the separate sciences each one gets its own grade, so it depends which your child needs most for their next step. Either way, a tutor keeps the others ticking over."

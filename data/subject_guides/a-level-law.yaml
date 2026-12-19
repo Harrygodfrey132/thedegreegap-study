@@ -1,0 +1,128 @@
+# Subject guide: A-Level Law. Shown on the A-Level Law subject page
+# (content/subjects/a-level-law-tutor/_index.md) by layouts/partials/subject-guide.html:
+# every board card, the first 6 marks, the first 6 topics, the path and up to 6 FAQs, in
+# this order. subject-guide-picks.html leaves out any FAQ whose "avoid" phrases appear in the
+# page's own FAQ questions. None of these FAQs repeats a question the page already asks.
+#
+# Sources. Assessment objective weightings, paper marks and the AQA tariffs (30-mark
+# scenario questions split 10/10/10, 15-mark essays split 5 knowledge and 10 analysis and
+# evaluation, and the Band 5 wording quoted in the "astar" FAQ), plus OCR's 2-hour, 80-mark
+# papers with a 20-mark Section A and 60-mark Section B and its 20-mark Advise and Discuss
+# splits: the planner's research note (~/degree-gap-planner/docs/research/social.md, Part C
+# "A-level Law", S83 to S85: the AQA 7162 scheme of assessment, the AQA 7162/1 specimen mark
+# scheme and the OCR H418 specification). Where marks go: the same section's AQA 7162/1 and
+# 7162/2 examiners' reports, June 2023 (S86, S87). Statute sections before cases: Part D,
+# Ladder 6. Boards, spec codes, paper names, topics by paper, the contract or human rights
+# option, and AQA's nature of law and legal system content on every paper: the planner's
+# verified catalogue (src/data/catalogue/alevel/more-social.ts and AUDIT.md). Eduqas offering
+# A-Level Law: the subject page's own FAQ. Degrees, offers, the LNAT, the SQE, apprenticeships
+# and the conversion route: content/blog/a-levels-for-law.md. The Theft Act 1968 sections,
+# the 1861 Act's sections 47, 20 and 18, the Occupiers' Liability Acts 1957 and 1984, Ivey v
+# Genting (2017) and the criminal and civil standards of proof: general knowledge.
+#
+# Left out because the sources don't confirm them: AQA's paper lengths, Eduqas's papers, and
+# any OCR examiners' report findings. Every item has to stand on its own and be true for both
+# AQA and OCR unless it names a board.
+
+boards_heading: "A-Level Law exam boards and how their papers are built"
+boards_lead: "AQA and OCR cover much the same law: the English legal system, criminal law, tort, the nature of law, and then either contract or human rights. Where they differ is in how the papers are put together and what the long questions are worth."
+boards:
+  - name: "AQA"
+    spec: "7162"
+    papers: "Three papers of 100 marks each. Paper 1 covers criminal law, Paper 2 tort, and Paper 3 contract or human rights, whichever your child's school teaches. The nature of law and the English legal system run through all three, and the long questions are 30-mark scenarios and 15-mark essays."
+    watch: "the 15-mark essays. Ten of their 15 marks are for analysis and evaluation, so describing the law, however accurately, can earn only a third of them."
+  - name: "OCR"
+    spec: "H418"
+    papers: "Three 2-hour papers of 80 marks, each with a 20-mark Section A and a 60-mark Section B. Paper 1 is the legal system and criminal law, Paper 2 law making and tort, and Paper 3 the nature of law with either human rights or contract."
+    watch: "the 20-mark questions. An \"advise\" question gives 12 of its marks to applying the law, while a \"discuss\" question gives 12 to analysis and evaluation, so your child has to spot which one they're answering."
+boards_note: "On AQA and OCR alike, 40% of the marks are for knowing the law. The other 60% are for applying it to scenarios and for analysing and evaluating it. Learning the cases matters, but it's less than half the job."
+boards_also: "Eduqas offers A-Level Law too. If that's your child's board, tell us when we speak and we'll suggest tutors who know its papers."
+
+marks_heading: "Where A-Level Law students lose marks"
+marks_lead: "Most of these come from what AQA's examiners saw in the 2023 papers. They're habits more than gaps in knowledge, which means practice can fix them."
+marks:
+  - id: issues
+    title: "Missing some of the issues in a scenario"
+    body: "A scenario often hides more than one offence, claim or defence. In 2023, AQA's examiners said some students \"failed to identify and explain the full range of issues\". Reading it twice and listing every possible issue before writing means the answer doesn't stop at the most obvious one."
+  - id: retell
+    title: "Retelling the story instead of applying the law"
+    body: "AQA's examiners described answers \"retelling the facts of the scenario without ever really explaining and applying the elements\". Copying out what happened isn't application. Each fact your child mentions should be there to prove, or rule out, one element of the offence or claim."
+  - id: assert
+    title: "Elements asserted, not shown"
+    body: "Writing \"this is a battery\" isn't enough, and AQA's examiners flagged elements that were \"simply asserted\". Your child needs to take each element in turn, say what the law requires, such as the application of unlawful force for battery, and point to the fact in the scenario that meets it."
+  - id: statute
+    title: "Cases where the statute should come first"
+    body: "When an offence is set out in an Act, the answer should start with its sections. AQA's examiners in 2023 saw \"irrelevant case law rather than the subsections within the statute\". For theft, that means working through sections 1 to 6 of the Theft Act 1968, then adding cases where they help."
+  - id: defences
+    title: "Time spent on defences the facts don't raise"
+    body: "AQA's examiners noted time spent on irrelevant defences. It's tempting to write up everything learned about intoxication or self-defence, but a defence only earns marks if something in the scenario points to it. Those minutes are better spent on the issues that are really there."
+  - id: essays
+    title: "Describing the law when the essay asks for evaluation"
+    body: "On AQA's 15-mark essays, 10 of the 15 marks are for analysis and evaluation. An accurate account of how the law works, with nothing on whether it works well, can only reach the other 5. Every paragraph needs a judgement, backed by a case or an example."
+  - id: conclude
+    title: "No verdict at the end"
+    body: "An answer can apply every element correctly and still leave the outcome open. AQA's examiners wanted a \"conclusion regarding the likelihood of ... success\": how likely is the charge, the claim or the defence to succeed? A short, reasoned verdict on each issue, even a cautious one, finishes the job the rest of the answer started."
+
+topics_heading: "A-Level Law topics where students most often get stuck"
+topics_lead: "Each of these has its own tests and cases to learn, and its own way of tripping students up."
+topics:
+  - id: nonfatal
+    title: "Non-fatal offences."
+    body: "Assault and battery, then sections 47, 20 and 18 of the Offences Against the Person Act 1861. Matching the injury to the right one comes first."
+  - id: fatal
+    title: "Murder and manslaughter."
+    body: "Causation, intention, and the partial defences of loss of control and diminished responsibility each have their own tests. One scenario can need all of them."
+  - id: negligence
+    title: "Negligence."
+    body: "Duty of care, breach and damage, with a leading case behind each step. On AQA, negligence also covers economic loss, which follows different rules."
+  - id: theft
+    title: "Theft and robbery."
+    body: "Five elements of theft, robbery built on top of them, and a dishonesty test reshaped by Ivey v Genting in 2017."
+  - id: option
+    title: "Contract or human rights."
+    body: "Schools choose one for Paper 3. Contract runs from offer and acceptance to remedies, human rights from the European Convention to the Human Rights Act 1998."
+  - id: precedent
+    title: "Precedent and statutory interpretation."
+    body: "The rules on following past decisions, and four ways of reading statutes. Learning the cases is quicker than judging which approach works best."
+  - id: occupiers
+    title: "Occupiers' liability."
+    body: "Two Acts, 1957 for visitors and 1984 for trespassers. Working out which one applies, and who counts as the occupier, shapes the whole answer."
+
+path_heading: "A-Level Law for a law degree, and the other routes into law"
+path:
+  - "A-Level Law is a good way for your child to find out whether they enjoy the subject before choosing a degree. No UK law school requires it, though. Cambridge, for one, says it doesn't ask for any specific subjects, and A-Level Law gives no edge at the most selective law schools, where the usual offer is A*AA."
+  - "A small group of leading law schools also use the LNAT, a reasoning test sat in Year 13, with no legal knowledge needed. And a law degree isn't the only way in. Solicitors now qualify through the SQE, which is open to graduates in any subject, and solicitor apprenticeships offer a route without full-time university. Future barristers can take a conversion course after a degree in another subject."
+
+faqs:
+  - id: astar
+    q: "What does a top A-Level Law answer look like?"
+    avoid: ["a*", "top grade", "top answer"]
+    a: "On AQA's 30-mark scenario questions, the top band asks for \"excellent application of the correct rules and principles to the scenario\" and \"a logical, sustained and well-developed line of reasoning\". Two words in there matter most. \"Correct\" means the right offence, the right section and the right case, and \"sustained\" means the reasoning holds up from the first issue to the last, with nothing skipped when time runs short. We'd never promise a grade, but that standard can be practised."
+  - id: essays
+    q: "How much essay writing is there in A-Level Law?"
+    avoid: ["essay"]
+    a: "A fair amount, alongside the scenarios. AQA sets 15-mark essays where two thirds of the marks are for analysis and evaluation, and OCR's 20-mark \"discuss\" questions give 12 marks to the same skills. A question might ask how well juries work, or whether the law on murder needs reform. They need a different approach from scenarios: one line of argument through the whole answer, rather than a method applied issue by issue."
+  - id: crimetort
+    q: "What's the difference between criminal law and tort?"
+    avoid: ["tort", "civil law"]
+    a: "Criminal law covers offences such as theft and murder, prosecuted by the state, where guilt has to be proved beyond reasonable doubt and the outcome can be a punishment. Tort is part of civil law. One person sues another for a wrong such as negligence, has to prove it on the balance of probabilities, and usually wants compensation. AQA and OCR both put criminal law on Paper 1 and tort on Paper 2."
+  - id: lnat
+    q: "Does A-Level Law help with the LNAT?"
+    avoid: ["lnat"]
+    a: "Not directly. The LNAT, used by a small group of leading law schools, doesn't test legal knowledge. It has multiple-choice questions on reading passages and an essay chosen from a set of topics. What A-Level Law does build is the habit of reading closely and arguing a case, which helps with both parts. Testing starts in September of Year 13, so the summer after Year 12 is a natural time to prepare."
+  - id: option
+    q: "Contract law or human rights: which will my child study?"
+    avoid: ["contract", "human rights"]
+    a: "Whichever their school chooses. On AQA and OCR, the last paper pairs the nature of law with either contract or human rights, and schools teach one of them. Contract covers how agreements are formed, their terms, what can undo them and the remedies when they're broken. Human rights covers the European Convention, the Human Rights Act 1998 and how rights are protected and restricted in the UK. We ask which on the call."
+  - id: start
+    q: "When should my child start A-Level Law tutoring?"
+    avoid: ["start", "when should"]
+    a: "Early in Year 12 is ideal, because the basics, from precedent to the elements of an offence, carry through the whole course. Every exam is sat at the end of Year 13, and on AQA the English legal system can come up on any of the three papers, so a shaky first term keeps costing marks. If marked scenario answers are coming back lower than expected, that's a good moment to call."
+  - id: nature
+    q: "What is the nature of law, and how is it examined?"
+    avoid: ["nature of law"]
+    a: "It's the more philosophical side of the course: how law relates to morality, justice and society, and on OCR to fault as well. OCR puts it on the last paper, with contract or human rights, while on AQA it can come up on any paper. Answers get much stronger with examples from the criminal law and tort your child has already studied, so earlier topics are worth keeping fresh."
+  - id: timing
+    q: "How should my child time an A-Level Law paper?"
+    avoid: ["time", "timing", "how long"]
+    a: "On OCR, each paper is 80 marks in 2 hours, which is 1.5 minutes a mark, or 30 minutes for a 20-mark question. AQA's examiners have seen time lost on defences the scenario didn't raise. It helps to plan each long answer in a few lines first, listing the issues, so nothing is missed and nothing irrelevant creeps in. Timed practice shows your child how much to write."

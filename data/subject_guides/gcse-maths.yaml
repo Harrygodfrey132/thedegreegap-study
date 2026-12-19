@@ -1,0 +1,147 @@
+# Subject guide: GCSE Maths. Shown on /study/subjects/gcse-maths-tutor/ by
+# layouts/partials/subject-guide.html.
+#
+# Sources. Papers, marks, calculator and non-calculator papers, tiers and the grades each
+# allows: the planner's research note (~/degree-gap-planner/docs/research/maths.md, section 1
+# "Papers and pacing", from the AQA 8300, Pearson 1MA1 and OCR J560 specifications), the
+# planner's verified catalogue (src/data/catalogue/gcse/maths.ts) and the site's own board
+# pages (content/subjects/gcse-maths-tutor/aqa, edexcel and ocr, checked 23 Oct 2026), which
+# agree with them. Assessment objective and content weightings: the same note, section 1
+# (Ofqual and DfE subject level guidance, 2015, "common to all exam boards"). The formulae
+# sheet: the same note, section 1 (Ofqual's decisions of November 2024 for 2025 to 2027 and
+# 5 May 2026 for the rest of the current specifications) and the AQA, Edexcel and OCR pages
+# for what is and isn't on it. Edexcel grade boundaries, June 2024 to June 2026: the same
+# note, section 1. Where marks go: the same note, section 2, and the planner's mark-losers
+# list (src/data/catalogue/mark-losers.ts, "maths": Pearson 1MA1 Principal Examiner Feedback
+# 2023 to 2025, AQA 8300 reports 2023 and 2024, OCR J560 reports 2024), plus the AQA and
+# Edexcel pages for AQA marking both methods and Edexcel's P and C marks. Revision advice:
+# sections 3, 4 and 7 of the note (Dunlosky 2013, Maths Genie). Grade 4 as the standard pass
+# and 5 as the strong pass, the rule in England that students without a 4 keep studying
+# maths after 16, the November resit series and A-Level Maths entry grades (hedged): general
+# knowledge, not from the planner. Eduqas paper lengths and marks are unverified in the
+# note, so the guide doesn't give them.
+#
+# Grades 1 to 9, the tiers, the formulae sheet and the post-16 rule are England's. The page
+# covers the whole UK and Wales has its own WJEC course, so those claims say "in England"
+# where it matters.
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "GCSE Maths exam boards and how their papers work"
+boards_lead: "Every GCSE Maths course in England covers the same national content. What differs is how each board builds its papers, and so how your child should prepare for them."
+boards:
+  - name: "AQA"
+    spec: "8300"
+    papers: "Three papers of 1 hour 30 minutes and 80 marks each, worth a third of the grade apiece. Paper 1 is non-calculator, Papers 2 and 3 allow a calculator, and any topic can come up on any of them."
+    watch: "two methods left on the page. AQA's examiners mark both, so the wrong one costs marks even when the other was right."
+  - name: "Edexcel"
+    spec: "1MA1"
+    papers: "Three papers of 1 hour 30 minutes and 80 marks each, worth a third of the grade apiece. Paper 1 is non-calculator, Papers 2 and 3 allow a calculator, and every paper mixes real-life problems with pure maths."
+    watch: "the P marks. Edexcel gives process marks for each correct stage of a problem-solving question, even after an arithmetic slip, but only for stages your child writes down."
+  - name: "OCR"
+    spec: "J560"
+    papers: "Foundation sits Papers 1, 2 and 3, and Higher sits Papers 4, 5 and 6. Each is 1 hour 30 minutes and 100 marks, so there are 20 more marks to get through than on AQA or Edexcel in the same time."
+    watch: "the non-calculator paper. It's Paper 2 or 5, not Paper 1, so revision lists written for other boards' Paper 1 don't fit."
+boards_note: "In England, every board sets Foundation papers, for grades 1 to 5, and Higher papers, for grades 4 to 9, with a 3 allowed for a narrow miss. Every paper comes with a formulae sheet, but speed, density and angle facts aren't on it, so they still need learning."
+boards_also: "If your child sits Eduqas, WJEC in Wales or an International GCSE, tell us on the call and we'll match a tutor who knows that course."
+
+marks_heading: "Where GCSE Maths marks are lost"
+marks_lead: "Examiners write a report on every paper, and the same habits come up summer after summer. Most of them cost marks your child already knows how to get."
+marks:
+  - id: working
+    title: "Answers with no working"
+    body: "When a question asks for working, a right answer on its own can score nothing, while a wrong answer with clear working still picks up method marks. Edexcel's examiners flagged it again in 2025. Your child should write every step, including what went into the calculator."
+  - id: rounding
+    title: "Rounding too early"
+    body: "On the calculator papers, rounding halfway through can push the final answer outside the range the mark scheme accepts. All three main boards flag it, and OCR's examiners found calculations \"spoilt by early rounding\". Your child should keep the full calculator value until the last line."
+  - id: check
+    title: "Not checking the answer makes sense"
+    body: "Edexcel's Higher examiners have seen 90 ÷ 30 = 30 written down with no second look. In 2024 they said arithmetic slips cost many students marks, especially with division and negative numbers. A quick estimate, or checking with the inverse, is the habit that catches these."
+  - id: misread
+    title: "Misreading and miscopying"
+    body: "Misreading the question, or copying a number wrongly from one line to the next, costs marks on both tiers. Edexcel's Foundation examiners called it their \"greatest concern\" in 2023, and in 2024 AQA's found some 4s and 9s, or 1s and 7s, impossible to tell apart. Neat working is worth the effort."
+  - id: reverse
+    title: "Reverse percentages"
+    body: "If a price has gone up 3.5% and your child needs the original, they divide by 1.035. Multiplying by 0.965 is the classic wrong move. Edexcel's examiners flagged reverse percentages on Higher in 2024 and 2025, and on Foundation in 2024 only a minority got one fully right."
+  - id: calculator
+    title: "Doing calculator work by hand"
+    body: "Building an answer up by hand on a calculator paper is \"far less successful\", say Edexcel's examiners. OCR's saw long lists adding 1.19 again and again where one division would do. Using the calculator properly is a skill worth practising."
+  - id: statement
+    title: "Hedging between two answers"
+    body: "When a question asks your child to explain or decide, the mark needs one clear statement. Edexcel's examiners say a correct statement next to a wrong one scores nothing. So hedging throws away a mark that was in reach. One short sentence that answers the question is the fix."
+  - id: proof
+    title: "Proving with numbers instead of algebra"
+    body: "On Higher, a proof that tries numbers in place of x scores nothing. Edexcel's examiners said so in 2024, and AQA's named algebraic proofs and identities among its weakest topics that year. Your child needs to see a full algebraic proof set out line by line, then write their own."
+
+topics_heading: "GCSE Maths topics our tutors help with most"
+topics_lead: "Each one turns up in the examiners' reports as a place where marks slip, on one tier or both."
+topics:
+  - id: ratio
+    title: "Ratio and proportion."
+    body: "Sharing, scales and rates, and on Higher, ratios that turn into equations. Examiners flag it on both tiers."
+  - id: percentages
+    title: "Percentages and interest."
+    body: "Simple and compound interest get muddled on Foundation, and working back to an original price catches out both tiers."
+  - id: byhand
+    title: "Fractions, decimals and negatives by hand."
+    body: "The non-calculator paper shows up every wobble with division, decimals, negative numbers and common denominators."
+  - id: algebra
+    title: "Algebra and rearranging."
+    body: "Lost brackets and algebra slips show up in the examiners' reports for both tiers."
+  - id: angles
+    title: "Angle facts and reasons."
+    body: "Reasons have to be the full fact, in words. Edexcel's examiners wouldn't accept \"quad\" for \"quadrilateral\" in 2025."
+  - id: graphs
+    title: "Straight-line graphs and circles."
+    body: "Drawing graphs and finding a line's equation trip up Foundation students. On Higher, it's perpendicular lines and circle equations."
+  - id: similar
+    title: "Similar shapes."
+    body: "On Higher, area scales by the length factor squared and volume by it cubed. Mixing those up is a classic slip."
+  - id: vectors
+    title: "Vectors."
+    body: "OCR's examiners called vector knowledge \"very weak\" on Foundation in 2024. On Higher, missing arrows and wrong directions cost marks."
+  - id: worded
+    title: "Worded, multi-step problems."
+    body: "Picking out what matters is the hard part. Edexcel's Foundation examiners say slightly unfamiliar questions cause problems even early in the paper."
+
+path_heading: "The GCSE Maths grade your child needs next"
+path:
+  - "In England, a 4 in GCSE Maths is the standard pass and a 5 is a strong pass. Plenty of sixth form and college courses ask for at least a 4. Without one, your child would carry on studying maths after 16, often by resitting the GCSE, and once they're 16 there's a November resit as well as the summer one."
+  - "For A-Level Maths, sixth forms often ask for a 6 or a 7, and some want more. That means sitting Higher, because Foundation stops at a 5. Entry requirements vary from one sixth form to the next and can change each year, so check the current guide for the ones your child is looking at."
+
+faqs:
+  - id: harder
+    q: "Is GCSE Maths harder on some exam boards than others?"
+    avoid: ["exam board", "harder"]
+    a: "No. Every board in England teaches the same national content, and grade boundaries are set after marking to allow for how hard each paper was. So a 6 means the same whichever board awarded it. The papers do feel different. AQA and Edexcel set three 80-mark papers with the non-calculator one first, OCR puts 100 marks into each of its three, and Eduqas sets two. That's why we match your child with a tutor who knows their board's papers."
+  - id: sheet
+    q: "Is there a formula sheet in the GCSE Maths exam?"
+    avoid: ["formula"]
+    a: "Yes. In England every GCSE Maths paper has come with a formulae sheet since 2025, and in May 2026 Ofqual decided to keep them for as long as the current courses run. It gives things like the area of a trapezium, Pythagoras, the trig ratios and compound interest, plus the quadratic formula and the sine and cosine rules on Higher. It leaves out plenty, though, including y = mx + c, the index laws and exact trig values, so your child still has to learn those."
+  - id: boundaries
+    q: "How many marks does my child need for each grade in GCSE Maths?"
+    avoid: ["boundar", "how many marks"]
+    a: "It changes every year, but Edexcel's boundaries from 2024 to 2026 give a fair idea. On Higher, a 4 needed only 42 to 53 marks out of 240, a 7 needed 57% to 65% of the marks and a 9 needed 82% to 90%. On Foundation, a 4 took about 60% and a 5 about three quarters. Other boards set their own, and every board publishes new boundaries on results day."
+  - id: top
+    q: "My child is aiming for an 8 or 9 in GCSE Maths. What should they focus on?"
+    avoid: ["8 or 9", "grade 9", "grade 8", "a 9"]
+    a: "The last third of each Higher paper, because that's where the top grades are won. Think completing the square, quadratic inequalities, circle equations, functions and algebraic proof, done as full exam questions with every line written out. Going by the examiners' reports, the most persistent losses at that level are proofs that try numbers instead of algebra, and vectors left unlabelled. Mixed-topic practice helps too, as the hardest questions chain topics together."
+  - id: revise
+    q: "What's the best way for my child to revise GCSE Maths?"
+    avoid: ["revise", "revision"]
+    a: "By doing questions, not reading notes. Research on revision rates practice testing and spreading revision out among the most useful methods, and re-reading and highlighting among the least. So short, regular sessions of exam questions beat a long weekend with the textbook. Mixing topics matters too, because in the exam nobody tells your child which method a question needs."
+  - id: wordy
+    q: "Why are GCSE Maths questions so wordy?"
+    avoid: ["word"]
+    a: "Because half the Foundation marks, and 60% of the Higher ones, are for reasoning and problem solving rather than standard methods. Those questions hide the maths in a context, and your child has to work out what to do before doing it. Practising one topic at a time doesn't train that. Mixed, worded questions do, with your child underlining what's asked and listing the steps before starting."
+  - id: algebra
+    q: "How much of GCSE Maths is algebra?"
+    avoid: ["algebra"]
+    a: "It depends on the tier, and the split is the same on every board in England. On Higher, algebra is the biggest area, at about 30% of the marks. On Foundation it's about 20%, and number and ratio make up about half the marks between them, so accurate everyday methods pay off most. On AQA, Edexcel and OCR any topic can come up on any paper, so skipping one isn't safe, whatever a predicted paper says."
+  - id: papers
+    q: "How should my child use GCSE Maths past papers?"
+    avoid: ["past paper"]
+    a: "To find the gaps, then fill them. A paper done under time and marked with the mark scheme shows where the marks went. Sort every lost mark into one of three piles: didn't know the method, misread the question, or slipped on the arithmetic. Each pile needs a different fix. Then your child redoes every wrong question from a blank page and works on the weak topics before the next paper."

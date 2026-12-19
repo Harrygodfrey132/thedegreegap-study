@@ -1,0 +1,145 @@
+# Subject guide: GCSE Computer Science. Shown on the national subject page
+# (content/subjects/gcse-computer-science-tutor/_index.md) by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the path and up to 6 FAQs (subject-guide-picks.html leaves out a guide FAQ when
+# one of its "avoid" phrases is in the page's own FAQ questions).
+#
+# Sources. Papers, durations, marks, weightings, languages, on-screen and written papers,
+# no calculators on OCR, OCR's Exam Reference Language rules, the 30% of marks for
+# designing, writing, testing and refining code (AO3) on every board, and the "discuss"
+# question tariffs (OCR 8, AQA 6 to 9, Edexcel 6): the planner's research note
+# (~/degree-gap-planner/docs/research/applied-and-arts.md, section 1, from the OCR J277
+# specification v3.1 and "Understanding the assessment" v2.0, the AQA 8525 specification
+# and pseudo-code guide, and the Pearson 1CP2 specification and Paper 2 FAQ). Topics by
+# board (bubble and merge sort everywhere, insertion sort on OCR, SQL on AQA and OCR,
+# Eduqas's on-screen component): the planner's verified catalogue
+# (src/data/catalogue/gcse/computer-science.ts and AUDIT.md, checked 29 Nov 2026). Where
+# marks go: the same note, section 1, "Where students lose marks" (OCR J277 reports 2022
+# to 2025, AQA 8525 2022 to 2024, Pearson 1CP2 2022 to 2025), and the planner's
+# mark-losers list (src/data/catalogue/mark-losers.ts, "cs"). Practice advice: the note's
+# method ladders (PRIMM; normal, boundary and erroneous test data). Single tier, every grade
+# open: content/blog/foundation-or-higher-tier-gcse-year-11.md.
+#
+# General knowledge, not in those files: GCSE ICT no longer runs in England; vocational IT
+# and digital media courses exist; the computing itself (file size sums, encryption, logic
+# gates); sixth form and degree entry, hedged (a 6 for an A-Level subject is the site's own
+# line in content/blog/understanding-the-9-1-gcse-grading-scale.md).
+#
+# Left out because they couldn't be verified: Eduqas paper lengths, marks and languages
+# (the note marks Eduqas unverified and the catalogue and exam-styles disagree on the
+# language), calculator rules on AQA and Edexcel, and the 2027 DfE content removals beyond
+# what the catalogue states. The EBacc isn't mentioned: the site's own
+# content/blog/ebacc-explained.md says schools are no longer measured on it.
+#
+# scripts/check-subject-guides.py reads "program" as American spelling, so the guide says
+# "code" and "coding" throughout. The page's own FAQs already cover home coders, trace
+# tables, algorithms and pseudocode, and exam boards, so the guide's FAQs ask other
+# questions. Every item has to stand on its own and be true for every board unless it
+# names one.
+
+boards_heading: "How each exam board sets GCSE Computer Science"
+boards_lead: "There's no coursework, so the whole grade comes from two exams of equal weight. The big difference between the boards is how your child's code gets tested: on paper in the language the school chooses, on paper in the board's own reference language or a real one, or on screen in Python."
+boards:
+  - name: "AQA"
+    spec: "8525"
+    papers: "Paper 1, computational thinking and programming skills, is 2 hours and 90 marks, answered on paper in C#, Python or VB.NET, whichever the school teaches. Paper 2, computing concepts, is 1 hour 45 minutes and 90 marks, and includes SQL. Each is worth half the grade."
+    watch: "blank answers. AQA's 2023 Paper 1 report found nearly a quarter of students didn't attempt one question, yet AQA gives some marks for a sensible design even when the code is wrong."
+  - name: "Edexcel"
+    spec: "1CP2"
+    papers: "Paper 1 is a written exam of 1 hour 30 minutes and 75 marks. Paper 2 is taken on screen in Python, lasts 2 hours and carries 75 marks, with six compulsory questions and coding files to work from. Each is worth half the grade."
+    watch: "code that won't run. Some Paper 2 marks are only given if the code works, and the paper includes test data so your child can check it before moving on."
+  - name: "OCR"
+    spec: "J277"
+    papers: "Two written papers of 1 hour 30 minutes and 80 marks, each worth half the grade, with no calculator. Paper 1 is computer systems. Paper 2 covers computational thinking, algorithms and programming, and ends with a 30-mark section on designing, writing, testing and refining code."
+    watch: "the Section B questions that ask your child to write or refine code. Answers must be in OCR's Exam Reference Language or a high-level language like Python. Pseudocode, plain English or bullet points score nothing there, though small syntax slips are forgiven."
+boards_note: "GCSE Computer Science has a single tier, so every grade from 9 to 1 is open to every student. Each board also sets a long \"discuss\" question, often on ethics, the law or the environment: 8 marks on OCR, 6 to 9 on AQA and 6 on Edexcel."
+boards_also: "Eduqas sets a GCSE in Computer Science too, with one of its two exams taken on screen. If your child is with Eduqas, WJEC in Wales or an International GCSE board, say so on the call and we'll find a tutor who knows that course."
+
+marks_heading: "Where GCSE Computer Science marks slip away"
+marks_lead: "Each board's examiners write a report every summer, and the same slips turn up year after year. With practice, your child can avoid nearly all of them."
+marks:
+  - id: notcode
+    title: "Writing something that isn't code"
+    body: "When a question asks for code, it has to be code. AQA's examiners in 2023 and 2024 saw students write the word OUTPUT instead of a print statement, which can't get the mark. OCR's 2024 report said maths symbols aren't allowed in the coding section, and flowcharts or structured English there score nothing."
+  - id: conditions
+    title: "Conditions with half missing"
+    body: "\"if total >= 10 and <= 20\" looks right but isn't, because the second half has nothing to compare 20 with, as OCR's examiners pointed out in 2024. AQA's see If letter = \"A\" Or \"B\" Or \"C\" every year, in all three languages. Each part of a condition needs its own comparison: total >= 10 and total <= 20."
+  - id: parameters
+    title: "Subroutines that ignore their parameters"
+    body: "A function should use the values it's given and return a result. OCR's examiners in 2024 saw students ask the user for input inside the function, overwriting the parameters, and Edexcel's saw code that used a global variable in place of the parameter passed in. Both cost marks, even when the rest of the code works."
+  - id: boundaries
+    title: "Missing the boundaries"
+    body: "\"Between 1 and 100 inclusive\" means 1 and 100 are allowed. OCR's examiners in 2025 saw num > 1 AND num < 100, which shuts both out, and AQA's have found students unsure what \"inclusive\" means. Input that has to be checked also needs a loop that keeps asking until it's valid, which AQA's and Edexcel's examiners have found missing."
+  - id: discuss
+    title: "Long answers with no recommendation"
+    body: "The long \"discuss\" question wants both sides and a decision, tied to the scenario in the question. OCR's examiners flagged one-sided answers in 2023, and in 2024 pointed out that the question asked for a recommendation. The best answers that year took each option in turn, then started the final paragraph with a clear recommendation."
+  - id: binary
+    title: "Binary and hex with no working"
+    body: "Conversions and binary sums carry marks for working. OCR's examiners in 2024 and 2025 found that students who converted through denary missed the working marks, and others left off the final carry. Edexcel's saw two's complement answers that forgot to add 1. Your child should practise each method with every step written down."
+  - id: vague
+    title: "Vague words in theory answers"
+    body: "OCR's examiners keep seeing \"faster\" or \"cheaper\" with nothing to say what is faster or cheaper. They flagged the idea that encryption stops data being intercepted in both 2022 and 2025, when it only makes intercepted data unreadable. AQA's found students using \"data\" and \"information\" as if they meant the same thing."
+
+topics_heading: "The GCSE Computer Science topics that need regular practice"
+topics_lead: "Most of these are quick to learn and easy to get wrong against the clock, which is why they're worth practising every week."
+topics:
+  - id: byhand
+    title: "Writing code by hand."
+    body: "AQA and OCR test code on paper, so there's no computer to catch a missing bracket, a misspelt variable or a loop that never ends."
+  - id: binary
+    title: "Binary, denary and hexadecimal."
+    body: "Converting between the three, adding binary numbers and binary shifts, with the working written out to earn the marks."
+  - id: sorting
+    title: "Searching and sorting."
+    body: "Linear and binary search, and bubble and merge sort, with insertion sort too on OCR. Binary search only works on a sorted list."
+  - id: logic
+    title: "Boolean logic."
+    body: "AND, OR and NOT gates, drawing circuits from expressions and completing truth tables, one careful row at a time."
+  - id: filesizes
+    title: "Image and sound file sizes."
+    body: "Working out file sizes from resolution and colour depth, or from sample rate, bit depth and length, then converting the units."
+  - id: sql
+    title: "SQL."
+    body: "AQA and OCR both test it, and AQA's examiners found in 2024 that fewer than a quarter of students could write a correct UPDATE query."
+  - id: security
+    title: "Cyber security."
+    body: "Phishing, malware and other threats, each matched to a defence that helps against it, and explained for the scenario in the question."
+
+path_heading: "From GCSE Computer Science to A-Level and beyond"
+path:
+  - "Sixth forms that run A-Level Computer Science often want a 6 or above in the GCSE, and some check the Maths grade as well, as the A-Level brings more number work and logic. Plenty of students start A-Level Computer Science without the GCSE, though, so check each sixth form's own entry rules."
+  - "Further ahead, computing degrees usually care more about A-Level Maths than A-Level Computer Science, so a strong GCSE Maths grade matters as well. And if your child enjoys the coding side, the A-Level project is a chance to design and build a substantial piece of software of their own."
+
+faqs:
+  - id: language
+    q: "Which programming language will my child use in GCSE Computer Science?"
+    avoid: ["language", "python"]
+    a: "It depends on the board. On AQA, the school chooses C#, Python or VB.NET, and your child writes code in it by hand in Paper 1. Edexcel's coding exam is on screen and in Python only. OCR accepts its own Exam Reference Language or a high-level language like Python, and prints all its code in the reference language, so your child needs to read that fluently even if they write in Python."
+  - id: coursework
+    q: "Is there any coursework in GCSE Computer Science?"
+    avoid: ["coursework", "the nea", "project"]
+    a: "No. The whole grade comes from two exams, each worth half. Practical programming still matters, because about 30% of the marks on every main board are for designing, writing, testing and refining code. OCR says the students who do best on its coding paper have usually had plenty of experience writing code in class, so regular coding at school and at home pays off in the exam."
+  - id: mistakes
+    q: "Will small mistakes in my child's code cost them marks?"
+    avoid: ["small mistake", "syntax", "typo"]
+    a: "Not always. OCR says it avoids penalising minor syntax errors, so a missing colon won't usually cost a mark, but a reversed assignment like 7 = x instead of x = 7 will. AQA gives some marks for a sensible design even when the code is wrong. On Edexcel's on-screen paper, some marks come whether or not the code runs, and others only if it works. Clear, correct logic is what the marks follow."
+  - id: maths
+    q: "Does my child need to be good at maths for GCSE Computer Science?"
+    avoid: ["maths"]
+    a: "It helps, but the maths is mostly arithmetic and logic rather than algebra. Your child converts between binary, denary and hexadecimal, adds binary numbers, works out file sizes and fills in truth tables, and on OCR's papers there's no calculator. Each of these follows a fixed method, so regular practice turns them into reliable marks, even for students who don't love maths."
+  - id: practise
+    q: "What's the best way to practise coding for the GCSE exams?"
+    avoid: ["practise coding", "practice coding", "best way to practise"]
+    a: "Start by reading code rather than writing it: your child predicts what a short piece of code will do, then runs it to check. Next, they change working code, such as adding a check on the input, and test it with normal, boundary and erroneous data. Finally, they write answers from a blank page against the clock, on paper for AQA and OCR, or on screen in Python for Edexcel."
+  - id: ict
+    q: "Is GCSE Computer Science the same as ICT?"
+    avoid: ["the same as ict", "science and ict", "ict or computer"]
+    a: "No. ICT was about using software like spreadsheets and databases, and the GCSE in it was dropped in England years ago. Computer Science is about how computers work and how to make them do what you want: code, algorithms, binary, networks and security. Some schools also offer vocational courses in IT or digital media, which suit students who'd rather create with software than write the code behind it."
+  - id: onscreen
+    q: "Is any of GCSE Computer Science taken on a computer?"
+    avoid: ["on screen", "on a computer", "onscreen"]
+    a: "Of the boards in England, only Edexcel and Eduqas set an exam on screen. Edexcel's Paper 2 is two hours on screen in Python, sat at a fixed date and time, with coding files to work from and a printed copy of the paper. On AQA and OCR, both exams are on paper, so your child writes code by hand with nothing to run it on. That's why practising on paper matters so much for those two boards."
+  - id: theory
+    q: "How should my child revise the theory side of GCSE Computer Science?"
+    avoid: ["revise", "revision"]
+    a: "By testing themselves rather than re-reading. Flashcards with a term on one side and a definition and example on the other make the exact wording stick. Then short past paper questions on the topic, marked with the mark scheme, show whether your child can apply it to a scenario. Every \"explain\" answer needs a reason after the point, which is where a lot of marks slip."

@@ -1,0 +1,149 @@
+# Subject guide: A-Level English. Its page, content/subjects/a-level-english-tutor/_index.md,
+# is about A-Level English Literature (set texts, critics, comparison, AQA A and B, the NEA
+# text pairing), so this guide is too. boards_also and the "language" FAQ point families taking
+# English Language, or English Language and Literature, to the call. Shown by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6 topics,
+# the path and up to 6 FAQs after the page's own (subject-guide-picks.html drops a FAQ whose
+# "avoid" phrases are in the page's FAQ questions; none clash today, so FAQs 7 and 8 are
+# spares). No guide FAQ asks what the page's FAQs already ask (GCSE jump, stuck essays, boards
+# and set texts, NEA help, cost, Year 13). Written 19 Dec 2026.
+#
+# Sources. Durations, marks, weightings, open or closed book, the NEA's 20% and AQA A's 2,500
+# words, and the five assessment objectives with each board's weightings and AQA's wording:
+# the planner's research note (~/degree-gap-planner/docs/research/english.md, section 1, the
+# A-Level table, from the AQA 7712 and 7717 pages, the Pearson 9ET0 specification and the OCR
+# H472 specification). Paper names and contents, the set texts named, the NEA titles, AQA A's
+# unseen poetry and unseen prose extract, Edexcel's critical anthology, prose themes with a
+# pre-1900 text, Poems of the Decade and unseen modern poem, OCR's topic areas and unseen
+# extract: the planner's verified catalogue (src/data/catalogue/alevel/humanities.ts, checked
+# against the 2027 specifications on 29 Nov 2026 in AUDIT.md; retired.ts for AQA A's novel and
+# poetry comparison). What separates a B from an A*: the research note, section 4. English
+# Language and the combined course: alevel/more-arts.ts and AUDIT.md. Summer 2026 results (25%
+# A or A* in English Literature, 28.5% across all subjects, JCQ): content/blog/hardest-a-levels.md.
+# NEA deadlines before May: content/blog/a-level-exam-dates-2027.md. Predicted grades and the
+# 15 October deadline: content/blog/predicted-grades-how-they-work.md. Law needing no particular
+# A-Level and rewarding close reading and argument: content/blog/a-levels-for-law.md.
+# General knowledge: AQA B's options (tragedy or comedy; crime writing or political and social
+# protest writing), AQA A's Paper 1 being three answers, Edexcel's prose paper being one
+# comparative essay, the DfE's minimum of eight texts across prose, poetry and drama (a
+# Shakespeare play, texts from before 1900, one from after 2000), clean copies only in
+# open-book exams, the NEA being marked by teachers and moderated by the board, Eduqas and WJEC
+# offering the subject, and English degrees asking for Literature or Language and Literature
+# (hedged).
+#
+# Left out because it couldn't be verified: A-Level examiners' reports (the planner has none
+# for English, and mark-losers.ts is GCSE only), so the marks section is built from the
+# assessment objectives' wording and weightings and section 4, with no examiner quotes; marks
+# per question; AQA B's paper marks and weightings; NEA word counts other than AQA A's; Eduqas
+# and WJEC papers; A* rates on their own; named university offers.
+
+boards_heading: "Which A-Level English Literature course your child is on, and how it's examined"
+boards_lead: "Every A-Level English Literature course marks the same five skills: your child's own argument, how the writing shapes meaning, context, connections between texts and other readers' interpretations. The texts, the papers and the rules on taking books into the exam all change from board to board."
+boards:
+  - name: "AQA A"
+    spec: "7712"
+    papers: "Paper 1, Love through the ages, is 3 hours: a Shakespeare play, unseen poetry, then a novel compared with poems from AQA's love poetry anthology. Paper 2, Texts in shared contexts, is 2 hours 30 minutes on three texts from World War One and its aftermath or from 1945 to now, plus an unseen prose extract. Each paper is 75 marks and 40%."
+    watch: "the Shakespeare, which is closed book. Only Paper 2 and the last section of Paper 1 are open book, so quotations from the play have to be learned."
+  - name: "AQA B"
+    spec: "7717"
+    papers: "Paper 1, Literary genres, is 2 hours 30 minutes and closed book, on aspects of either tragedy or comedy. Paper 2, Texts and genres, is 3 hours and open book, on either crime writing or political and social protest writing. The coursework is two essays rather than one."
+    watch: "the switch between papers. Paper 1 is closed book and Paper 2 is open, so revising for each looks quite different."
+  - name: "Edexcel"
+    spec: "9ET0"
+    papers: "Three open-book exams. Drama, 2 hours 15 minutes and 30%, is a Shakespeare play studied with a critical anthology, plus one other play. Prose, 1 hour 15 minutes and 20%, compares two texts on a theme, at least one written before 1900. Poetry, 2 hours 15 minutes and 30%, covers Poems of the Decade, an unseen modern poem and a poetry period or named poet."
+    watch: "the prose paper. It's a single comparative essay in 1 hour 15 minutes, so the plan has to be quick and the comparison should start in the first paragraph."
+  - name: "OCR"
+    spec: "H472"
+    papers: "Two closed-text papers of 2 hours 30 minutes, each 60 marks and 40%. Drama and poetry pre-1900 covers a Shakespeare play, then a pre-1900 play compared with pre-1900 poetry. Comparative and contextual study sets an unseen extract and a comparative essay on two texts from a topic such as the Gothic or dystopia."
+    watch: "the first paper's comparison of a pre-1900 play with pre-1900 poetry: two forms in one essay, with no books in the room."
+boards_note: "On every board in England the coursework, or NEA, is 20% of the A-Level and the exams make up the rest. The five skills aren't weighted the same, though. Your child's own argument and how it's written is 28% of the marks on AQA but 20% on OCR, and connections between texts count for a little more on Edexcel than on AQA or OCR."
+boards_also: "Eduqas and WJEC also set A-Level English Literature, and English Language and the combined English Language and Literature are separate A-Levels. If your child takes one of those, mention it on the call and we'll look for a tutor who teaches that course."
+
+marks_heading: "Where A-Level English Literature marks are lost"
+marks_lead: "Every board marks essays on the same five skills, so the same gaps keep capable students out of the top bands. Most of these follow from how those skills are worded and weighted."
+marks:
+  - id: form
+    title: "Analysing words, but not form or structure"
+    body: "The skill being marked is analysing \"ways in which meanings are shaped\", and that covers form and structure as much as word choice. An essay that zooms in on single words but never asks why a play is staged as it is, or why a novel has this narrator, leaves marks behind. On OCR it's the biggest skill of all, at 30%."
+  - id: context
+    title: "Context that turns into biography"
+    body: "Context is marked on how texts are written and received, not on the author's life story. It earns its marks when it explains a choice in the text or a way of reading it, such as how Shakespeare's first audiences and a modern one might each see Othello. On AQA, Edexcel and OCR it's more than a fifth of the marks."
+  - id: connections
+    title: "Comparisons that don't show anything"
+    body: "On AQA, Edexcel and OCR, connections between texts are worth 12 to 14% of the marks, and every board sets comparative essays. Lining two texts up side by side earns little. The stronger move is to find the idea that links them, then show what each text reveals about the other. A shared theme is where a comparison starts, not the argument itself."
+  - id: prose
+    title: "Prose that gets in the way of the argument"
+    body: "On AQA, the biggest single skill, worth 28%, includes \"coherent, accurate written expression\". Long sentences built to sound clever, or critical terms used loosely, blur the argument, and clarity is part of the mark. A thesis your child can say in one sentence, and topic sentences that push it forward, do far more than borrowed vocabulary."
+  - id: time
+    title: "Running out of time on long papers"
+    body: "AQA's Literature A Paper 1 is three answers in 3 hours, and Edexcel's prose paper is one comparative essay in 1 hour 15 minutes. Extra time spent on a favourite text comes straight out of the next answer. A five-minute plan, with the argument in a single sentence, keeps each essay to its share of the time."
+  - id: book
+    title: "Treating the open book as a safety net"
+    body: "On open-book papers, every minute spent hunting for a quotation is a minute not spent writing. Your child should know where the key passages are, and have the main quotations in their head anyway, so the book is for checking a line, not searching for one. Edexcel's exams are all open book, and so are parts of AQA's."
+  - id: readings
+    title: "Critics and theory used as decoration"
+    body: "On AQA, Edexcel and OCR, other readers' interpretations are worth 11 to 12.5% of the marks. A critic's name and a line of quotation, or a feminist reading added whatever the question, earn little on their own. Stronger essays treat readings as a debate your child joins: which one holds up against the text, which doesn't, and why."
+
+topics_heading: "The A-Level English Literature topics families ask us about most"
+topics_lead: "A lot of our first calls about A-Level English start with one of these."
+topics:
+  - id: shakespeare
+    title: "Shakespeare."
+    body: "Every board sets a play. On AQA and OCR the essay is written without the book, so key speeches and scenes have to be known well."
+  - id: comparison
+    title: "The comparative essay."
+    body: "Set on every board. The skill is finding the idea that links two texts, then keeping both in play from the first paragraph to the last."
+  - id: poetry
+    title: "Poetry."
+    body: "AQA's love poetry anthology, Edexcel's Poems of the Decade or OCR's pre-1900 poets, read for form and sound as well as imagery."
+  - id: novels
+    title: "Novels, old and new."
+    body: "From Jane Eyre and Tess of the D'Urbervilles to The Handmaid's Tale: a whole book kept in mind, then argued about rather than retold."
+  - id: drama
+    title: "Plays beyond Shakespeare."
+    body: "From The Duchess of Malfi to A Streetcar Named Desire, written about as plays for an audience, with staging in mind, rather than as scripts."
+  - id: unseen
+    title: "Unseen texts."
+    body: "Poems or prose extracts your child hasn't met before, on AQA's Literature A, Edexcel and OCR. A first-reading routine, practised often, is what helps."
+  - id: older
+    title: "Texts from before 1900."
+    body: "Chaucer, Milton or a Jacobean tragedy, where the language needs decoding before any analysis can start."
+
+path_heading: "Where A-Level English Literature can lead"
+path:
+  - "English degrees usually ask for A-Level English Literature, or the combined English Language and Literature A-Level, often at grade A or above. It's useful well beyond English too. Law needs no particular A-Level, but it rewards close reading, clear argument and writing under pressure, which is what English Literature trains, and history and philosophy degrees lean on the same skills."
+  - "Whatever the course, the predicted grade goes on the UCAS form. Schools usually set it in the autumn of Year 13, mostly from the Year 12 summer exams and the autumn mocks, and applications to Oxford and Cambridge close on 15 October. So the essays your child writes in Year 12 count for more than they might think."
+
+faqs:
+  - id: books
+    q: "Are the A-Level English Literature exams open book?"
+    avoid: ["open book", "closed book", "take the book"]
+    a: "It depends on the board, and sometimes on the paper. Edexcel's three exams are all open book and OCR's two are both closed. AQA splits it. On Literature A, Paper 2 and the last section of Paper 1 are open book, so the Shakespeare isn't, and on Literature B, Paper 1 is closed and Paper 2 open. Open book means a clean copy with no notes in it, so learned quotations still matter."
+  - id: texts
+    q: "How many texts does A-Level English Literature cover?"
+    avoid: ["how many texts", "how many books", "which texts"]
+    a: "At least eight across the exams and the coursework, on every board in England. Between them they cover prose, poetry and drama, with a Shakespeare play, texts from before 1900 and at least one from after 2000. Schools choose from their board's lists, so one class might read Othello and The Great Gatsby, and another Hamlet and Dracula. Coursework texts are often chosen more freely, sometimes by your child."
+  - id: nea
+    q: "What does the A-Level English Literature coursework involve?"
+    avoid: ["what is the nea", "coursework involve", "how long is the coursework"]
+    a: "It's called the NEA, short for non-exam assessment, and it's 20% of the A-Level on every board in England. Teachers mark it, then the board checks a sample. On AQA's Literature A it's one 2,500-word essay comparing two texts, and Edexcel's is a comparative essay too. AQA's Literature B asks for two shorter essays, and OCR's is on literature written after 1900. Schools set their own deadlines, usually well before the May exams."
+  - id: astar
+    q: "How hard is it to get an A* in A-Level English Literature?"
+    avoid: ["a*", "top grade"]
+    a: "It's demanding. In summer 2026, a quarter of UK entries got an A or A*, a little below the 28.5% across all subjects, on JCQ's figures. A B essay usually knows the text and covers each skill in turn. An A* essay makes the skills serve one argument: critics it argues with rather than quotes, comparisons that light up both texts, and context about how the text was written and read. We'd never promise a grade. That kind of argument can be taught."
+  - id: critics
+    q: "Does my child need to quote critics in A-Level English Literature?"
+    avoid: ["critic"]
+    a: "Not as a box to tick. The skill being marked is exploring \"different interpretations\", worth 11 to 12.5% of the A-Level on AQA, Edexcel and OCR. A named critic is one source of those, and feminist, Marxist or other readings are others. What scores is weighing a reading against the text and saying whether it holds up. On Edexcel, your child also studies a critical anthology for their Shakespeare play's genre."
+  - id: language
+    q: "What's the difference between A-Level English Literature and English Language?"
+    avoid: ["english language", "language and literature"]
+    a: "They're separate A-Levels. Literature studies novels, plays and poems, and argues about them in essays. English Language studies how English works, with topics such as how children learn to talk and how the language varies and changes, and it includes writing of your child's own. There's also a combined A-Level in English Language and Literature. All three have coursework. Tell us which one your child takes and we'll find a tutor who teaches it."
+  - id: unseen
+    q: "How can my child prepare for unseen texts in A-Level English Literature?"
+    avoid: ["unseen"]
+    a: "AQA's Literature A has unseen love poetry on Paper 1 and an unseen prose extract on Paper 2. Edexcel sets an unseen modern poem, and OCR an unseen extract from the topic your child has studied, such as the Gothic. Reading widely in that period or genre makes the unseen less of a shock. Then it's a routine, practised to time: what the text is about, how it's built, then the detail."
+  - id: older
+    q: "My child finds Shakespeare and older texts hard going. What helps?"
+    avoid: ["shakespeare", "older text", "pre-1900"]
+    a: "Most students find them slow at first, and there's no avoiding them: every A-Level English Literature course includes a Shakespeare play and other texts from before 1900. Knowing the story before close study starts helps, from a good production or a plain summary, so lessons can go on how the writing works. A tutor can take one hard scene line by line until your child can read the next one alone. Reading aloud, slowly, helps too."

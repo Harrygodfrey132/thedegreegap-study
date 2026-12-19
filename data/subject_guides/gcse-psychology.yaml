@@ -1,0 +1,145 @@
+# Subject guide: GCSE Psychology. Shown on the GCSE Psychology subject page
+# (content/subjects/gcse-psychology-tutor/_index.md) by layouts/partials/subject-guide.html,
+# called from layouts/partials/ads-subject-body.html.
+#
+# Sources. Papers, timings, marks, weightings and sections, the AO weightings on all three
+# boards, research methods and maths across AQA's papers, the even split on Edexcel's 9-mark
+# assess questions, OCR's Section C 13-mark essay and Section D (design a study, or a novel
+# source), the 6 and 7 split in OCR's 2024 full-mark essay, and AQA's "about half the marks
+# for evaluation" on a synoptic question: the planner's research note
+# (~/degree-gap-planner/docs/research/social.md, Part B "GCSE Psychology", sources S12, S13,
+# S14, S16, S29, S33, S34: the AQA 8182 scheme of assessment and specification at a glance,
+# the Pearson 1PS0 and OCR J203 specifications, AQA's 8182/1 June 2023 report, Pearson's 1PS0/01
+# June 2024 report and OCR's J203/02 Summer 2024 report). Where marks go: the same section's
+# list (AQA 8182/1 and 8182/2 June 2023, Pearson 1PS0/01 June 2024, OCR J203/02 Summer 2024;
+# S29, S30, S33, S34) and the planner's mark-losers list (src/data/catalogue/mark-losers.ts,
+# "psychology"). About 11 minutes for a 9-marker, and a study card a day: Parts F and D
+# (Ladder 3). Boards, spec codes, paper names, each board's topics and Edexcel's two of five
+# Paper 2 options: the planner's verified catalogue (src/data/catalogue/gcse/social.ts), which
+# also says Eduqas doesn't offer GCSE Psychology for 2027. A-Level: at least 10% maths on
+# every board and AQA's research methods share of 25 to 30% or more, Part C of the note;
+# biological psychology on every board's A-Level, the catalogue's A-Level splits
+# (src/data/catalogue/splits.ts) plus general knowledge. GCSE Psychology not offered at every
+# school: content/gcse-options/_index.md. General knowledge: A-Level Psychology not requiring
+# the GCSE, sixth form entry grades (hedged), psychology degrees rarely requiring the A-Level,
+# British Psychological Society accreditation, Bartlett's War of the Ghosts and Asch's
+# conformity study on AQA, Piaget's stage theory on AQA, depression and addiction as AQA's
+# psychological problems, no coursework on any board, and what each research methods term
+# means.
+#
+# Left out as unverified: OCR J203's paper lengths and marks, the marks for OCR's Section D,
+# the studies Edexcel and OCR name, which disorders Edexcel and OCR cover, and whether AQA and
+# OCR have multiple choice.
+#
+# The subject page shows every board card, the first 6 marks, the first 6 topics, the path
+# and up to 6 FAQs (layouts/partials/subject-guide-picks.html), so the most useful come first.
+# A guide FAQ is left out when one of its "avoid" phrases is in the page's own FAQ questions.
+# The page already asks about loving the subject but struggling in the exam, research
+# methods, maths, the longer answers and exam boards, so the guide doesn't.
+
+boards_heading: "What AQA, Edexcel and OCR ask in GCSE Psychology"
+boards_lead: "Memory, development and social influence are on all three boards, but the other topics, the shape of the papers and the essay questions differ."
+boards:
+  - name: "AQA"
+    spec: "8182"
+    papers: "Two papers of 1 hour 45 minutes and 100 marks each, in four 25-mark sections. Paper 1, Cognition and behaviour, covers memory, perception, development and research methods. Paper 2, Social context and behaviour, covers social influence, language, thought and communication, the brain and neuropsychology, and psychological problems."
+    watch: "the synoptic questions, which pull topics together. In 2023, AQA's examiners said about half the marks on that kind of question are for evaluation, so a strong description alone can't reach the top."
+  - name: "Edexcel"
+    spec: "1PS0"
+    papers: "Paper 1 is 1 hour 45 minutes and 98 marks, worth 55%, on five compulsory topics: development, memory, psychological problems, the brain and neuropsychology, and social influence. Paper 2 is 1 hour 20 minutes and 79 marks, worth 45%, on research methods and two of five optional topics."
+    watch: "the 9-mark assess questions. Edexcel splits their marks evenly, with 3 for knowledge, 3 for applying it to the scenario and 3 for evaluation, so an answer needs all three."
+  - name: "OCR"
+    spec: "J203"
+    papers: "Two papers. Paper 1 covers criminal psychology, development and psychological problems, and Paper 2 social influence, memory, and sleep and dreaming, with research methods on both. Each paper's Section C includes a 13-mark essay, and Section D asks your child to design a study (Paper 1) or respond to an unseen piece of research (Paper 2)."
+    watch: "the 13-mark essay. In 2024, OCR's examiners showed a full-mark answer with 6 marks for description and 7 for evaluation, ending in a judgement, so evaluation deserves the bigger share of the time."
+boards_note: "Every board gives 35% of the marks to knowledge, 35% to applying it and 30% to analysis and evaluation. Whichever the board, research methods questions turn up on both papers, and they often bring some maths with them."
+boards_also: "Edexcel's Paper 2 options are criminal psychology, the self, perception, sleep and dreaming, and language, thought and communication. Schools pick two, so tell us which pair your child studies and we'll look out for a tutor who's covered them."
+
+marks_heading: "Where GCSE Psychology marks go missing"
+marks_lead: "These come from AQA's, Edexcel's and OCR's examiners' reports. Most of the habits turn up in more than one of them."
+marks:
+  - id: amrc
+    title: "Describing only part of a study"
+    body: "When AQA asks your child to describe a study, the examiners want the aim, method, results and conclusion. In 2023 they saw \"excellent descriptions of the method but nothing else\", and said jotting A, M, R and C in the margin helped. It's a ten-second habit that keeps the answer complete."
+  - id: evaluate
+    title: "Describing well, then not evaluating"
+    body: "A clear description can still score low if nothing is weighed up. Some answers in AQA's 2023 exams \"described the multi-store model well, but failed to include any evaluation at all\", the examiners wrote. Edexcel's flagged essays short on evaluation, and strengths and weaknesses stated without being justified. Each one needs a reason it matters."
+  - id: generic
+    title: "Generic criticisms with no link to this study"
+    body: "In 2023, AQA's examiners flagged lines like \"lacks ecological validity because it was carried out in a lab\", which could be said of almost any lab study. OCR's want to see why a criticism is relevant, using the scenario. The fix is to say what the weakness did to this study's results."
+  - id: stem
+    title: "Repeating the scenario instead of using it"
+    body: "Application questions give a short scenario, sometimes a conversation. AQA's examiners saw students \"simply repeating what was written in the conversation in the stem\", and Edexcel's called generic answers \"not creditworthy\". Each point needs a piece of psychology tied to a detail from the scenario, so the examiner can see it's been applied."
+  - id: method
+    title: "Judging the results when asked about the method"
+    body: "If the question asks your child to evaluate the method, points about the findings miss the target. In 2023, AQA's examiners said answers that evaluated the study instead were limited to one evaluation mark. Underlining whether the question is about a method, a study or a theory takes seconds and saves marks."
+  - id: hypothesis
+    title: "Hypotheses that don't say what's measured"
+    body: "A hypothesis has to name exactly what will be measured. In 2023, AQA's examiners saw hypotheses that didn't operationalise the dependent variable, the thing being measured. \"Memory will be better\" won't get the mark. \"Participants will recall more words from a list of 20\" is the kind of precision that does."
+  - id: maths
+    title: "Small slips in the maths"
+    body: "Maths marks are often lost on detail. Examiners at AQA and OCR have flagged answers not given to two significant figures when asked, ratios written the wrong way round, missing working and histograms without a title. Each slip is small, and each one costs a mark your child could have had."
+
+topics_heading: "GCSE Psychology topics that need careful learning"
+topics_lead: "Designing research comes first, because every board tests research methods on both papers."
+topics:
+  - id: design
+    title: "Designing a study."
+    body: "Choosing a design, a sample and controls for a scenario, then writing a hypothesis that says exactly what will be measured."
+  - id: memory
+    title: "Memory."
+    body: "On all three boards, with models of how memory works to explain and then test against the evidence."
+  - id: social
+    title: "Social influence."
+    body: "Conformity and obedience, with well-known studies to describe accurately and then criticise."
+  - id: development
+    title: "Development."
+    body: "How thinking and learning develop through childhood, including Piaget's stage theory on AQA, and how far the studies support it."
+  - id: brain
+    title: "The brain and neuropsychology."
+    body: "On AQA and Edexcel, how the brain and nervous system shape behaviour, with plenty of terms to learn precisely."
+  - id: problems
+    title: "Psychological problems."
+    body: "On AQA, depression and addiction, with explanations and treatments to compare, and a sensitive topic to handle with care."
+  - id: crime
+    title: "Criminal psychology."
+    body: "Compulsory on OCR and an option on Edexcel, looking at why some people turn to crime and what the theories can't explain."
+
+path_heading: "GCSE Psychology, then A-Level and beyond"
+path:
+  - "Not every school offers GCSE Psychology, and A-Level Psychology doesn't require it. Sixth forms often set the entry grades on Maths, English and a science instead, since at least 10% of the A-Level marks test maths and every board includes biological psychology. Rules differ between sixth forms, so it's worth checking the ones your child is weighing up."
+  - "If your child has taken the GCSE, they'll start Year 12 already able to describe a study, evaluate it and plan an experiment, and on AQA research methods make up a quarter or more of the A-Level marks. After that, few psychology degrees insist on the A-Level. For anyone hoping to work as a psychologist, the usual first step is a degree with British Psychological Society accreditation."
+
+faqs:
+  - id: cover
+    q: "What does GCSE Psychology cover?"
+    avoid: ["what does gcse psychology cover", "topics", "what's in gcse psychology"]
+    a: "It depends on the board. All three include memory, development, social influence, psychological problems and research methods. AQA adds perception, language, thought and communication, and the brain and neuropsychology. Edexcel adds the brain and neuropsychology, plus two options from criminal psychology, the self, perception, sleep and dreaming, and language, thought and communication. OCR adds criminal psychology and sleep and dreaming. Every board assesses it with two written exams and no coursework."
+  - id: studies
+    q: "Which studies does my child need to know for GCSE Psychology?"
+    avoid: ["studies", "key studies"]
+    a: "The ones named in their board's specification, so start with the teacher's list or the specification itself. On AQA they include Bartlett's War of the Ghosts study on memory and Asch's study of conformity. For each, your child should be able to tell the story from aim and method to results and conclusion, with a figure where there is one, then add a strength and a weakness that belong to that study. Retelling one from memory each day keeps them fresh."
+  - id: scenario
+    q: "How should my child answer scenario questions in GCSE Psychology?"
+    avoid: ["scenario"]
+    a: "By linking every point to something in the scenario. Say it describes Sam, who goes along with his friends' choices even when he privately disagrees. A strong answer names the idea, conformity, and links it to Sam, for example that being outnumbered by a group makes going along with it more likely. Every sentence should do both jobs, naming the psychology and using the person in front of them."
+  - id: design
+    q: "How do the design-a-study questions work in GCSE Psychology?"
+    avoid: ["design"]
+    a: "Your child is given a research idea and has to plan how they'd test it, from the hypothesis and variables to the design, the sample and the procedure. On AQA, the question lists what to include as bullet points, and the examiners advise ticking each one off rather than writing everything your child knows. On OCR, it's Section D of Paper 1. Planning one study a week from a scenario makes the steps routine."
+  - id: terms
+    q: "Which research terms are easy to mix up in GCSE Psychology?"
+    avoid: ["mix up", "mixed up", "confuse"]
+    a: "Three pairs come up in the examiners' reports. Random sampling is how participants are chosen, while randomisation uses chance to put them into conditions or set the order of tasks. A representative sample is like the wider population, and generalisable results can be applied to it. Social desirability is answering to look good, and demand characteristics are clues that let participants guess what the study is about."
+  - id: time
+    q: "Is time tight in the GCSE Psychology exams?"
+    avoid: ["timing", "how long", "run out of time"]
+    a: "It's close to a mark a minute. AQA's papers are 100 marks in 1 hour 45 minutes, and Edexcel's are 98 marks in 1 hour 45 and 79 marks in 1 hour 20. So a 9-mark answer gets about 11 minutes, including a quick plan. A common trap is spending too long describing and running short for the evaluation, so timed practice on the longer questions pays off."
+  - id: science
+    q: "Is GCSE Psychology a science?"
+    avoid: ["science", "biology"]
+    a: "In its methods, yes. Psychologists test ideas with experiments, so your child learns hypotheses, variables and controls much as they would in science lessons, and works with data. AQA and Edexcel also have a whole topic on the brain and neuropsychology. It isn't one of the school sciences, though, so when a sixth form asks for a science grade, it usually means Combined Science or Biology, Chemistry and Physics."
+  - id: suit
+    q: "Who does GCSE Psychology suit?"
+    avoid: ["suit", "good choice", "should my child take"]
+    a: "Children who are curious about why people behave as they do, and who are happy to learn a lot of studies and terms. It's all assessed by exam, with no coursework, and it mixes short answers, some maths and longer written answers that weigh up evidence. If your child enjoys both science and essay subjects, it often fits well, because it draws on both."

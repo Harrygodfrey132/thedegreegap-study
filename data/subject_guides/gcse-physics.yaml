@@ -1,0 +1,155 @@
+# Subject guide: GCSE Physics (separate Physics). Shown on /study/subjects/gcse-physics-tutor/
+# by layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the path, and up to 6 FAQs after the page's own (subject-guide-picks.html skips a
+# guide FAQ when one of its avoid phrases is in the page's own FAQ questions). Every item has
+# to stand on its own and be true for every board unless it names one.
+#
+# Sources. Papers, marks, timings, which topics sit on which paper, AQA's Paper 2 drawing on
+# energy from Paper 1, Edexcel's Topic 1 (SI units and prefixes) on both papers and ten
+# questions per paper, OCR's P1 to P8 split, Section A and synoptic second paper, AQA's ten
+# required practicals, Edexcel's eight core practicals, units not on any board's sheet and
+# the conversions named (kilojoules to joules, hours to seconds): the site's board pages
+# (content/subjects/gcse-physics-tutor/aqa, edexcel and ocr) and the planner's verified
+# catalogue (~/degree-gap-planner/src/data/catalogue/gcse/sciences.ts, checked against the
+# specifications and the final 2027 timetables in AUDIT.md, 29 Nov 2026), which agree.
+# Higher-only content (the motor effect and Fleming's left-hand rule on all three boards,
+# momentum on AQA and Edexcel only) and separate-only content (space, lenses, fission and
+# fusion on all three; static on AQA and Edexcel): the catalogue's H and T flags and
+# AUDIT.md. The 2027 exam dates: the catalogue's shared slots, matching
+# content/blog/gcse-exam-dates-2027.md and content/blog/gcse-physics-equation-sheet-2027.md
+# (half term between the papers). The equation sheets for 2025 to 2027, Ofqual's May 2026
+# decision to keep them and the 2028 ban on questions answered by copying from the sheet: the
+# planner's research note (~/degree-gap-planner/docs/research/sciences.md, section 1: S11,
+# S12, S13) and the board pages. The 30% maths and 15% practical minimums, Higher maths no
+# lower than Foundation GCSE Maths, levels marking (AQA decides the level first; the top
+# level for a method needs the key steps logically sequenced), OCR's one six-mark question per
+# paper and Edexcel crediting structure on asterisked questions: section 1 (S1, S8, S9, S16,
+# S20). June 2024 AQA boundaries (7 = 122/200, 9 = 151/200, Foundation 4 = 122/200): section
+# 4 (S15). Where marks go: section 2 and the planner's mark-losers list
+# (src/data/catalogue/mark-losers.ts, physics): a wrong rearrangement scoring nothing,
+# substitution into the sheet's form earning the first mark (AQA 8463/1H 2022, S21);
+# "stops anomalies from occurring" not scoring (S21); a voltmeter in series held at Level 1,
+# grams counted as a physics error, half-life and risk, 2% full marks on a grade 8 to 9
+# proportionality question (AQA 8463/1H 2023, S24); milliamps not converted (AQA 8463/2H
+# 2023, S25); the wrong equation despite the sheet, 20% not using the calculator for standard
+# form, only 40% knowing what precise means, very few giving a vector's direction (AQA
+# 8464/P/2H 2023, S28); explain questions worth 2 marks or more, m for metres not minutes,
+# 0.73846 to 0.74, the fuse as "some kind of current regulator" (Edexcel 1SC0/2PF 2024, S26);
+# irradiation and contamination (Edexcel 1PH0/1H 2024, S26b); gradient and area not read
+# (OCR J249/03 2024, S31); weaker students multiplying the data, fission and fusion (OCR
+# J249/02 2024, S31b). AQA's "often in novel contexts" for practicals: S1. The allowed grade
+# 3: the AQA and OCR board pages. What sixth forms ask for, hedged: gcse-science.yaml and
+# content/blog/triple-vs-combined-science-gcse.md; A-Level Physics at least 40% maths:
+# section 1 "A-level" (S43, S44, S50). General knowledge: the physics itself (SI units,
+# vectors, direct proportion, precision, accuracy and resolution, the fuse and earth wire).
+#
+# The page's own FAQs already cover losing marks on calculations, the required practicals,
+# the exam board and what a lesson looks like, so the guide FAQs ask other things. UPDATE the
+# dates FAQ after the summer 2027 exams, and the sheet FAQ if the 2028 rules change.
+
+boards_heading: "What each exam board's GCSE Physics papers look like"
+boards_lead: "Each of the main boards sets separate GCSE Physics as two papers, and each hands out an equation sheet in the exam. They differ in which topics share a paper and in how the questions are put together."
+boards:
+  - name: "AQA"
+    spec: "8463"
+    papers: "Paper 1 covers energy, electricity, the particle model and atomic structure. Paper 2 covers forces, waves, magnetism and electromagnetism, and space, and its questions can also draw on energy from Paper 1. Each is 1 hour 45 minutes long and out of 100, and there are ten required practicals."
+    watch: "the circuit in a method answer. AQA's 2023 examiners limited any written method with the voltmeter in series to Level 1, however clearly it was written."
+  - name: "Edexcel"
+    spec: "1PH0"
+    papers: "Paper 1 and Paper 2 are 100 marks and ten questions each, in 1 hour 45 minutes, with Topic 1 (SI units, prefixes and other key ideas) examined on both. Paper 1 takes motion, energy, waves, light, radioactivity and astronomy. Paper 2 takes forces and their effects, electricity, magnetism and the particle model. Eight core practicals are examined across the two."
+    watch: "explain questions. Edexcel says an explain question carries two marks or more, and the answer has to say how your child knows something happens, not just that it does."
+  - name: "OCR Gateway"
+    spec: "J249"
+    papers: "Physics A is two 90-mark papers of 1 hour 45 minutes, and the first 15 marks of each are multiple choice. Foundation takes Papers 1 and 2; Higher takes 3 and 4. The first covers P1 to P4: matter, forces, electricity and magnetism. The second covers P5 to P8: waves, radioactivity, energy and global challenges, and can bring P1 to P4 back."
+    watch: "graphs. OCR's 2024 Higher examiners found students not using the gradient or the area under the line when a question needed them."
+boards_note: "Every board gives at least 30% of the marks to maths, the most of the three sciences, and at least 15% to practical skills. Both come through questions in the two papers, not a practical exam."
+boards_also: "Doing Eduqas, an International GCSE or OCR's Twenty First Century Physics B? Mention it on the call and we'll find tutors who teach it."
+
+marks_heading: "Where GCSE Physics marks get dropped"
+marks_lead: "These come from the reports examiners write after each summer's Physics papers. Few are about not knowing the physics. Most are habits, and habits can be practised."
+marks:
+  - id: equation
+    title: "Picking the wrong equation off the sheet"
+    body: "Having every equation in front of them doesn't stop students choosing the wrong one, and AQA's 2023 examiners saw exactly that. OCR's 2024 examiners saw weaker students simply multiply the numbers in the question together. Listing what's given and what's asked for, with units, makes the right equation easier to spot."
+  - id: rearrange
+    title: "Rearranging the equation wrongly"
+    body: "A wrongly rearranged equation, with numbers then put into it, can score nothing, AQA's 2022 examiners noted. Yet AQA gives the first mark for substituting into the equation exactly as it appears on the sheet. So if algebra is shaky, your child should put the numbers in first and rearrange after."
+  - id: units
+    title: "Units left unconverted"
+    body: "Physics equations expect SI units: metres, kilograms, seconds, amps. AQA's 2023 examiners saw milliamps left unconverted, and even counted changing a mass into grams as a physics error, since the equations work in kilograms. Edexcel's had to point out that m stands for metres, not minutes. Converting before any numbers go in is the habit to build."
+  - id: proportional
+    title: "'Goes up' instead of 'directly proportional'"
+    body: "Written answers need exact physics words. On one 2023 AQA question about proportionality, aimed at grade 8 and 9 students, only 2% got full marks. 'As one goes up, the other goes up' isn't the same as directly proportional, where doubling one doubles the other."
+  - id: precision
+    title: "Accuracy, precision and resolution"
+    body: "Practical questions test exact meanings. Readings are precise when they're closely grouped and accurate when they're near the true value, and resolution is the smallest change an instrument can show. Just 40% of students on a 2023 AQA paper knew what precise meant, and in 2022 answers claiming a step 'stops anomalies from occurring' scored nothing."
+  - id: vectors
+    title: "Vectors without a direction"
+    body: "Velocity, force, displacement and momentum are vectors, so an answer needs a direction as well as a size. On one 2023 AQA question, very few students referred to the direction at all. A word like 'upwards' or 'to the left' takes a second to add."
+  - id: sigfigs
+    title: "Standard form and rounding"
+    body: "Answers often need standard form or a set number of significant figures. In a 2023 AQA paper, 20% of students didn't use their calculator to work out numbers in standard form, and an Edexcel report had to point out that 0.73846 rounds to 0.74, not 0.73."
+
+topics_heading: "GCSE Physics topics to get secure"
+topics_lead: "What the papers expect your child to handle, area by area."
+topics:
+  - id: equations
+    title: "Equations and the equation sheet."
+    body: "Every equation is printed on the sheet, so the practice goes into spotting which one a question needs and rearranging it, using the real sheet."
+  - id: units
+    title: "Units and conversions."
+    body: "Joules, watts, newtons, volts and ohms, the prefixes from nano up to giga, and converting kilojoules to joules or hours to seconds."
+  - id: electricity
+    title: "Electricity and circuits."
+    body: "Series and parallel rules, resistance and I-V graphs, and mains electricity, including what the fuse and the earth wire are for."
+  - id: forces
+    title: "Forces and motion."
+    body: "Resultant forces, Newton's laws, speed and acceleration, momentum and stopping distances, plus distance-time and velocity-time graphs."
+  - id: waves
+    title: "Waves."
+    body: "Transverse and longitudinal waves, the wave equation and the electromagnetic spectrum, plus lenses on the separate Physics course."
+  - id: particles
+    title: "The particle model."
+    body: "Density, changes of state, specific heat capacity and latent heat, and why a sealed gas's pressure rises when it's heated."
+  - id: practicals
+    title: "The required practicals."
+    body: "AQA's ten include thermal insulation, I-V graphs, acceleration and infrared, and AQA often sets them in situations your child hasn't practised."
+
+path_heading: "Taking GCSE Physics on to A-Level"
+path:
+  - "A-Level Physics is open to students from either separate Physics or Combined Science. Separate Physics covers extra ground, such as space and lenses, and some of it returns in Year 12, giving a slightly gentler start. Most sixth forms will consider students from either route."
+  - "Many sixth forms ask for a 6 or 7 in GCSE Physics, or 6-6 or 7-7 in Combined Science, and often a strong Maths grade as well, since A-Level Physics is at least 40% maths. As Foundation can't go higher than a 5, Higher is usually the tier to aim for. Every sixth form sets its own rules, so it's worth checking early."
+
+faqs:
+  - id: sheet
+    q: "Will my child be given the physics equations in the exam?"
+    avoid: ["equation sheet", "formula sheet", "learn the equations"]
+    a: "Yes. Every board hands out an equation sheet with the physics papers for the exams in 2025, 2026 and 2027, and in May 2026 Ofqual extended the sheets for the remaining life of today's GCSE Physics courses. It lists the equations, but not the units, the rearranging or which one a question needs. From 2028, boards can't set questions that are answered just by copying from the sheet, so the skill is in using it."
+  - id: hardest
+    q: "Which parts of GCSE Physics trip students up most?"
+    avoid: ["hardest", "difficult", "trip"]
+    a: "The same handful turn up in report after report. AQA's 2023 report picked out half-life and the risks of radiation, Edexcel's 2024 Higher report irradiation versus contamination, and OCR's 2024 report fission versus fusion. In electricity, Edexcel's examiners have even seen a fuse described as 'some kind of current regulator'. Most of these come down to telling two similar ideas apart, which takes regular practice, not one late cram."
+  - id: maths
+    q: "How much of GCSE Physics is maths?"
+    avoid: ["maths", "how much of gcse physics"]
+    a: "At least 30% of the marks, Ofqual's minimum for Physics and the highest of the three sciences. Higher papers expect maths up to at least Foundation GCSE Maths standard, including standard form. Most of it is rearranging, substituting, converting units and reading graphs. The rest is physics in words, practical questions and longer answers, so a strong mathematician can still drop marks."
+  - id: boundaries
+    q: "What score gets a 7 in GCSE Physics?"
+    avoid: ["boundar", "what score", "percentage"]
+    a: "Each year's boundaries are fixed after marking, so they move. AQA's June 2024 figures had a 7 in Physics at 122 marks out of 200, or 61%, and a 9 at 151, just over 75%. On Foundation, a 4 also took 122. Edexcel's two papers total 200 and OCR's 180, and every board publishes its own boundaries each August."
+  - id: tier
+    q: "What's the difference between Foundation and Higher Physics?"
+    avoid: ["foundation or higher", "foundation and higher", "tier"]
+    a: "Foundation is graded 1 to 5 and Higher 4 to 9, and missing a 4 by a little on Higher can still mean a 3. Some content is Higher-only too: the motor effect and Fleming's left-hand rule on every board, and momentum with AQA and Edexcel. Entries are the school's call, and the two papers can't be mixed across tiers."
+  - id: dates
+    q: "When are the GCSE Physics exams in 2027?"
+    avoid: ["exam dates", "when are", "timetable"]
+    a: "Physics Paper 1 falls on Tuesday 25 May 2027, and Paper 2 on Friday 18 June, right at the end of the exam season. Every main board uses those dates, for Combined Science physics papers as well. May half term usually comes between the two, which gives your child a useful stretch to revise the Paper 2 topics."
+  - id: separate
+    q: "What does separate Physics cover that Combined Science leaves out?"
+    avoid: ["combined science", "triple", "separate"]
+    a: "Space, lenses, and fission and fusion are separate-only on every board, and AQA and Edexcel keep static electricity for separate Physics too. Each separate Physics paper is 1 hour 45 minutes, half an hour or more longer than a Combined Science physics paper, and the subject earns its own grade. The core, from forces to circuits, is the same on both routes."
+  - id: sixmark
+    q: "How do examiners mark a six-mark Physics answer?"
+    avoid: ["six-mark", "6-mark", "six mark"]
+    a: "By level of response, not mark by mark. AQA's examiners decide the level first, then the mark within it. For a method, Level 3 needs the key steps identified and logically sequenced; if they're not fully in order, the answer drops to Level 2. OCR sets one six-mark question on every paper, and Edexcel's asterisked questions also credit a logical structure."

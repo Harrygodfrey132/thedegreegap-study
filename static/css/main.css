@@ -11882,3 +11882,50 @@ details[open] .loc-accordion__icon--right { transform: rotate(90deg) !important;
 .book-call--science-by-mir .book-call__submit { background: #102B45; border-color: #102B45; }
 .book-call--science-by-mir .book-call__submit:hover { background: #1C4166; border-color: #1C4166; }
 @media (max-width: 540px) { .book-call--science-by-mir .book-call__endorsement img { height: 40px; } }
+
+/* ---------- Subject guide on /study/subjects/ pages (layouts/partials/subject-guide.html):
+   exam boards, where marks are lost, topics, where the subject leads ---------- */
+.lvls-guide { padding: 88px 0; background: #fff; border-top: 1px solid #f1ebe0; }
+.lvls-guide__eyebrow { font-size: .78rem; font-weight: 800; letter-spacing: .14em; color: #800020; margin: 0 0 14px; }
+.lvls-guide__block { max-width: 1000px; margin: 0 0 60px; }
+.lvls-guide__block h2, .lvls-guide__path h2 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 12px; }
+.lvls-guide__lead { color: var(--text-muted); font-size: 1.02rem; line-height: 1.7; margin: 0 0 24px; max-width: 780px; }
+.lvls-guide__boards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.lvls-guide__board { background: #fdfbf8; border: 1px solid #ece4d4; border-radius: 14px; padding: 22px 22px 16px; }
+.lvls-guide__board p { margin: 0 0 10px; font-size: .95rem; line-height: 1.6; color: #3a3530; }
+.lvls-guide__board .lvls-guide__board-name { font-weight: 800; font-size: 1.08rem; color: #1f1b18; }
+.lvls-guide__board-name span { font-weight: 700; font-size: .78rem; color: #800020; background: #fdf3f5; border: 1px solid #e9c3cc; border-radius: 999px; padding: 2px 8px; margin-left: 6px; vertical-align: 2px; white-space: nowrap; }
+.lvls-guide__board .lvls-guide__watch { font-size: .9rem; border-top: 1px solid #ece4d4; padding-top: 10px; }
+.lvls-guide__watch b { color: #800020; }
+/* By number of boards, desktop only: one board (A-Level Philosophy) gets a wider card,
+   two or four sit in pairs rather than leaving a gap or an orphan on the second row. */
+@media (min-width: 901px) {
+  .lvls-guide__board:only-child { grid-column: span 2; }
+  .lvls-guide__boards:has(> .lvls-guide__board:nth-child(2):last-child),
+  .lvls-guide__boards:has(> .lvls-guide__board:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
+}
+.lvls-guide__note, .lvls-guide__also { font-size: .96rem; line-height: 1.65; color: #3a3530; margin: 20px 0 0; max-width: 840px; }
+.lvls-guide__also { color: var(--text-muted); margin-top: 8px; }
+.lvls-guide__marks { list-style: none; counter-reset: marks; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.lvls-guide__marks li { counter-increment: marks; position: relative; background: var(--cream-dark); border-radius: 14px; padding: 22px 22px 18px 66px; }
+.lvls-guide__marks li::before { content: counter(marks); position: absolute; left: 20px; top: 20px; width: 30px; height: 30px; border-radius: 50%; background: #800020; color: #fff; font-weight: 800; font-size: .9rem; display: grid; place-items: center; }
+.lvls-guide__marks h3 { font-size: 1.05rem; font-weight: 800; margin: 3px 0 6px; line-height: 1.3; }
+.lvls-guide__marks p { margin: 0; font-size: .95rem; line-height: 1.6; color: #3a3530; }
+.lvls-guide__block--split { display: grid; grid-template-columns: .85fr 1.15fr; gap: 44px; align-items: start; max-width: 1000px; }
+.lvls-guide__topics { list-style: none; margin: 0; padding: 0; border-top: 1px solid #ece4d4; }
+.lvls-guide__topics li { padding: 14px 0; border-bottom: 1px solid #ece4d4; font-size: .98rem; line-height: 1.6; color: #3a3530; }
+.lvls-guide__topics b { color: #1f1b18; }
+.lvls-guide__path { background: #fdf3f5; border: 1px solid #e9c3cc; border-radius: 16px; padding: 28px 30px; max-width: 1000px; }
+.lvls-guide__path p { margin: 0 0 12px; font-size: 1rem; line-height: 1.7; color: #3a3530; }
+.lvls-guide__path p:last-child { margin-bottom: 0; }
+.lvls-guide__go { display: inline-block; margin-top: 4px; color: #800020; font-weight: 700; font-size: .92rem; text-decoration: none; }
+.lvls-guide__go:hover { text-decoration: underline; text-underline-offset: 3px; }
+/* Tutor and reviewer names are plain text on subject pages, not headings (SEO review, December 2026). */
+p.lvls-tutor-card__name, p.lvls-review-card__name { margin-top: 0; line-height: 1.2; }
+@media (max-width: 900px) {
+  .lvls-guide { padding: 64px 0; }
+  .lvls-guide__block { margin-bottom: 44px; }
+  .lvls-guide__boards, .lvls-guide__marks { grid-template-columns: 1fr; }
+  .lvls-guide__block--split { grid-template-columns: 1fr; gap: 6px; }
+  .lvls-guide__path { padding: 22px 20px; }
+}

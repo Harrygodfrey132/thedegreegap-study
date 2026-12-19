@@ -67,7 +67,7 @@ faq_items:
   - q: "What about the long essay questions?"
     a: "They're usually where the grade is won or lost, because they reward a structured argument, not everything your child can remember. On AQA that's the 16-mark questions. The tutor works on planning quickly, writing paragraphs that make a point and prove it, and reaching a judgement before the clock runs out."
   - q: "Do the tutors know my child's exam board?"
-    a: "Yes, and it matters more in History than parents expect. AQA, Edexcel and OCR set different papers and weight the source and interpretation work differently. Edexcel's Paper 3, for example, puts sources and interpretations in the same exam. We pick tutors who know your child's board. Not sure which it is? It's usually on the front of a mock paper, or we can work it out on the call."
+    a: "Yes, and it matters more in History than parents expect. AQA, Edexcel and OCR set different papers and put the source and interpretation questions in different places. Edexcel's Paper 3, for example, puts sources and interpretations in the same exam. We pick tutors who know your child's board. Not sure which it is? It's usually on the front of a mock paper, or we can work it out on the call."
   - q: "How much does it cost?"
     a: "Lessons start from £37 an hour. The exact price depends on the tutor, and we'll always agree it with you before anything is booked. There's no contract, no joining fee and nothing to pay upfront. You just pay for the lessons you have, and the first chat with us and the video meeting with your tutor are free."
   - q: "What if we don't click with the tutor?"

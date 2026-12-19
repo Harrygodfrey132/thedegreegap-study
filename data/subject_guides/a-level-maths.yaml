@@ -1,0 +1,149 @@
+# Subject guide: A-Level Maths. Shown on /study/subjects/a-level-maths-tutor/ by
+# layouts/partials/subject-guide.html.
+#
+# The copy says "Edexcel" for Pearson Edexcel throughout, as parents know the board by that name.
+#
+# Sources. Papers, durations, marks and weightings: the planner's research note
+# (~/degree-gap-planner/docs/research/maths.md, "Other qualifications": A-level Mathematics
+# and A-level Further Mathematics, from the Pearson 9MA0, AQA 7357 and OCR H240 and H640
+# specifications) and the planner's verified catalogue (src/data/catalogue/alevel/maths.ts:
+# boards, spec codes, paper names, AQA vectors on Paper 2 only, Further Maths core topics and
+# options). Where marks go: the same note, section 4 "A-level A and A*" (Pearson 9MA0 Principal
+# Examiner Feedback 2024 and 2025, Papers 01 and 31) and section 7 (papers find gaps but don't
+# fill them; blocked practice doesn't train choosing a method). Board details checked against
+# the boards' own documents on 23 Oct 2026: the site's board pages under
+# content/subjects/a-level-maths-tutor/ (aqa, edexcel, ocr): the multiple-choice openers, the
+# AQA 2025 Paper 1 and Paper 3 reports, Pearson's calculator warning and 2025 reports (g = 9.8
+# and 3 significant figures, weather data units, factorising by calculator), OCR's "show
+# detailed reasoning", the OCR 2025 Paper 1 report, what each formula booklet leaves out, and
+# each board's large data set. All of these agree with the note and the catalogue.
+# General knowledge: the 2017 reform (no options in A-Level Maths, decision maths moved to
+# Further Maths), the exam ban on computer algebra calculators, proof by contradiction and the
+# binomial validity condition being A-Level content, and entry requirements (hedged). The only
+# admissions test named is the TMUA: the site's TMUA blog (content/blog/tmua-esat-2027.md)
+# lists Oxford as using it for Maths and Computer Science for 2027 entry, so the MAT isn't named.
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "How each exam board sets out the A-Level Maths papers"
+boards_lead: "The maths is the same on every board in England, because the Department for Education sets the content. What changes is how each board splits the pure, statistics and mechanics across its papers."
+boards:
+  - name: "AQA"
+    spec: "7357"
+    papers: "Three papers of 2 hours and 100 marks each. Paper 1 is all pure. Paper 2 is pure then mechanics, and Paper 3 is pure then statistics, so pure maths is on every paper. Vectors only come up on Paper 2."
+    watch: "the one-mark multiple-choice questions AQA papers usually open with. The wrong options look a lot like the usual slips."
+  - name: "Edexcel"
+    spec: "9MA0"
+    papers: "Papers 1 and 2 are both pure, and either can test any pure topic. Paper 3 is statistics and mechanics, as two 50-mark booklets sat together. Each paper is 2 hours and 100 marks."
+    watch: "questions marked \"Solutions relying on calculator technology are not acceptable\". On those, every step has to be written down."
+  - name: "OCR A"
+    spec: "H240"
+    papers: "Three papers of 2 hours and 100 marks each. Paper 1 is all pure. Paper 2 is about half pure and half statistics, and Paper 3 about half pure and half mechanics."
+    watch: "\"show detailed reasoning\" questions. A right answer straight off the calculator can score nothing, so the method has to be written out."
+  - name: "OCR B (MEI)"
+    spec: "H640"
+    papers: "Two papers of 2 hours and 100 marks, one pure and mechanics and one pure and statistics, each worth 36.4%. The third, Pure Mathematics and Comprehension, is 2 hours and 75 marks, worth 27.3%."
+    watch: "the comprehension, 15 marks of questions on a passage of maths your child hasn't seen before."
+boards_note: "On all four boards the grade comes from the total across all three papers, so a weaker paper can be made up on another. Each board also has its own large data set, and some statistics questions are set on it."
+boards_also: "If your child takes Further Maths as well, or sits WJEC, CCEA or an international A-Level, tell us on the call and we'll match a tutor who knows that course."
+
+marks_heading: "Where A-Level Maths students drop marks"
+marks_lead: "Every summer the examiners write up where students lost marks. Most of these points come from recent A-Level Maths reports, and each one can be fixed with practice."
+marks:
+  - id: showthat
+    title: "\"Show that\" answers with steps missing"
+    body: "When the answer is printed in the question, the marks are all for the working. In AQA's June 2025 Paper 1 report, examiners held back marks where a \"show that\" answer skipped steps, and praised students who finished by restating the result. Writing every line has to become a habit, and it's one a tutor can build."
+  - id: calculator
+    title: "Leaning on the calculator"
+    body: "Calculators are allowed in every paper, but they can't carry a whole answer. Edexcel's examiners expect full working whenever a question says \"using algebra\", and their 2025 Paper 2 report noted students reaching for the calculator even for a simple factorisation. A right answer with no method shown can leave most of the marks behind."
+  - id: context
+    title: "Learnt phrases instead of the question's context"
+    body: "Written answers have to be about the situation on the page. AQA's 2025 Paper 3 report said a learnt phrase about the binomial model wasn't enough, because it had to mention the diners in the question. OCR's 2025 Paper 1 report said too many students gave learnt, standard answers to a modelling question instead of answering what was asked."
+  - id: models
+    title: "Not questioning the model"
+    body: "Mechanics treats a car as a particle and a rope as light and inextensible, and questions ask what that leaves out. Edexcel's examiners have written that \"many candidates were not considering whether the model they had created was viable\". If a model predicts something impossible, your child should notice and say so."
+  - id: accuracy
+    title: "Rounding and the value of g"
+    body: "Mechanics marks can go on the last line. Edexcel's examiners warn that after using g = 9.8, an answer given to more than 3 significant figures won't get the mark. AQA's June 2025 Paper 2 used 9.8 in some questions and 9.81 in one, so your child should check the value each question gives."
+  - id: precise
+    title: "Statements that are nearly true"
+    body: "Edexcel's examiners have flagged claims like \"square numbers are always positive\", which isn't true for zero, and inverse functions given without their domain. In statistics, they didn't accept \"they are not affected by each other\" as a description of independent events. Each looks like a small slip, and each can cost a mark."
+  - id: mixed
+    title: "Only practising one topic at a time"
+    body: "Exam questions often join topics, so a calculus question can need trigonometry or logs halfway through, and nothing says which method to use. Revising one chapter at a time doesn't practise that choice, so mixed questions need to be part of every week's work."
+  - id: data
+    title: "Not knowing the large data set"
+    body: "Edexcel's specification says questions on its large data set should be likely to give \"a material advantage\" to students familiar with it, and in 2025 its examiners noted students who didn't know the weather data's units. Knowing the variables, units and codes matters far more than remembering any of the numbers."
+
+topics_heading: "The A-Level Maths topics students find hardest"
+topics_lead: "Some parts of the course catch out students who found GCSE Maths easy. Here's why each one is hard."
+topics:
+  - id: proof
+    title: "Proof."
+    body: "Proof by contradiction is new at A-Level, and a proof only earns its marks when every step follows from the one before."
+  - id: integration
+    title: "Integration by parts and by substitution."
+    body: "Picking the right method is the hard part, and an early slip with a sign or the limits carries through to the answer."
+  - id: trig
+    title: "Trigonometric identities and equations."
+    body: "Knowing which identity to use takes practice, and equations over a given range often have more solutions than students find."
+  - id: vectors
+    title: "Vectors."
+    body: "Manageable in two dimensions, harder in three, and they come back in mechanics, where forces and velocities are written as vectors."
+  - id: binomial
+    title: "The binomial expansion."
+    body: "It starts with whole-number powers, then adds negative and fractional ones, with a condition on when it's valid that's easy to leave out."
+  - id: equations
+    title: "Parametric and differential equations."
+    body: "Parametric curves need an extra step even to find a gradient, and a differential equation often has to be built from a sentence first."
+  - id: hypothesis
+    title: "Hypothesis tests and the normal distribution."
+    body: "The calculator finds the probabilities. Marks are lost on loosely written hypotheses and on conclusions that ignore the context of the question."
+  - id: mechanics
+    title: "Moments and projectiles."
+    body: "Projectiles mean two directions at once, joined only by time, and moments questions turn on picking the best point to take moments about."
+  - id: data
+    title: "The large data set."
+    body: "A real data set your child has to know before the exam, well enough to spot when a claim about it doesn't add up."
+
+path_heading: "A-Level Maths for engineering, economics and science applicants"
+path:
+  - "Most engineering and physics degrees ask for A-Level Maths, and so do many economics, computer science and finance courses. The most competitive often want an A* in Maths itself. Entry requirements differ from course to course and change from year to year, so check each university's course page."
+  - "Further Maths is a separate A-Level, and some of the most competitive maths, engineering, physics and computer science courses ask for it or prefer it. Several also ask for a maths admissions test, such as the TMUA, which puts school maths into unfamiliar problems, and some tutors on our platform help with that too."
+
+faqs:
+  - id: board
+    q: "Is A-Level Maths harder with some exam boards than others?"
+    avoid: ["exam board"]
+    a: "No. Every board in England teaches the same content, and grades count the same whichever board awards them. What changes is how the papers are put together. Edexcel has two all-pure papers and a combined statistics and mechanics paper. AQA and OCR A have one all-pure paper and two that put a pure section before the applied maths. Past papers from your child's own board are what make the layout feel familiar."
+  - id: further
+    q: "What's the difference between A-Level Maths and Further Maths?"
+    avoid: ["further maths"]
+    a: "Further Maths is a separate A-Level that builds on Maths and is taken alongside it. It goes deeper into pure maths, with topics like complex numbers, matrices and proof by induction, and part of it is options such as further statistics, further mechanics or decision maths, usually chosen by the school. If your child is thinking about maths, physics, engineering or computer science at a top university, check the course pages before they pick A-Levels, as some ask for Further Maths or prefer it."
+  - id: both
+    q: "Does my child have to study both statistics and mechanics?"
+    avoid: ["mechanics", "statistics"]
+    a: "Yes. Since A-Level Maths was reformed in 2017, every student takes pure maths, statistics and mechanics, with no options to choose between. If you took Maths yourself you might remember picking modules like M1 or S1, but those have gone, and decision maths has moved into Further Maths. Pure is the biggest part on every board, so a gap in the algebra or calculus tends to cost the most marks."
+  - id: formulae
+    q: "Which A-Level Maths formulae does my child have to learn?"
+    avoid: ["formula"]
+    a: "More than most students expect. AQA and Edexcel give out a formula booklet in every paper, and OCR A prints the formulae at the front of each paper, but these cover the harder results, like the binomial expansion, compound-angle identities and the suvat equations. None of the three gives the quadratic formula, the laws of logs, the double-angle formulae, the sine and cosine rules, or the chain and product rules. Those have to be learnt until they're automatic."
+  - id: data
+    q: "Which large data set does my child's board use for A-Level Maths?"
+    avoid: ["data set"]
+    a: "Each board picks its own set of real data, and your child works with it during the course. AQA's is Department for Transport data on cars, Edexcel's is Met Office weather from 1987 and 2015, OCR A's is census data from 2001 and 2011, and MEI uses its own sets. Some statistics questions assume your child knows it, and AQA, Edexcel and OCR A don't give a copy in the exam, so it pays to know what's in it."
+  - id: calculator
+    q: "Which calculator does my child need for A-Level Maths?"
+    avoid: ["calculator"]
+    a: "One that can work out binomial and normal probabilities, because not every scientific calculator can, so it's worth checking before Year 12 starts. AQA gives no statistical tables, so on its papers those probabilities have to come from the calculator. Models with a computer algebra system, which rearrange or differentiate expressions with letters in, aren't allowed in the exam. Whichever your child has, using it all through the course makes the statistics functions quick by the summer exams."
+  - id: astar
+    q: "What does it take to get an A* in A-Level Maths?"
+    avoid: ["a*"]
+    a: "Accurate methods on familiar questions get a long way. The A* usually comes down to the harder questions that join topics together and don't say which method to use, plus \"show that\" answers written in full, modelling answers that fit the context, and a good working knowledge of the large data set. So the practice that helps most is timed, mixed and marked against the mark scheme. We'd never promise a grade, but a tutor can set and mark exactly that kind of work."
+  - id: papers
+    q: "How should my child use past papers for A-Level Maths?"
+    avoid: ["past paper"]
+    a: "Mainly to find the gaps, because papers won't fill them on their own. Once a paper shows which topics are costing marks, your child needs focused practice on those, then another go at every question they got wrong, starting from a clean sheet. Marking against the official mark scheme matters too. The examiners' reports sit next to the papers on each board's website and say where students lost marks."

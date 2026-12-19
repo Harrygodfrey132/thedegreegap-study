@@ -82,6 +82,10 @@
 {{ end }}
 
 {{ $faqs := $p.faq_items | default (slice) }}
+{{/* The subject in detail (data/subject_guides/, see subject-guide-picks.html). Its FAQs
+     follow the page's own in the FAQ list and the FAQPage. */}}
+{{ $guidePicks := partial "subject-guide-picks.html" . }}
+{{ $allFaqs := $faqs }}{{ range $guidePicks.faqs }}{{ $allFaqs = $allFaqs | append . }}{{ end }}
 
 
 {{/* Two small overrides. main.css's column paragraph rules turn the
@@ -167,7 +171,7 @@
                onerror="this.closest('.lvls-tutor-card').style.display='none'">
         </div>
         <div class="lvls-tutor-card__body">
-          <h3 class="lvls-tutor-card__name">{{ .name }}</h3>
+          <p class="lvls-tutor-card__name">{{ .name }}</p>
           <p class="lvls-tutor-card__role">{{ $label }} tutor</p>
           <p class="lvls-tutor-card__blurb">"{{ strings.Trim .blurb "\" " | truncate 120 }}"</p>
           <a href="{{ $book }}" class="lvls-tutor-card__link" data-track="book_call_click" data-track-place="tutor_card">Book a free call →</a>
@@ -217,7 +221,7 @@
           <div class="lvls-review-card__avatar" style="background: {{ index $accents (mod $i 6) }};">
             <span>{{ substr $name 0 1 }}</span>
           </div>
-          <h3 class="lvls-review-card__name">{{ $name }}</h3>
+          <p class="lvls-review-card__name">{{ $name }}</p>
           <p class="lvls-review-card__role">{{ $meta.label }}</p>
           <p class="lvls-review-card__quote">"{{ replace (htmlEscape $r.text) "\n" "<br>" | safeHTML }}"</p>
           <p class="lvls-review-card__byline">{{ $r.role }}</p>
@@ -263,6 +267,10 @@
      ============================================= -->
 {{ $boardKids := slice }}
 {{ if not $isBoard }}{{ $boardKids = where (where site.Pages "Params.layout" "board") "Params.subject" $p.subject }}{{ end }}
+{{/* With a subject guide, the guide's board cards cover the boards and link to these pages. */}}
+{{ $guideBoards := and $guidePicks.guide (not $p.papers) }}
+{{ $boardLinks := $boardKids }}
+{{ if $guideBoards }}{{ $boardKids = slice }}{{ end }}
 {{ if or $p.papers $p.board_points $boardKids }}
 <style>
   .ads-spec { padding:72px 0; background:#fff; border-top:1px solid #ece4d4; }
@@ -324,6 +332,8 @@
 </section>
 {{ end }}
 
+{{ with $guidePicks.guide }}{{ partial "subject-guide.html" (dict "picks" $guidePicks "label" $label "boardPages" $boardLinks "showBoards" $guideBoards "showMarks" (not $p.board_points)) }}{{ end }}
+
 <!-- =============================================
      SECTION 4: WHO WE ARE, founder card (Harry & Joe)
      ============================================= -->
@@ -336,7 +346,7 @@
       </div>
       <div class="lvls-about__copy">
         <p class="lvls-about__eyebrow">WHO WE ARE</p>
-        <h2 class="lvls-about__title">{{ $p.about_heading | default "We know UK education and what parents like you are up against" }}</h2>
+        <h2 class="lvls-about__title">{{ $p.about_heading | default (cond (in (slice "GCSE" "A-Level") $level) (printf "Why parents choose us for %s tutoring" $fullLabel) "We know UK education and what parents like you are up against") }}</h2>
         {{ with $p.about_paragraphs }}{{ range . }}<p>{{ . }}</p>{{ end }}{{ else }}
         <p>The Degree Gap is a UK-based company that knows education inside out. Outside of tutoring, we run webinars for thousands of parents, speak at schools about GCSE and A-Level preparation, and have spent years listening to the same worries you're probably about to bring to us. We find you tutors with the grades but also the compassion and ability to listen to your child's worries.</p>
         <p>That is what got us voted GCSE Tutoring Specialists of the Year at the 2026 Prestige Awards and why we have over 100 5 star reviews.</p>{{ end }}
@@ -397,7 +407,7 @@
 <!-- =============================================
      SECTION 6: FAQ
      ============================================= -->
-{{ with $faqs }}
+{{ with $allFaqs }}
 <section class="lvls-faq">
   <div class="lvls-faq__deco" aria-hidden="true">
     <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -406,7 +416,7 @@
     </svg>
   </div>
   <div class="container">
-    <h2 class="lvls-faq__title">Read our FAQs</h2>
+    <h2 class="lvls-faq__title">{{ $fullLabel }} tuition FAQs</h2>
     <div class="lvls-faq__list">
       {{ range $i, $faq := . }}
       <details class="lvls-faq__item"{{ if eq $i 0 }} open{{ end }}>
@@ -522,9 +532,16 @@
       {{ with $p.sources_note }}<p>{{ . }}</p>{{ end }}
     </div>
     {{ end }}
-    {{ with $locCovered }}
-    <p class="ads-more__label">Areas we cover for {{ $label }}</p>
-    <div class="ads-more__grid">{{ range (sort . "Params.location") }}<a class="ads-more__pill" href="{{ .RelPermalink }}">{{ .Params.location }}</a>{{ end }}</div>
+    {{/* The biggest places we cover, not all 200 or so. A long list of town links buried the
+         page's subject content (SEO review, December 2026). Every town page is still linked
+         from /study/locations/ and from its nearby towns. */}}
+    {{ $big := slice "London" "Birmingham" "Manchester" "Leeds" "Liverpool" "Bristol" "Sheffield" "Newcastle upon Tyne" "Nottingham" "Leicester" "Southampton" "Brighton" "Reading" "Cambridge" "Oxford" "Coventry" }}
+    {{ $shown := slice }}
+    {{ range $big }}{{ $town := . }}{{ range $locCovered }}{{ if and (eq .Params.location $town) (lt (len $shown) 12) }}{{ $shown = $shown | append . }}{{ end }}{{ end }}{{ end }}
+    {{ with $shown }}
+    <p class="ads-more__label">{{ $label }} tutors for students in</p>
+    <div class="ads-more__grid">{{ range . }}<a class="ads-more__pill" href="{{ .RelPermalink }}">{{ .Params.location }}</a>{{ end }}</div>
+    {{ if gt (len $locCovered) (len .) }}<p class="ads-more__label" style="font-weight:400;color:#5f5a54;">And {{ sub (len $locCovered) (len .) }} more areas. <a href="{{ "locations/" | relURL }}" style="color:#800020;font-weight:700;">Find yours</a>.</p>{{ end }}
     {{ end }}
     <div class="ads-more__nav">
       <a href="{{ "subjects/" | relURL }}">Browse all subjects &rarr;</a>
@@ -540,7 +557,7 @@
 
 </div><!-- /.ads-page -->
 
-{{ with $faqs }}
+{{ with $allFaqs }}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{{ range $i, $f := . }}{{ if $i }},{{ end }}{"@type":"Question","name":{{ $f.q }},"acceptedAnswer":{"@type":"Answer","text":{{ $f.a }}}}{{ end }}]}</script>
 {{ end }}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":{{ printf "%s#service" .Permalink }},"name":{{ printf "%s Tutoring | The Degree Gap" $fullLabel }},"description":{{ .Description }},"url":{{ .Permalink }},"provider":{"@type":"EducationalOrganization","name":"The Degree Gap","url":"https://thedegreegap.com"},"areaServed":{"@type":"Country","name":"United Kingdom"},"serviceType":"Online Tutoring","offers":{"@type":"Offer","priceCurrency":"GBP","price":"37"}}</script>

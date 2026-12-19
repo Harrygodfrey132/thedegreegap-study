@@ -1,0 +1,137 @@
+# Subject guide: A-Level German. Shown on the national A-Level German page
+# (content/subjects/a-level-german-tutor/_index.md) by layouts/partials/subject-guide.html:
+# every board card, the first 6 marks, the first 6 topics, the path, and up to 6 FAQs after
+# the page's own (subject-guide-picks.html drops a FAQ when one of its "avoid" phrases is in
+# the page's own FAQ questions). Every item has to stand on its own and be true for every
+# board unless it names one.
+#
+# Sources. The planner's research note (~/degree-gap-planner/docs/research/languages.md)
+# works through French and states that German and Spanish share the structure and marks on
+# each board, so the AQA 7662 and Edexcel 9GN0 papers, timings, marks, weightings, essay mark
+# splits, the AQA card-question cap, AQA's top band for knowledge (AO4) and Edexcel's IRP rules
+# come from its section 1.4 "A-level" (AQA 7652 specification at a glance and Paper 3 mark
+# scheme June 2022; Pearson 9FR0 specification Issue 4). The examiners' comments quoted here
+# come from that note's section 2 items 17 and 18 and section 4 "A-level B versus A*" (AQA
+# 7652/2 report June 2023; Pearson 9FR0 Paper 2 and Paper 3 reports, summer 2024), and each
+# item says they were written about the French papers. Spaced practice: section 3.1. Slow
+# German and Easy German: section 6 (both checked 3 Dec 2026). Boards, spec codes, paper and
+# component names, AQA, Edexcel and Eduqas themes (reunification on all three), the set texts
+# and films and the two-works rule: the planner's verified catalogue
+# (src/data/catalogue/alevel/more-arts.ts, checked against each specification on 29 Nov
+# 2026, see AUDIT.md). GCSE themes: the research note, section 6. Languages among the more
+# severely graded A-Levels (Ofqual): content/blog/hardest-a-levels.md. Joint degrees, new
+# languages from scratch, the year abroad and the German grammar examples (word order,
+# two-way prepositions, the Konjunktiv, separable verbs, compound nouns, regular spelling):
+# general knowledge, hedged where it varies.
+#
+# Left out because the sources don't give it: German-specific examiners' findings (the note
+# opened only the French reports); Edexcel's Paper 1 length; the length of each Edexcel
+# speaking task and the IRP's share of its 72 marks; Eduqas's timings, marks and weightings;
+# A-Level speaking windows; university offers and grades.
+
+boards_heading: "Which board sets your child's A-Level German, and how its papers work"
+boards_lead: "Each board sets German on the same pattern as its French and Spanish, so what matters is how the boards differ from each other: the split of marks, where the translations go and which books and films are on the list."
+boards:
+  - name: "AQA"
+    spec: "7662"
+    papers: "Paper 1, listening, reading and writing, takes 2 hours 30 minutes and counts for half the A-Level. It also has two 10-mark translations, into English and into German, each at least 100 words long. The essays are in Paper 2, 2 hours long and worth 20%, and speaking makes up the remaining 30%."
+    watch: "the card discussion. Your child is expected to ask the examiner questions, and asking only one, or none at all, caps part of its 25 marks."
+  - name: "Edexcel"
+    spec: "9GN0"
+    papers: "Listening, reading and translation into English make up Paper 1, which carries 80 marks and 40% of the A-Level. Paper 2 runs for 2 hours 40 minutes: a translation into German worth 20 marks, then two essays at 50 marks apiece, together worth 30%. Speaking, at 21 to 23 minutes and 72 marks, is the final 30%."
+    watch: "the research project's sources. The presentation has to summarise and evaluate at least two written sources in German, and a project on a book or film your child studies for Paper 2 scores zero."
+  - name: "Eduqas"
+    spec: "A820QS"
+    papers: "Listening, reading and translation sit together in Component 2. Component 3, the critical and analytical response in writing, covers your child's two set works, and the speaking test, research project included, completes the A-Level."
+    watch: "the fourth theme, which is all about Germany since 1989: reunification and its challenges, social cohesion today, and the economic impact of a united Germany."
+boards_note: "Reunification turns up on every board, from AQA's German reunification and its consequences to Edexcel's society in the GDR and the events leading up to reunification. All three also have your child write in German about two works: a book and a film, or two books."
+boards_also: "WJEC in Wales and the international A-Levels run their own German courses. If your child takes one of them, say so on the call and we'll match them with a tutor who teaches that course."
+
+marks_heading: "Where A-Level German marks slip away"
+marks_lead: "Most of these come from AQA's and Edexcel's mark schemes, which are the same for German as for French and Spanish. Where we quote examiners, it's from their reports on the French papers, which are set the same way."
+marks:
+  - id: range
+    title: "Playing it too safe in the essays"
+    body: "On Edexcel, each essay is marked out of 50: 20 for critical and analytical response, 20 for range of language and just 10 for accuracy. Simple, correct German protects the 10 but holds back the 20 for range. Your child needs a handful of structures they can use without slipping, such as relative clauses, the passive and the Konjunktiv II."
+  - id: wider
+    title: "Speaking around the question"
+    body: "In the French speaking test, Edexcel's examiners heard answers \"that relate to the wider topic but fail to answer the question\", and German is marked the same way. If the examiner asks why integration has been hard, a general talk about immigration won't do. Your child has to answer what was asked, then back it up."
+  - id: quotes
+    title: "Quotations learned for their own sake"
+    body: "Reporting on the French essays, AQA's examiners found quotations used \"because students had made the effort to learn them\", not because they fitted. One short quotation that proves a point about the question does more than three that don't. For a play like Der Besuch der alten Dame, that means quotations sorted by theme and character, not by scene."
+  - id: evidence
+    title: "Opinions with nothing behind them"
+    body: "AQA's top band for knowledge in the speaking test wants accurate, detailed facts and conclusions backed by evidence. On a sub-theme like Germany and the European Union, or the digital world, \"I think it's good\" needs a figure, an example or a named policy behind it. A tutor helps your child build a small store of facts for each sub-theme."
+  - id: comprehension
+    title: "Treating listening and reading as the easy part"
+    body: "On AQA, listening and reading make up 80 of Paper 1's 100 marks, which is 40% of the whole A-Level and twice the weight of the two essays. Those marks come from regular contact with real German, such as news, podcasts and articles on the course themes, built up over two years rather than crammed in May."
+  - id: precise
+    title: "Essays that drift away from the title"
+    body: "Edexcel's examiners, writing about the French papers, said the strongest essays answered \"the precise question set succinctly with relevant analysis illustrated with accurate references\". Your child should underline the key words in the title, plan around them, and check that every paragraph still answers them, whether the work is Das Leben der Anderen or Der Vorleser."
+  - id: genders
+    title: "Genders learned as an afterthought"
+    body: "A wrong gender counts as a minor error in AQA's marking. In German it rarely comes alone, though, because the article and any adjective ending tend to go wrong with it. Every noun is worth learning with der, die or das from the start, so one slip doesn't spread through a sentence."
+
+topics_heading: "The A-Level German topics that take the most work"
+topics_lead: "Most of these are grammar, because German makes your child think about every ending and where every verb goes. The rest are the big tasks the exam is built around."
+topics:
+  - id: wordorder
+    title: "Word order."
+    body: "The verb sits second in a main clause and moves to the end after weil, dass or obwohl, however long the sentence gets."
+  - id: prepositions
+    title: "Cases after prepositions."
+    body: "Some prepositions always take the accusative or the dative, and in, an and auf switch between the two depending on movement."
+  - id: konjunktiv
+    title: "The Konjunktiv."
+    body: "Konjunktiv II, as in wäre and hätte, for what would happen, and Konjunktiv I for reported speech in news articles."
+  - id: essay
+    title: "The essay on a film or book."
+    body: "Arguing in German about a work like Lola rennt or Die Verwandlung, with evidence picked for the exact question."
+  - id: irp
+    title: "The research project."
+    body: "Reading German sources on a narrow question, then defending what your child found in an unscripted conversation."
+  - id: listening
+    title: "Listening to the end of the sentence."
+    body: "Separable prefixes and verbs sent to the end mean the key word often comes last, so your child has to hold the whole sentence in mind."
+  - id: compounds
+    title: "Long compound nouns."
+    body: "Words like Arbeitslosigkeit or Umweltverschmutzung look daunting until your child learns to split them into parts they already know."
+
+path_heading: "A-Level German at university, and the year abroad"
+path:
+  - "German works as a degree subject on its own, or paired in a joint degree with history, philosophy, economics, law or business, among others. Lots of universities also teach new languages from scratch, so a student with A-Level German might add Italian or Russian as a beginner."
+  - "A year abroad is usually built in, often the third of four years, spent in Germany, Austria or Switzerland at a university, on a work placement or as an English language assistant in a school. Each university sets its own entry requirements and rules, so check the course pages early."
+
+faqs:
+  - id: works
+    q: "Which books and films are on the A-Level German lists?"
+    avoid: ["set text", "which books", "set work"]
+    a: "Your child studies a pair of works, which can't both be films, and the school normally picks them from its board's list: 16 works on AQA, 25 on Edexcel and 12 on Eduqas. Some are set by all three, including the films Das Leben der Anderen, Lola rennt and Die fetten Jahre sind vorbei, and the texts Die Verwandlung, Der Besuch der alten Dame and Der Vorleser. We'll try to match your child with a tutor who knows both."
+  - id: harder
+    q: "Is A-Level German harder than French or Spanish?"
+    avoid: ["harder than", "french or spanish", "easier"]
+    a: "The exams aren't. On each board, German has the same papers and mark schemes as French and Spanish. The language is a different story. Cases, endings and word order mean there's more to get right in every sentence, so it usually takes longer before your child's German is accurate at speed. On the plus side, German is mostly spelt the way it sounds, and plenty of its vocabulary is close to English."
+  - id: astar
+    q: "What does an A* in A-Level German take?"
+    avoid: ["a*", "top grade"]
+    a: "German that stays accurate at speed, real knowledge of the German-speaking world, and answers that stick to the exact question. Languages are among the subjects Ofqual's research found to be graded more severely, so there's little room for slips. AQA's top band for knowledge wants detail and evidence, not general opinions, and Edexcel's essays reward range as well as accuracy. We'd never promise a grade, but a tutor can show your child where the marks are going and fix that first."
+  - id: themes
+    q: "What topics does A-Level German cover?"
+    avoid: ["topics", "themes"]
+    a: "Society, culture, politics and history in German-speaking countries. AQA's 12 sub-themes run from the changing state of the family and the digital world to cultural life in Berlin, immigration, Germany and the European Union, and politics and youth. Edexcel adds nature and the environment, education and the world of work. Your child needs the vocabulary for each, plus facts and examples ready for the speaking test."
+  - id: card
+    q: "What happens in the card discussion in A-Level German?"
+    avoid: ["card discussion", "stimulus card"]
+    a: "It's the first part of the speaking test. On AQA, your child has 5 minutes with a card on one of the sub-themes, then discusses it with the examiner for 5 to 6 minutes, for 25 marks. Edexcel's version starts with two set questions, one asking for an opinion and one testing knowledge, then widens out. Either way, your child needs opinions with reasons, facts to back them, and practice at thinking aloud in German."
+  - id: gcse
+    q: "Is A-Level German a big step up from GCSE?"
+    avoid: ["gcse", "step up", "jump"]
+    a: "Yes, and mostly in what your child has to talk and write about. GCSE German is built around their own life: family, school, free time and travel. A-Level moves on to society, politics and history, and adds essays on a film or book, a research project and longer translations, at least 100 words each on AQA. That's a lot of new ground, which is why the first year can feel like a different subject."
+  - id: practice
+    q: "How can my child keep their German going between lessons?"
+    avoid: ["between lessons", "outside lessons", "homework"]
+    a: "Short and daily works best, because a word that's recalled again a few days later stays put. Ten minutes a day on words, with each noun's gender and plural, is a good base. Then add some real German each week: Slow German has free episodes with transcripts, and Easy German on YouTube films people on the street. Lessons can open with a quick test on the week's words, so the routine doesn't slip."
+  - id: start
+    q: "Is Year 12 too early for A-Level German tutoring?"
+    avoid: ["too early", "start", "year 12"]
+    a: "No, it's often the best time, before small grammar gaps settle into habits. The Year 12 mocks are a common point for families to call, because that's when the gaps show. In Year 13 tutoring still helps a great deal, especially with the research project, the speaking test and timed essays, though there's less time to rebuild the basics. If German is already worrying your child, sooner is better."

@@ -1,0 +1,141 @@
+# Subject guide: GCSE Business. Shown on the GCSE Business subject page
+# (content/subjects/gcse-business-tutor/_index.md) by layouts/partials/subject-guide.html,
+# called from layouts/partials/ads-subject-body.html.
+#
+# Sources. Papers, timings, marks and sections, the command words, the AO weightings for AQA
+# and Edexcel, the 10% for number skills on Edexcel and OCR, the AQA 9 and 12-mark splits and
+# their top levels, and OCR's 9-mark split: the planner's research note
+# (~/degree-gap-planner/docs/research/social.md, Part A and Part B "GCSE Business", sources S3,
+# S4, S5, S7, S19, S21, S49: the AQA 8132 specification at a glance and quantitative skills
+# appendix, the Pearson 1BS0 and OCR J204 specifications, Pearson's 1BS0/01 June 2024 report,
+# OCR's J204/01 Summer 2024 report and AQA's 8132/1 June 2024 mark scheme). Where marks go:
+# the same section's "Where marks go" list (Pearson 1BS0 2024, AQA 8132 June 2023, OCR J204
+# 2024 and 2025; S19, S21, S22, S24, S25, S26), Part E for Edexcel's full-mark justify answer
+# and "it depends", and the planner's mark-losers list (src/data/catalogue/mark-losers.ts,
+# "business"). A minute a mark, 11 minutes for a 9-marker and 15 for a 12-marker: Parts D and
+# F. Revision rhythm (a case question every week, as the skill fades faster than the
+# knowledge): Part F. Boards, spec codes, paper names and which topics sit on which paper:
+# the planner's verified catalogue (src/data/catalogue/gcse/social.ts). Finance as the usual
+# sticking point: Shihab Mallick's answers on content/gcse-options/business.md. Break-even on
+# AQA and Edexcel, and margins and average rate of return on Edexcel: general knowledge of the
+# specifications (AQA's margins and ARR are in its appendix, S4). A-Level Business not
+# assuming the GCSE: content/subjects/a-level-business-tutor/_index.md. A 6 as the usual ask
+# for a subject carried on to A-Level: content/blog/understanding-the-9-1-gcse-grading-scale.md.
+# English and Maths as the entry grades for A-Level Business: general knowledge, hedged.
+#
+# Left out as unverified: AQA's 10% for number skills and OCR J204's AO weightings (both in
+# Part I of the note), OCR's paper lengths, Edexcel's "8 marks of calculations a paper" (one
+# report's figure), and every Eduqas C510 paper detail (the note couldn't open its documents).
+#
+# The subject page shows every board card, the first 6 marks, the first 6 topics, the path
+# and up to 6 FAQs (layouts/partials/subject-guide-picks.html), so the most useful come first.
+# A guide FAQ is left out when one of its "avoid" phrases is in the page's own FAQ questions.
+# The page already asks about the case study, the long answers, calculations, exam boards and
+# Business against Economics, so the guide doesn't.
+
+boards_heading: "How the GCSE Business exam boards set their papers"
+boards_lead: "AQA, Edexcel and OCR teach much the same Business, so what sets them apart is the exam. Each board lays out its case material differently and gives its biggest marks to different questions."
+boards:
+  - name: "AQA"
+    spec: "8132"
+    papers: "Two papers of 1 hour 45 minutes and 90 marks each. Paper 1 covers operations and human resources, Paper 2 marketing and finance, and the wider influences on business can come up on either. Each paper opens with 20 marks of short questions, followed by two case studies."
+    watch: "the 9-mark recommend questions and the 12-mark questions. AQA's 2024 mark scheme puts a fully justified conclusion in the top level of both, so an answer that weighs up both sides and then stops can't reach it."
+  - name: "Edexcel"
+    spec: "1BS0"
+    papers: "Two papers of 1 hour 45 minutes and 90 marks each, Investigating small business and Building a business. Section A, worth 35 marks, has no business context. Sections B and C, worth 30 and 25 marks, are built around extracts about a business."
+    watch: "the 9-mark justify question, where your child recommends one of two options. In 2024, Edexcel's examiners said the full-mark answer used \"it depends\" to add something new, instead of repeating earlier points."
+  - name: "OCR"
+    spec: "J204"
+    papers: "Two papers of 80 marks, Business 1 (business activity, marketing and people) and Business 2 (operations, finance and influences on business). Fifteen multiple-choice questions come first. The other 65 marks go on questions about three business case studies."
+    watch: "the 9-mark question. Evaluation is always worth 3 of its marks, one for a decision, two with a valid reason and three when the reason uses the case. Ignoring the case's numbers caps the answer at 7."
+boards_note: "On AQA and Edexcel, knowing the content earns 35% of the marks, applying it to the business they're given another 35%, and analysis and evaluation the last 30%. Knowledge alone gets your child about a third of the way. Edexcel and OCR also put at least 10% of the marks on number skills."
+boards_also: "Eduqas also sets a GCSE Business course, examined in two components. If your child is taking that one, let us know and we'll pick a tutor who's familiar with it."
+
+marks_heading: "Where GCSE Business marks slip away"
+marks_lead: "After each summer's exams, the boards' senior examiners report on how students answered. These are habits they've flagged at AQA, Edexcel or OCR, and your child can work on every one of them."
+marks:
+  - id: decide
+    title: "Weighing up both options but never choosing"
+    body: "On a justify or recommend question, setting out the benefits of both options isn't evaluation. Edexcel's examiners gave that Level 0 for evaluation in 2024 unless the options were weighed against each other, and OCR gives no evaluation marks for sitting on the fence. Your child needs a clear choice, the main reason for it, and what the choice depends on."
+  - id: chains
+    title: "Lists of points instead of chains"
+    body: "Edexcel's examiners set out how analysis is levelled. One development point gets Level 1, two to four get Level 2, and five or more reach Level 3. They also tell students to avoid stock endings like \"this will lead to increased profits\". AQA's examiners would rather see fewer advantages and disadvantages, each followed through in a detailed chain."
+  - id: context
+    title: "Short answers with no business in them"
+    body: "Context counts even on 1 and 2-mark questions. In 2024, Edexcel's examiners said many students miss grade boundaries by slender margins that using the context in these short answers would have avoided. Naming the business doesn't count, and nor does copying lines from the case. A detail from the case has to do some work in the point."
+  - id: numbers
+    title: "Leaving the case's numbers out"
+    body: "When a case gives figures, examiners expect to see them used. On OCR's 9-mark questions, ignoring the numbers caps the mark at 7, and in 2023 AQA's examiners said sound application on one question meant using its table of data. Working something out from the figures, such as a percentage change, and using it in the argument is what earns those marks."
+  - id: calc
+    title: "Easy calculation marks thrown away"
+    body: "Edexcel's examiners say working rescues only one mark when the final answer is wrong, and two decimal places means exactly two when the question asks for them. OCR's found students missing the word \"daily\", even in bold. And on AQA, average rate of return splits students in two. The examiners said they \"either know how to calculate ARR or they don't\"."
+  - id: terms
+    title: "Muddling cost, price, cash and profit"
+    body: "Cost and price aren't the same, and nor are cash, revenue and profit, yet OCR's examiners have found them muddled. Edexcel's have seen unemployment read as a business losing staff, and internal growth confused with internal recruitment. One mixed-up term can turn a good point into a wrong one, so precise definitions are worth learning early."
+  - id: aqa12
+    title: "Half-answering AQA's 12-mark question"
+    body: "AQA's 12-mark questions typically ask how something affects two areas of a business, given as bullet points, and which is affected most. Examiners want both covered. In 2023 they said three paragraphs would do for Level 4, with the evaluation the most detailed one. Adding sentences on finance or ethics gains nothing, they warned."
+
+topics_heading: "GCSE Business topics worth extra time"
+topics_lead: "Finance comes first, because the numbers have to be right before your child can explain what they mean for the business."
+topics:
+  - id: cashflow
+    title: "Cash flow."
+    body: "Cash isn't the same as profit. Your child needs to complete a forecast and explain how a profitable firm can still run short of cash."
+  - id: breakeven
+    title: "Break-even."
+    body: "Reading or drawing the chart, finding the break-even point, and saying what a price rise or a cost change would do to it."
+  - id: margins
+    title: "Profit margins and returns."
+    body: "On AQA and Edexcel, gross and net profit margins and average rate of return, worked out to the decimal places asked."
+  - id: mix
+    title: "The marketing mix."
+    body: "Price, product, promotion and place, and how changing one of them affects the others for a given business."
+  - id: finance
+    title: "Sources of finance."
+    body: "Loans, share capital and retained profit, matched to the firm in question. A brand-new business has no retained profit to use."
+  - id: staff
+    title: "Motivating staff."
+    body: "Financial and non-financial methods, and why the best choice depends on the workers and the kind of business."
+  - id: economy
+    title: "The economic climate."
+    body: "Interest rates, exchange rates and unemployment, followed through to one firm's costs, prices and sales."
+
+path_heading: "Where GCSE Business leads after Year 11"
+path:
+  - "From GCSE Business, the usual next step is A-Level Business, and from there a degree in business, management, marketing or accounting, or an apprenticeship. None of those require the GCSE, and plenty of students start Business in Year 12. What your child gains is a head start on the exam skills, above all applying every answer to the business in front of them."
+  - "For A-Level Business, sixth forms often set their entry grades on English and Maths, since many applicants haven't taken the GCSE. If your child has, a 6 in it is a common ask, as it is for most subjects carried on to A-Level. Grades differ from one sixth form to another and can change from year to year, so look up the latest entry requirements for each one on your list."
+
+faqs:
+  - id: cover
+    q: "What does GCSE Business cover?"
+    avoid: ["what does gcse business cover", "topics", "what's in gcse business"]
+    a: "How businesses start, grow and make decisions, across marketing, finance, operations and people. The boards split it differently. On AQA, Paper 1 is operations and human resources and Paper 2 is marketing and finance. Edexcel's Paper 1 is about small businesses and Paper 2 about growing ones. OCR puts marketing and people on Paper 1, and operations and finance on Paper 2. The economy, ethics and the law come into all of them."
+  - id: commands
+    q: "What do the command words mean in GCSE Business?"
+    avoid: ["command word"]
+    a: "They tell your child what kind of answer earns the marks. On Edexcel, \"discuss\" questions have no business context and \"analyse\" questions do. \"Justify\" means recommending one of two options to the owner, and \"evaluate\" means reaching a supported conclusion. OCR wants logical chains of reasoning for \"analyse\", and a supported judgement for \"evaluate\" or \"recommend\". AQA's 9-mark questions often ask your child to recommend an option and give reasons."
+  - id: ao
+    q: "What do AO1, AO2 and AO3 mean on my child's GCSE Business work?"
+    avoid: ["ao1", "assessment objective"]
+    a: "They're the three skills the marks are split between. AO1 is knowing the content, AO2 is applying it to the case, and AO3 is analysing and evaluating. On AQA and Edexcel the split is 35%, 35% and 30%. The longer questions lean on AO3, which gets 6 of the 12 marks on AQA's 12-mark questions and 6 of the 9 on its recommend questions. So \"AO3\" in the margin usually means the reasoning or the decision needs work."
+  - id: formulas
+    q: "Which formulas does my child need for GCSE Business?"
+    avoid: ["formula"]
+    a: "All of the ones the course uses, learned well enough to apply. On Edexcel, no formulas are given in the exam, and examiners give no marks for writing one down, so the marks come from using it correctly. AQA lists its number skills in an appendix to the specification, from averages and percentages to average rate of return, which makes a handy checklist. Writing each formula from memory once a week, then using it on a past-paper question, keeps them fresh."
+  - id: timing
+    q: "How long should my child spend on each GCSE Business question?"
+    avoid: ["how long", "how much time", "timing"]
+    a: "About a minute a mark. AQA and Edexcel both give 1 hour 45 minutes for 90 marks, which leaves about 15 minutes spare for reading the case studies and planning. That makes roughly 11 minutes for a 9-mark question and 15 for a 12-marker. Timing a whole section at once, rather than single questions, shows whether the long answers are getting squeezed at the end."
+  - id: revise
+    q: "How should my child revise for GCSE Business?"
+    avoid: ["revise", "revision"]
+    a: "Little and often, with two kinds of work. Terms and formulas go on flashcards, tested for a few minutes most days. Then at least once a week comes a past-paper case question, answered with the case open and checked against the mark scheme. Leave the case questions for a month and it shows, because using a case goes rusty sooner than the facts do. Reading notes back feels useful but doesn't build that skill."
+  - id: useful
+    q: "Is GCSE Business worth taking if my child doesn't want to run a business?"
+    avoid: ["run a business", "own business", "worth taking"]
+    a: "Yes. It isn't training for running a company. It's about how businesses make decisions, and your child learns to back a decision with evidence, from what the figures show to what customers want and what could go wrong. That mix of numbers and argument carries over to other subjects and plenty of jobs. It tends to suit children who enjoy a debate and don't mind some maths, whatever they want to do later."
+  - id: questions
+    q: "What kinds of questions are on a GCSE Business paper?"
+    avoid: ["kinds of questions", "question types"]
+    a: "A mix that builds up. Each paper starts with short questions, then moves on to questions about a business described in a case study or extracts. There are definitions, calculations and short explanations, then longer answers that carry the evaluation marks. On AQA and Edexcel those include 9 and 12-mark questions, and on OCR a 9-mark question. They're the ones that most reward timed practice marked against the levels."

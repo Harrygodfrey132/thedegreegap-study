@@ -1,0 +1,143 @@
+# Subject guide: GCSE German. Shown on the national GCSE German page,
+# /study/subjects/gcse-german-tutor/ (content/subjects/gcse-german-tutor/_index.md), by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the pathway, and up to 6 FAQs after the page's own (subject-guide-picks.html).
+# The most useful items come first.
+#
+# Sources. The 2024 specifications, first examined in 2026 (timings, marks, the speaking and
+# writing tasks, the dictation and read-aloud rules, the vocabulary rules, no dictionaries,
+# how the writing and the translation into the language are marked): the planner's research
+# note (~/degree-gap-planner/docs/research/languages.md, section 1.1). The note works through
+# French and says German and Spanish share the structure and marks on each board; the
+# planner's verified catalogue agrees (AUDIT.md: AQA 8662 has the "same 3-theme framework and
+# speaking tasks as 8652", Edexcel 1GN1 the "same six themes and speaking tasks as 1FR1",
+# checked 29 Nov 2026). Spec codes and the German grammar topics: src/data/catalogue/gcse/
+# more.ts and exam-styles.ts. Edexcel's July 2025 change to the writing bands (three time
+# frames for the top band, two for the next) covers French, German and Spanish: the note,
+# section 1.1 and section 8. Eduqas's last GCSE German exams in summer 2025: the note, section
+# 1.2 (Eduqas newsletter, January 2025). Practice advice (daily words, testing from English
+# into German): the note, sections 3.1, 3.2 and 5 (Nation 2017, Cepeda et al. 2008, Webb
+# 2009), given as our advice. A language A-Level almost always needing the GCSE, sixth forms
+# often asking for a 6 (UCAS) and the EBacc: content/blog/ebacc-explained.md and
+# content/gcse-options/_index.md (checked 6 Dec 2026). A-Level German (essays on a book and a
+# film or two books, translation both ways, the research project): the note, section 1.4, and
+# AUDIT.md. General knowledge: grades 1 to 5 at Foundation and 4 to 9 at Higher with an
+# allowed 3, some sixth forms asking for a 7, and the German itself (capital letters on nouns,
+# umlauts, ei and ie, verb positions, cases after mit and für, haben or sein, werden, noun
+# endings that show gender, compound nouns).
+#
+# The note's examiners' reports are all on French, so this guide doesn't quote them. Where
+# marks go comes from the mark schemes, which are shared, and from German's own rules.
+#
+# Left out because they couldn't be verified: anything from German examiners' reports (none
+# were opened), 2026 grade boundaries (third-party blogs only), anything from AQA's or
+# Pearson's 2026 reports (not retrieved), which frequency list the German vocabulary lists
+# were built from (the note names the French one only), whether German is graded more
+# severely than other subjects, how many sixth forms offer A-Level German, and paper details
+# for Eduqas, which no longer sets GCSE German.
+#
+# The page's own FAQs ask about German grammar, going blank in the speaking exam, what changed
+# in GCSE German, the translation questions, exam boards, cost, changing tutor, who we are and
+# where we cover. The guide's FAQs ask other things, and none of their "avoid" phrases is in
+# those questions, so the first six show. The marks and topics don't repeat the page's
+# grammar answer (verb second, weil and dass) or its translation answer.
+
+boards_heading: "GCSE German exam boards: how AQA and Edexcel set the papers"
+boards_lead: "Both boards cover the grammar set out in the national rules, but they group the topics differently and test them their own way, from the speaking tasks to the length of the writing."
+boards:
+  - name: "AQA"
+    spec: "8662"
+    papers: "Listening takes about 35 minutes at Foundation or 45 at Higher, reading 45 minutes or an hour, and writing 1 hour 10 or 1 hour 15. The speaking test, run in school by your child's teacher, counts for a quarter of the grade, like each of the others."
+    watch: "the four questions after the read-aloud. They're worth 10 marks, twice the 5 for pronunciation, so one-word answers waste the bigger share."
+  - name: "Edexcel"
+    spec: "1GN1"
+    papers: "Listening is 45 minutes at Foundation or an hour at Higher, including five minutes' reading time, and reading is the same length. Writing is 1 hour 15 or 1 hour 20, and Higher's longest piece is formal, at 130 to 150 words."
+    watch: "the role play. It's set somewhere like a hotel, a shop or a campsite, and at Higher your child asks two questions and answers one about the future."
+boards_note: "Each board writes its own vocabulary list to the same national rules: 1,200 words for Foundation and 500 more for Higher, with at least 85% drawn from the language's 2,000 most frequent words. Speaking and writing give full credit for words beyond the list, dictionaries are banned throughout, and your child takes every paper at the same tier."
+boards_also: "Eduqas stopped setting GCSE German after the summer 2025 exams. Taking an International GCSE in German instead? Tell us when we talk, and the shortlist will be tutors who have taught it."
+
+marks_heading: "Where GCSE German marks slip away"
+marks_lead: "The mark schemes reward accuracy as well as ideas, and German has a handful of rules that English speakers drop under pressure. Here's where that costs marks."
+marks:
+  - id: timeframes
+    title: "Writing that never leaves the present"
+    body: "On AQA, the top level for accuracy needs all three time frames, past, present and future, and the level below needs two. Edexcel's bands work the same way. In German that means the perfect tense with haben or sein, \"ich bin gefahren\", and the future with werden, \"ich werde fahren\"."
+  - id: dictation
+    title: "Dictation without capitals or umlauts"
+    body: "Every German noun starts with a capital letter, and an umlaut can change the word: \"schon\" means already, \"schön\" means beautiful. AQA marks accuracy in the dictation on a grid of its own, so these slips cost marks even when the meaning comes through. Ei and ie are easy to swap, too, as in \"sein\" and \"Sie\"."
+  - id: listening
+    title: "Answering before the last word"
+    body: "German often saves the deciding word for the end of a sentence: the past participle, or the infinitive after a modal verb. In \"Ich habe am Samstag Fußball gesehen\", your child doesn't know it's watching, not playing, until the last word. Hearing the whole sentence before picking an answer avoids the trap."
+  - id: roleplay
+    title: "Role-play prompts with no question"
+    body: "AQA's role-play gives your child five prompts in English, and one of them is a question to ask, which is worth 2 marks out of 10. In German, a yes or no question starts with the verb, \"Hast du einen Hund?\", and other questions start with a word like wann, wo or wie viel. Turning ten statements into questions, out loud, is quick practice."
+  - id: reading
+    title: "Giving up on a word that isn't on the list"
+    body: "Both boards' reading papers can test a word that isn't on the vocabulary list, and Edexcel sets two such words at each tier, a mark each. German helps here, because long words are built from short ones: \"Hausaufgaben\" is house plus tasks, which is homework. Splitting a long word into pieces is a habit worth building early."
+  - id: readaloud
+    title: "Reading aloud with English sounds"
+    body: "German spelling follows clear rules, so the read-aloud checks your child knows them: w sounds like an English v, v usually like f, z like ts, ei like the English word eye and ie like ee, as in \"mein\" and \"vier\". Your child can't try the text out loud in AQA's preparation time, so reading unseen German aloud at home is the practice that counts."
+  - id: intogerman
+    title: "Translation into German, marked twice"
+    body: "AQA splits the marks for the translation into German into two sets of 5: one for meaning, ticked phrase by phrase, and one for vocabulary and grammar. The second set is where German's rules come in. \"Mit\" always takes the dative, so it's \"mit dem Bus\", and every verb has to land in the right place."
+
+topics_heading: "The GCSE German topics worth extra practice"
+topics_lead: "Grammar runs under all four papers in German, so most of these pay off in more than one place."
+topics:
+  - id: wordorder
+    title: "Word order."
+    body: "Time, manner, place, and a second verb at the very end: \"Ich will morgen mit dem Zug nach Berlin fahren.\""
+  - id: cases
+    title: "Cases and endings."
+    body: "Whether it's der, den or dem depends on the case, and some words fix it: mit always takes the dative, für the accusative."
+  - id: tenses
+    title: "Past and future tenses."
+    body: "The perfect with haben or sein, \"war\" and \"hatte\" for describing the past, and the future with werden."
+  - id: dictation
+    title: "The dictation."
+    body: "Short German sentences written down exactly, where capital letters, umlauts and ß all count."
+  - id: speaking
+    title: "Photo cards and picture tasks."
+    body: "Describing who's in the picture, where they are and what they're doing, then answering questions your child hasn't seen."
+  - id: vocab
+    title: "The vocabulary list."
+    body: "Up to 1,700 words, a handful a day, tested from English into German, because that's the direction speaking and writing need."
+
+path_heading: "What GCSE German leads to, and the grade your child needs"
+path:
+  - "To take German at A-Level, your child will almost certainly need the GCSE, and sixth forms often ask for at least a 6, with some wanting a 7. That means Higher, as Foundation stops at a 5. Every sixth form decides its own entry grades, and they can change, so check this year's guide for the ones on your list."
+  - "A-Level German moves on to essays in German about set works, a book with a film or a second book, plus translation both ways and a research project your child presents and discusses out loud. If the school mentions the EBacc, German counted towards it, but it was never a qualification, and since the 2025 to 2026 school year schools haven't been judged on it."
+
+faqs:
+  - id: harder
+    q: "Is GCSE German harder than French or Spanish?"
+    avoid: ["harder", "difficult"]
+    a: "Not by design. Each board sets German, French and Spanish to one blueprint: four papers worth 25% each, identical marks, and a 1,200-word list with 500 more at Higher. The grammar is where German asks more, with its cases and verb positions. But it gives some back. The dictation and read-aloud reward its regular spelling, capital letters make every noun easy to spot, and words like Haus, Buch and trinken look like English."
+  - id: gender
+    q: "Does my child have to learn der, die or das with every German noun?"
+    avoid: ["der, die", "gender"]
+    a: "Yes, and it's worth doing from the start. The gender decides the article and the adjective endings that follow, so a noun learned without it leads to mistakes whenever your child speaks or writes. We'd learn each one as a unit, with its plural: \"der Hund, die Hunde\". Some endings help, too. Nouns ending in -ung, -heit or -keit are feminine, and -chen nouns are neuter."
+  - id: speaking
+    q: "What happens in the GCSE German speaking exam?"
+    avoid: ["what happens in the speaking", "speaking test", "how long is the speaking"]
+    a: "Your child gets 15 minutes' supervised preparation, with notes allowed, then a test of 7 to 9 minutes at Foundation or 10 to 12 at Higher, run and recorded by their teacher and marked by the board. AQA's three parts are a role-play, a passage read aloud with questions on it, and two photos that lead into a conversation. Edexcel's are reading aloud, a role play in a set place and a picture to describe, then a longer conversation."
+  - id: dictation
+    q: "What does the GCSE German dictation involve?"
+    avoid: ["dictation"]
+    a: "It's the final part of listening: a few short German sentences, read out for your child to write down word for word. AQA reads each one three times, the middle time in short chunks, and slips in two words from outside the vocabulary list, in at least 20 words at Foundation and 30 at Higher. A few minutes most days helps: write down a short clip, then check it against the transcript."
+  - id: top
+    q: "What separates a 7 from a 9 in GCSE German?"
+    avoid: ["grade 9", "a 9", "grade 7"]
+    a: "Mostly accuracy in the hardest tasks. At Higher, the longest writing task carries the most marks, 25 on AQA and 22 on Edexcel, and complex sentences only help there if the word order and endings hold. A clause with obwohl shows range, as long as the verb ends up last. In speaking, we'd aim for developed answers in more than one tense, not paragraphs learned by heart. Nobody can promise a 9, but these habits can be trained."
+  - id: home
+    q: "How can I help with GCSE German at home if I don't speak it?"
+    avoid: ["at home", "parents", "don't speak"]
+    a: "Quiz from the English side, so your child has to produce the German, gender and all. Ask them to teach you one rule a week, such as why it's \"mit dem\" but \"für den\". Put on something short in German together, a song or a clip with subtitles. And keep it daily: ten minutes every day does more for a word list than an hour on Sunday."
+  - id: tier
+    q: "Who decides whether my child sits Foundation or Higher GCSE German?"
+    avoid: ["foundation", "higher", "tier"]
+    a: "The school does, when it enters your child, often with the mocks in mind, so it's worth asking the German teacher early. Every paper is taken at the same tier. Foundation's ceiling is a 5, while Higher covers 4 to 9 and can give a 3 for a near miss, so a child who wants German at A-Level usually needs Higher."
+  - id: photocard
+    q: "How does the photo card work in AQA GCSE German?"
+    avoid: ["photo card"]
+    a: "Your child gets two photos from one theme and talks about both, with something to say about each, for roughly 60 seconds at Foundation or 90 at Higher. Then comes an unprepared conversation that can touch any topic in that theme, for 3 to 4 minutes, or 4.5 to 5.5 at Higher. It's worth 25 of the 50 speaking marks, the biggest single task."

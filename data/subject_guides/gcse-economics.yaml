@@ -1,0 +1,136 @@
+# Subject guide: GCSE Economics. Shown on the GCSE Economics subject page
+# (content/subjects/gcse-economics-tutor/_index.md) by layouts/partials/subject-guide.html,
+# called from layouts/partials/ads-subject-body.html.
+#
+# Sources. Papers, timings, marks and sections, the AO weightings on both boards, OCR's 10%
+# minimum for quantitative skills, the AQA 15, 9 and 6-mark splits and the Level 3 6-marker,
+# and OCR's 6-mark synoptic evaluate questions at the end of each Section B case: the
+# planner's research note (~/degree-gap-planner/docs/research/social.md, Part B "GCSE
+# Economics", sources S9, S10, S11 and S31: the AQA 8136 scheme of assessment and
+# specification at a glance, the OCR J205 specification and AQA's 8136/1 June 2023 report).
+# Where marks go: the same section's list from AQA's 8136/1 and 8136/2 June 2023 reports (S31,
+# S32) and the planner's mark-losers list (src/data/catalogue/mark-losers.ts, "economics").
+# The 54% of 9-mark answers at Level 2: Part E (S31). Boards, spec codes, paper names and
+# topics: the planner's verified catalogue (src/data/catalogue/gcse/social.ts), which also
+# says Edexcel and Eduqas don't offer GCSE Economics for 2027, so the guide has no card for
+# either. At least 20% of A-Level Economics marks on quantitative skills (AQA and Edexcel):
+# Part C. Economics degrees asking for A-Level Maths rather than A-Level Economics, and the
+# TMUA at Cambridge, LSE and UCL: content/subjects/a-level-economics-tutor/_index.md,
+# data/subject_guides/a-level-economics.yaml and content/blog/tmua-esat-2027.md. GCSE
+# Economics not offered at every school: content/gcse-options/_index.md. General knowledge:
+# UK CPI inflation of 11.1% in October 2022 (ONS) and the Bank of England's rate rises around
+# it, why demand for bread is price inelastic and a car's less so, what a sugary drinks tax
+# does when demand is inelastic, and the Maths grades sixth forms ask for (hedged).
+#
+# Left out as unverified: how OCR J205's Section A is laid out (and whether it has multiple
+# choice), AQA's minimum share for quantitative skills, and whether OCR teaches price
+# elasticity of demand, so the guide names it as AQA's.
+#
+# The subject page shows both board cards, the first 6 marks, the first 6 topics, the path
+# and up to 6 FAQs (layouts/partials/subject-guide-picks.html), so the most useful come first.
+# A guide FAQ is left out when one of its "avoid" phrases is in the page's own FAQ questions.
+# The page already asks about the long questions, the maths, diagrams, exam boards and
+# whether the GCSE helps with the A-Level, so the guide doesn't.
+
+boards_heading: "How AQA and OCR set the GCSE Economics papers"
+boards_lead: "AQA and OCR split the subject into the same two halves, how markets work and how the whole economy works. Where they part ways is the exam itself, from the length of each paper to the questions that carry the most marks."
+boards:
+  - name: "AQA"
+    spec: "8136"
+    papers: "Two papers of 1 hour 45 minutes and 80 marks each, How markets work and How the economy works. Section A opens with 10 multiple-choice questions, then moves on to calculations, short answers and longer answers. Section B has five questions that mix the same types."
+    watch: "the 15-mark questions. Ten of their 15 marks reward analysis and evaluation, so even an accurate account of the theory leaves most of the marks untouched."
+  - name: "OCR"
+    spec: "J205"
+    papers: "Two papers of 1 hour 30 minutes and 80 marks each, Introduction to economics and National and international economics. Section B is built around case studies, and each one ends with a 6-mark question asking your child to evaluate, drawing on the whole course."
+    watch: "the clock. OCR fits 80 marks into 90 minutes, a quarter of an hour less than AQA allows, so there's little room for long plans or rewriting."
+boards_note: "AQA and OCR weight the skills the same way. Knowing the content and applying it to the situation in the question are worth 35% of the marks each, and analysing and evaluating 30%. OCR also sets at least 10% of its marks on quantitative skills, such as percentages and reading data from charts and tables."
+boards_also: "Some schools enter students for an International GCSE in Economics instead. It's a different course with its own papers, so if it's your child's, mention it and we'll choose a tutor with that in mind."
+
+marks_heading: "Where marks go in GCSE Economics"
+marks_lead: "AQA's examiners picked these out after the 2023 exams. Most would lose marks on OCR's papers as well, and several take only a moment's checking to put right."
+marks:
+  - id: conclusion
+    title: "Conclusions that are only half justified"
+    body: "AQA's examiners described Level 2 answers to the 15-mark questions in 2023 as having \"a conclusion which was only partially justified\". A full one answers the exact question, gives the main reason and explains why it outweighs the other side. The best answers, the examiners said, showed signs of a brief plan."
+  - id: figures
+    title: "Quoting figures without using them"
+    body: "In 2023, AQA's examiners saw numbers quoted \"without really clear application to the arguments\". Data only counts when it does a job, such as supporting a step in the argument or feeding a quick percentage change. On AQA's 6-mark questions that come with a figure, Level 3, the top band, needs one or two logical chains of reasoning that use it."
+  - id: curves
+    title: "Demand and supply the wrong way round"
+    body: "AQA's examiners saw demand and supply curves swapped in 2023, on a question where 21% of students scored nothing. Demand slopes down and supply slopes up, and the label on each line has to match. It's an easy slip against the clock, so the core diagrams are worth drawing from memory until they're automatic."
+  - id: elasticity
+    title: "Price elasticity back to front"
+    body: "AQA's examiners found students in 2023 calling bread price elastic and cars price inelastic, the reverse of what theory predicts. Bread is a cheap everyday necessity, so demand barely moves when its price changes. A car is a big purchase that people can put off when prices rise. Knowing why matters as much as the label."
+  - id: inflation
+    title: "Inflation mistaken for the price level"
+    body: "Inflation measures how fast prices are rising, rather than how high they are. AQA's 2023 report found students working out inflation as an average of the consumer prices index (CPI) figures, instead of the change between them. That's also why falling inflation still means rising prices, just rising more slowly."
+  - id: units
+    title: "Millions read as billions"
+    body: "Mixing up millions and billions left some 2023 AQA answers out by \"a factor of one thousand\", as the examiners put it, and rounding slips cost marks too. Checking the units on a table or chart before calculating, then rounding only as the question asks, protects marks that should be easy."
+  - id: costs
+    title: "Shaky on costs of production"
+    body: "In 2023, AQA's examiners said costs of production \"remains an area of weakness\", with average fixed cost a sticking point. Fixed costs stay the same however much a firm makes, so average fixed cost falls as output rises. Learning each cost with a worked example helps the definitions stick."
+
+topics_heading: "GCSE Economics topics, and where the difficulty lies"
+topics_lead: "They come from both halves of the course, how markets work and how the economy as a whole works."
+topics:
+  - id: demand
+    title: "Demand and supply."
+    body: "Which curve shifts, which way, and what happens to price and quantity, explained step by step for the market in the question."
+  - id: ped
+    title: "Price elasticity of demand."
+    body: "On AQA, working out the figure, then saying whether a price rise would raise or cut a firm's revenue."
+  - id: failure
+    title: "Market failure."
+    body: "Pollution and other costs that land on third parties, and what a tax, a subsidy or a ban would each do about them."
+  - id: rates
+    title: "Interest rates and inflation."
+    body: "How a Bank of England rate rise feeds through borrowing, spending and jobs to prices, and why it takes time."
+  - id: policy
+    title: "Fiscal and supply-side policy."
+    body: "Taxes, government spending and measures like training, and judging which would work best for the problem in the question."
+  - id: trade
+    title: "Exchange rates and trade."
+    body: "What a rise or fall in the pound does to the prices of exports and imports, and who gains and who loses."
+  - id: labour
+    title: "The labour market."
+    body: "Why some jobs pay more than others, and what a minimum wage does to pay and jobs."
+
+path_heading: "Where GCSE Economics leads, and what sixth forms look for"
+path:
+  - "GCSE Economics isn't offered everywhere, and sixth forms don't expect it for A-Level Economics. They often look at the Maths grade instead, commonly asking for a 6 and sometimes a 7, as at least a fifth of the A-Level marks on AQA and Edexcel test quantitative skills. Entry grades vary between sixth forms and can change, so it's worth reading each one's own requirements before your child applies."
+  - "Further on, Economics points towards degrees such as economics, finance, management or PPE. For economics at the most selective universities, A-Level Maths tends to matter more than A-Level Economics, and some, Cambridge, LSE and UCL among them, also set the TMUA maths admissions test. If your child loves GCSE Economics and wants to go further, keeping Maths strong matters just as much."
+
+faqs:
+  - id: cover
+    q: "What does GCSE Economics cover?"
+    avoid: ["what does gcse economics cover", "topics", "what's in gcse economics"]
+    a: "Two halves. The first is how markets work, with demand and supply, prices, competition, costs and the labour market. The second is how the whole economy works, covering growth, unemployment, inflation, trade and exchange rates, plus the tax, spending and interest-rate decisions of the government and the Bank of England. AQA calls its papers How markets work and How the economy works. OCR's are Introduction to economics, and National and international economics."
+  - id: business
+    q: "How is GCSE Economics different from GCSE Business?"
+    avoid: ["business"]
+    a: "Business sees things from inside one firm, looking at its marketing, its staff, its cash and its choices. Economics steps back to whole markets and the economy, asking why prices change, why people lose jobs, and what the government or the Bank of England can do about it. The two share costs, revenue and profit. Economics leans more on diagrams like supply and demand, and on judging whether a policy would work."
+  - id: chain
+    q: "What is a chain of reasoning in GCSE Economics?"
+    avoid: ["chain of reasoning", "chains of reasoning"]
+    a: "It's a run of linked steps, each caused by the one before. Say the government taxes sugary drinks. The price rises, so people buy fewer, so they take in less sugar, which could cut the cost of treating obesity later. Developed chains like that are what lift an answer up the levels. Evaluation then asks how far the chain holds. If demand for the drinks is price inelastic, sales may barely fall, and the tax mostly raises money instead."
+  - id: questions
+    q: "What kinds of questions come up in GCSE Economics?"
+    avoid: ["kinds of questions", "question types"]
+    a: "A mix. AQA's papers open with 10 multiple-choice questions, followed by calculations, short explanations and longer answers, up to 15-mark questions that need a reasoned judgement. On OCR, Section B builds its questions around case studies, and each one ends in a 6-mark evaluation. Both boards give your child data to work with, from tables and charts to short extracts, to calculate from and use as evidence."
+  - id: news
+    q: "Does following the news help with GCSE Economics?"
+    avoid: ["news", "current affairs"]
+    a: "Yes, though the exam won't test this week's headlines, because papers are written long before they're sat. What the news gives your child is examples. When UK inflation reached 11.1% in October 2022, the Bank of England kept raising interest rates, and families felt it in their mortgages and food bills. Seeing theory play out like that makes it easier to explain how one change leads to the next."
+  - id: revise
+    q: "How should my child revise for GCSE Economics?"
+    avoid: ["revise", "revision"]
+    a: "Mostly by testing themselves. Diagrams work well as cards, with a change on the front, such as a new tax on cigarettes, and the finished diagram on the back. Definitions go on cards too. A few calculations each week, like percentage changes, keep the number skills sharp, with the working shown. Then come past-paper questions to time, marked against the levels, with any conclusion that misses the exact question rewritten."
+  - id: marking
+    q: "How are GCSE Economics answers marked?"
+    avoid: ["how are gcse economics answers marked", "marking"]
+    a: "Short questions are marked point by point, so each correct point or step earns its mark. Longer answers get a level rather than a tally. The examiner reads the whole answer, decides which level description fits it best, then where in that level it sits. In 2023, 54% of 9-mark answers on AQA's first paper landed in Level 2, short of the top band. Moving up usually takes longer chains of reasoning and a firmer judgement, rather than more facts."
+  - id: money
+    q: "Will GCSE Economics teach my child about money?"
+    avoid: ["personal finance", "about money"]
+    a: "Some, but it isn't a personal finance course. AQA covers the role of money and the financial sector, and how interest rates affect saving and spending. OCR has a section on money and financial markets. Most of the course is about choices, though, starting from the basic economic problem of limited resources and unlimited wants, and what happens when prices, wages or government policies change."

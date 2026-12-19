@@ -69,7 +69,7 @@ faq_items:
   - q: "The translation questions keep losing marks. Why?"
     a: "Because they test accuracy more than anything else. A sentence can be nearly right and still drop marks for a missed tense, a wrong ending or a word left out. The tutor shows your child how to check each sentence against the original, and practises translating both ways, German to English and English to German."
   - q: "Do the tutors know my child's exam board?"
-    a: "Yes. GCSE German is set by AQA, Edexcel and Eduqas, and each one words the speaking tasks and the writing questions in its own way. We match your child with someone who's taught their board and tier. Not sure which board it is? Ask the school, check an old mock, or we'll help you find out on the call."
+    a: "Yes. GCSE German is set by AQA and Edexcel, and each one words the speaking tasks and the writing questions in its own way. We match your child with someone who's taught their board and tier. Not sure which board it is? Ask the school, check an old mock, or we'll help you find out on the call."
   - q: "How much does it cost?"
     a: "Prices start at £37 an hour, and each tutor sets their own rate, which we'll confirm with you before the first lesson. You won't sign a contract or pay a fee to join, and you're never billed in advance, just for the lessons your child has. Talking to us costs nothing, and so does meeting the tutor on video."
   - q: "What if we don't click with the tutor?"

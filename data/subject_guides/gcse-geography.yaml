@@ -1,0 +1,149 @@
+# Subject guide: GCSE Geography. Shown on the national subject page
+# /study/subjects/gcse-geography-tutor/ (content/subjects/gcse-geography-tutor/_index.md) by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6 topics,
+# the pathway, and up to 6 FAQs after the page's own (subject-guide-picks.html skips a guide FAQ
+# when one of its "avoid" phrases is in the page's FAQ questions). Written 19 Dec 2026 against
+# that page's hero, steps and FAQs: nothing here asks what the page already asks (memorised case
+# studies, the 9-mark questions, boards, fieldwork and skills help, cost, online lessons, ADHD,
+# dyslexia or anxiety). There's no "is it hard?" FAQ, as /gcse-options/geography/ answers that.
+#
+# Sources. Assessment objective weightings (skills 25% on every board), paper lengths, marks,
+# sections, spelling, punctuation and grammar marks, AQA's pre-release booklet (12 weeks before
+# Paper 3), AQA's 37-mark issue evaluation and 39-mark fieldwork section, and the Level 3 wording
+# for a 9-marker: the planner's research note (~/degree-gap-planner/docs/research/humanities.md,
+# section 2.1: AQA 8035 specification 2.2, 3.3 and 4, Pearson 1GA0 Issue 5 and 1GB0 Issue 4,
+# OCR J384 specification 3a and 3b, AQA 8035/1 report June 2023). Paper names, options and
+# topics on AQA, Edexcel A, OCR A and Eduqas A: the planner's verified catalogue
+# (src/data/catalogue/gcse/geography.ts and AUDIT.md, checked 29 Nov 2026). Question types (the
+# issue evaluation's final 9-mark decision, Edexcel A's UK challenges resource booklet given in
+# the exam, Eduqas A's resource folder): src/data/catalogue/exam-styles.ts. Where marks go: the
+# note's section 2.2 (AQA 8035/1 June 2022, 2023 and 2025, 8035/2 June 2023, 2024 and 2025,
+# 8035/3 June 2023 and 2024, Pearson 1GA0/02 June 2025, 1GB0/01 June 2023, 1GB0/02 and 1GB0/03
+# June 2025, OCR J384/01 June 2024 and 2025, Eduqas summer 2025) and section 2.7, plus the
+# planner's mark-losers list (src/data/catalogue/mark-losers.ts, "geography"). AQA's levels for
+# using pre-release evidence: section 2.2 item 2 (8035/3, June 2024). What a 4 to 5, a 7 and an
+# 8 to 9 answer looks like: section 2.4 and src/data/catalogue/grade-guidance.ts. Timing (a mark
+# a minute on AQA, 12 minutes a 9-marker), the five-fact case study card and the weekly rhythm:
+# sections 2.3 and 2.5.
+#
+# Site pages: the clean copy of the pre-release booklet in the exam, content/blog/
+# how-to-revise-for-gcses.md; no tiers, content/blog/foundation-or-higher-tier-gcse-year-11.md;
+# the grade 6 sixth forms often ask for, content/blog/how-to-choose-a-level-subjects.md (UCAS).
+#
+# General knowledge, certain: GCSE Geography has no coursework; every student does fieldwork at
+# least twice, in contrasting places; a four-figure grid reference locates a square kilometre;
+# mitigation and adaptation as the two kinds of climate response; OCR's and Eduqas's second
+# GCSE Geography specifications; the maths in GCSE Geography stays within GCSE Maths. Left out:
+# OCR A and Eduqas paper lengths and marks, Edexcel B's paper names and Edexcel A's Paper 3
+# length (not in the note), whether calculators are allowed, and grade boundaries.
+
+boards_heading: "GCSE Geography exam boards: how the papers differ"
+boards_lead: "The skills are weighted identically on every board: a quarter of the weighting is for geographical skills such as maps, graphs and statistics, and the rest tests what your child knows and how well they apply it to reach judgements. The differences are in the papers, the case studies and the size of the long answers."
+boards:
+  - name: "AQA"
+    spec: "8035"
+    papers: "Three papers of 1 hour 30 minutes. Paper 1, living with the physical environment, and Paper 2, challenges in the human environment, are 88 marks each. Paper 3, geographical applications, is 76 marks: an issue evaluation based on a resources booklet released 12 weeks before the exam, then fieldwork questions, including on your child's own two enquiries."
+    watch: "the 9-mark questions. Level 3 needs 'specific locational knowledge' and 'on-going discussion or assessment supported with evidence', and one on each paper carries 3 more marks for spelling, punctuation and grammar, with two on Paper 3."
+  - name: "Edexcel A"
+    spec: "1GA0"
+    papers: "Paper 1, the physical environment, is 1 hour 45 minutes and Paper 2, the human environment, 1 hour 30 minutes. Each is 94 marks: three 30-mark sections plus up to 4 for spelling, punctuation and grammar. Paper 3, geographical investigations, is 64 marks, covering fieldwork and UK challenges, with 8- and 12-mark extended answers."
+    watch: "the place the question names. In 2025, Edexcel's examiners said that on one Paper 2 question 'zero marks would have been awarded for responses about a UK city'."
+  - name: "Edexcel B"
+    spec: "1GB0"
+    papers: "Papers 1 and 2 are 94 marks each, at 1 hour 30 minutes and 1 hour 45 minutes, and Paper 2 includes two 18-mark fieldwork sections. Paper 3, worth 64 marks, is a decision-making exercise that ends with a 12-mark choice between options."
+    watch: "Paper 3's decision. Examiners in 2025 marked down 'a simple statement of a position without any supportive evidence', and said the long questions 'should occupy at least half of the candidate's time'."
+  - name: "OCR B"
+    spec: "J384"
+    papers: "Three papers of 1 hour 30 minutes, worth 70, 70 and 60 marks, each with a resource booklet and 3 marks for spelling, punctuation and grammar. Questions build up to 6-mark answers and extended answers worth up to 12. Paper 3 is a synoptic decision-making exercise."
+    watch: "fieldwork method questions. Examiners in 2024 pointed out that 'measuring a second river wouldn't make this method more accurate or reliable', so an improvement has to fix the method's actual weakness."
+boards_note: "GCSE Geography isn't tiered, so everyone sits the same papers with every grade open. Spelling, punctuation and grammar earn marks on some long answers on every board, and most boards give out a resource booklet for at least one paper, so reading figures quickly and accurately is part of the job."
+boards_also: "OCR has a second GCSE Geography, OCR A, and Eduqas offers two. Some independent schools use International GCSEs from Cambridge or Edexcel. If your child sits one of those, tell us on the call and we'll find a tutor who knows its papers."
+
+marks_heading: "Where GCSE Geography answers lose marks"
+marks_lead: "Each of these comes from an AQA, Edexcel, OCR or Eduqas examiners' report between 2022 and 2025. They name one board, but the habits are the same everywhere."
+marks:
+  - id: anywhere
+    title: "Case studies that could be anywhere"
+    body: "AQA's examiners warn against a generic 'geography of anywhere'. A case study earns marks through named places, dates and figures, aimed at the exact question. Five real numbers your child can recall from a blank page are worth more than a paragraph of general description."
+  - id: figure
+    title: "Not using the figure"
+    body: "When a question says 'using Figure 2', AQA's examiners expect students to 'make use of it'. If it adds 'and your own understanding', both are needed: the figure's numbers or features first, then what your child knows. An answer written from memory alone leaves marks on the page."
+  - id: calc
+    title: "Dropped calculation marks"
+    body: "Skills questions hold some of the easiest marks on the paper, and they're often dropped. AQA's examiners found 'a significant minority were unable to perform a percentage calculation' in 2024, and in 2025 some were 'unable to convert the measurement from cm to km'. Showing working and checking units protects those marks."
+  - id: enquiry
+    title: "Fieldwork answers about fieldwork in general"
+    body: "Questions on your child's own enquiries want their enquiry, not fieldwork in general. On AQA in 2023, 'over 50% of students failed to get more than a single mark' on one question for naming a method 'without offering any justification', and in 2024 writing about the wrong enquiry capped answers at one mark."
+  - id: maps
+    title: "Map and drawing slips"
+    body: "Map and drawing questions have exact rules. Eduqas's examiners saw students 'still giving four-figure grid references' in 2025, which only locate a whole square kilometre, and OCR's found some 'drew a plan view rather than a sketch, and this was not credited'. Reading the instruction twice before drawing saves both."
+  - id: time
+    title: "Spending too long on the early questions"
+    body: "AQA's examiners report students who 'focus too long on early questions and not finish the paper', and in 2022 'almost 10% did not attempt the question, despite the instructions being clearly stated'. On AQA, about a mark a minute, with 12 minutes for each 9-marker, keeps your child on track to the end."
+  - id: example
+    title: "The wrong kind of example"
+    body: "A case study has to fit the category in the question. In 2023, AQA's examiners saw answers about the Sahel on a question about a hot desert. Your child should check whether the question wants a hot desert, a city in a lower-income country or a UK example before choosing what to write about."
+
+topics_heading: "GCSE Geography topics, and what trips students up"
+topics_lead: "Boards and schools choose different case studies and options, but these topics appear on most GCSE Geography courses."
+topics:
+  - id: hazards
+    title: "Natural hazards."
+    body: "Earthquakes, volcanoes and tropical storms. Answers need named events with real figures, and the reasons effects differ between richer and poorer countries."
+  - id: climate
+    title: "Climate change."
+    body: "Its causes, effects and responses. Answers need the difference between mitigation and adaptation, with an example of each, not general worry."
+  - id: rivers
+    title: "Rivers and coasts."
+    body: "Processes and landforms with exact terms, like hydraulic action and longshore drift, and a named example of how each is managed."
+  - id: cities
+    title: "Cities."
+    body: "A UK city and one in a poorer country on most boards, each with its own opportunities, challenges and figures to learn."
+  - id: development
+    title: "The development gap."
+    body: "How development is measured, why the gap exists and how it might close, with a named country as evidence for each point."
+  - id: ecosystems
+    title: "Ecosystems and rainforests."
+    body: "How a rainforest works, why it's being cleared and whether that can be managed sustainably, with a named example and figures."
+  - id: resources
+    title: "Resource management."
+    body: "Food, water or energy, depending on the board. Supply and demand both matter, and so does a named scheme for dealing with a shortage."
+
+path_heading: "From GCSE Geography to A-Level and beyond"
+path:
+  - "Sixth forms set their own entry rules, but many ask for a 6 in GCSE Geography to take it at A-Level. The A-Level has more statistics and longer essays, so solid Maths and English help too. Entry rules can change each year, so look at the latest prospectus for every sixth form on your child's list."
+  - "Geography sits between the sciences and the humanities, which is why it pairs well with either at A-Level. It leads on to degrees in geography, environmental science, planning and international development, and it builds skills used far beyond them: reading data, making a case from evidence and presenting findings clearly."
+
+faqs:
+  - id: prerelease
+    q: "What is the AQA GCSE Geography pre-release booklet?"
+    avoid: ["pre-release", "booklet"]
+    a: "It's a resources booklet AQA releases 12 weeks before Paper 3, on an issue your child then evaluates in the exam. They can study and annotate their copy, but they get a clean one on the day, so the thinking has to be in their head. The section ends with a 9-mark decision, and examiners give the top level to answers that discuss and judge the evidence, not just copy it out."
+  - id: commands
+    q: "What's the difference between 'assess' and 'evaluate' in GCSE Geography?"
+    avoid: ["assess", "evaluate", "command word"]
+    a: "Edexcel's examiners say 'assess' involves weighing importance, while 'evaluate' demands balanced judgement supported by evidence. Both need weighing all the way through, not a list with a verdict tacked on. AQA's examiners say many students still confuse command words such as explain, compare, suggest and discuss, so the first word of every question deserves a moment before your child starts writing."
+  - id: grade9
+    q: "What does a grade 9 GCSE Geography answer look like?"
+    avoid: ["grade 9", "a 9"]
+    a: "It weighs things up all the way through. Answers around a 4 or 5 tend to know the processes but describe figures and use case studies without numbers. A 7 uses named places, specific detail and the figure exactly as asked, then concludes. At 8 and 9, answers combine the figure with their own understanding, quote real numbers and argue with a counterpoint. We'd never promise a grade, but each step can be practised."
+  - id: maths
+    q: "How much maths is there in GCSE Geography?"
+    avoid: ["maths", "calculat"]
+    a: "A steady amount, though nothing beyond GCSE Maths. A quarter of the weighting is for geographical skills, and those include percentages, averages, the interquartile range, map scales and reading graphs. They're often easy marks that get dropped through rushing, so your child should show working, check units and practise a few skills questions each week, not just before the exams."
+  - id: coursework
+    q: "Does GCSE Geography have coursework?"
+    avoid: ["coursework", "controlled assessment"]
+    a: "No. It's assessed entirely by the exams. But every student still does fieldwork at least twice, in contrasting places, and the exams ask about it. On AQA, a whole section of Paper 3 covers fieldwork, including questions on your child's own two enquiries. So the fieldwork days count, and it's worth keeping notes on the question, the methods and what the data showed."
+  - id: revise
+    q: "How should my child revise for GCSE Geography?"
+    avoid: ["revise", "revision"]
+    a: "Each week, one physical and one human topic, a case study recalled from a blank page, and a short skills drill. Case studies work best as one card each: the place, when, and five numbered facts. In the last six weeks, add one long answer per paper per week, and on AQA, work through the pre-release booklet figure by figure as soon as it arrives."
+  - id: sides
+    q: "Is GCSE Geography more physical or human geography?"
+    avoid: ["physical or human", "human or physical"]
+    a: "Both, in roughly equal measure. On AQA, Paper 1 covers the physical world, from earthquakes and storms to rivers and coasts, and Paper 2 the human world, from cities and development to food, water or energy. Edexcel A splits its first two papers the same way. The third paper on both brings the two together, through fieldwork that has to cover both physical and human geography."
+  - id: start
+    q: "When should my child start GCSE Geography tutoring?"
+    avoid: ["start", "when should"]
+    a: "Year 10 is a good time, while the case studies are being taught and there's room to make the long answers routine. Plenty of families get in touch after mocks, when the marks show which questions are slipping. Even in the spring of Year 11, practising the board's long answers and skills questions with feedback can move marks quickly, as much of it is technique."

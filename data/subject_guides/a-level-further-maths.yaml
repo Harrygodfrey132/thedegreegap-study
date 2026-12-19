@@ -1,0 +1,154 @@
+# Subject guide: A-Level Further Maths. Shown on the national subject page
+# (content/subjects/a-level-further-maths-tutor/_index.md) by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the path and up to 6 FAQs (subject-guide-picks.html leaves out a guide FAQ when
+# one of its "avoid" phrases is in the page's own FAQ questions).
+#
+# The copy says "Edexcel" for Pearson Edexcel, as parents know the board by that name.
+#
+# Sources. Papers, durations, marks and weightings: the planner's research note
+# (~/degree-gap-planner/docs/research/maths.md, "Other qualifications", A-level Further
+# Mathematics: Pearson 9FM0 issue 4, AQA 7367, OCR H245 and H645 specification at a glance
+# pages). Options, paper names and the core topic list: the planner's verified catalogue
+# (src/data/catalogue/alevel/maths.ts and AUDIT.md, checked 29 Nov 2026): AQA Papers 1 and 2
+# core pure with numerical methods (Simpson's rule, Euler's method) in the compulsory
+# content, and Paper 3 two of mechanics, statistics and discrete in one 2-hour sitting;
+# Edexcel's eight option papers, taken as two of 3A to 3D or one of them with its matching
+# 4A to 4D paper; OCR A's four options (statistics, mechanics, discrete, additional pure);
+# the shared core (induction, complex numbers, matrices, series, Maclaurin, polar,
+# hyperbolic functions, differential equations and simple harmonic motion); option content
+# (mechanics: momentum, work and energy, circular motion; discrete: networks, critical
+# paths, algorithms). AQA's core is two thirds of the grade (Papers 1 and 2 of three equal
+# papers), so the guide doesn't repeat the page's "half the course is core pure on every
+# board". GCSE entry grades (an 8 or 9 for Further Maths, a 7 for Maths) and degrees that
+# require or recommend Further Maths: content/blog/hardest-a-levels.md and
+# content/blog/how-many-a-levels-should-my-child-take.md (offers usually on three grades).
+# TMUA and STEP for 2027 entry: content/blog/tmua-esat-2027.md (Cambridge, Oxford and
+# Imperial use the TMUA for Mathematics; Warwick takes the TMUA or STEP).
+#
+# General knowledge, not in those files: the maths itself (matrix order for combined
+# transformations, conjugate pairs, the argument's quadrant, the method of differences,
+# particular integrals, polar areas, hyperbolic identities, Maclaurin validity); the
+# contexts for induction (sums, divisibility, matrix powers) from the DfE content; mark
+# schemes giving credit for an induction proof's conclusion; the ban on calculators with
+# computer algebra; first A-Level exams on the current courses in 2019; AS Further Maths
+# existing as a separate qualification; schools teaching the two A-Levels in different
+# orders; predicted grades, hedged.
+#
+# The research note has no examiners' report findings for A-Level Further Maths, so the
+# marks items are mathematical facts and mark-scheme practice, not quotes from reports.
+# Left out because they couldn't be verified: MEI's option names, per-board formula
+# booklet contents, and OCR's "detailed reasoning" rule on H245 papers.
+#
+# The page's own FAQs already ask how the course is set out, which boards, coping with
+# Maths but not Further Maths, dropping it, and the MAT or TMUA, so the guide's FAQs ask
+# other questions. Every item has to stand on its own and be true for every board unless
+# it names one.
+
+boards_heading: "How each exam board builds its A-Level Further Maths papers"
+boards_lead: "Every board's compulsory core takes in complex numbers, matrices, polar coordinates, hyperbolic functions and differential equations. The boards differ in how much of the grade that core carries, and in how the applied options are split into papers."
+boards:
+  - name: "AQA"
+    spec: "7367"
+    papers: "Three papers of 2 hours and 100 marks. Papers 1 and 2 are both core pure, so two thirds of the grade is pure maths. Paper 3 is two applied options, from mechanics, statistics and discrete, at 50 marks each in one 2-hour sitting."
+    watch: "numerical methods, such as Simpson's rule and Euler's method. AQA puts them in the compulsory core, so they can come up on either pure paper."
+  - name: "Edexcel"
+    spec: "9FM0"
+    papers: "Core Pure 1 and Core Pure 2 are each 1 hour 30 minutes and 75 marks, which makes core pure half the grade. The other half is two option papers of the same size, in further pure, further mechanics, further statistics or decision maths."
+    watch: "the rule for pairing options. Your child sits two of papers 3A to 3D, or one of them with its follow-on paper, such as 3C with 4C."
+  - name: "OCR A"
+    spec: "H245"
+    papers: "Pure Core 1 and Pure Core 2 are each 1 hour 30 minutes and 75 marks, half the grade between them. Your child also sits two option papers of the same size, from statistics, mechanics, discrete maths and additional pure maths."
+    watch: "discrete maths, if it's one of your child's options. Networks, critical paths and algorithms feel closer to computer science than to the maths they're used to."
+  - name: "OCR B (MEI)"
+    spec: "H645"
+    papers: "Core Pure is one paper of 2 hours 40 minutes and 144 marks, worth half the grade. The other half is a major option of 2 hours 15 minutes plus a minor option of 1 hour 15 minutes, or three minor options."
+    watch: "the length of Core Pure. Half the grade rests on one long paper, so timed practice on whole papers matters as much as topic work."
+boards_note: "Textbooks, revision guides and past papers are split by option, so check exactly which option papers your child is entered for before buying or printing anything. Schools don't all teach the same options, even on the same board."
+boards_also: "If your child is taking AS Further Maths, or a course from WJEC, Eduqas or an international board, tell us on the call and we'll find a tutor who knows it."
+
+marks_heading: "Where A-Level Further Maths marks slip"
+marks_lead: "Strong mathematicians drop Further Maths marks in the same few places, and most of it comes down to method and care rather than understanding. Each of these can be trained out."
+marks:
+  - id: induction
+    title: "Proofs by induction with no conclusion"
+    body: "A proof by induction has four parts: show the result holds for the first case, assume it for n = k, prove it for n = k + 1, then conclude. Mark schemes treat the closing statement as part of the proof, so leaving it out, or writing it vaguely, costs marks even when the algebra is perfect."
+  - id: order
+    title: "Matrices multiplied in the wrong order"
+    body: "Matrix multiplication isn't commutative, so AB and BA are usually different. If transformation A is followed by transformation B, the single matrix for both is BA, not AB. Students who get the order wrong can do every calculation correctly and still end with the wrong matrix, so it helps to say the order in words first."
+  - id: argument
+    title: "Arguments in the wrong quadrant"
+    body: "Finding the argument of a complex number with the inverse tan button only works in some quadrants. For −1 + i, the calculator gives −π/4, but the number sits in the second quadrant, so the argument is 3π/4. A quick Argand diagram before every argument shows where the number lies and catches this."
+  - id: conjugate
+    title: "Forgetting conjugate pairs"
+    body: "When a polynomial has real coefficients, its non-real roots come in conjugate pairs, so if 2 + 3i is a root, 2 − 3i is one too. Questions on roots of polynomials often depend on spotting this, and missing it leaves your child a root short before they've really started."
+  - id: particular
+    title: "The wrong trial for a particular integral"
+    body: "In a second-order differential equation, the particular integral has to be a trial of the right form. When the right-hand side matches part of the complementary function, the usual trial fails and needs an extra factor of x. Missing that means the trial can't work, and the general solution goes with it."
+  - id: differences
+    title: "Too few terms in the method of differences"
+    body: "Summing a series by the method of differences only works when enough terms are written out to see what cancels. Writing just one or two at each end can hide a term that survives, which leaves the final sum wrong. Listing the first three and last three, then crossing out in pairs, makes the pattern clear."
+
+topics_heading: "The A-Level Further Maths topics that need the most care"
+topics_lead: "Much of Further Maths is new rather than a harder version of A-Level Maths. These core topics are the newest, and here's what makes each one hard."
+topics:
+  - id: induction
+    title: "Proof by induction."
+    body: "Used for sums of series, divisibility and powers of matrices, and each type reaches the k + 1 case in its own way."
+  - id: complex
+    title: "Complex numbers."
+    body: "Argand diagrams, loci, modulus-argument form and de Moivre's theorem, where a good sketch does a lot of the work."
+  - id: matrices
+    title: "Matrices and transformations."
+    body: "Determinants, inverses and invariant points and lines, in three dimensions as well as two, with a lot of careful arithmetic."
+  - id: diffeq
+    title: "Differential equations."
+    body: "First and second order, used to model things like oscillating springs, where setting up the equation from the words is often the hard part."
+  - id: polar
+    title: "Polar coordinates."
+    body: "Sketching curves from r and θ, and finding the area they enclose, with a half in the formula that's easy to drop."
+  - id: hyperbolic
+    title: "Hyperbolic functions."
+    body: "They look like trig functions, but some identities change sign, and the inverse functions come out as logarithms."
+  - id: maclaurin
+    title: "Maclaurin series."
+    body: "Writing functions as infinite series, and knowing the range of x for which each one is valid."
+
+path_heading: "A-Level Further Maths for maths, physics, engineering and computing degrees"
+path:
+  - "For maths degrees, the most selective universities usually ask for Further Maths or strongly prefer it, and many physics, engineering, computer science and economics courses recommend it. Requirements shift between admissions cycles, so look at each course page, ideally before your child chooses A-Levels."
+  - "Several of these courses also use an admissions test. For 2027 entry, the TMUA is used for maths at Cambridge, Oxford and Imperial, and Warwick accepts the TMUA or STEP. These tests reward fluent algebra and clear reasoning under time pressure, so they need their own practice alongside the A-Levels."
+
+faqs:
+  - id: withmaths
+    q: "Does my child have to take A-Level Maths as well as Further Maths?"
+    avoid: ["as well as further", "without a-level maths", "need a-level maths"]
+    a: "In practice, yes. Further Maths assumes everything in A-Level Maths, so the two are taken together. Some schools teach them side by side over two years. Others teach all of A-Level Maths in Year 12, sometimes with the Maths exams at the end of it, then Further Maths in Year 13. It's worth asking which your child's school does, because it changes when each topic arrives and when the workload peaks."
+  - id: options
+    q: "Which Further Maths options should my child take?"
+    avoid: ["option", "mechanics or statistics"]
+    a: "Schools often decide, but if your child has a say, think about their other subjects and plans. Mechanics sits well with Physics and engineering. Statistics tends to suit students heading for economics, psychology or the sciences. Decision or discrete maths, with its networks and algorithms, appeals to many future computer scientists. Extra pure maths, where the board offers it, suits a future mathematician. Whatever the pair, make sure your child's past papers match it."
+  - id: gcsegrade
+    q: "Which GCSE Maths grade do sixth forms ask for before A-Level Further Maths?"
+    avoid: ["gcse", "entry requirement"]
+    a: "Sixth forms set their own rules, but many want a grade 8 or 9 in GCSE Maths before a student takes Further Maths, where a 7 is often enough for A-Level Maths alone. If your child is near the line, the summer before Year 12 is a good time to make the harder GCSE algebra automatic, because Further Maths builds on it from the first week. Ask the sixth form directly if its rule isn't clear."
+  - id: pastpapers
+    q: "Is there enough past paper practice for A-Level Further Maths?"
+    avoid: ["past paper"]
+    a: "Not much, so use it carefully. The current A-Level papers were first sat in 2019, so each option has only a handful of real papers. Save them for timed practice once topics are covered, mark them with the mark scheme, and redo every lost mark from a blank page. Questions from the older modular papers, like FP1 or M2, are still good practice on topics that carried over, though the layout is different."
+  - id: calculator
+    q: "What kind of calculator is best for A-Level Further Maths?"
+    avoid: ["calculator"]
+    a: "One that handles matrices, complex numbers and statistical distributions, as it saves time and helps your child check their work. Calculators with a computer algebra system aren't allowed in the exams, so check the model before buying. Many questions want exact answers or a method shown, so the calculator is there for checking a determinant or a root, not for replacing the working."
+  - id: physics
+    q: "Does Further Maths help with A-Level Physics?"
+    avoid: ["physics"]
+    a: "Yes, in places. The mechanics option covers momentum, work, energy and circular motion, which A-Level Physics also covers, though the maths goes deeper. Simple harmonic motion turns up in both, modelled in Further Maths with differential equations. And for a physics or engineering degree, complex numbers, matrices and differential equations all come back in the first year."
+  - id: separate
+    q: "Does Further Maths count as a separate A-Level?"
+    avoid: ["separate a-level", "count as"]
+    a: "Yes. It's a full A-Level with its own grade, on top of A-Level Maths, so many students taking it end up with four A-Levels. University offers usually set grades for three, and for maths-heavy courses those often include Maths and Further Maths. How each course treats the pair varies, so check the pages for the courses your child likes. Some schools also offer AS Further Maths, a smaller separate qualification."
+  - id: start
+    q: "How early should my child get help with Further Maths?"
+    avoid: ["how early", "when should", "too late"]
+    a: "At the first sign of trouble, ideally in Year 12, because each topic leans on the ones before. A shaky start with complex numbers in the autumn makes loci and de Moivre's theorem much harder later. Predicted grades for university applications are often based partly on Year 12 results, so the first year matters more than it seems. Fixing one weak topic early is easier than untangling several in Year 13."

@@ -1,0 +1,144 @@
+# Subject guide: GCSE English (Language and Literature). Shown on
+# /study/subjects/gcse-english-tutor/ by layouts/partials/subject-guide.html.
+#
+# Written for England's two GCSEs. The page covers the whole UK and Wales has WJEC's own
+# English GCSE, so the pathway opens "In England" and boards_also points Welsh families to WJEC.
+#
+# Sources. Paper structures, durations, marks and weightings: the planner's research note
+# (~/degree-gap-planner/docs/research/english.md, section 1: the AQA 8700 and 8702 schemes of
+# assessment, June 2024 papers and mark schemes, the Pearson 1ET0 specification and the Eduqas
+# C720 specification, p. 11) and the planner's verified catalogue (src/data/catalogue/gcse/
+# english.ts, language-questions.ts and AUDIT.md, checked 29 Nov to 2 Dec 2026: paper names,
+# AQA question marks, the Edexcel 1EN0 and Eduqas C700 papers, Eduqas's two writing tasks).
+# Edexcel and Eduqas Language weightings (40% and 60%), no tiers, the Spoken Language
+# endorsement, closed-book Literature, the grade 4 rule, November resits and sixth-form entry
+# (UCAS): the site's post content/blog/gcse-english-language-vs-literature.md (checked 6 Dec
+# 2026). AQA Paper 1 Question 5: content/blog/aqa-english-language-paper-1-question-5.md.
+# Where marks go: the research note, section 2 (AQA 8700 and 8702 reports 2023 to 2025 and
+# November 2024, Pearson 1ET0 and 1EN0 reports 2024 and 2025, OCR J351 and J352 reports 2023
+# to 2025) and the planner's English lists in src/data/catalogue/mark-losers.ts. AQA's
+# Literature levels and where a 7 and a 9 sat: section 1 (8702/1 mark scheme and AQA grade
+# boundaries, June 2024). Quotation counts are the planner's own targets (section 3), given as
+# our rough guide, not a board rule. The unseen poetry method: sections 3 and 7. "Standard
+# pass" and "strong pass": the DfE's terms for grades 4 and 5.
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "Which GCSE English exam board your child sits, and what it asks"
+boards_lead: "Every board tests the same reading and writing skills in English Language, and the same kinds of book in Literature, but the papers are built differently, and that changes how your child should practise."
+boards:
+  - name: "AQA"
+    spec: "8700 and 8702"
+    papers: "Language is two papers of 1 hour 45 minutes and 80 marks, each half reading and half writing. Literature is Shakespeare and the 19th-century novel in 1 hour 45 minutes, worth 40%, then the modern text and poetry, studied and unseen, in 2 hours 15 minutes, worth 60%."
+    watch: "Question 5 on Language Paper 1, the description or story. It's 40 marks, a quarter of the Language grade, and examiners say rushed whole stories tend to be \"superficial\"."
+  - name: "Edexcel"
+    spec: "1EN0 and 1ET0"
+    papers: "Language is 19th-century fiction and imaginative writing in 1 hour 45 minutes, worth 40%, then non-fiction and transactional writing in 2 hours 5 minutes, worth 60%. Literature is Shakespeare and a post-1914 text in 1 hour 45 minutes, then the 19th-century novel and poetry, studied and unseen, in 2 hours 15 minutes."
+    watch: "the two-part Shakespeare and novel questions. Each part is worth 20 marks, and the second, on the rest of the text, wants an argument, not close language analysis."
+  - name: "Eduqas"
+    spec: "C700 and C720"
+    papers: "Language is 20th-century fiction and creative writing, worth 40%, then non-fiction from the 19th and 21st centuries with two writing tasks, worth 60%. Literature is Shakespeare and poetry in 2 hours, worth 40%, then a modern text, a 19th-century novel and unseen poetry in 2 hours 30 minutes, worth 60%."
+    watch: "unseen poetry on the second Literature paper. It's worth 40 marks, as much as each of the set texts beside it."
+boards_note: "Whichever the board, English Language is half reading, on texts your child hasn't seen before, and half writing. English Literature exams are closed book, so quotations have to be learned. Neither GCSE is tiered, and the Spoken Language endorsement is reported separately as Pass, Merit or Distinction, so it doesn't change the grade."
+boards_also: "If your child sits OCR, an International GCSE, or WJEC's English GCSE in Wales, tell us on the call and we'll match a tutor who knows that course."
+
+marks_heading: "Where GCSE English marks are lost"
+marks_lead: "The examiners' reports for both GCSEs say much the same thing every summer. These are the habits that cost students marks, whatever grade they're aiming for."
+marks:
+  - id: question
+    title: "Not answering the exact question"
+    body: "In Literature, \"how\" and \"how far\" are different questions, and AQA's examiners have read essays about Lady Macbeth when the question asked about Macbeth. Learned paragraphs squeezed in \"regardless of what the question is asking\" lose marks too. Every paragraph should make a point about the question your child has been set."
+  - id: retelling
+    title: "Retelling the story"
+    body: "The bottom level of AQA's Literature mark scheme describes answers that are \"narrative and/or descriptive\". Examiners at AQA, Edexcel and OCR all report the same habit: paraphrasing the extract, or translating Shakespeare line by line, instead of saying what the writer is doing and why. The plot should back up a point, not replace it."
+  - id: quotes
+    title: "Long quotations and technique labels"
+    body: "A short quotation built into your child's own sentence, then picked apart word by word, beats a long one copied out. Naming a technique earns little unless your child says what it does, and AQA's examiners say \"feature spotting is problematic as there is no real purpose\". In Literature, references that don't fit the question add little."
+  - id: context
+    title: "Context bolted on"
+    body: "On AQA, context is worth 6 of the marks in each 30-mark Literature essay, and only when it helps answer the question. Examiners have seen Macbeth answers lose focus in the Gunpowder Plot, and poetry answers drift into Byron's love life. One fact tied to one moment in the text does far more."
+  - id: writing
+    title: "Rushing the writing"
+    body: "In England, writing is half the English Language grade on every board. AQA's examiners say whole stories written at speed tend to be \"superficial\", and that planning often brings more success. Five minutes to plan one moment, rather than a whole plot, leaves time to write it well and check it."
+  - id: accuracy
+    title: "Spelling, punctuation and full stops"
+    body: "On AQA, 16 of the 40 marks for each Language writing task are for technical accuracy: spelling, punctuation, grammar and vocabulary. Examiners say students who kept their sentence punctuation secure, without overcomplicating their sentences, were often awarded Level 3 for it. A five-minute check at the end protects those marks."
+  - id: timing
+    title: "Running out of time"
+    body: "Uneven timing costs marks in both GCSEs. AQA's Literature examiners report students spending far longer on one section than the other, and leaving too little time for unseen poetry at the end of Paper 2. In Language, Edexcel's examiners warn against spending so long on one reading question that the later ones suffer."
+  - id: audience
+    title: "Forgetting who the writing is for"
+    body: "Viewpoint and transactional writing tasks usually name a form, such as a speech, a letter or an article, and who it's for. AQA's examiners have flagged answers that overlook the audience, or slip into a register that doesn't suit it. AQA's top band wants a register \"assuredly matched to purpose and audience\"."
+
+topics_heading: "GCSE English topics our tutors help with most"
+topics_lead: "These come up again and again when parents first call us about English."
+topics:
+  - id: writing
+    title: "Creative and viewpoint writing."
+    body: "Half the English Language grade on every board in England. Planning fast, writing one moment well and checking at the end can be taught."
+  - id: analysis
+    title: "Language and structure questions."
+    body: "Picking apart single words for language, and tracing how the whole extract is built for structure. Students often mix the two up."
+  - id: evaluation
+    title: "Evaluating a statement."
+    body: "AQA's 20-mark Language question, where the best answers test the statement with evidence instead of just finding examples of it."
+  - id: shakespeare
+    title: "Shakespeare."
+    body: "Moving from the printed extract to the rest of the play, which has to come from memory in a closed-book exam."
+  - id: novel
+    title: "The 19th-century novel."
+    body: "Texts such as A Christmas Carol or Jekyll and Hyde: older language, and a whole book to keep in mind from one extract."
+  - id: modern
+    title: "The modern play or novel."
+    body: "Texts such as An Inspector Calls or Lord of the Flies. On AQA and Edexcel there's no extract, so it all comes from memory."
+  - id: anthology
+    title: "The poetry anthology."
+    body: "Knowing each poem well enough to pair it with another, and picking a partner that fits the question, not just a favourite."
+  - id: unseen
+    title: "Unseen poetry."
+    body: "A method rather than something to learn: the poem's overall meaning first, then the poet's choices, all against the clock."
+  - id: quotations
+    title: "Quotations and context."
+    body: "Short quotations learned with where they come in the text, and just enough context to explain them, not a history lesson."
+
+path_heading: "The GCSE English grade your child needs, and what happens without a 4"
+path:
+  - "In England, a grade 4 is a standard pass and a 5 a strong pass. Students without a 4 in English Language or Literature have to keep studying English at sixth form or college, and a full-time student with a 3 works towards the GCSE again. Language can be resat in November or the summer, Literature only in the summer."
+  - "Sixth forms and colleges set their own entry rules. Many want a 6 in any subject your child plans to take at A-Level, so A-Level English can mean a 6 in one or both English GCSEs, and essay subjects like History sometimes ask for an English grade too. If one GCSE needs protecting, it's usually Language, as some sixth forms and universities ask for it by name."
+
+faqs:
+  - id: texts
+    q: "Which books will my child study for GCSE English Literature?"
+    avoid: ["set text", "which books", "which texts"]
+    a: "It depends on the exam board and the school. Every board sets a Shakespeare play, a 19th-century novel, a modern play or novel, and a set of poems, and each school chooses from its board's list. So one child studies Macbeth, A Christmas Carol and An Inspector Calls, and the next Romeo and Juliet, Jekyll and Hyde and Blood Brothers. When we match your child with a tutor, we look for one who knows their books."
+  - id: closed
+    q: "Can my child take the books into the GCSE English Literature exams?"
+    avoid: ["closed book", "take the book"]
+    a: "No. GCSE English Literature exams in England are closed book, so the play, the novel and the poems stay at home. Some questions print an extract or a poem on the paper, but everything else has to come from memory, quotations included. That's why Literature revision is part learning and part practice: short quotations your child really knows, then timed answers that use them. In English Language, every text is printed on the paper."
+  - id: quotes
+    q: "How many quotations does my child need for GCSE English Literature?"
+    avoid: ["quotation", "quote"]
+    a: "There's no set number. AQA's examiners say references don't have to be word-for-word quotations, and that ones not linked to the question add little. As a rough guide, we'd aim for about 20 short quotations per text for a grade 5 and about 30 for a 7, each learned with who says it, when, and what it shows. A few words is often enough, and short ones are easier to build into a sentence."
+  - id: spag
+    q: "Do spelling and punctuation count in GCSE English?"
+    avoid: ["spelling", "punctuation"]
+    a: "Yes, in both GCSEs. In England, a fifth of the English Language grade on every board is for technical accuracy in the writing: spelling, punctuation, grammar and vocabulary. On AQA that's 16 of the 40 marks on each writing task. In English Literature it's 5% of the marks. They're some of the most reliable marks to win back, with secure full stops, a steady tense and five minutes to check at the end."
+  - id: spoken
+    q: "What is the Spoken Language endorsement in GCSE English?"
+    avoid: ["spoken"]
+    a: "It's a short presentation your child gives in school as part of GCSE English Language, followed by questions from the audience. In England it's reported separately as Pass, Merit or Distinction, and it doesn't change the 9 to 1 grade. It's still worth preparing: a clear argument, a cue card rather than a script, and Standard English throughout. Rehearsing it aloud with a tutor first is far easier than trying it cold in front of the class."
+  - id: story
+    q: "Should my child write a description or a story on AQA English Language Paper 1?"
+    avoid: ["story", "description", "question 5", "creative"]
+    a: "Whichever they can picture most clearly, as both are marked the same way, out of 40. A description has no plot to manage, and AQA's examiners say a story that focuses on one event is often easier to control than one that crams in a whole plot. If your child picks the story, one scene and one or two characters is plenty. Practising both means they can choose on the day."
+  - id: unseen
+    q: "What do examiners want in a GCSE English Literature unseen poetry answer?"
+    avoid: ["unseen"]
+    a: "A sense of the whole poem first, then the detail. AQA's examiners have described line-by-line answers that \"didn't have an overview of the poem\", and say students \"provided stronger responses to the unseen\" when they weren't forcing learned essays onto it. So your child reads the poem twice, writes one sentence on what it's about and how the speaker feels, then picks out three choices the poet makes. Four or five timed runs usually make that routine stick."
+  - id: top
+    q: "What does a grade 9 GCSE English Literature essay do differently?"
+    avoid: ["grade 9", "a 9"]
+    a: "It argues one clear idea about the whole text and follows it through, rather than working through the extract line by line. AQA's top level asks for a \"critical, exploratory, conceptualised response\" with \"judicious\" references. On June 2024's boundaries a 9 sat around the start of that level, while a clear, well-explained essay was nearer a 7. We'd never promise a grade, but argument and precision can both be taught."

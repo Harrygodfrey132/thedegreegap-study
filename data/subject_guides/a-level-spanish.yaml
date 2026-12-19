@@ -1,0 +1,140 @@
+# Subject guide: A-Level Spanish. Shown on the national A-Level Spanish page
+# (content/subjects/a-level-spanish-tutor/_index.md) by layouts/partials/subject-guide.html:
+# every board card, the first 6 marks, the first 6 topics, the path, and up to 6 FAQs after
+# the page's own (subject-guide-picks.html drops a FAQ when one of its "avoid" phrases is in
+# the page's own FAQ questions). Every item has to stand on its own and be true for every
+# board unless it names one.
+#
+# Sources. The planner's research note (~/degree-gap-planner/docs/research/languages.md)
+# works through French and states that German and Spanish share the structure and marks on
+# each board, so the AQA 7692 and Edexcel 9SP0 papers, timings, marks, weightings, the essay
+# word counts and mark splits, Edexcel's translation marking (a point a correct section), its
+# card discussion's two set questions and AQA's serious and minor errors come from its
+# section 1.4 "A-level" (AQA 7652 specification at a glance, Paper 2 commentaries and Paper 3
+# mark scheme June 2022; Pearson 9FR0 specification Issue 4). The examiners' comments quoted
+# here come from section 2 item 5 and section 4 "A-level B versus A*" (AQA 7652/2 report June
+# 2022; AQA 7652/3 report June 2024; Pearson 9FR0 Paper 2 and Paper 3 reports, summer 2024),
+# and each item says they were written about the French papers. The new GCSE's set word list:
+# section 1.1. News in Slow Spanish and Easy Spanish: section 6 (both checked 3 Dec 2026).
+# Boards, spec codes, paper and component names, AQA and Edexcel sub-themes, Edexcel's and
+# Eduqas's Franco themes, the set texts and films and the two-works rule: the planner's
+# verified catalogue (src/data/catalogue/alevel/more-arts.ts, checked against each
+# specification on 29 Nov 2026, see AUDIT.md). Languages among the more severely graded
+# A-Levels (Ofqual): content/blog/hardest-a-levels.md. General knowledge, hedged where it
+# varies: no set vocabulary list at A-Level; where the set works take place and where their
+# authors are from; joint degrees, Portuguese from scratch and the year abroad; the Spanish
+# grammar examples (preterite and imperfect, imperfect subjunctive, object pronouns, vowels
+# running together).
+#
+# Left out because the sources don't give it: Spanish-specific examiners' findings (the note
+# opened only the French reports); Edexcel's Paper 1 length; the length of each Edexcel
+# speaking task and the IRP's share of its 72 marks; Eduqas's timings, marks and weightings;
+# whether the boards accept Latin American as well as Peninsular Spanish; A-Level speaking
+# windows; university offers and grades.
+
+boards_heading: "A-Level Spanish exam boards, paper by paper"
+boards_lead: "Every board tests the same skills in Spanish, but the papers are put together differently: the translations, essays and speaking marks sit in different places, and each board has its own themes and its own books and films."
+boards:
+  - name: "AQA"
+    spec: "7692"
+    papers: "Paper 1, 2 hours 30 minutes, has listening, reading and both translations, and carries half the A-Level. Paper 2 is the two essays, in 2 hours, for 20%. Speaking, 21 to 23 minutes with 5 minutes to prepare, makes up the last 30%."
+    watch: "how the essays are marked. Each one is out of 40, split evenly between the quality of the Spanish and the analysis of the work, so fluent Spanish only covers half."
+  - name: "Edexcel"
+    spec: "9SP0"
+    papers: "The 80-mark Paper 1, worth 40%, tests listening and reading, plus a translation into English. Paper 2 takes 2 hours 40 minutes and pairs a translation into Spanish with two 50-mark essays, for another 30%. Speaking is the last 30%: 21 to 23 minutes, marked out of 72."
+    watch: "the translation into Spanish. Each correct section earns a mark, up to 20, so one slip inside a section can cost that mark."
+  - name: "Eduqas"
+    spec: "A810QS"
+    papers: "There are three parts: listening, reading and translation in Component 2, critical and analytical writing on your child's two works in Component 3, and a speaking test that includes the research project."
+    watch: "its own list of works. It's shorter, six books and six films, and includes films the other boards don't set, such as Mujeres al borde de un ataque de nervios and La caja 507."
+boards_note: "On every board, the essays are written in Spanish on two works, which can be two books or one book and one film. The lists take in Latin America as well as Spain: García Márquez and Esquivel are on all three, alongside Lorca's La casa de Bernarda Alba."
+boards_also: "Schools in Wales usually follow WJEC's A-Level instead, and some schools offer an international A-Level. If either is your child's course, mention it on the call and we'll find a tutor who knows it."
+
+marks_heading: "What costs marks in A-Level Spanish"
+marks_lead: "On each board, Spanish shares its papers and mark schemes with French, so these points draw on those mark schemes and on the examiners' reports on the French papers. Each one names the board behind it."
+marks:
+  - id: english
+    title: "Accurate Spanish that still sounds English"
+    body: "AQA's examiners, reporting on the French essays, described B-grade work as \"generally accurate\" but built on English sentence patterns, with key words from the question \"misspelt\". Spanish is marked on the same grids. Copying the question's own words correctly is free accuracy, and reading plenty of real Spanish is what makes the sentences sound Spanish."
+  - id: knowledge
+    title: "The knowledge question on the card"
+    body: "On Edexcel, the card discussion opens with two set questions: one asks for your child's opinion, the other tests what they know about the sub-theme. On a card about tourism in Spain or the transition to democracy, that second question needs real facts, so your child should have a few dates, figures and examples ready for every sub-theme."
+  - id: length
+    title: "Writing far past the word count"
+    body: "Edexcel recommends 300 to 350 words an essay, and AQA about 300. In their 2024 report on French, Edexcel's examiners said \"virtually no candidates took any notice\". Longer essays leave less time to plan and check, and give more chances to slip. A plan of three or four points, each tied to the question, keeps the length in check."
+  - id: hypothetical
+    title: "Ducking the hypothetical questions"
+    body: "Edexcel's examiners, in their 2024 report on French speaking, said the strongest students handled \"hypothetical questions\", which let them show they can use mood and voice. In Spanish that means a si clause with the imperfect subjunctive and the conditional, as in si fuera presidente, cambiaría. Your child should practise answering what-if questions out loud."
+  - id: research
+    title: "Research that stops at the textbook"
+    body: "AQA's examiners, writing about the French speaking test, said detail found beyond the coursebook \"could increase their AO4 mark significantly\", AO4 being the marks for knowledge of society and culture. For Spanish, that means sources from Spain or Latin America, such as newspapers, interviews and reports, not just the class textbook."
+  - id: reading
+    title: "Underrating the reading marks"
+    body: "On AQA, reading is 50 of Paper 1's 100 marks, a quarter of the A-Level overall and more than the two essays put together. Those marks depend on vocabulary across every theme, so steady reading of real Spanish, such as news articles on the course topics, pays off more than a last-minute push."
+  - id: verbs
+    title: "Irregular verbs under pressure"
+    body: "Verb forms come first in AQA's list of serious errors, irregular ones above all, while a slightly misspelt word or a missing accent only counts as minor. Spanish preterites like tuve, hice, dije and fue are worth drilling until they come without thinking, because every essay or translation about the past leans on them."
+
+topics_heading: "What makes A-Level Spanish hard, topic by topic"
+topics_lead: "Spanish is quick to get going in and slow to get exactly right. These are the places where that shows."
+topics:
+  - id: preterite
+    title: "Preterite or imperfect."
+    body: "Fue or era, tuvo or tenía: the choice changes the meaning, and any essay or translation about the past needs both."
+  - id: imperfectsubj
+    title: "The imperfect subjunctive."
+    body: "It follows past-tense triggers like quería que or era importante que, and comes after como si and in si clauses."
+  - id: pronouns
+    title: "Object pronouns."
+    body: "Where they go with infinitives, gerunds and commands, and why le turns into se in se lo di."
+  - id: essay
+    title: "The essay on the book or film."
+    body: "A work like Como agua para chocolate or El laberinto del fauno needs an argument in Spanish, not a summary of what happens."
+  - id: irp
+    title: "The research project."
+    body: "Narrowing a big subject to a question your child can research in Spanish sources and defend under questioning."
+  - id: listening
+    title: "Listening at native speed."
+    body: "Spanish runs vowels together across words, so a phrase like va a haber can blur into a single sound."
+  - id: spontaneous
+    title: "Speaking without a script."
+    body: "The examiner's follow-up questions aren't known in advance, so your child needs opinions, reasons and facts they can produce on the spot."
+
+path_heading: "Where A-Level Spanish leads: degrees, joint honours and a year abroad"
+path:
+  - "Spanish degrees usually cover Latin America as well as Spain, from novels and films to history and politics. Spanish also sits well in a joint degree with subjects like history, politics, business or law, and some universities let students take up Portuguese from scratch alongside it."
+  - "Many language degrees include a year abroad, usually the third of four. Spanish students can often choose between Spain and Latin America, and between studying, a work placement and teaching English in a school. Universities set their own entry requirements and year-abroad rules, so it's worth reading the course pages your child likes the look of in Year 12."
+
+faqs:
+  - id: civilwar
+    q: "Why does the Spanish Civil War come up so much in A-Level Spanish?"
+    avoid: ["civil war", "franco"]
+    a: "It shaped modern Spain, and the courses reflect that. Edexcel's last theme runs from the Civil War and the rise of Franco through the dictatorship to the transition to democracy, and Eduqas has a Franco theme too. Several set works take place during the war or soon after it, including Réquiem por un campesino español, Las bicicletas son para el verano, El laberinto del fauno and Las 13 rosas. So the history helps in the essays and the speaking test."
+  - id: works
+    q: "Are the A-Level Spanish set works all from Spain?"
+    avoid: ["set text", "set work", "which books"]
+    a: "No. Your child studies two works, at least one of them a book, chosen by the school from its board's list, and the lists reach well beyond Spain: to writers like Isabel Allende from Chile and Jorge Luis Borges from Argentina, and to films set in Mexico, Colombia and Chile. Each work brings its own themes, context and quotations, so tell us which two on the call and we'll bear them in mind when we choose tutors."
+  - id: astar
+    q: "What do A* students do differently in A-Level Spanish?"
+    avoid: ["a*", "top grade"]
+    a: "They're precise, not just fluent. Grading in languages is on the tough side, according to Ofqual's research, so confident speaking alone won't get there: the essays need analysis and the writing needs accuracy. A* students answer the exact question, back their points with evidence from the work and their own research, and handle harder grammar, like the subjunctive, without slipping. We can't promise a grade, but each of those can be practised, and lessons work on them one by one."
+  - id: gcse
+    q: "How big is the jump from GCSE Spanish to A-Level?"
+    avoid: ["gcse", "jump", "step up"]
+    a: "Big, and vocabulary is a large part of it. The new GCSE gives students a set list of words to learn. A-Level has no list, so the reading and listening texts use whatever Spanish each theme needs. On top of that come essays on a book or film, longer translations and a research project to defend out loud. Building vocabulary theme by theme, from the start of Year 12, makes everything else easier."
+  - id: themes
+    q: "What social and political topics come up in A-Level Spanish?"
+    avoid: ["topics", "themes"]
+    a: "A mix of social issues, culture and politics, from Spain and from Latin America. On AQA, the 12 sub-themes include modern and traditional values, cyberspace, equal rights, Spanish regional identity, immigration and integration, and popular movements. Edexcel looks at families, work and tourism in Spain, music and media across the Spanish-speaking world, and immigration. For the speaking test, your child should have a few facts and examples ready on every one of them."
+  - id: listening
+    q: "How can my child improve at A-Level Spanish listening?"
+    avoid: ["listening"]
+    a: "With short, regular practice on real Spanish rather than a pile of past papers at the end. AQA and Edexcel each give it 30 marks in Paper 1. News in Slow Spanish is a gentle way in, and Easy Spanish on YouTube interviews people on the street. Play a clip, check the transcript, then play it again: that's how your child learns to hear the words they couldn't catch before."
+  - id: practice
+    q: "How can my child practise A-Level Spanish at home?"
+    avoid: ["at home", "outside lessons", "between lessons"]
+    a: "A bit every day, with speaking in the mix. Your child can record a one-minute answer to a question on a sub-theme, listen back, and try again with the mistakes fixed. Add a short burst of vocabulary every day and a Spanish news article or two a week, and rewatch their set film with Spanish subtitles if they're studying one. A weekly plan from the tutor keeps it on track."
+  - id: start
+    q: "Is it too late to get help with A-Level Spanish in Year 13?"
+    avoid: ["too late", "year 13", "start"]
+    a: "No. Year 13 is when the speaking test and the timed essays matter most, and both respond well to focused practice and marked feedback. There's less time to rebuild grammar from the ground up, so lessons go where the marks are being lost. If your child is still in Year 12, earlier is easier: the preterite and the subjunctive are simpler to fix while they're new."

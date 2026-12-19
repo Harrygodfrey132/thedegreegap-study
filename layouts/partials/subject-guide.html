@@ -1,0 +1,73 @@
+{{/* The subject in detail, on a /study/subjects/ page: the exam boards and their papers,
+     where marks are lost (from the boards' examiners' reports), the topics tutors help with
+     most, and where the subject leads. Content: data/subject_guides/ (see
+     subject-guide-picks.html). Styles: .lvls-guide in static/css/main.css.
+
+     Params: picks (from subject-guide-picks.html), label ("A-Level Biology"),
+     boardPages (the subject's board pages, linked from the matching board card),
+     showBoards and showMarks (off when the page has its own papers or board_points).
+
+     The boards lead ends with a line on checking your child's board. A guide can swap it
+     with boards_tail, or drop it with boards_tail: "" when only one board sets the subject. */}}
+{{ $pk := .picks }}{{ $g := $pk.guide }}{{ $label := .label }}
+{{ $boardPages := .boardPages | default (slice) }}
+<section class="lvls-guide" aria-label="{{ $label }} in detail">
+  <div class="container">
+    <p class="lvls-guide__eyebrow">{{ upper $label }} IN DETAIL</p>
+
+    {{ if .showBoards }}
+    <div class="lvls-guide__block">
+      <h2>{{ $g.boards_heading }}</h2>
+      {{ $tail := "Every school chooses its own board, so we check which one your child sits before we suggest a tutor." }}
+      {{ if isset $g "boards_tail" }}{{ $tail = $g.boards_tail }}{{ end }}
+      <p class="lvls-guide__lead">{{ $g.boards_lead }}{{ with $tail }} {{ . }}{{ end }}</p>
+      <div class="lvls-guide__boards">
+        {{ $linked := slice }}
+        {{ range $g.boards }}
+        {{ $word := index (split .name " ") 0 }}
+        {{ $page := false }}
+        {{ if not (in $linked $word) }}{{ range $boardPages }}{{ if eq .Params.board $word }}{{ $page = . }}{{ end }}{{ end }}{{ end }}
+        {{ with $page }}{{ $linked = $linked | append $word }}{{ end }}
+        <div class="lvls-guide__board">
+          <p class="lvls-guide__board-name">{{ .name }}{{ with .spec }} <span>{{ . }}</span>{{ end }}</p>
+          <p>{{ .papers }}</p>
+          {{ with .watch }}<p class="lvls-guide__watch"><b>Watch for</b> {{ . }}</p>{{ end }}
+          {{ with $page }}<a class="lvls-guide__go" href="{{ .RelPermalink }}">More on {{ .Params.board }} {{ $label }} &rarr;</a>{{ end }}
+        </div>
+        {{ end }}
+      </div>
+      {{ with $g.boards_note }}<p class="lvls-guide__note">{{ . }}</p>{{ end }}
+      {{ with $g.boards_also }}<p class="lvls-guide__also">{{ . }}</p>{{ end }}
+    </div>
+    {{ end }}
+
+    {{ if and .showMarks $pk.marks }}
+    <div class="lvls-guide__block">
+      <h2>{{ $g.marks_heading }}</h2>
+      {{ with $g.marks_lead }}<p class="lvls-guide__lead">{{ . }}</p>{{ end }}
+      <ol class="lvls-guide__marks">
+        {{ range $pk.marks }}<li><h3>{{ .title }}</h3><p>{{ .body }}</p></li>{{ end }}
+      </ol>
+    </div>
+    {{ end }}
+
+    {{ with $pk.topics }}
+    <div class="lvls-guide__block lvls-guide__block--split">
+      <div>
+        <h2>{{ $g.topics_heading }}</h2>
+        {{ with $g.topics_lead }}<p class="lvls-guide__lead">{{ . }}</p>{{ end }}
+      </div>
+      <ul class="lvls-guide__topics">
+        {{ range . }}<li><b>{{ .title }}</b> {{ .body }}</li>{{ end }}
+      </ul>
+    </div>
+    {{ end }}
+
+    {{ with $g.path }}
+    <div class="lvls-guide__path">
+      <h2>{{ $g.path_heading }}</h2>
+      {{ range . }}<p>{{ . }}</p>{{ end }}
+    </div>
+    {{ end }}
+  </div>
+</section>

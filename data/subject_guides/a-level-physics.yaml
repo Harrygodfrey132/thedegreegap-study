@@ -1,0 +1,144 @@
+# Subject guide: A-Level Physics. Shown on /study/subjects/a-level-physics-tutor/ by
+# layouts/partials/subject-guide.html.
+#
+# Sources. Paper structures, marks, weightings and multiple-choice marks: the planner's
+# research note (~/degree-gap-planner/docs/research/sciences.md, section 1 "A-level",
+# sources S43, S47, S50: the AQA 7408, OCR H556 and Pearson 9PH0 specifications). The
+# 40% maths minimum: the same note (S43, S44, S50); it's the national rule for A-Level
+# Physics, so it holds for OCR too. The 15% practical minimum and the endorsement (Pass or
+# Not Classified, teacher-assessed, at least 12 practicals): the same note (S40, S44, S45).
+# AQA's weighting of about two thirds on applying and analysing: the note's AO split for
+# 7408 (AO2 42%, AO3 25%, S43). Where marks go: the same note, section 2 item 18 and
+# section 4 "A-level B versus A*" (S34c, AQA 7408/1 examiners' report, June 2023: rounding
+# early, significant figures, emf taken as terminal pd, refraction described without
+# explanation). Revision advice: the note's sections 3 and 7 (S51, S54, S57). Boards,
+# paper names, OCR's six modules, Edexcel's Paper 3 covering the whole course, AQA's five
+# Paper 3 options (Section B), stars and cosmology being core on OCR A and Edexcel but an
+# AQA option, and the topics shared by all three boards: the planner's verified catalogue
+# (src/data/catalogue/alevel/sciences.ts and AUDIT.md). OCR B (Advancing Physics):
+# content/subjects/a-level-physics-tutor/_index.md.
+#
+# General knowledge, not in those files: AQA's three papers are 2 hours each; every board
+# gives a data and formulae booklet or list in the exam; the physics itself (uncertainty
+# rules, emf, refraction); degree requirements, kept hedged.
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "Which A-Level Physics exam board your child sits, and how its papers work"
+boards_lead: "Most of the physics is shared across the boards. The papers differ much more, from how much is multiple choice to where the practical questions turn up."
+boards:
+  - name: "AQA"
+    spec: "7408"
+    papers: "Three 2-hour papers. The first two carry 85 marks and 34% each, with 25 multiple-choice marks in both. Paper 3 carries 80 marks and 32%, split between practical skills and data analysis (45 marks) and one option topic (35 marks)."
+    watch: "the option topic your child's school teaches, one of five, such as astrophysics or medical physics. It's 35 marks of Paper 3 and needs the same past-paper practice as the core course."
+  - name: "OCR A"
+    spec: "H556"
+    papers: "Two papers of 2 hours 15 minutes, modelling physics and exploring physics, each worth 100 marks and 37%, with 15 multiple-choice marks apiece. A shorter unified physics paper, 1 hour 30 minutes and 70 marks, makes up the last 26%."
+    watch: "the unified paper. It can test any of the six modules, so your child needs practice that mixes topics rather than one module at a time."
+  - name: "Edexcel"
+    spec: "9PH0"
+    papers: "Papers 1 and 2, advanced physics I and II, last 1 hour 45 minutes, with 90 marks and 30% each. Paper 3, general and practical principles, is 2 hours 30 minutes, 120 marks and 40% of the grade."
+    watch: "Paper 3, the biggest single share of the grade. It draws on the whole course, practicals included, so it can't be left to the last few weeks."
+boards_note: "Maths carries at least 40% of the marks on every board, and practical skills at least 15%, tested in the written exams rather than the lab. The practical endorsement is separate. Teachers assess your child's lab work across at least 12 practicals, and it's reported as a Pass or Not Classified next to the grade, not as part of it."
+boards_also: "Some schools teach OCR B (Advancing Physics) or Eduqas instead. If that's your child's course, say so on the call and we'll look for a tutor who knows it."
+
+marks_heading: "Where A-Level Physics marks get lost"
+marks_lead: "A lot of students understand the physics and still lose marks on the way to the answer. These are the habits that cost them, several of them picked out by examiners."
+marks:
+  - id: maths
+    title: "The maths underneath the physics"
+    body: "At least 40% of A-Level Physics marks test maths, so rearranging, standard form, logs, trigonometry and gradients turn up everywhere. A student who knows the physics but trips on the algebra drops marks on every paper. The fix is to find which skill keeps breaking and practise it inside physics questions."
+  - id: rounding
+    title: "Rounding too early"
+    body: "AQA's examiners picked out early rounding and significant figures on Paper 1 in 2023. Rounding halfway through a calculation can leave the final answer just far enough out to lose the mark. Keep the full value on the calculator, round once at the end, and use as many significant figures as the least precise value in the question."
+  - id: units
+    title: "Units that don't get converted"
+    body: "Questions often give data in cm, mA, kJ, nm or minutes. Put those straight into an equation and the answer can come out wildly wrong. Converting to metres, amps, joules and seconds before substituting, and writing a unit on every answer, keeps marks that should be safe."
+  - id: showthat
+    title: "Skipping steps in \"show that\" questions"
+    body: "When the answer is printed on the paper, the marks are for the working. A few numbers followed by the given value can score nothing. Your child needs every step written out, and it's safest to give the worked value to one more significant figure than the printed one, so it's clear it wasn't copied."
+  - id: explain
+    title: "Describing instead of explaining"
+    body: "On AQA's Paper 1 in 2023, examiners saw refraction described without being explained. Saying light bends towards the normal as it enters glass is a description. The explanation is why it happens: the light slows down as it crosses the boundary. When a question says explain, the marks are for the reason."
+  - id: emf
+    title: "Treating emf as terminal pd"
+    body: "AQA's 2023 report on Paper 1 noted students treating emf and terminal pd as the same thing. The emf is the energy a cell gives each coulomb of charge. Whenever current flows, the terminal pd is lower, because some of that energy is lost inside the cell, in its internal resistance. Mix them up and a circuits question can unravel."
+  - id: uncertainty
+    title: "Guessing at uncertainties"
+    body: "Every board tests uncertainty in the written papers, and it runs on a few fixed rules. Percentage uncertainties add when values are multiplied or divided, and double when a value is squared. A student who hasn't learnt the rules ends up guessing, and gives away some of the most predictable marks on the paper."
+  - id: time
+    title: "Calculations against the clock"
+    body: "Edexcel's Papers 1 and 2 give 105 minutes for 90 marks, and OCR A's first two give 135 minutes for 100. That's not much over a minute a mark, and a long calculation done slowly eats into it. Practising with notes open and no clock hides the problem. Timed past-paper sections show where the minutes go."
+
+topics_heading: "A-Level Physics topics students find hardest"
+topics_lead: "These are the parts of the course where students most often get stuck, with a line on why."
+topics:
+  - id: mechanics
+    title: "Mechanics and vectors."
+    body: "Projectiles, moments and forces at an angle, where one slip with sine or cosine carries through the whole answer."
+  - id: circuits
+    title: "Electric circuits and emf."
+    body: "Internal resistance and potential dividers, where mixing up emf and terminal pd throws off every value after it."
+  - id: waves
+    title: "Waves and quantum physics."
+    body: "Stationary waves, interference and the photoelectric effect, where your child has to explain what's happening, not only find a number."
+  - id: thermal
+    title: "Thermal physics and gases."
+    body: "Specific heat capacity, latent heat, the gas laws and kinetic theory, with lots of similar-looking equations to keep apart."
+  - id: oscillations
+    title: "Circular motion and oscillations."
+    body: "Radians, angular speed and simple harmonic motion, where the displacement, velocity and acceleration graphs are out of step and have to be read together."
+  - id: fields
+    title: "Fields and capacitors."
+    body: "Gravitational and electric fields follow matching inverse square laws that are easy to mix up, and capacitor discharge brings in exponentials and logs."
+  - id: nuclear
+    title: "Nuclear and particle physics."
+    body: "Quarks, leptons, conservation rules and binding energy, with plenty of new words that have to be used exactly."
+  - id: practicals
+    title: "Required practicals and uncertainties."
+    body: "Methods, error bars and percentage uncertainties, tested in the written papers and sometimes set in an experiment your child hasn't done."
+  - id: graphs
+    title: "Graphs and gradients."
+    body: "Turning an equation into a straight-line graph, sometimes with logs, then saying what the gradient and intercept stand for."
+
+path_heading: "A-Level Physics for engineering, physics and natural sciences degrees"
+path:
+  - "Physics degrees almost always ask for A-Level Physics and A-Level Maths. Most engineering degrees want Maths too, and many want Physics alongside it. For natural sciences, it depends which sciences your child wants to study. Offers at the most competitive universities are often A*AA or higher, so look up each course's own requirements early."
+  - "A-Level Maths helps in Physics lessons, not only on applications. It covers some of the same mechanics, like projectiles and moments, and the logs and trigonometry Physics leans on. Some of the most competitive courses also like to see Further Maths, and a few ask for an admissions test, so check both early."
+
+faqs:
+  - id: board-papers
+    q: "How different are the A-Level Physics exam boards?"
+    avoid: ["exam board"]
+    a: "Mostly in the papers, though content differs a little too. Stars and cosmology are compulsory on OCR A and Edexcel, but on AQA they sit in astrophysics, one of five options. AQA puts 25 multiple-choice marks in each of its first two papers, OCR A ends with a 70-mark unified paper that can test any module, and Edexcel's Paper 3 is the biggest, at 2 hours 30 minutes and 40% of the grade. A tutor who knows the board can match practice to it."
+  - id: option
+    q: "What is the option topic in AQA A-Level Physics?"
+    avoid: ["option"]
+    a: "It's Section B of AQA's Paper 3, worth 35 marks, after 45 marks on practical skills and data analysis. Schools teach one of five options: astrophysics, medical physics, engineering physics, turning points in physics or electronics. Because only one paper tests it, it's easy to leave until last, and that's risky with 35 marks at stake. Tell us which option your child takes and we'll look for a tutor who knows it."
+  - id: maths
+    q: "How much of A-Level Physics is maths?"
+    avoid: ["maths"]
+    a: "At least 40% of the marks, on every board. That covers rearranging equations, standard form, trigonometry, logs and exponentials, and reading gradients and areas off graphs, often several in one question. It's why a student who understands the physics can still get a grade that doesn't show it. Because the list of skills is fixed, it's very fixable. In lessons, a tutor spots which ones keep going wrong and drills them in physics problems until they stick."
+  - id: equations
+    q: "Does my child need to learn all the A-Level Physics equations?"
+    avoid: ["equation", "formula"]
+    a: "Not all of them by heart. Every board gives students a booklet or list of data and formulae in the exam. What it won't do is say which equation a question needs, how to rearrange it or which units to convert first, and that's where the marks go. Knowing what each symbol means, and when each equation applies, matters far more than reciting them. Short, mixed questions build that quickly."
+  - id: mocks
+    q: "What should my child do after a disappointing A-Level Physics mock?"
+    avoid: ["mock"]
+    a: "Go through the paper before reaching for the textbook. Sort every lost mark by cause: the physics itself, the maths, the practical questions or running out of time, because each needs a different fix. Then go back over the whole topic behind each mistake, rather than redoing that one question. A tutor can do this sorting with your child in the first lesson and turn it into a plan for the months before the real exams."
+  - id: mc-questions
+    q: "How should my child tackle the A-Level Physics multiple-choice questions?"
+    avoid: ["multiple choice", "multiple-choice"]
+    a: "On paper, not by eye. AQA has 25 multiple-choice marks in each of Papers 1 and 2, and OCR A has 15 in each of its first two papers. Many need a quick calculation, a sketch or a unit check, and some wrong options are exactly what a common slip would give. Working each one out, rather than picking the answer that looks right, keeps marks that are easy to throw away."
+  - id: a-star
+    q: "What does it take to get an A* in A-Level Physics?"
+    avoid: ["a*"]
+    a: "Mostly speed and precision. On AQA, about two thirds of the marks are for applying physics and analysing data rather than remembering it, and on every board at least 40% need maths. So the top grade goes to students who can work multi-step calculations quickly, handle set-ups they haven't seen and explain clearly. That takes timed questions and honest marking, week after week. No one can promise a grade, but a tutor can plan that practice and check it."
+  - id: revision-method
+    q: "What's the best way to revise A-Level Physics?"
+    avoid: ["best way to revise", "how should my child revise", "how to revise"]
+    a: "By doing questions rather than reading. Research on revision rates re-reading notes among the weakest methods, while answering from memory and then checking works much better. For Physics, that means calculations with full working, practical questions with real data, and timed sections of past papers marked against the mark scheme. Spreading each topic over several short sessions works better than one long one. A tutor can plan this week by week."

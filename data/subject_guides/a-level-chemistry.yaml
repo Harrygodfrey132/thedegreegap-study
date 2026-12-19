@@ -1,0 +1,141 @@
+# Subject guide: A-Level Chemistry. Shown on /study/subjects/a-level-chemistry-tutor/ by
+# layouts/partials/subject-guide.html.
+#
+# Sources. Paper structures, marks, weightings, AQA's assessment objectives (30/45/25) and
+# the maths minimum: the planner's research note (~/degree-gap-planner/docs/research/sciences.md,
+# section 1 "A-level", sources S41, S42, S46 and S49: the AQA 7405, OCR H432 and Pearson
+# 9CH0 specifications). The endorsement (teacher-assessed, Pass or Not Classified, outside
+# the grade): the same note, section 1. Where marks go: the same note, section 2 item 18
+# and section 4 "A-level B versus A*" (S34b, AQA 7405/1 examiners' report, June 2023:
+# uncertainties added wrongly, cm not converted to m, the Avogadro constant). Boards, spec
+# codes, paper names and which modules or topics each paper covers: the planner's verified
+# catalogue (src/data/catalogue/alevel/sciences.ts and AUDIT.md). Some universities asking
+# for an endorsement Pass: the Huddersfield A-Level Chemistry page on this site. Certain
+# general knowledge, not in those files: AQA's three papers are 2 hours each; at least 15%
+# of marks test practical skills on every board, and at least 20% test maths on OCR A too
+# (the note gives 20% for AQA and Edexcel; content/subjects/a-level-chemistry-tutor says
+# "at least a fifth"); most UK medical schools ask for Chemistry; the UCAS deadline for
+# medicine and dentistry is mid-October; AS results don't count towards the A-Level; the
+# chemistry in the examples (titre uncertainty, the Avogadro constant, ammonia's shape,
+# curly arrows, unit conversions).
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "A-Level Chemistry exam boards and how their papers differ"
+boards_lead: "The chemistry is much the same whichever board your child sits, but the papers aren't. They're split, weighted and timed differently, and that changes what good practice looks like."
+boards:
+  - name: "AQA"
+    spec: "7405"
+    papers: "Three 2-hour papers. Paper 1 (inorganic and physical) and Paper 2 (organic and physical) carry 105 marks and 35% each. Paper 3, worth 90 marks and 30%, can test any topic, with 40 marks on practical techniques and data analysis, 20 testing across the course and 30 multiple choice."
+    watch: "Paper 3, where 40 of the 90 marks are on practicals and data. The required practicals need revising as exam questions, with results to analyse, not as a list of methods."
+  - name: "OCR A"
+    spec: "H432"
+    papers: "Paper 1 (periodic table, elements and physical chemistry) and Paper 2 (synthesis and analytical techniques) each last 2 hours 15 minutes and carry 100 marks, 15 of them multiple choice, for 37% of the A-Level. Paper 3, Unified chemistry, is shorter, with 70 marks in 1 hour 30 minutes, worth 26%."
+    watch: "Unified chemistry, which draws on all six modules at once. Practical skills are tested on all three papers, not only the last one, so they need revising from Year 12."
+  - name: "Edexcel"
+    spec: "9CH0"
+    papers: "Paper 1 (advanced inorganic and physical) and Paper 2 (advanced organic and physical) are 1 hour 45 minutes and 90 marks each, worth 30%. Paper 3, General and practical principles in chemistry, is 2 hours 30 minutes and 120 marks, worth 40%."
+    watch: "Paper 3, the longest paper and the biggest share of the grade. It can draw on anything from the two years, including the core practicals, so it needs timed practice of its own."
+boards_note: "On every board, at least 20% of the marks are maths, and written questions on practical skills make up at least 15%. The practical endorsement is separate. Teachers assess it through lab work at school, and it's reported as a Pass or Not Classified alongside the grade, not as part of it."
+boards_also: "OCR B (Salters) and Eduqas run their own A-Level Chemistry courses too. If your child sits one of them, mention it on the call and we'll look for a tutor who knows it."
+
+marks_heading: "Where marks slip in A-Level Chemistry"
+marks_lead: "Plenty of the marks strong students drop in A-Level Chemistry go on detail, not knowledge. That's fixable, because the detail comes down to habits."
+marks:
+  - id: units
+    title: "Units left unconverted"
+    body: "On AQA's Paper 1 in 2023, examiners saw lengths left in centimetres when the calculation needed metres. Volumes need the same care. Concentrations are in moles per dm³, so a volume read in cm³ has to be divided by 1,000 first, or the answer ends up a thousand times out."
+  - id: uncertainty
+    title: "Uncertainties combined the wrong way"
+    body: "AQA's 2023 report on Paper 1 noted uncertainties being added up wrongly. The rules are short. A titre is the difference between two burette readings, so the uncertainty of a single reading counts twice, and percentage uncertainties add when values are multiplied or divided. Practised a few times, these become marks your child can count on."
+  - id: avogadro
+    title: "Counting particles"
+    body: "To find how many atoms, ions or molecules are in a sample, your child multiplies the moles by the Avogadro constant, about 6.02 × 10²³. Questions using it were among the weak spots in AQA's 2023 report on Paper 1. The formula matters too. Each unit of calcium chloride holds three ions, so a question about ions needs that extra factor of three."
+  - id: rounding
+    title: "Rounding halfway through"
+    body: "Rounding in the middle of a long calculation can push the final answer outside the range the mark scheme accepts. The safe habit is to keep the full figure on the calculator, round once at the end, and give the significant figures the question asks for, or match the data when it doesn't say."
+  - id: explain
+    title: "Describing when the question says explain"
+    body: "Asked to explain the shape of ammonia, \"pyramidal, 107°\" only describes it. The marks are for the reasons: three bonding pairs and one lone pair around the nitrogen, with the lone pair repelling more strongly, which squeezes the angle below 109.5°. Answers that name the shape and stop leave most of the marks behind."
+  - id: arrows
+    title: "Curly arrows drawn loosely"
+    body: "Mechanism marks usually go arrow by arrow. Each curly arrow shows a pair of electrons moving, so it has to start at a lone pair or a bond and end where those electrons go. Lone pairs, charges and partial charges often need drawing too, and a mechanism that looks about right can still lose most of its marks."
+  - id: maths
+    title: "A fifth of the marks are maths"
+    body: "At least 20% of A-Level Chemistry marks test maths. That includes moles and concentrations, logs for pH, orders and units in rate equations, Kc and Kp, and energy cycles. It's a short list of skills that keeps coming back, so one weak spot can cost marks on every paper."
+  - id: practicals
+    title: "Knowing the practical but not the reasons"
+    body: "At least 15% of the marks test practical skills, in the written papers. Questions ask for the reason behind a step, like why the burette is rinsed with the solution it will hold, or why titrations are repeated until the results agree closely. Having done the experiment isn't enough. Your child has to be able to explain it."
+
+topics_heading: "The A-Level Chemistry topics students find hardest"
+topics_lead: "When parents first call us about Chemistry, it's usually one of these that has stopped making sense."
+topics:
+  - id: mechanisms
+    title: "Organic mechanisms."
+    body: "Each one is drawn arrow by arrow, and several look alike until a single step differs."
+  - id: moles
+    title: "Moles and amount of substance."
+    body: "Usually taught early in Year 12, then used in almost every calculation after that, so a shaky start keeps costing marks."
+  - id: energetics
+    title: "Energetics and Born-Haber cycles."
+    body: "Long cycles where one wrong sign or arrow direction near the start wrecks the final answer."
+  - id: equilibria
+    title: "Equilibria, Kc and Kp."
+    body: "The expression is the easy bit. Finding the moles at equilibrium, then mole fractions and partial pressures, takes careful bookkeeping."
+  - id: ph
+    title: "Acids, bases and pH."
+    body: "Logs, Ka and buffers, where the method changes with whether an acid is strong or weak, and your child has to spot which."
+  - id: redox
+    title: "Redox and electrode potentials."
+    body: "Half-equations, oxidation states and cell potentials, where one sign slip predicts the wrong reaction."
+  - id: kinetics
+    title: "Rate equations and kinetics."
+    body: "Orders from data, the rate constant and its units, and linking the rate equation to a mechanism, often in one question."
+  - id: transition
+    title: "Transition metals and complex ions."
+    body: "Colours, shapes and ligand swaps to learn precisely, then apply to complexes your child hasn't met before."
+  - id: nmr
+    title: "NMR and spectroscopy."
+    body: "Piecing a structure together from several spectra is a puzzle, and the only way to get quicker is to do lots of them."
+
+path_heading: "A-Level Chemistry for medicine, dentistry, pharmacy and chemical engineering"
+path:
+  - "A lot of families call us because Chemistry is part of a bigger plan. Most UK medical and dental schools ask for it, pharmacy degrees almost always do, and chemical engineering usually wants it alongside Maths. Requirements differ between universities, so check the course pages for the places your child is considering."
+  - "Offers for these courses often set a grade for Chemistry itself, and some universities ask for a Pass in the practical endorsement too. Medicine and dentistry applications go in by mid-October of Year 13, long before the exams, so the predicted Chemistry grade carries a lot of weight. Fixing weak topics in Year 12 helps the prediction and the final grade."
+
+faqs:
+  - id: lab-pass
+    q: "Does the practical endorsement count towards my child's A-Level Chemistry grade?"
+    avoid: ["practical", "endorsement"]
+    a: "No. Teachers assess it through lab work at school, and it's reported on its own, as a Pass or Not Classified, with no effect on the A* to E grade. Some universities do ask for a Pass, though. The practicals also count in the exams, because at least 15% of the marks test practical skills in written questions. A tutor can't do the lab work with your child, but can practise those questions on methods, results and errors."
+  - id: maths
+    q: "Is it a problem if my child struggles with the maths in A-Level Chemistry?"
+    avoid: ["maths"]
+    a: "It can be, since maths makes up at least 20% of the marks, from mole calculations and pH to rate constants and energy cycles. The encouraging part is that it's a short list of skills that keeps coming back. A tutor can find the two or three costing your child the most marks and practise them inside chemistry questions, so the maths stops being a separate worry."
+  - id: a-to-astar
+    q: "What makes the difference between an A and an A* in A-Level Chemistry?"
+    avoid: ["a*"]
+    a: "Mostly precision under time. AQA's 2023 report on Paper 1 showed marks going on unit conversions, uncertainties and the Avogadro constant, and at least a fifth of the marks are maths, so top-grade revision means plenty of calculations against the clock, plus questions your child hasn't seen before. Timed papers and marked answers do more than extra notes. No tutor can promise an A*, but this is where one helps most."
+  - id: jump
+    q: "Why is my child finding A-Level Chemistry hard after a 9 at GCSE?"
+    avoid: ["jump", "gcse to a-level", "at gcse"]
+    a: "It's common, and on its own it isn't a sign they've picked the wrong subject. A-Level packs more into each question. One titration answer can need a mole ratio, a dilution and a percentage, and the ideas go deeper, from electrons in shells to orbitals, and from naming reactions to drawing their mechanisms. Often the fix is a change in how your child revises, from reading notes to doing questions, and a tutor can speed that up."
+  - id: bad-mock
+    q: "My child's A-Level Chemistry mock went badly. Where do we start?"
+    avoid: ["mock"]
+    a: "With where the marks went, before any plan. Some lost marks will be topics your child doesn't know well enough yet, and those need the whole topic revised, not only the questions they got wrong. Others will be marks thrown away on units, rounding, curly arrows or wording, and those need timed practice with proper marking. A tutor can sort a mock into those two piles in the first lesson, which shows where the time should go."
+  - id: year12
+    q: "Do my child's Year 12 Chemistry exams count towards the A-Level?"
+    avoid: ["year 12 exam", "count towards"]
+    a: "Not directly. The A-Level grade comes from the papers at the end of Year 13, and AS results, where schools still enter them, don't carry over. Year 12 still matters, though. Moles, bonding and energetics all come back on the final papers, and schools often use Year 12 results when they set predicted grades for UCAS. That makes Year 12 a good time to fix gaps."
+  - id: aqa-paper3
+    q: "What's on AQA's A-Level Chemistry Paper 3?"
+    avoid: ["paper 3"]
+    a: "Anything from the two years. It's a 2-hour paper worth 90 marks and 30% of the A-Level, with 40 marks on practical techniques and data analysis, 20 marks testing across the course and 30 multiple-choice marks. Because it can't be revised one topic at a time, the best preparation is mixed questions, the required practicals practised as exam questions, and multiple choice worked out on paper rather than guessed."
+  - id: new-contexts
+    q: "Why does my child freeze on A-Level Chemistry questions they haven't seen before?"
+    avoid: ["haven't seen", "unfamiliar", "new context"]
+    a: "Because a lot of the exam is built that way. On AQA, applying knowledge is worth 45% of the marks, and many of those questions use a molecule, reaction or experiment your child hasn't met. The chemistry underneath is what they've learned in class, set in a new context. Learning reactions as a list doesn't help much here, but knowing why each step happens does. A tutor practises exactly this, with unseen questions talked through out loud until working them out feels normal."

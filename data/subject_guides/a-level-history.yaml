@@ -1,0 +1,149 @@
+# Subject guide: A-Level History. Shown on the national subject page
+# /study/subjects/a-level-history-tutor/ (content/subjects/a-level-history-tutor/_index.md) by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6 topics,
+# the pathway, and up to 6 FAQs after the page's own (subject-guide-picks.html skips a guide FAQ
+# when one of its "avoid" phrases is in the page's FAQ questions). Written 19 Dec 2026 against
+# that page's hero, steps and FAQs: nothing here asks what the page already asks (the GCSE to
+# A-Level jump, essays losing marks, source and interpretation help, boards and options,
+# coursework help, cost, online lessons).
+#
+# Sources. Paper structures, marks, timings and weightings: the planner's research note
+# (~/degree-gap-planner/docs/research/humanities.md, section 1.8: AQA 7042 scheme of assessment,
+# Pearson 9HI0 specification Issue 4, OCR H505 specification 3a). AQA's NEA (40 marks, 3,500 to
+# 4,500 words) and OCR's topic-based essay (3,000 to 4,000 words): the same section. The NEA at
+# 20% on every board: Pearson's 20% in the note, AQA's 40 of 200 marks, and OCR's 40 of 200
+# (general knowledge, and Ofqual's rule for A-Level History). Board names, paper names, option
+# lists and counts (AQA 11 breadth and 19 depth studies, Edexcel 8 routes and 16 Paper 3 options,
+# OCR 58 units), Edexcel's route rule, and the option dates behind "at least a century" (every
+# Edexcel Paper 3 option), "at least 100 years" (every OCR thematic study) and the periods in the
+# topics, each checked as offered by AQA, Edexcel and OCR: the planner's verified catalogue
+# (src/data/catalogue/alevel/humanities.ts and AUDIT.md, checked 29 Nov 2026). Where marks go:
+# the note's sections 1.8 and 1.7 (AQA 7042/1C and 7042/2O June 2023, AQA 7042/C June 2025,
+# Pearson 9HI0/1B and 9HI0/39 June 2024) and section 1.3 (OCR Y100 June 2024). Pacing (an hour
+# for the 30-marker, 45 minutes an essay) and the revision rhythm (an essay a week per paper from
+# February, one source or extract question a week, thematic grids): the note's own advice,
+# section 1.8. Weighing criteria (how long, how many people): the note, section 1.4.
+#
+# Site pages: the 2026 results figure, content/blog/hardest-a-levels.md (JCQ, summer 2026, 25%
+# A* or A); law, the LNAT and qualifying with any degree, content/blog/a-levels-for-law.md;
+# predicted grades resting on Year 12 work, content/blog/when-should-my-child-start-a-level-
+# tutoring.md; the personal statement question on how studies have prepared them,
+# content/blog/ucas-2027-personal-statement-and-autumn-deadlines.md; NEA deadlines before May,
+# content/blog/a-level-exam-dates-2027.md; E P Thompson and David Olusoga,
+# content/personal-statement-tutor/history.md.
+#
+# General knowledge, certain: AQA's essays are two from a choice of three; AQA's 30-mark
+# questions use three extracts (Component 1) and three sources (Component 2) and ask for "your
+# understanding of the historical context"; NEAs are marked by teachers and moderated by the
+# board; the exam essays are marked on knowledge, analysis and judgement, not historiography; the
+# Restoration in 1660; the Weimar, consent and coercion, and Civil War debates. Left out because
+# the note doesn't give them: OCR's paper lengths and weightings, Edexcel's Paper 2 and 3 lengths
+# and marks, Edexcel's coursework word count, AQA's NEA topic rules, entry grades for history
+# degrees and Oxford's History Aptitude Test.
+
+boards_heading: "How the A-Level History exam boards set their papers"
+boards_lead: "Every board tests the same three things: essays that argue, work on sources from the period, and work on historians' interpretations. What changes is how the papers are split, what each question is worth, and which periods are on offer."
+boards:
+  - name: "AQA"
+    spec: "7042"
+    papers: "Two exams of 2 hours 30 minutes and 80 marks, each worth 40%. Component 1, the breadth study, opens with a compulsory 30-mark question on three historians' extracts, and Component 2, the depth study, with one on three sources from the period. Each then has two 25-mark essays from a choice of three. The NEA is a historical investigation of 3,500 to 4,500 words."
+    watch: "the 30-mark question that opens each paper. It asks for 'your understanding of the historical context', so each extract or source has to be tested against what your child knows, not summarised."
+  - name: "Edexcel"
+    spec: "9HI0"
+    papers: "Paper 1, a breadth study, is 2 hours 15 minutes and 60 marks, with essays and a compulsory question on historians' interpretations, worth 30%. Paper 2, a depth study with sources, is worth 20%, and Paper 3, themes in breadth with aspects in depth, 30%. Coursework makes up the last 20%. Your child's Paper 1 option sets a route, and the Paper 2 option has to come from it."
+    watch: "Paper 3, where every option covers at least a century. In a 2024 report, Edexcel's examiners wanted answers to cover 'at least 75% of the chronological range' of the question."
+  - name: "OCR"
+    spec: "H505"
+    papers: "Three exams and a coursework essay. The British period study pairs an enquiry on four sources, worth 30 marks, with a 20-mark essay. The non-British period study has two questions, worth 10 and 20 marks. The thematic study has a 30-mark interpretations question and two essays worth 50 marks together. The topic-based essay is 3,000 to 4,000 words."
+    watch: "the thematic study. Its two essays range over the whole period, at least 100 years on every option, so your child needs links across it, not one stretch learned in depth."
+boards_note: "On every board the NEA counts for 20% of the A-Level. Teachers mark it and the board checks a sample, so it's the one part your child can shape over months. The option lists are long: AQA has 11 breadth and 19 depth studies, Edexcel 8 routes and 16 Paper 3 themes, and OCR 58 units, so two schools on the same board can teach very different periods."
+boards_also: "Eduqas offers A-Level History as well, and so do WJEC in Wales and CCEA in Northern Ireland. If your child sits one of those, mention it on the call and we'll look for a tutor who knows that course."
+
+marks_heading: "Where A-Level History students lose marks"
+marks_lead: "Each of these comes from an AQA, Edexcel or OCR examiners' report. Most name one board, but the habits cost marks on all of them."
+marks:
+  - id: extracts
+    title: "Treating historians' extracts as evidence, not arguments"
+    body: "Edexcel's examiners want the extracts on interpretation questions read as arguments, not used as 'sources of support'. So your child should pin down what each historian claims, then test it against their own knowledge of the period: where the argument holds up, where it goes too far, and what it leaves out."
+  - id: reflex
+    title: "Criticising every source by habit"
+    body: "AQA's examiners say weaker answers 'feel an obligation to criticise a source for its limitations'. A one-sided source can still be very valuable. A government poster is strong evidence of what that government wanted people to believe. The question is what each source is valuable for, in the enquiry your child has been set."
+  - id: time
+    title: "Overwriting the first question"
+    body: "On AQA's papers, the 30-mark sources or extracts question comes first. In 2023, examiners saw students overwrite it 'and then ran out of time on the essays'. With 2 hours 30 minutes for 80 marks, about an hour on that question and 45 minutes on each essay keeps all three in reach. Timed practice makes the split feel normal."
+  - id: range
+    title: "Covering only part of the period"
+    body: "If a question spans 50 years, the evidence should come from across all 50, not just the decade your child knows best. AQA's examiners have flagged essays with 'partial coverage of the chronology', while the strongest range across the whole period the question sets. A quick timeline at the planning stage shows where the gaps are."
+  - id: nea-sources
+    title: "NEA evidence quoted but never weighed"
+    body: "In the NEA, quoting a source or a historian is only the start. AQA's examiners said in 2025 that leaving out provenance, meaning who produced the evidence, when and why, 'restricted them to the lowest levels' for that skill. A sentence or two on how far each piece can be trusted, and for what, fixes it."
+  - id: nea-list
+    title: "An NEA that lists reasons"
+    body: "OCR's examiners, reporting on the 2024 topic-based essays, warned against 'a list of reasons' type of response. The NEA needs one argument that runs from start to finish. Each section should weigh its factor against the others, so the essay builds towards a judgement instead of stacking up separate points."
+  - id: narrate
+    title: "Telling the story instead of analysing"
+    body: "AQA's examiners have described essays that were 'narrated rather than analysed'. A quick test is the first sentence of each paragraph. If it says what happened, rather than answering the question, the paragraph is narrating. Your child's knowledge belongs there as evidence for the answer, not as the answer itself."
+
+topics_heading: "A-Level History periods on every main exam board"
+topics_lead: "Schools choose their own options, but these periods turn up in some form on AQA, Edexcel and OCR. Here's what tends to make each one hard to write about well."
+topics:
+  - id: tudors
+    title: "The Tudors."
+    body: "From Henry VII to Elizabeth I, religion, rebellion and royal power are tangled together, so a strong essay keeps each factor clear and weighs it."
+  - id: russia
+    title: "Russia, from the Tsars to the Soviet Union."
+    body: "The longer options run from the 1850s to the 1960s or later, so essays compare rulers across decades instead of describing each one in turn."
+  - id: germany
+    title: "Germany, from Weimar to the Nazis."
+    body: "Why Weimar democracy failed, and how far the Nazis relied on consent or terror, are classic debates that need precise evidence."
+  - id: usa
+    title: "The USA and civil rights."
+    body: "Edexcel's and OCR's civil rights options each cover more than a century, so change over time matters as much as the famous moments."
+  - id: britain
+    title: "Modern Britain."
+    body: "Wars, welfare and changing governments, with some options running to the 1990s or 2000s. So much happens that essays have to choose what answers the question."
+  - id: stuarts
+    title: "The Stuarts and the Civil War."
+    body: "Why king and Parliament went to war, and why the monarchy returned in 1660, are both debated, so essays need a clear line of argument."
+  - id: china
+    title: "Mao's China."
+    body: "From the Great Leap Forward to the Cultural Revolution, each policy needs its aims, its results and the evidence for both kept apart."
+
+path_heading: "Where A-Level History can lead: history, law, politics and more"
+path:
+  - "History degrees are the natural home for A-Level History, and it's good preparation for courses built on reading and argument, such as politics, international relations, English and law. Entry requirements vary between universities, and some history degrees ask for History itself, so check each course page early."
+  - "Predicted grades go to universities in the autumn of Year 13, and they rest largely on Year 12 work, so the first year counts for more than it looks. The NEA helps on the application too. The personal statement asks how your child's studies have prepared them, and a question they chose, argued from historians they've weighed, makes a strong answer."
+
+faqs:
+  - id: nea
+    q: "How long is the A-Level History NEA, and what's it worth?"
+    avoid: ["nea", "word count"]
+    a: "It's worth 20% of the A-Level on every board. AQA asks for 3,500 to 4,500 words, and OCR's topic-based essay is 3,000 to 4,000. Your child usually chooses the question, within the board's rules, and has to weigh what historians have argued about it. Teachers mark it and the board checks a sample. Schools set the deadline, often well before the exams start in May."
+  - id: astar
+    q: "How hard is it to get an A* in A-Level History?"
+    avoid: ["a*", "top grade"]
+    a: "It's demanding. In summer 2026, a quarter of UK entries got an A or A*, according to JCQ figures. The top grades rarely come from knowing more. They come from evidence drawn from across the whole period, extracts read as arguments to test, and a judgement that runs from the first paragraph to the last, all under time pressure. We'd never promise a grade, but each of those can be practised."
+  - id: judgement
+    q: "What does a good judgement look like in an A-Level History essay?"
+    avoid: ["judgement", "conclusion"]
+    a: "It answers the question in plain words, gives the reason, and holds that line from the introduction to the end. The reason is usually a criterion: how long a factor's effects lasted, how many people it reached, or whether the other factors depended on it. 'To some extent', with nothing after it, isn't a judgement. A tutor marks your child's essays for this until it comes naturally."
+  - id: historians
+    q: "Does my child need to quote historians in A-Level History essays?"
+    avoid: ["historian", "historiography"]
+    a: "Not in most exam essays, which are marked on knowledge, analysis and judgement. A historian's name adds little unless their view helps answer the question. The interpretation questions print the extracts, so the skill there is testing each argument, not remembering who said what. The NEA is different: it has to weigh what historians have argued, so your child will read several who disagree."
+  - id: law
+    q: "Is A-Level History good preparation for a law degree?"
+    avoid: ["law"]
+    a: "It's one of the best. Law doesn't require any particular A-Level, but it rewards close reading and clear argument, and History builds both, along with weighing evidence. Some law schools also set the LNAT, which includes an essay. A history degree keeps the door open too: graduates in any subject can still qualify as solicitors, and barristers can take a conversion course."
+  - id: revise
+    q: "How should my child revise for A-Level History?"
+    avoid: ["revise", "revision"]
+    a: "With a question in mind every time. A timeline for each option, tested from memory, keeps the detail sharp. From February of Year 13, a timed essay a week for each exam paper, plus one source or extract question, builds speed and judgement together. For options covering a century or more, a grid of themes against decades helps your child compare across the whole period."
+  - id: start
+    q: "When should my child start A-Level History tutoring?"
+    avoid: ["start", "when should"]
+    a: "Ideally in the autumn of Year 12. The first essays show whether your child is arguing or still telling the story, and Year 12 work shapes the predicted grade universities see. In many schools the NEA gets going before the end of Year 12 as well, and a well-chosen question saves months later. In Year 13, tutoring still helps with timing and technique, though there's less room to rebuild."
+  - id: reading
+    q: "What should my child read beyond the A-Level History textbook?"
+    avoid: ["reading", "books"]
+    a: "For the exams, depth on your child's own options matters more than range. One readable book per option by a historian with a clear argument gives them a view to test and examples to use. The NEA needs several historians who disagree. If they're applying for history, reading beyond the course, such as E P Thompson or David Olusoga, gives the personal statement something real to say."

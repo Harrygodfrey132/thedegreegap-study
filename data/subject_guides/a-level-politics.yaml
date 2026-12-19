@@ -1,0 +1,130 @@
+# Subject guide: A-Level Politics. Shown on the A-Level Politics subject page
+# (content/subjects/a-level-politics-tutor/_index.md) by layouts/partials/subject-guide.html,
+# called from layouts/partials/ads-subject-body.html.
+#
+# Sources. AQA 7152's 77-mark papers, assessment objective weightings, the 9-markers' three
+# points, the 25-mark split (AO1 5, AO2 10, AO3 10) and the Level 5 wording; Edexcel 9PL0's
+# weightings, Papers 1 and 2 (2 hours, 84 marks, two 30-mark questions with one on a source,
+# a 24-mark ideas essay) and Paper 3 (two 12-mark AO1 and AO2 questions, two 30-markers): the
+# planner's research note (~/degree-gap-planner/docs/research/social.md, Part C "A-level
+# Politics", sources S77 to S79: the AQA 7152 scheme of assessment and 7152/1 specimen mark
+# scheme, and the Pearson specification, Issue 4, May 2026). Where marks go: the same section
+# (S80 to S82, AQA 7152 examiners' reports, June 2023: the extract as a springboard,
+# paraphrasing in Level 2, provenance, and narrative accounts of thinkers staying mid-level).
+# Edexcel's timing is worked out from 84 marks in 2 hours. Boards, spec codes, paper names,
+# topics and the USA or global route: the planner's verified catalogue
+# (src/data/catalogue/alevel/more-social.ts and AUDIT.md). Rational, cultural and structural
+# approaches, the uncodified constitution and the electoral systems: the specifications and
+# general knowledge. Left out as unverified: AQA's paper timings, which question types sit on
+# which AQA paper, what each board's source instructions allow your child to bring in, and
+# any board outside England.
+# Degree entry: content/personal-statement-tutor/politics-and-international-relations.md
+# (top departments, LSE among them, expect some quantitative work) and
+# content/blog/a-levels-for-law.md (no law school requires a particular A-Level, Politics
+# covers how laws are made, the LNAT and its essay), plus general knowledge, hedged. The 2026
+# results: content/blog/hardest-a-levels.md (JCQ, summer 2026).
+#
+# The page shows every board, the first 6 marks, the first 6 topics and up to 6 FAQs, leaving
+# out any FAQ whose "avoid" phrase is already in the page's own FAQ questions
+# (layouts/partials/subject-guide-picks.html). Every item has to stand on its own and be true
+# for every board unless it names one.
+
+boards_heading: "A-Level Politics exam boards, and the questions each one asks"
+boards_lead: "A strong 25-mark answer for AQA and a strong 30-mark answer for Edexcel aren't planned or timed the same way, so your child's practice should match their papers."
+boards:
+  - name: "AQA"
+    spec: "7152"
+    papers: "Three papers of 77 marks each: government and politics of the UK; government and politics of the USA and comparative politics; and political ideas. Across them, your child answers 9-mark questions, 25-mark questions on an extract, and 25-mark essays."
+    watch: "the 25-mark questions. Only 5 of the 25 marks are for knowledge, with 10 for analysis and 10 for evaluation, so a detailed but descriptive answer can't get far."
+  - name: "Edexcel"
+    spec: "9PL0"
+    papers: "Papers 1 and 2 are 2 hours and 84 marks each, on UK politics and government, with two 30-mark questions, one based on a source, and a 24-mark essay on political ideas. Paper 3 is the USA or global politics, depending on the school, with two 12-mark questions and two 30-markers."
+    watch: "the 12-mark questions on Paper 3. They reward knowledge and analysis only, so time spent weighing things up there is time the 30-markers need."
+boards_note: "On AQA, 30 to 40% of the marks are for knowledge (AO1), 35 to 45% for analysis (AO2) and 25 to 35% for evaluation (AO3). Edexcel's split is 35, 35 and 30. Either way, most of the marks go on what your child does with what they know."
+boards_also: "If your child is at school in Wales or Northern Ireland, or sits an international A-Level, tell us when we speak and we'll look for someone who knows that syllabus."
+
+marks_heading: "Where A-Level Politics answers lose marks"
+marks_lead: "AQA's examiners' reports and mark schemes, and Edexcel's specification, point to these. They're the habits that keep capable students in the middle bands."
+marks:
+  - id: extract
+    title: "Paraphrasing the extract"
+    body: "AQA's examiners describe the extract as a springboard. Answers that mostly put it into other words sit in Level 2. The marks come from testing its arguments against your child's own knowledge and examples. Who wrote it, and when, can matter too, so it's worth noticing before your child starts writing."
+  - id: conclusion
+    title: "A conclusion that doesn't follow"
+    body: "AQA's top level for 25-mark questions asks for analysis that's balanced and confidently developed, and a conclusion consistent with the discussion before it. A final paragraph that suddenly backs the side your child spent less time on, or brings in a new argument, works against them. The judgement should be the one the answer has been building."
+  - id: thinkers
+    title: "Telling the story of each thinker"
+    body: "On AQA's political ideas paper in 2023, examiners found that a narrative account of each key thinker's ideas stayed in the middle levels. To climb higher, each thinker has to earn their place by backing up or challenging a point the answer is making about the question."
+  - id: nine
+    title: "Two points where AQA wants three"
+    body: "AQA's 9-mark questions want at least three points, each explained and analysed. Two well-made points can't make up for a missing third, and three points listed with no development score little either. A short plan before writing, one line per point, makes sure all three are there and each says something different."
+  - id: twelve
+    title: "Weighing things up on Edexcel's 12-markers"
+    body: "Edexcel's two 12-mark questions on Paper 3 carry marks for knowledge and analysis, but none for evaluation. A paragraph of judgement there earns nothing and costs minutes. Your child does better making the points clearly, backing each with an example, and saving the weighing up for the 30-mark questions."
+  - id: time
+    title: "Running short of time on Edexcel's papers"
+    body: "Edexcel's first two papers are 84 marks in 2 hours, just under a minute and a half a mark. That's a little over 40 minutes for each 30-mark question and about 35 for the 24-mark ideas essay. Overrunning on the first question leaves the last one rushed, so timed practice matters as much as content."
+
+topics_heading: "The A-Level Politics topics that catch students out"
+topics_lead: "Each of these needs precise evidence rather than general knowledge. Here's what makes them harder than they look."
+topics:
+  - id: constitution
+    title: "The UK constitution."
+    body: "It isn't written in a single document, so essays on reform, devolution and the courts need precise evidence of how it works in practice."
+  - id: pm
+    title: "The prime minister and cabinet."
+    body: "How much power a prime minister really has depends on the person, the majority and the moment, so essays need examples from more than one government."
+  - id: elections
+    title: "Electoral systems."
+    body: "First past the post at Westminster against the more proportional systems used elsewhere in the UK, judged on what real elections have produced."
+  - id: pressure
+    title: "Pressure groups."
+    body: "Insider and outsider groups, and whether they strengthen democracy or give the best-funded voices too much say."
+  - id: scotus
+    title: "The US Supreme Court."
+    body: "On AQA and Edexcel's USA route, judicial review and landmark cases, and whether the justices act more like politicians than judges."
+  - id: global
+    title: "Global governance."
+    body: "On Edexcel's global route, how far the UN, IMF and World Bank actually solve problems, from climate change to human rights."
+  - id: congress
+    title: "Congress and the presidency."
+    body: "On AQA and Edexcel's USA route, how much a president can do without Congress, and how divided government changes that."
+
+path_heading: "A-Level Politics for politics, PPE and law degrees"
+path:
+  - "Politics, international relations and PPE are the obvious degrees after A-Level Politics, and it suits history, law and other essay-heavy courses too. Politics degrees don't usually require it, though. What admissions tutors want to see is a student who can build an argument and back it with evidence, which is exactly what the A-Level trains."
+  - "Some top departments, LSE among them, expect undergraduates to be comfortable with some quantitative work as well as essays. So if your child is aiming for PPE or one of those courses, Maths or Economics alongside Politics can help. Each university sets its own requirements, so the course pages themselves are the place to check."
+
+faqs:
+  - id: sources
+    q: "How do the source questions work in A-Level Politics?"
+    avoid: ["source", "extract"]
+    a: "Your child gets a written source and has to analyse and evaluate the arguments in it. On AQA, these are 25-mark extract questions. On Edexcel, one of the two 30-mark questions on each of Papers 1 and 2 is based on a source. The skill is testing the arguments, not summarising them. Each board words its instructions differently, though, so practice should use real questions from your child's own board."
+  - id: usa
+    q: "Does A-Level Politics include American politics?"
+    avoid: ["usa", "american", "global politics"]
+    a: "On AQA, yes. Everyone studies US government and politics, compared with the UK, in Paper 2. On Edexcel, it depends on the school: Paper 3 is either the USA or global politics. The USA route covers the Constitution, Congress, the presidency and the Supreme Court. The global route covers the state and globalisation, global governance, power and regionalism, including the European Union."
+  - id: astar
+    q: "How hard is it to get top grades in A-Level Politics?"
+    avoid: ["a*", "top grade"]
+    a: "A slightly smaller share of entries gets them than across A-Levels as a whole. In summer 2026, about 27% of almost 25,000 UK entries got an A or A*, against 28.5% for all subjects, according to JCQ. The top grades go to answers where every paragraph moves the argument on, the evidence is specific and the judgement is earned, all against the clock. A tutor can't promise a grade, but they can work on exactly those habits."
+  - id: views
+    q: "Does it matter what my child's own political views are?"
+    avoid: ["views", "opinion", "bias"]
+    a: "No. The marks go to how well an argument is built and supported, not to which side it lands on. A judgement that follows from the evidence scores well, whatever it is. A strong personal view that skips over the other side doesn't. Students who care a lot about an issue can find it hardest to write about fairly, so practising essays on topics they feel strongly about is worth doing."
+  - id: law
+    q: "Is A-Level Politics good preparation for a law degree?"
+    avoid: ["law"]
+    a: "It's a good fit, though not a requirement. No UK law school asks for a particular A-Level, not even A-Level Law. Politics covers how laws are made and how the courts check government, and its essays build the skill law degrees lean on: a clear argument under time pressure. Some of the most selective law schools also set the LNAT, an admissions test your child would take during Year 13, which includes an essay."
+  - id: approaches
+    q: "What are rational, cultural and structural approaches in A-Level Politics?"
+    avoid: ["rational", "structural"]
+    a: "They're three ways of explaining why the UK and US systems differ, used on AQA and on Edexcel's USA route. Rational explanations look at people and groups acting in their own interests. Cultural ones look at shared values, history and identity. Structural ones look at the rules and institutions, such as a codified constitution. Using them well means explaining a difference, not just naming the approach."
+  - id: revise
+    q: "How should my child revise for A-Level Politics?"
+    avoid: ["revise", "revision"]
+    a: "A source or extract question every week keeps the main exam skill sharp through the year. Flashcards work well with a case, thinker or example on one side and why it matters on the other. Then essay plans: a judgement, three or four points that weigh up both sides, and a conclusion that follows. Full timed essays come into their own from the spring of Year 13."
+  - id: start
+    q: "When's the best time to get help with A-Level Politics?"
+    avoid: ["start", "best time"]
+    a: "Year 12 is ideal, while there's time to build good habits with evidence and essay structure before the content piles up. If essays have been stuck at the same mark for a term, that's a good moment to get help. A Year 13 start still leaves time to sharpen timing and judgement, if less room to revisit the basics before the summer exams."

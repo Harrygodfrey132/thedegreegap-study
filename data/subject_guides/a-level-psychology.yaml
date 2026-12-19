@@ -1,0 +1,136 @@
+# Subject guide: A-Level Psychology. Shown on the A-Level Psychology subject page
+# (content/subjects/a-level-psychology-tutor/_index.md) by layouts/partials/subject-guide.html,
+# called from layouts/partials/ads-subject-body.html.
+#
+# Sources. AQA 7182 papers, marks per section, assessment objective weightings, the research
+# methods and maths minimums, the 16-mark splits and the 2027 changes: the planner's research
+# note (~/degree-gap-planner/docs/research/social.md, Part C "A-level Psychology", sources S60
+# to S64: the AQA 7182 scheme of assessment and specification at a glance, the 7182/2 June 2024
+# and 7182/1 specimen mark schemes, and AQA's summary of changes, October 2024). Edexcel 9PS0
+# weightings, Paper 1's 90 marks and the two 20-mark questions: S65 (Pearson specification,
+# Issue 4, March 2026). OCR's maths all in the research methods paper, and its core studies:
+# S66. Where marks go: the same section's list (S67, S27 and S68, AQA 7182 examiners' reports,
+# June 2023; S41, OCR H567/01 examiners' report, 2024) and Part H items 1, 10 and 11. The
+# 16-mark shape (a third description, two thirds evaluation) and the 20-minute timing: Parts D
+# and F. Boards, spec codes, paper names, topics and options: the planner's verified catalogue
+# (src/data/catalogue/alevel/social.ts and AUDIT.md) and its AQA 7182 sub-points
+# (src/data/catalogue/splits.ts, from AQA 7182 version 1.4, September 2025), which also give
+# the first teaching date. Left out as unverified: Edexcel's paper timings (the note gives
+# Paper 1 as 2 hours 15 minutes, which couldn't be cross-checked) and Paper 2 and 3 marks,
+# and OCR H567's paper lengths and marks.
+# Degree entry: content/blog/how-to-choose-a-level-subjects.md (a science, sometimes Maths),
+# content/blog/a-levels-for-medicine.md (Leicester) and content/personal-statement-tutor/
+# psychology.md (BPS accreditation and the conversion course), plus general knowledge, hedged.
+# The 2026 results: content/blog/hardest-a-levels.md (JCQ, summer 2026).
+#
+# The page shows every board, the first 6 marks, the first 6 topics and up to 6 FAQs, leaving
+# out any FAQ whose "avoid" phrase is already in the page's own FAQ questions
+# (layouts/partials/subject-guide-picks.html). Every item has to stand on its own and be true
+# for every board unless it names one.
+
+boards_heading: "A-Level Psychology exam boards, and how their papers differ"
+boards_lead: "Every board covers the core areas of psychology, research methods and the big debates. What changes is how the papers are split and how the extended answers are set, such as AQA's 16-mark essays and Edexcel's 20-mark questions."
+boards:
+  - name: "AQA"
+    spec: "7182"
+    papers: "Three 2-hour papers of 96 marks each. Paper 1 has four 24-mark sections: social influence, memory, attachment, and clinical psychology and mental health. Paper 2 is approaches, biopsychology and a 48-mark research methods section. Paper 3 is issues and debates plus three options, one from each of three groups."
+    watch: "the new specification. It was first taught in September 2025, for exams from 2027, and topics such as Zimbardo's prison study and biological rhythms have gone. So older revision guides, and some past paper questions, cover material your child no longer needs."
+  - name: "Edexcel"
+    spec: "9PS0"
+    papers: "Paper 1, foundations in psychology, is 90 marks across social, cognitive and biological psychology and learning theories, with a 20-mark issues and debates section. Paper 2 is clinical psychology, including a 20-mark question, plus one option from criminological, child and health psychology. Paper 3 covers research methods, classic studies, and issues and debates."
+    watch: "issues and debates. It has its own 20-mark section on Paper 1 and comes back in Paper 3, so your child needs examples ready from across the course, not just the topic they revised last."
+  - name: "OCR"
+    spec: "H567"
+    papers: "Three papers: research methods, psychological themes through core studies, and applied psychology. The core studies paper covers named studies in five areas, from social to biological psychology. Applied psychology is issues in mental health plus two options from child, criminal, environmental, and sport and exercise psychology."
+    watch: "the research methods paper. OCR puts all of its maths marks there, so data and statistics need regular practice, not a cram in the last month."
+boards_note: "Whichever the board, at least 10% of the marks test maths. On AQA, at least a quarter test research methods, and the largest share, 36 to 38%, is for analysis and evaluation (AO3). Edexcel gives AO3 35 to 40%. So recall alone won't carry your child very far."
+boards_also: "Eduqas and, in Wales, WJEC set A-Level Psychology too. Tell us on the call if that's your child's board, and we'll look for tutors who've taught it."
+
+marks_heading: "Where A-Level Psychology marks slip away"
+marks_lead: "These come from AQA's 2023 examiners' reports, plus one point from OCR's in 2024. The habits behind them cost marks on any board."
+marks:
+  - id: generic
+    title: "Evaluation that would fit any study"
+    body: "Stock criticisms, such as artificiality and ethical problems, turned up in essays with no link to the question, AQA's examiners reported in 2023. They want every evaluation point tied back to the essay title. Learning the points by heart doesn't fix it. Your child needs to understand why each one is a strength or a limitation."
+  - id: stem
+    title: "Describing when the question asks for application"
+    body: "AQA's 2023 reports describe long descriptions of studies written for questions that wanted application. OCR's examiners make the same point from the other side: rewriting the scenario in different words won't earn context marks. It helps to make each sentence pair a piece of psychology with a detail from the scenario."
+  - id: theory
+    title: "Essays that judge the studies, not the theory"
+    body: "AQA's examiners have flagged Paper 3 essays whose evaluation was about the studies, not the theory in the question. In 2023, the best answers to one 16-mark question gave four or five explanations, each described briefly and evaluated. Weaker ones spent their time retelling a single study, such as the Sally-Anne study."
+  - id: results
+    title: "Criticisms that don't touch the results"
+    body: "AQA's examiners only credit a criticism of a study when it explains the impact on the results. \"The sample was small\" earns little on its own. Saying what that does to the findings, and to the conclusions drawn from them, is what turns it into evaluation."
+  - id: terms
+    title: "Research methods terms that sound alike"
+    body: "Random sampling is about who takes part. Randomisation is using chance to decide things such as the order of conditions. In 2023, AQA's examiners saw the two confused, along with counterbalancing, and questions on improving reliability answered as if they asked how to assess it. With practice, these are safe marks."
+  - id: data
+    title: "Quoting numbers without saying what they show"
+    body: "On AQA's Paper 2 in 2023, students quoted figures instead of using them to explain what the mean or median suggested, and some misread what a 0.01 significance level means. With data, the marks come from interpreting it: what the numbers show, and what that means for the hypothesis."
+  - id: topic
+    title: "Answering a neighbouring topic"
+    body: "In 2023, some students answered an AQA question on minority influence as if it were about conformity. Both sit in social influence, so the slip is easy to make, and an answer about the wrong one earns little however good it is. Underlining the key term before planning takes seconds."
+
+topics_heading: "The A-Level Psychology topics that need the most work"
+topics_lead: "Some parts of the course take far more practice than others. Here's what makes each of these tricky."
+topics:
+  - id: methods
+    title: "Research methods."
+    body: "Experiments, observations, sampling, controls and ethics, plus reliability and validity. A big share of the marks rides on using each term precisely."
+  - id: stats
+    title: "Statistics and significance."
+    body: "Averages, spread, graphs and correlation, then probability and significance. On AQA, your child also has to carry out a sign test."
+  - id: debates
+    title: "Issues and debates."
+    body: "Nature and nurture, reductionism and the other debates, argued with examples from across the course rather than from one topic."
+  - id: clinical
+    title: "Clinical psychology and mental health."
+    body: "On AQA, phobias, depression and OCD, each with explanations and treatments, such as CBT and drug therapy, to describe and weigh up."
+  - id: bio
+    title: "Biopsychology."
+    body: "On AQA, neurons, synapses, hormones and ways of studying the brain, such as fMRI and EEG. Lots of precise biology, even without A-Level Biology."
+  - id: attachment
+    title: "Attachment."
+    body: "On AQA, Bowlby's theory, Ainsworth's Strange Situation and the English and Romanian Adoptees study, used as evidence for and against Bowlby."
+  - id: social
+    title: "Social influence."
+    body: "On AQA, conformity, obedience and minority influence, from Asch's and Milgram's studies to why some people resist the pressure."
+
+path_heading: "Where A-Level Psychology can lead"
+path:
+  - "Plenty of students take A-Level Psychology with a psychology degree in mind, and it's relevant to courses such as criminology, education and nursing. Most psychology degrees don't ask for it, though. Some ask for a science instead, sometimes including Maths, and requirements vary, so check course pages while A-Level choices can still change."
+  - "If your child is thinking about becoming a clinical, educational or forensic psychologist, look for degrees accredited by the British Psychological Society. Without one, they'd need a conversion course before training. It's a long road, and the A-Level is a good early test of whether the scientific side of the subject suits them."
+
+faqs:
+  - id: maths
+    q: "How much maths is in A-Level Psychology?"
+    avoid: ["maths"]
+    a: "Less than some families fear, but more than the name suggests. On every board, at least 10% of the marks test maths: averages and spread, percentages, graphs and tables, correlation, and whether results are significant. There's no need for A-Level Maths alongside it. What matters is accuracy under time pressure, and that comes from a little practice every week rather than a cram before the exams."
+  - id: essay16
+    q: "How should my child plan a 16-mark essay in A-Level Psychology?"
+    avoid: ["16-mark", "16 mark"]
+    a: "On AQA, a 16-mark essay gives 6 marks to knowledge and 10 to evaluation. When it comes with a scenario, the split is 6 for knowledge, 4 for applying it and 6 for evaluation. At 96 marks in two hours, it's worth about 20 minutes. Without a scenario, roughly a third description and two thirds evaluation works well, with three or four developed points, each linked back to the question."
+  - id: apply
+    q: "What are application questions in A-Level Psychology?"
+    avoid: ["application", "scenario"]
+    a: "They describe a short scenario, such as a person's behaviour or a piece of research, and ask your child to explain it with psychology. On AQA, applying knowledge is worth 30 to 33% of the marks, so these turn up everywhere, from short questions to some 16-mark essays. Knowing the theory isn't enough on its own. Your child has to show how it explains the details in front of them, which takes regular practice on unseen scenarios."
+  - id: astar
+    q: "How hard is it to get an A* in A-Level Psychology?"
+    avoid: ["a*", "hard"]
+    a: "Top grades are hard-won. Of almost 80,000 UK entries in summer 2026, about one in five got an A or A*, according to JCQ. Psychology is taken by a very wide mix of students, which spreads the grades out. The difference at the top is rarely how much your child knows. It's evaluation that weighs things up, application that uses the scenario and precise research methods, with the clock running. We'd never promise a grade, but those skills can be practised."
+  - id: science
+    q: "Is A-Level Psychology a science?"
+    avoid: ["science"]
+    a: "It's taught as one. Your child designs and judges experiments, handles data and statistics, and studies the brain and nervous system. Universities don't all treat it as one, though. Some count it as a science in their entry requirements and others don't. Some medical schools, Leicester among them, accept it as a second science alongside Chemistry or Biology. So if a course your child likes asks for a science, check whether Psychology counts."
+  - id: studies
+    q: "How much does my child need to know about each study?"
+    avoid: ["each study", "which studies"]
+    a: "Enough to use it as evidence. A short summary of the aim, method, results and conclusion, with one accurate figure, is the core to learn. In essays, the skill is picking the part of a study that supports or challenges the point being made, then explaining what it shows. OCR is different. Its core studies are named in the specification and asked about in detail, so it helps to learn each one as a story, from background to conclusion."
+  - id: start
+    q: "When should my child start A-Level Psychology tutoring?"
+    avoid: ["start"]
+    a: "Year 12 is the easiest time. Research methods and the first topics underpin everything after them, and the exams at the end of Year 13 cover both years. Many parents first call us after a research methods test goes badly. In Year 13, there's still plenty a tutor can do with essays and timing, though there's less slack for fixing the basics."
+  - id: gcse
+    q: "Can my child take A-Level Psychology without GCSE Psychology?"
+    avoid: ["gcse psychology"]
+    a: "Yes. Plenty of students start A-Level Psychology without having taken it at GCSE, and the course doesn't assume they have. What matters more is being comfortable with GCSE-level maths, for the statistics, and with writing extended answers. Sixth forms set their own entry rules, so check the grades your child's school or college asks for, and whether it wants a particular grade in Maths or a science."

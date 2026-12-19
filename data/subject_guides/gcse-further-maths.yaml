@@ -1,0 +1,147 @@
+# Subject guide: GCSE Further Maths. Shown on the national subject page
+# (content/subjects/gcse-further-maths-tutor/_index.md) by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the path and up to 6 FAQs (subject-guide-picks.html leaves out a guide FAQ when
+# one of its "avoid" phrases is in the page's own FAQ questions).
+#
+# What the name means: there's no GCSE in Further Maths in England. The page covers AQA's
+# Level 2 Certificate in Further Mathematics (8365) and OCR's Additional Mathematics, a Free
+# Standing Mathematics Qualification (6993), and the guide describes them by those names.
+#
+# Sources. Papers, marks, timings and calculator rules, AQA's reasoning share (AO2, "including
+# rigorous justification and formal proof", 36% to 44%) and its target students ("expected to
+# achieve grades 7, 8 and 9"), OCR's content areas and pace (1.2 minutes a mark): the
+# planner's research note (~/degree-gap-planner/docs/research/maths.md, "Other
+# qualifications": AQA-8365-SP-2018 and OCR's 6993 specification at a glance). Topic lists
+# for both (AQA: matrices, differentiation only, factor theorem, binomial expansion, circles
+# and tangents, trig identities, geometric proof; OCR: integration, kinematics, numerical
+# methods, exponentials and logarithms, no matrices): the planner's verified catalogue
+# (src/data/catalogue/gcse/social.ts and AUDIT.md, checked 29 Nov 2026). The International
+# GCSE in Further Pure Mathematics (4PM1) and Cambridge IGCSE Additional Mathematics (0606):
+# src/data/catalogue/igcse/. Where marks go: the same note (AQA 8365/1 and 8365/2 reports,
+# June 2023: non-linear simultaneous equations, equations with indices, quadratic
+# inequalities graphically, calculus for a maximum, increasing functions, the product rule
+# for counting, "3² = 6", x = −5 substituted when f(x) = −5 was given; OCR 6993 examiners'
+# reports 2024 and 2025: "detailed reasoning", "determine", not reading the question).
+# GCSE Maths grades sixth forms ask for (an 8 or 9 for Further Maths), and degrees that ask
+# for or prefer A-Level Further Maths: content/blog/hardest-a-levels.md and
+# content/blog/how-many-a-levels-should-my-child-take.md.
+#
+# General knowledge, not in those files: Level 2 matching GCSE grades 4 to 9; matrices not
+# being in A-Level Maths; GCSE Higher circles being centred at the origin; the maths in the
+# worked examples; which A-Level topics come back.
+#
+# Left out because they couldn't be verified: the grade scales of both qualifications (the
+# note marks them unverified, so nothing here repeats the page's "graded 9 to 4"), OCR's
+# qualification level, formula sheets, and whether OCR includes the factor theorem.
+#
+# The page's own FAQs already ask what GCSE Further Maths is, how the AQA certificate is
+# examined and graded, why a child good at Maths finds it hard, help with GCSE Maths at the
+# same time, and whether it's worth it for A-Level Maths, so the guide's FAQs ask other
+# questions. Every item has to stand on its own and be true for both courses unless it
+# names one.
+
+boards_heading: "Which GCSE Further Maths course your child is taking, and how it's examined"
+boards_lead: "In England, GCSE Further Maths usually means one of two qualifications. They share a lot of content, but the exams look very different."
+# Two qualifications rather than two boards for one course, so the closing line says so.
+boards_tail: "Schools choose which one to offer, so we check which your child is taking before we suggest a tutor."
+boards:
+  - name: "AQA"
+    spec: "8365"
+    papers: "The Level 2 Certificate in Further Mathematics. Two papers of 1 hour 45 minutes and 80 marks each, the first without a calculator and the second with one. Between 36% and 44% of the marks are for reasoning, including formal proof."
+    watch: "matrices, which aren't in GCSE Maths or in OCR's Additional Maths. Your child meets them here, and then not again until A-Level Further Maths."
+  - name: "OCR"
+    spec: "6993"
+    papers: "Additional Mathematics, a Free Standing Mathematics Qualification (FSMQ). One 2-hour paper of 100 marks, with a calculator allowed throughout, covering algebra, counting methods, coordinate geometry, trigonometry, calculus, numerical methods, and exponentials and logarithms."
+    watch: "the pace. 100 marks in 2 hours is about 1.2 minutes a mark, so there's little time to rework a long question that's gone wrong."
+boards_note: "The two overlap on algebra, coordinate geometry, trigonometry and differentiation. Only AQA's includes matrices, and only OCR's goes on to integration and logarithms."
+boards_also: "If your child is taking Edexcel's International GCSE in Further Pure Maths or Cambridge IGCSE Additional Maths instead, mention it on the call and we'll look for a tutor who knows that course."
+
+marks_heading: "Where GCSE Further Maths marks are lost"
+marks_lead: "AQA and OCR publish examiners' reports on their papers. These points come from recent ones, and most are about method and care rather than knowing the topic."
+marks:
+  - id: calculus
+    title: "Calculus that stops at the derivative"
+    body: "In AQA's 2023 calculator paper, examiners found students weak at using calculus to find a maximum and at showing a function is increasing. Differentiating is the easy part. The marks come from setting the derivative to zero, or showing it's positive, and then saying what that tells you."
+  - id: simultaneous
+    title: "Simultaneous equations with a curve"
+    body: "AQA's 2023 non-calculator paper found non-linear simultaneous equations, where a line meets a curve or a circle, among the weakest topics, along with equations involving indices. Both need confident algebra by hand: substituting one equation into the other, then solving the quadratic, with every line written."
+  - id: fx
+    title: "Mixing up x and f(x)"
+    body: "AQA's 2023 examiners saw students substitute x = −5 when the question had told them f(x) = −5, which means solving an equation, not substituting. They also saw slips like 3² = 6. Reading exactly what the question gives, and checking small arithmetic, saves marks that are well within reach."
+  - id: inequalities
+    title: "Quadratic inequalities"
+    body: "Solving x² − 5x + 6 < 0 means finding where the curve is below the x-axis, so the answer lies between the roots: 2 < x < 3. AQA's 2023 calculator paper found students weak at this graphical side. A quick sketch shows whether the answer is one interval or two."
+  - id: reasoning
+    title: "Steps missing from reasoning questions"
+    body: "On OCR's Additional Maths, some questions say your child must show detailed reasoning. The calculator is still allowed, but OCR's examiners say every step has to be seen, and that \"determine\" means the answer needs justifying. On those questions, a correct number on its own isn't enough."
+  - id: counting
+    title: "The product rule for counting"
+    body: "If a code is a letter followed by two digits, there are 26 × 10 × 10 ways to make it. AQA's 2023 calculator paper found this product rule for counting among the weaker topics. Questions often add a condition, like no repeated digits, so your child needs to think through each position in turn."
+  - id: reading
+    title: "Misreading the familiar questions"
+    body: "OCR's examiners noted in 2024 that marks on the GCSE-level questions in Additional Maths were lost through not reading the question properly. Strong students can rush the parts that look familiar. Underlining what's asked, and checking the final answer against it, protects marks your child should be banking."
+
+topics_heading: "The GCSE Further Maths topics that take the most getting used to"
+topics_lead: "Most of the course stretches GCSE Higher topics. These are the parts that are new or go well beyond GCSE, and what makes each one hard at first."
+topics:
+  - id: matrices
+    title: "Matrices."
+    body: "On AQA, multiplying matrices and using them for rotations, reflections and enlargements, then combining two transformations into one."
+  - id: differentiation
+    title: "Differentiation."
+    body: "Finding gradients, tangents, normals and turning points of curves. On OCR, integration and kinematics follow."
+  - id: trig
+    title: "Trigonometric identities and equations."
+    body: "Using sin²θ + cos²θ = 1 and tan θ = sin θ / cos θ, and finding every solution between 0° and 360°."
+  - id: factor
+    title: "The factor theorem."
+    body: "On AQA, using it to find a factor of a cubic, then factorising fully and sketching the curve."
+  - id: binomial
+    title: "The binomial expansion."
+    body: "Expanding powers of brackets like (1 + 2x)⁵ without multiplying out, and picking out a single term."
+  - id: circles
+    title: "Circles and tangents."
+    body: "Equations of circles with any centre, not just the origin, and finding where a line or tangent meets them."
+  - id: proof
+    title: "Algebraic and geometric proof."
+    body: "Proofs where each line is justified by the one before it, with a reason given wherever one's needed."
+
+path_heading: "Where GCSE Further Maths leads in the sixth form"
+path:
+  - "Much of it comes back after GCSEs. Differentiation, the factor theorem, the binomial expansion and circle equations all appear early in A-Level Maths. Matrices aren't in A-Level Maths at all and return only in A-Level Further Maths, so they're a first taste of that course."
+  - "If your child enjoys it, A-Level Further Maths is worth considering. Some of the most selective maths, physics, engineering and computer science degrees ask for it or prefer it, so it's a choice best made with university courses in mind. Entry rules for sixth forms and universities vary, so check them early."
+
+faqs:
+  - id: whofor
+    q: "Is GCSE Further Maths only for students aiming at a grade 9?"
+    avoid: ["only for", "aiming", "grade 9"]
+    a: "Not only, but it's aimed at the top end. AQA designed its certificate for students expected to get a 7, 8 or 9 in GCSE Maths. A student heading for a 7 can still do well, as long as their Higher algebra is secure, because almost everything in Further Maths is built on it. If your child is finding GCSE Higher a struggle, it's worth asking the school whether the extra course is the right call this year."
+  - id: beyond
+    q: "What does GCSE Further Maths cover that GCSE Maths doesn't?"
+    avoid: ["cover that", "on the syllabus", "what topics"]
+    a: "On AQA's certificate, the new topics include matrices, differentiation, the factor theorem, the binomial expansion, circles with any centre, and trigonometric identities and equations for angles between 0° and 360°. OCR's Additional Maths covers similar ground, without matrices but with integration, kinematics and logarithms. Both also take familiar GCSE topics further, like quadratic inequalities, simultaneous equations with a curve, and algebraic proof."
+  - id: proof
+    q: "Why do so many GCSE Further Maths questions ask for proof?"
+    avoid: ["proof", "prove", "show that"]
+    a: "Because reasoning carries a big share of the marks. On AQA's certificate, between 36% and 44% of the marks are for reasoning, interpreting and communicating, which includes formal proof. That means \"show that\" questions, algebraic proofs and geometric proofs using circle theorems, where each step has to follow from the last and the final line has to match what was asked. Full solutions, not just answers, are the habit to build."
+  - id: alevelfm
+    q: "Does my child need GCSE Further Maths to take Further Maths at A-Level?"
+    avoid: ["further maths at a-level", "a-level further maths", "need gcse further"]
+    a: "Usually not, since plenty of schools don't offer it. Sixth forms more often look at the GCSE Maths grade, and many ask for an 8 or 9 before a student takes Further Maths, so that's the grade to protect. GCSE Further Maths still helps, as several of its topics turn up again early in Year 12, but it's rarely a condition of entry."
+  - id: level
+    q: "Is GCSE Further Maths as hard as A-Level?"
+    avoid: ["as hard as", "a-level standard"]
+    a: "No, not AQA's. It's a Level 2 qualification, the same level as GCSE grades 4 to 9. It borrows the first steps of a few A-Level topics, like differentiating powers of x and the factor theorem, and asks for them alongside the hardest GCSE algebra. OCR's Additional Maths goes further, into integration and logarithms, so parts of it sit closer to what's taught in Year 12."
+  - id: pastpapers
+    q: "How should my child use GCSE Further Maths past papers?"
+    avoid: ["past paper"]
+    a: "Topic by topic while the course is being taught, then as full timed papers once it's covered. AQA's papers give 1 hour 45 minutes for 80 marks, and OCR's gives 2 hours for 100, so pace matters. Your child should mark each one with the official mark scheme, try every lost mark again on a fresh page, and read the examiners' report, which explains where other students went wrong."
+  - id: calculator
+    q: "What are the calculator rules in GCSE Further Maths?"
+    avoid: ["calculator"]
+    a: "A standard scientific calculator is enough for both courses. On AQA, it's only allowed in Paper 2, so half the marks depend on working by hand with surds, indices and algebraic fractions. OCR allows one all the way through, but some questions demand detailed reasoning, and on those every step still has to be written down. Using the same calculator all year saves fumbling in the exam."
+  - id: physics
+    q: "Does GCSE Further Maths help with GCSE Physics?"
+    avoid: ["physics"]
+    a: "In places. OCR's Additional Maths includes kinematics, where calculus links displacement, velocity and acceleration, which explains why the gradient and area of a motion graph mean what GCSE Physics says they do. On both courses, the extra algebra makes rearranging physics equations quicker and safer. It doesn't teach any physics itself, though, so it's a help alongside physics revision, not a replacement for it."

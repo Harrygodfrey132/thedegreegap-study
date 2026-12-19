@@ -1,0 +1,140 @@
+# Subject guide: GCSE Spanish. Shown on the national GCSE Spanish page,
+# /study/subjects/gcse-spanish-tutor/ (content/subjects/gcse-spanish-tutor/_index.md), by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the pathway, and up to 6 FAQs after the page's own (subject-guide-picks.html).
+# The most useful items come first.
+#
+# Sources. The 2024 specifications, first examined in 2026 (papers, timings, marks, the
+# speaking and writing tasks, the dictation and read-aloud rules, the vocabulary rules, no
+# dictionaries, how the writing and the translation into the language are marked): the
+# planner's research note (~/degree-gap-planner/docs/research/languages.md, section 1.1). The
+# note works through French and says German and Spanish share the structure and marks on each
+# board; the planner's verified catalogue agrees (AUDIT.md: AQA 8692 "same structure as 8652",
+# Edexcel 1SP1 "as 1FR1", checked 29 Nov 2026). Spec codes and topics:
+# src/data/catalogue/gcse/languages.ts and exam-styles.ts. Edexcel's July 2025 change to the
+# writing bands (three time frames for the top band) covers French, German and Spanish: the
+# note, sections 1.1 and 8. The dictation and read-aloud being new in 2026, so older papers
+# don't have them: the note, section 2 item 16, content/blog/how-to-revise-for-gcses.md ("The
+# new language GCSEs were first sat in 2026") and the GCSE German page's "What changed" answer. Eduqas's last GCSE Spanish exams in summer 2025: the
+# note, section 1.2 (Eduqas newsletter, January 2025). Grade 5 priorities (accuracy on
+# familiar ground over range): the note, section 4, and src/data/catalogue/grade-guidance.ts.
+# Vocabulary routine (five new words and ten old a day, tested both ways, retested at a day,
+# three days and a week): the note, section 3.2 (Nation 2017, Cepeda et al. 2008), given as
+# our advice. Spanish spelt the way it sounds: content/gcse-options/spanish.md. A language
+# A-Level almost always needing the GCSE, sixth forms often asking for a 6 (UCAS), the EBacc
+# and the Progress 8 slots the old EBacc subjects still fill: content/blog/ebacc-explained.md
+# and content/gcse-options/_index.md (checked 6 Dec 2026). General knowledge: grades 1 to 5
+# at Foundation and 4 to 9 at Higher with an allowed 3, some sixth forms asking for a 7, and
+# the Spanish itself (dropped subject pronouns, accents and stress, b and v, silent h,
+# questions, gustar, ser and estar, the preterite and imperfect).
+#
+# The note's examiners' reports are all on French, so this guide doesn't quote them. Where
+# marks go comes from the mark schemes, which are shared, and from Spanish's own rules.
+#
+# Left out because they couldn't be verified: anything from Spanish examiners' reports (none
+# were opened), the claim on the page itself that AQA students "often drop easy marks" in the
+# dictation (AQA's 2026 reports weren't retrieved), 2026 grade boundaries (third-party blogs
+# only), which frequency list the Spanish lists were built from, whether the subjunctive is
+# on the Higher grammar list, and paper details for Eduqas, which no longer sets GCSE Spanish.
+#
+# The page's own FAQs ask about the listening speed, the writing losing marks, how the GCSE
+# is examined, freezing in the speaking exam, exam boards, cost, changing tutor, online
+# lessons and where we cover. The guide's FAQs ask other things, and none of their "avoid"
+# phrases is in those questions, so the first six show.
+
+boards_heading: "How AQA and Edexcel set out GCSE Spanish"
+boards_lead: "AQA and Edexcel both set GCSE Spanish, and both changed it for exams from 2026. Each board has its own vocabulary list and its own way of testing speaking and writing, so practice built for one can miss what the other asks."
+boards:
+  - name: "AQA"
+    spec: "8692"
+    papers: "The speaking test is worth 50 marks: 10 for the role-play, 15 for reading a short text aloud and answering four questions on it, and 25 for the photo card and the conversation after it. Foundation writing has five tasks, from sentences about a photo to a 90-word piece."
+    watch: "the conversation after the photo card. It's unprepared, can cover any topic in the photo card's theme, and runs four and a half to five and a half minutes at Higher."
+  - name: "Edexcel"
+    spec: "1SP1"
+    papers: "Reading ends with a translation into English, five sentences at Foundation or a passage at Higher. Writing includes a translation into Spanish, and Foundation also has four sentences about a photo and two tasks of about 40 to 50 and 80 to 90 words. Each of the four papers is 25%."
+    watch: "the picture task, worth 28 of the 50 speaking marks. Your child chooses between two themes for it in advance, so there's time to learn the vocabulary that theme needs."
+boards_note: "Papers from before 2026 are for the old course, with no dictation or read-aloud, so they can't stand in for a full mock. Dictionaries stay out of every paper, and in speaking and writing an unlisted word counts just as much as a listed one."
+boards_also: "Eduqas's GCSE Spanish ended with the summer 2025 exams. Is your child doing an International GCSE in Spanish? Mention it when we talk, and we'll only put forward tutors who've taught it."
+
+marks_heading: "Where marks go in GCSE Spanish"
+marks_lead: "Spanish is spelt much the way it sounds, which helps early on. The marks that slip later are in the details the mark schemes check closely."
+marks:
+  - id: endings
+    title: "Missing who and when in a verb ending"
+    body: "Spanish often drops the word for I, you or she, so the verb ending carries the person and the tense. \"Hablo\" is I speak, \"habló\" is he or she spoke. In listening and reading, an answer can turn on that ending, so your child should check it, not just recognise the verb."
+  - id: dictation
+    title: "Accents, b and v, and the silent h"
+    body: "Spanish is mostly spelt as it sounds, but not always: b and v sound the same, h is silent, and an accent can change the meaning, as in \"esta\" and \"está\". On AQA, half the dictation marks are for \"transcription and grammatical accuracy\", so those details count. Five minutes of dictation from a short clip, a few times a week, builds the habit."
+  - id: timeframes
+    title: "Missing the time frame a bullet asks for"
+    body: "Writing bullets often point to a time: last summer, every weekend, next year. On both boards, the best accuracy marks go to writing that uses all three time frames. In Spanish that's the preterite, \"fui\", the present, \"voy\", and the near future, \"voy a ir\", so your child should check which one each bullet wants."
+  - id: intospanish
+    title: "Translating into Spanish word for word"
+    body: "English and Spanish don't line up neatly. \"I like dogs\" is \"me gustan los perros\", and \"she's tired\" needs estar, \"está cansada\", not ser. AQA marks this translation for meaning and then, separately, for vocabulary and grammar, so a version that's understood but built like English still drops marks."
+  - id: roleplay
+    title: "Forgetting to ask the question"
+    body: "Every AQA role-play includes a prompt that needs a question, and that prompt is a fifth of the role-play's marks. In Spanish it's simple: a statement with question marks and a rising voice, \"¿Tienes hermanos?\", or a question word such as dónde or cuánto, which carries an accent whenever it asks something."
+  - id: photocard
+    title: "Inventing details on the photo card"
+    body: "On AQA's photo card, your child talks about two photos for about a minute, or a minute and a half at Higher, saying at least one thing about each. Describing what's really there, with \"hay\" and \"se ve\", beats guessing at colours or names. We'd use the preparation time for notes, not full sentences to read out."
+
+topics_heading: "GCSE Spanish topics worth a tutor's time"
+topics_lead: "Where a little one-to-one time tends to go furthest in Spanish."
+topics:
+  - id: pasttenses
+    title: "The two past tenses."
+    body: "The preterite for one finished event, \"fui a Madrid\", and the imperfect for habits and descriptions, \"jugaba al fútbol\"."
+  - id: serestar
+    title: "Ser and estar."
+    body: "Two verbs for \"to be\": ser for what something is, estar for where it is and how it is right now."
+  - id: dictation
+    title: "The dictation."
+    body: "Hearing Spanish and writing it down exactly, accents and ñ included. It's worth up to 10 marks on either board."
+  - id: speaking
+    title: "Speaking from notes, not a script."
+    body: "AQA's photo card and conversation, or Edexcel's picture task, answered with opinions and reasons rather than learned paragraphs."
+  - id: vocab
+    title: "The vocabulary list."
+    body: "A few words a day from the board's list, said out loud as well as written, so they're ready for speaking."
+  - id: intospanish
+    title: "Translation into Spanish."
+    body: "Where gustar, adjective agreement and the right past tense all get tested at once, in sentences or a short passage."
+
+path_heading: "The GCSE Spanish grade for sixth form, and what the EBacc means now"
+path:
+  - "Sixth forms usually want the GCSE before A-Level Spanish, often at grade 6, sometimes 7. Only Higher goes above a 5, so that's the tier to aim for if A-Level is a possibility. Requirements vary between sixth forms and get updated, so it's worth checking the current entry criteria wherever your child might apply."
+  - "Spanish counted towards the EBacc, which you may still hear about. But it only ever measured schools and was never a qualification, and it stopped counting even for schools in the 2025 to 2026 school year. A language can still fill one of the Progress 8 slots the old EBacc subjects used, which is partly why some schools still encourage one."
+
+faqs:
+  - id: lists
+    q: "Is the GCSE Spanish vocabulary list the same on every board?"
+    avoid: ["vocabulary", "word list", "how many words"]
+    a: "No. AQA and Edexcel each publish their own, so your child needs the one for their board. Both follow the same national rules: about 1,200 Foundation words and another 500 for Higher. At least 85% come from the 2,000 words used most in Spanish, which keeps it to everyday language, and lots of it is easy to guess from English, like \"importante\" or \"el problema\"."
+  - id: tier
+    q: "Should my child sit Foundation or Higher GCSE Spanish?"
+    avoid: ["foundation", "higher", "tier"]
+    a: "It depends on the grade in reach. Foundation can give grades 1 to 5. Higher gives 4 to 9, or a 3 if your child only just misses a 4, and one tier covers all four papers. Higher adds 500 words, longer listening and reading texts and harder writing, but it's the only way to a 6 or above. The school makes the entry, so ask the Spanish teacher early."
+  - id: easier
+    q: "Is GCSE Spanish easier than French?"
+    avoid: ["easier", "harder"]
+    a: "The exam isn't. AQA and Edexcel set Spanish and French to one pattern, with the same papers, marks and size of word list. Where Spanish helps is the sound: it's spelt much the way it's said, without French's silent endings, which makes the dictation and the read-aloud more predictable. Its hard parts are its own, like two past tenses and two verbs for \"to be\"."
+  - id: accents
+    q: "Do accents count in GCSE Spanish?"
+    avoid: ["accent"]
+    a: "Yes, because they can change the meaning. \"Él\" is he and \"el\" is the, \"sí\" is yes and \"si\" is if, \"tú\" is you and \"tu\" is your. In the dictation, AQA marks accuracy as well as meaning, so a missing accent can cost marks even when every word is right. The rules for where accents go are regular, so they can be learned rather than guessed."
+  - id: five
+    q: "My child is aiming for a 5 in GCSE Spanish. What matters most?"
+    avoid: ["grade 5", "a 5", "pass"]
+    a: "Accuracy with everyday Spanish, more than ambitious range. That means knowing the Foundation words well, the present tense in every person, and simple past and future sentences such as \"visité a mis abuelos\" and \"mañana voy a jugar al tenis\". In writing, a clear opinion and a reason for each bullet go a long way. A 5 can't be promised, but it's built on exactly those basics."
+  - id: length
+    q: "How long is each GCSE Spanish exam?"
+    avoid: ["how long", "exam length"]
+    a: "That changes with the tier and the board. At Foundation, AQA's listening is about 35 minutes, reading 45 and writing 70, and Edexcel's are 45, 45 and 75. At Higher, AQA's run to about 45 minutes, an hour and 75 minutes, and Edexcel's to an hour, an hour and 80 minutes. Speaking lasts 7 to 9 minutes, rising to 10 to 12 for Higher, after a 15-minute preparation."
+  - id: serestar
+    q: "Why does Spanish have two verbs for \"to be\"?"
+    avoid: ["ser and estar", "two verbs"]
+    a: "Because ser and estar do different jobs. Ser is for what something is: nationality, job, character, the time. Estar is for where something is and how it is right now: \"estoy cansado\", \"Madrid está en España\". Both turn up all over the writing and the translation into Spanish, so it's worth drilling with short sentences until the choice is automatic."
+  - id: learnwords
+    q: "What's the best way to learn GCSE Spanish vocabulary?"
+    avoid: ["learn vocabulary", "learn the words", "flashcards"]
+    a: "Short daily tests, not reading the list. We'd take five new words and ten old ones each day, test each one both ways, Spanish to English and then English to Spanish, out loud and on paper, and retest the misses the next day, three days later and a week later. A flashcard app can do the scheduling, and ten minutes is plenty."

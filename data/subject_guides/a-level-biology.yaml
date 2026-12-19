@@ -1,0 +1,130 @@
+# Subject guide: A-Level Biology. Shown on /study/subjects/a-level-biology-tutor/ by
+# layouts/partials/subject-guide.html.
+#
+# Sources. Paper structures, assessment weightings, the maths and practical minimums and
+# the endorsement: the planner's research note (~/degree-gap-planner/docs/research/sciences.md,
+# section 1 "A-level", sources S39, S40, S44, S45, S48: the AQA 7402, OCR H420 and Pearson
+# 9BN0 specifications). Where marks go: the same note, section 2 item 18 and section 4
+# "A-level B versus A*" (S34, AQA 7402/3 examiners' report, June 2023). Boards and paper
+# names: the planner's verified catalogue (src/data/catalogue/alevel/sciences.ts).
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "Which A-Level Biology exam board your child sits, and what it asks"
+boards_lead: "Every A-Level Biology course covers much the same biology. The papers are built differently, though, so the best way to practise depends on the board."
+boards:
+  - name: "AQA"
+    spec: "7402"
+    papers: "Three papers of 2 hours. Papers 1 and 2 are 91 marks each and worth 35%. Paper 3 is 78 marks and worth 30%, with 15 marks on analysing experimental data and a 25-mark essay from a choice of two titles."
+    watch: "the essay. It rewards range across the course, not length, and over-long answers have cost students the last questions."
+  - name: "OCR A"
+    spec: "H420"
+    papers: "Biological processes and Biological diversity are 2 hours 15 minutes and 100 marks each, worth 37%, with 15 multiple-choice marks in each. Unified biology is 1 hour 30 minutes, 70 marks and 26%."
+    watch: "Unified biology, which mixes topics from both years, so revising one module at a time isn't enough."
+  - name: "Edexcel A (Salters-Nuffield)"
+    spec: "9BN0"
+    papers: "Three papers of 2 hours and 100 marks each, worth a third of the grade apiece. Part of Paper 3 is based on a scientific article released eight weeks before the exam."
+    watch: "the pre-release article. The questions go beyond what it says and link it to the rest of the course."
+boards_note: "Whichever the board, at least 10% of the marks test maths and at least 15% test practical skills. The practical endorsement is reported separately as a Pass or Not Classified, so it doesn't change the grade, but the practicals still come up in the papers."
+boards_also: "If your child sits OCR B, Edexcel B or Eduqas, tell us on the call and we'll match a tutor who knows that course."
+
+marks_heading: "Where A-Level Biology marks are lost"
+marks_lead: "The examiners' reports say much the same thing every summer. These are the habits that cost capable students their top grade."
+marks:
+  - id: stem
+    title: "Not using what's in the question"
+    body: "About two thirds of the marks are for applying and analysing, not recalling. So the graph, table or unfamiliar example in front of your child is usually where the marks are, and answers that repeat the question or ignore the figure stay in the bottom band."
+  - id: halves
+    title: "Answering half of a two-part question"
+    body: "\"Suggest and explain\" wants a reason and how it happens. Plenty of answers give one and stop, which caps the marks however good that half is. A tutor builds the habit of checking both command words before writing anything."
+  - id: graphs
+    title: "Graphs with awkward scales"
+    body: "On AQA's Paper 3 in 2023, only about three in ten students got full marks for drawing a graph. Scales that use less than half the grid, or go up in odd steps, throw away marks that should be safe."
+  - id: conclusions
+    title: "Conclusions that don't point to the data"
+    body: "On AQA's Paper 3 in 2023, just 8% of students fully justified a conclusion from the data. The common slip is stating what they already believe, instead of quoting the numbers and saying what they show."
+  - id: stock
+    title: "Stock phrases for evaluation"
+    body: "\"There's no statistical test\" or \"they should do more repeats\" scores nothing unless it fits the actual experiment. Examiners want a criticism of this method and these results, with a reason."
+  - id: essay
+    title: "The AQA essay taking over Paper 3"
+    body: "The 25-mark essay rewards several topics from across the course, each explained accurately. Examiners have flagged essays of five to eight pages that left the last questions blank. A quick plan and about 35 minutes of writing does the job."
+  - id: maths
+    title: "The maths"
+    body: "At least 10% of the marks are maths, from percentage change and rates to standard deviation and statistical tests such as chi-squared. Students who can't say which test fits the data, or what the result means, lose marks they could bank."
+  - id: wording
+    title: "Close-but-wrong wording"
+    body: "A-Level marks often hang on one precise word: an active site that's complementary rather than \"the same shape\", or water potential rather than water concentration. The idea can be right and still not score."
+
+topics_heading: "A-Level Biology topics our tutors help with most"
+topics_lead: "These come up again and again when parents first call us."
+topics:
+  - id: respiration
+    title: "Respiration and photosynthesis."
+    body: "Long chains of reactions, where losing one stage means losing the thread of the whole answer."
+  - id: genetics
+    title: "Inheritance and genetic crosses."
+    body: "Where the biology and the maths meet, often with a statistical test at the end."
+  - id: expression
+    title: "Gene expression and its control."
+    body: "Abstract, and nearly always tested through an example your child hasn't seen before."
+  - id: immunity
+    title: "The immune response."
+    body: "A lot of similar-sounding cells and steps that are easy to muddle under exam pressure."
+  - id: nerves
+    title: "Nerve impulses and synapses."
+    body: "A sequence that has to be told in the right order, with the right terms, to score."
+  - id: homeostasis
+    title: "Homeostasis and the kidney."
+    body: "Feedback loops that need linking together, not listing."
+  - id: ecology
+    title: "Populations, sampling and ecology."
+    body: "Practical methods and calculations in the same topic, and a favourite for data questions."
+  - id: molecules
+    title: "Biological molecules and enzymes."
+    body: "The foundation the rest of the course builds on, where marks go on precise detail."
+  - id: transport
+    title: "Transport across membranes."
+    body: "Water potential questions catch out even strong students, because the wording has to be exact."
+
+path_heading: "A-Level Biology for medicine, dentistry and vet applicants"
+path:
+  - "A lot of the families who call us are aiming for medicine, dentistry or veterinary science. Most of those courses ask for Chemistry, many want Biology as well, and offers usually sit between AAA and A*AA. Each university sets its own requirements, so check the courses your child is looking at."
+  - "For medicine and dentistry there's also the UCAT, sat in the summer before Year 13, and interviews that test how well your child can talk about science, not just write about it. Explaining the biology out loud in lessons is good practice for that, alongside the A-Level itself."
+
+faqs:
+  - id: board
+    q: "Does it matter which A-Level Biology exam board my child sits?"
+    avoid: ["exam board"]
+    a: "Yes, more than most parents expect. The biology is broadly the same, but the papers aren't. AQA ends Paper 3 with a 25-mark essay, OCR A has a unified paper that mixes the whole course, and Edexcel's Salters-Nuffield course bases part of Paper 3 on an article released eight weeks before the exam. We match your child with a tutor who knows their board's papers, not just the topics."
+  - id: practicals
+    q: "Can a tutor help with the A-Level Biology required practicals?"
+    avoid: ["practical"]
+    a: "Yes, though not with the lab work itself, which happens at school. At least 15% of the exam marks test practical skills, so your child needs to know each practical well enough to answer questions on methods, variables, errors and results. Tutors go through the practicals as exam questions, with real data, because that's where most students drop the marks."
+  - id: maths
+    q: "My child is good at Biology but weak at maths. Will that hold them back?"
+    avoid: ["maths"]
+    a: "It can, because at least 10% of A-Level Biology marks are maths, from percentages and rates to standard deviation and tests like chi-squared. The good news is that it's a limited set of skills. A tutor can find which ones your child is losing marks on and practise those inside biology questions, which is how they come up in the exam."
+  - id: essay
+    q: "How can my child get better at the AQA Biology essay?"
+    avoid: ["essay"]
+    a: "The 25-mark essay rewards range and accuracy, not length. Strong answers bring in several topics from across the course, each explained properly and tied back to the title. A tutor helps your child build a bank of examples that fit the usual themes, then practise planning an essay in five minutes and writing it in about 35. Examiners have flagged essays so long they cost the last questions."
+  - id: astar
+    q: "Is it hard to get an A* in A-Level Biology?"
+    avoid: ["a*"]
+    a: "It's hard, but it isn't a mystery. Solid knowledge and routine questions can get a B. The A* comes from applying that knowledge to unfamiliar examples, analysing data and practical results, and writing precise answers against the clock, because that's where most of the marks sit. So A* revision means timed papers and marked answers, not more notes. We'd never promise a grade, but that's where tutoring helps most."
+  - id: jump
+    q: "My child got a 9 in GCSE Biology but is struggling at A-Level. Is that normal?"
+    avoid: ["jump", "gcse to a-level", "struggling at a-level"]
+    a: "Very. GCSE Biology mostly rewards knowing the content. A-Level asks your child to apply it to examples they've never seen and to explain processes in precise detail, and the course moves much faster. Plenty of strong GCSE students find their first A-Level mocks a shock. It's usually about changing how they revise, from reading notes to answering questions, and a tutor can make that switch quicker."
+  - id: prerelease
+    q: "How should my child prepare for the Edexcel Biology A pre-release article?"
+    avoid: ["pre-release"]
+    a: "On Edexcel's Salters-Nuffield course, part of Paper 3 is based on a scientific article released eight weeks before the exam. Your child can read it in advance, but the questions go beyond the article and link it to the rest of the course. A tutor helps your child work out the biology behind it, think through the questions it could lead to, and practise answering them."
+  - id: start
+    q: "When is the best time to start A-Level Biology tutoring?"
+    avoid: ["start"]
+    a: "Earlier than most families think. The Year 12 content underpins the Year 13 papers, so gaps from the first year keep costing marks later. A lot of students start after their Year 12 mocks, when the gaps are easiest to see. Starting in Year 13 still helps, especially with exam technique, but there's less time to fix the content and practise papers too."

@@ -1,0 +1,139 @@
+# Subject guide: A-Level Geography. Shown on the national subject page
+# /study/subjects/a-level-geography-tutor/ (content/subjects/a-level-geography-tutor/_index.md)
+# by layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the pathway, and up to 6 FAQs after the page's own (subject-guide-picks.html skips a
+# guide FAQ when one of its "avoid" phrases is in the page's FAQ questions). Written 19 Dec 2026
+# against that page's hero, steps and FAQs: nothing here asks what the page already asks (the
+# 20-mark essays, NEA help, boards, data questions and synoptic links, cost, online lessons,
+# dyslexia).
+#
+# Sources. Paper structures, marks, timings, question sizes and the NEA's 60 marks and 20%: the
+# planner's research note (~/degree-gap-planner/docs/research/humanities.md, section 2.8: AQA
+# 7037 specification 2.2 and 4.2, Pearson 9GE0 specification Issue 6, OCR H481 specification 3a
+# and 3b). Paper names, every board's options, OCR's two debates from five, and Edexcel's Paper 3
+# as "an unseen geographical issue": the planner's verified catalogue
+# (src/data/catalogue/alevel/more-social.ts and AUDIT.md, checked 29 Nov 2026), which also
+# confirms the water and carbon cycles as compulsory on all three boards. Where marks go: the
+# note's section 2.8 (OCR H481/02 and H481/03 June 2025, AQA 7037/2 June 2022 and June 2023,
+# Pearson 9GE0/01 and 9GE0/03 June 2025, AQA 7037/C June 2023 and June 2025). The revision
+# rhythm (an essay a week from February alternating physical and human, a weekly data-skills
+# set, the NEA in its own slot): the note's own advice, section 2.8.
+#
+# Site pages: the NEA's 3,000 to 4,000 words, content/subjects/a-level-geography-tutor/_index.md;
+# the 2026 results figure, content/blog/hardest-a-levels.md (JCQ, summer 2026, 25% A* or A); the
+# Russell Group's facilitating subjects list, with Geography on it, retired in 2019,
+# content/blog/how-to-choose-a-level-subjects.md; Core Maths and statistics-heavy degrees,
+# content/blog/how-many-a-levels-should-my-child-take.md; predicted grades resting on Year 12
+# work, content/blog/when-should-my-child-start-a-level-tutoring.md.
+#
+# General knowledge, certain: at least four days of fieldwork at A-Level, covering physical and
+# human geography; the NEA uses data collected in the field, marked by teachers and moderated by
+# the board; Edexcel's three synoptic themes (players, attitudes and actions, futures and
+# uncertainties); Spearman's rank as an A-Level Geography statistical test; universities offering
+# geography as a BA, a BSc or both. Left out: Edexcel's and OCR's paper weightings (the note gives
+# marks, not percentages, except the NEA), other named statistical tests, Eduqas, WJEC and CCEA
+# papers, and entry grades for geography degrees.
+
+boards_heading: "A-Level Geography exam boards: papers, options and the NEA"
+boards_lead: "Much of the content overlaps between boards, from the water and carbon cycles to how places change. The papers don't: the number of exams, the size of the longest questions and the options all differ."
+boards:
+  - name: "AQA"
+    spec: "7037"
+    papers: "Two exams of 2 hours 30 minutes and 120 marks, each worth 40%. Paper 1 is physical: the water and carbon cycles, one of coasts, hot deserts or glacial systems, and one of hazards or ecosystems under stress. Paper 2 is human: global systems and governance, changing places, and one of urban environments, population or resource security. Questions are worth 4, 6, 9 or 20 marks, and the NEA 60."
+    watch: "the 20-mark essays, the biggest questions on both papers. AQA's examiners have criticised essays that 'recited learned material irrespective of the question set'."
+  - name: "Edexcel"
+    spec: "9GE0"
+    papers: "Papers 1 and 2, physical and human geography, are 2 hours 15 minutes and 105 marks each, with extended answers worth 12 and 20 marks. Paper 3 is a 2 hour 15 minute synoptic investigation of an unseen issue, worth 70 marks, built on a resource booklet with 8-, 18- and 24-mark questions. The independent investigation counts for 20%."
+    watch: "Paper 3's three synoptic themes: players, attitudes and actions, and futures and uncertainties. Your child has to apply ideas from across the course to an issue they haven't seen before, so each topic can't be revised on its own."
+  - name: "OCR"
+    spec: "H481"
+    papers: "Paper 1, physical systems, and Paper 2, human interactions, are 1 hour 30 minutes and 66 marks each, with 16-mark extended questions. Paper 3, geographical debates, is 2 hours 30 minutes and 108 marks, with 12-mark synoptic questions and 33-mark essays on two of five debates chosen by the school. The independent investigation is worth 60 marks."
+    watch: "the resources in the debates paper. In 2025, OCR's examiners said the best answers 'assess both the reliability and accuracy of the resource' rather than taking it at face value."
+boards_note: "Whichever the board, the NEA makes up 20% of the A-Level and has to use data collected in the field. Every student does at least four days of fieldwork across the two years, covering physical and human geography. Teachers mark the NEA and the board checks a sample."
+boards_also: "Eduqas has an A-Level Geography too, and students in Wales or Northern Ireland may sit WJEC's or CCEA's. Tell us which on the call and we'll find a tutor who knows its papers."
+
+marks_heading: "Where A-Level Geography essays and the NEA lose marks"
+marks_lead: "Each point comes from a recent AQA, Edexcel or OCR examiners' report. Most name one board, but the habits behind them cost marks on all three."
+marks:
+  - id: apply
+    title: "Case studies told, not used"
+    body: "OCR's examiners read essays in 2025 that offered 'revised case study material with little application to the demands of this evaluative question'. A case study earns marks when each fact is aimed at the question. If a paragraph could sit in any essay on the topic, it needs rewriting around the exact words of this one."
+  - id: synoptic
+    title: "Staying inside one topic"
+    body: "AQA's examiners noted that the strongest essays in 2023 were synoptic, bringing in ideas from other parts of the course. A question on coastal management, for example, can use what your child knows about climate change, or about who gets a say in decisions. Those links rarely come on their own, so they need practice."
+  - id: conclude
+    title: "Conclusions that don't follow from the essay"
+    body: "Edexcel's examiners want a conclusion that is 'a logical outcome of your argument', and backed up. It isn't a summary or a new opinion. If the essay weighed three factors, the conclusion should say which mattered most and why, in words that answer the exact question asked."
+  - id: paper3
+    title: "Describing the resources on Edexcel's Paper 3"
+    body: "In 2025, Edexcel's examiners found too little application and analysis in many Paper 3 answers, 'especially for questions 5 and 6, which carry half the total marks'. Each resource needs interpreting, linking to what your child knows and weighing for what it shows, rather than describing."
+  - id: length
+    title: "An NEA that runs long"
+    body: "AQA's examiners saw NEA reports in 2023 that were 'considerably over length'. The guide is 3,000 to 4,000 words, and extra pages rarely add marks. A sharp question, and analysis that keeps coming back to it, does far more than another page describing the data."
+  - id: ai
+    title: "AI in the NEA"
+    body: "AQA's examiners said in 2025 that using generative AI without acknowledging it is treated as plagiarism. Teachers have to confirm the NEA is your child's own work, so keeping drafts, data and notes as it develops shows how it was built, and protects your child if questions are ever asked."
+
+topics_heading: "A-Level Geography topics, and what makes each one hard"
+topics_lead: "Schools choose the options, so your child's list will vary a little, but these come up on most courses."
+topics:
+  - id: cycles
+    title: "The water and carbon cycles."
+    body: "Compulsory on AQA, Edexcel and OCR. Stores, flows and feedback loops are abstract, and essays have to tie them to real places and human activity."
+  - id: hazards
+    title: "Tectonic hazards."
+    body: "Compulsory on Edexcel, an option on AQA and one of OCR's debates. Answers need named events with figures, compared across places at different levels of development."
+  - id: coasts
+    title: "Coasts and glaciers."
+    body: "Every main board offers both as options. Landforms need exact processes and terms, and management essays need a real stretch of coast or valley, with numbers."
+  - id: places
+    title: "Changing places."
+    body: "Studies of real places, often including your child's own area, using statistics alongside people's own accounts of what a place means to them."
+  - id: global
+    title: "Globalisation and global governance."
+    body: "Trade, migration, superpowers and international organisations, with evidence that dates quickly, so examples need to be recent and specific."
+  - id: stats
+    title: "Statistics and data skills."
+    body: "Tests such as Spearman's rank, used to judge whether a pattern in data is real, come up in the exams and matter more in the NEA."
+  - id: nea
+    title: "The independent investigation."
+    body: "A question narrow enough to answer with your child's own data, methods they can justify, and an honest look at the limits of the results."
+
+path_heading: "A-Level Geography for geography, environmental and planning degrees"
+path:
+  - "A-Level Geography leads naturally to geography degrees, which can lean towards the physical side, the human side or both, and many universities offer a BA and a BSc. It's also good preparation for environmental science, planning, earth sciences and international development. Some of those courses ask for Geography and others don't, so check each course page early."
+  - "The course builds skills those degrees use every week: statistics, mapping, fieldwork and long written arguments. Because it sits between the sciences and the humanities, Geography pairs well with Biology or Chemistry for environmental courses, and with Economics or History for planning, politics and development."
+
+faqs:
+  - id: jump
+    q: "How is A-Level Geography different from GCSE?"
+    avoid: ["gcse", "step up"]
+    a: "The topics sound familiar, but the questions go much deeper. Essays are worth 20 marks on AQA, up to 24 on Edexcel and 33 on OCR's debates paper, so knowing a case study isn't enough: your child has to weigh it against the question. The statistics go further, with tests of whether a pattern is real. And there's the NEA, an investigation your child designs and carries out."
+  - id: fieldwork
+    q: "How much fieldwork is there in A-Level Geography?"
+    avoid: ["fieldwork", "field trip"]
+    a: "At least four days over the two years, on every board, covering both physical and human geography. Schools organise it, often as day trips or a residential, and many students collect data for their own NEA on those days too. The NEA has to use data collected in the field, so it's worth your child keeping careful notes on how and why each method was chosen."
+  - id: case
+    q: "How many case studies does my child need for A-Level Geography?"
+    avoid: ["case stud"]
+    a: "There's no set number. Each specification says where a case study or named example is needed, and schools choose many of the places. Depth matters more than count: a few your child knows with real figures, dates and named places, each flexible enough for several questions. One city studied well can support essays on regeneration, inequality and how places are run."
+  - id: astar
+    q: "How hard is it to get an A* in A-Level Geography?"
+    avoid: ["a*", "top grade"]
+    a: "It's demanding. JCQ's figures for summer 2026 show about one UK entry in four getting an A or A*. The top grades tend to go to essays that aim each case study at the exact question, bring in ideas from other topics, judge how reliable a resource is, and end on a conclusion that follows from the argument. We'd never promise a grade, but each of those skills can be taught."
+  - id: maths
+    q: "How much maths is there in A-Level Geography?"
+    avoid: ["maths", "statistic"]
+    a: "More statistics than at GCSE, though your child doesn't need A-Level Maths. They'll work with averages and measures of spread, and use tests such as Spearman's rank to check whether a pattern in data could just be chance. Those skills matter in the exams and even more in the NEA. If your child has dropped Maths, Core Maths keeps it going and suits a degree as statistical as geography."
+  - id: respected
+    q: "Do universities value A-Level Geography?"
+    avoid: ["universit", "facilitating"]
+    a: "Yes. Geography was on the Russell Group's old list of 'facilitating subjects', which it withdrew in 2019 because students were reading it as a list of the only subjects its universities would consider. Its mix of essays, statistics and fieldwork still makes it a solid academic choice. What matters more is whether a course your child is considering asks for particular subjects, so check its entry requirements."
+  - id: revise
+    q: "How should my child revise for A-Level Geography?"
+    avoid: ["revise", "revision"]
+    a: "From February of Year 13, one timed essay a week, alternating physical and human topics, plus a short set of data and skills questions. Case studies work best on one page each, with the figures, tested from a blank sheet. Until it's handed in, the NEA needs its own slot in the week, so it doesn't eat into revision or get rushed at the end."
+  - id: start
+    q: "When should my child start A-Level Geography tutoring?"
+    avoid: ["start", "when should"]
+    a: "Ideally in the autumn of Year 12, when the first essays show whether your child is applying case studies or just reciting them, and while Year 12 work is shaping the predicted grade universities will see. In many schools the NEA fieldwork happens in Year 12 too, so help with choosing a question and planning the data collection is worth having before the fieldwork days."

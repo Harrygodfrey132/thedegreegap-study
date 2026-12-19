@@ -1,0 +1,147 @@
+# Subject guide: GCSE English Language, Language only (no Literature set texts). Shown on
+# content/subjects/gcse-english-language-tutor/_index.md by layouts/partials/subject-guide.html.
+# That page has its own papers and board_points, so the guide's boards and marks are hidden
+# there and only the first 6 topics, the path and up to 6 FAQs show after the page's own
+# (subject-guide-picks.html drops a FAQ whose "avoid" phrases are in the page's FAQ questions;
+# none clash today, so FAQs 7 and 8 are spares). The boards and marks are still complete. The
+# topics and FAQs leave out what the page already covers (single-word analysis, structure,
+# testing the statement, planning the writing, the papers and the Spoken Language grade) and
+# don't ask what its FAQs ask (unseen texts, keen readers, the writing question, Language
+# against GCSE English, the grade 4 for college, cost). Written 19 Dec 2026.
+#
+# Sources. Papers, durations, marks and weightings: the planner's research note
+# (~/degree-gap-planner/docs/research/english.md, section 1: the AQA 8700 scheme of assessment
+# and June 2024 papers, Edexcel's 1EN0 papers, the OCR J351 specification) and the planner's
+# verified catalogue (src/data/catalogue/gcse/english.ts, language-questions.ts and AUDIT.md,
+# checked 29 Nov to 2 Dec 2026: paper names, question marks that add up to each paper's total,
+# the 19th-century texts on each board, Eduqas's two writing tasks). AQA's full paper names:
+# general knowledge. Edexcel and Eduqas at 40% and 60%, OCR's two 2-hour papers, no tiers,
+# the Spoken Language result, the grade 4 rule for either GCSE, UCL and UWE Bristol, and
+# students turning 16 by 31 August: content/blog/gcse-english-language-vs-literature.md.
+# November entries, cut-offs and January results: content/blog/
+# november-2026-gcse-resits-english-and-maths.md. A grade 6 for A-Level: UCAS, as quoted in
+# content/blog/how-to-choose-a-level-subjects.md. AQA as the most common board: the page's own
+# assess_intro. The camera method for descriptions and the picture task:
+# content/blog/aqa-english-language-paper-1-question-5.md. Ofqual's 50% reading, 50% writing
+# and 20% accuracy; AQA's printed timings and Edexcel's Paper 2 timings; AQA's June 2024
+# boundaries and the 40-mark scaling; AQA's level wording: the research note, sections 1 and 5.
+# What a 9 looks like: section 4. Practice timings per question: section 3 and
+# language-questions.ts. Spoken Language preparation: section 3. Where marks go: section 2's
+# Language list (AQA 8700 reports 2023 to 2025 and November 2024, Pearson 1EN0/01 2024, OCR
+# J351 2024 and 2025) and the english-language lines in src/data/catalogue/mark-losers.ts.
+# International GCSE codes: section 1.
+#
+# Left out because it couldn't be verified: Eduqas's paper lengths and examiners' reports
+# (unreachable for the research note), Edexcel's Paper 1 timing split, the detail of AQA's
+# summer 2026 update, and any board's share of entries.
+
+boards_heading: "GCSE English Language exam boards, and how each one sets the papers"
+boards_lead: "The skills are the same on every board in England. The questions, the texts and the timings aren't, so practice papers need to come from your child's own board."
+boards:
+  - name: "AQA"
+    spec: "8700"
+    papers: "Paper 1, Explorations in creative reading and writing, and Paper 2, Writers' viewpoints and perspectives, each last 1 hour 45 minutes, carry 80 marks and count for half the GCSE. Paper 1 sets four questions on a fiction extract, then a description or story. Paper 2 sets four on two non-fiction texts, one written in the 1800s, then writing that argues a view."
+    watch: "Question 1 on Paper 2, which asks for four true statements. AQA's examiners have seen students lose a mark for every statement chosen beyond four."
+  - name: "Edexcel"
+    spec: "1EN0"
+    papers: "The first paper, on a 19th-century fiction extract with imaginative writing, is 1 hour 45 minutes for 64 marks, worth 40%. The second, on two non-fiction texts from the 20th or 21st century with transactional writing, is 2 hours 5 minutes for 96 marks, worth 60%. Each ends with a 40-mark writing task, picked from two."
+    watch: "pacing on the second paper. It suggests about 1 hour 20 minutes for the reading questions and 45 for the writing, so no single question can be allowed to run long."
+  - name: "OCR"
+    spec: "J351"
+    papers: "Two components, each 2 hours long and worth 80 marks, split evenly between reading and writing. Communicating information and ideas sets two non-fiction texts, one from the 19th century, then non-fiction writing. Exploring effects and impact sets literary texts, then imaginative writing."
+    watch: "the 18-mark Question 4 on each component, a judgement on a statement about both texts. OCR's examiners say weaker answers illustrate the statement instead of testing it."
+  - name: "Eduqas"
+    spec: "C700"
+    papers: "Component 1 is a 20th-century fiction extract, with 40 marks of reading questions and a piece of creative prose worth 40, and counts for 40% of the GCSE. Component 2 pairs a 19th-century and a 21st-century non-fiction text, with 40 marks of reading questions and two writing tasks worth 40 between them, and counts for 60%."
+    watch: "the two writing tasks on Component 2. Leaving the second one short is an easy way to lose marks, so both need a quick plan."
+boards_note: "Ofqual sets the balance for every board in England: half the marks for reading and half for writing, with a fifth of the whole GCSE for accuracy in spelling, punctuation, grammar and vocabulary. There are no tiers, so every student sits the same papers. The Spoken Language presentation is reported on its own, as Pass, Merit or Distinction."
+boards_also: "If your child sits an International GCSE, such as Edexcel 4EA1 or Cambridge 0500, or WJEC's English Language GCSE in Wales, mention it on the call and we'll look for a tutor who teaches it."
+
+marks_heading: "Where students drop marks in GCSE English Language"
+marks_lead: "These come from the examiners' reports for AQA, Edexcel and OCR from 2023 to 2025. The same few habits come up year after year."
+marks:
+  - id: quotes
+    title: "Long quotations, and writing about content"
+    body: "AQA's examiners have flagged \"excessively long quotations\", and answers that respond to what a text says rather than how it's written. A comment that it \"makes the reader want to read on\" sits in Level 1. The marks are in a few words quoted, one word picked apart, and an effect that fits this text and no other."
+  - id: structure
+    title: "Sentence length on the structure question"
+    body: "AQA's examiners found that students who focused on sentence and paragraph length \"struggled to make any structural comments\". OCR's examiners advise leaving sentence structure alone unless it can be linked to the sentences around it. AQA's have also seen flashbacks spotted but not explained. The marks come from saying why the text is ordered the way it is."
+  - id: evaluate
+    title: "Describing instead of evaluating"
+    body: "On AQA's 20-mark Paper 1 question, examiners have seen answers drift away from the statement they were asked to judge. Edexcel's examiners say evaluative words are often taught, but only the strongest answers use them to show real evaluation. A clear view on the statement, tested against the whole extract with evidence, is what the top levels reward."
+  - id: paraphrase
+    title: "Paraphrase and one-word answers on AQA's Paper 2"
+    body: "On the summary question, AQA's examiners call paraphrase \"a Level 1 skill\". The marks are for what the differences between the two sources suggest. On the 16-mark comparison, naming a writer's attitude with one adjective, such as excited or caring, without explaining how it's shown keeps an answer in the lower half of its level."
+  - id: plot
+    title: "Too much plot in the creative writing"
+    body: "Working through the five senses one by one is \"often formulaic\", AQA's examiners say, and they've flagged ideas listed \"without any apparent links\". They also find a single event easier to control than a whole plot. One moment, in paragraphs that each take the reader somewhere new, gives the writing a shape."
+  - id: register
+    title: "Words chosen to impress, not to suit the reader"
+    body: "AQA's examiners have flagged writing that overlooks who the audience is, a \"pedestrian or informal register\" that didn't suit the task, and \"pre-learned vocabulary which wasn't always appropriate\". The task tells your child who they're writing for, and a letter to a head teacher shouldn't sound like a speech to Year 7s."
+  - id: accuracy
+    title: "Missing full stops and tenses that drift"
+    body: "On every board in England, accuracy in spelling, punctuation, grammar and vocabulary is a fifth of the GCSE. AQA's examiners report basic sentence demarcation, a full stop between sentences, going missing at the lower end. OCR's flag tenses that wander, often after an ambitious start in the present. A fixed proofreading list, used on every practice piece, protects these marks."
+
+topics_heading: "The GCSE English Language topics families ask us about most"
+topics_lead: "Alongside the language and structure questions, these are the parts of the papers that come up most on our first calls."
+topics:
+  - id: viewpoint
+    title: "Viewpoint writing."
+    body: "AQA's Paper 2 Question 5, a quarter of the GCSE: an article, letter or speech that argues, in a voice that suits its reader."
+  - id: description
+    title: "Descriptive writing."
+    body: "Often from a picture on AQA's Paper 1. Moving the focus like a camera gives a description a shape that a list of senses never has."
+  - id: nineteenth
+    title: "19th-century texts."
+    body: "Every board in England sets at least one. Long sentences and unfamiliar words slow students down, so regular practice with older writing pays off."
+  - id: compare
+    title: "Comparing two writers."
+    body: "All four boards in England pair two texts. On AQA's Paper 2 it's 16 marks for comparing the writers' attitudes and how they show them."
+  - id: summary
+    title: "The summary question."
+    body: "AQA's Paper 2 Question 2, worth 8 marks, where the marks go to inferring what the differences between the sources show, not retelling them."
+  - id: sentences
+    title: "Sentence control."
+    body: "Full stops in the right places and a tense that holds steady. It sounds basic, but it's where many lower-band writing marks go."
+  - id: retrieval
+    title: "The short opening questions."
+    body: "Quick marks on every board in England for reading only the lines asked about, and on AQA's Paper 2, for choosing exactly four statements."
+
+path_heading: "Why GCSE English Language matters after Year 11"
+path:
+  - "In England, a grade 4 in either English GCSE means your child won't have to keep studying English after 16. Universities can be stricter. UCL asks every applicant for English Language at grade 4 or above, while others, such as UWE Bristol, accept either GCSE, so it's worth checking which one your child's likely courses ask for."
+  - "Sixth forms set their own entry rules. UCAS says students usually need at least a 6 in the subjects they want to study at A-Level, and for A-Level English, sixth forms differ on whether that means Language, Literature or both. And if the summer goes wrong, Language is the only English GCSE that can be resat in November."
+
+faqs:
+  - id: boundaries
+    q: "How many marks does my child need for a 4 or a 5 in GCSE English Language?"
+    avoid: ["how many marks", "grade boundar"]
+    a: "Boundaries move a little each year. On AQA in June 2024, a 4 needed 73 of the 160 marks across both papers, which is under half, and a 5 needed 82. A 7 needed 102 and a 9 needed 121. Scoring at the same rate on a 40-mark writing task works out at about 18 for a 4, 26 for a 7 and 30 for a 9. So a 4 doesn't need every question to go well."
+  - id: timing
+    q: "How long should my child spend on each GCSE English Language question?"
+    avoid: ["how long", "timing"]
+    a: "On AQA, each paper prints its own advice: about 15 minutes reading the source and the questions, then 45 minutes on the reading questions and 45 on the writing. That's close to a minute a mark for the reading, so roughly 10 minutes on an 8-mark question and 20 on the 20-mark one. Edexcel's longer second paper suggests about 1 hour 20 minutes for the reading and 45 for the writing."
+  - id: nineteenth
+    q: "How can my child get better at the 19th-century texts in GCSE English Language?"
+    avoid: ["19th", "nineteenth", "older text"]
+    a: "Every board in England sets at least one: fiction on Edexcel's first paper, non-fiction on AQA, OCR and Eduqas. Long sentences, formal words and unfamiliar references slow students down, which eats into the time for the questions. Little and often helps most: a short letter, diary entry or newspaper report from the 1800s each week, read for who's writing, who to, and what they think. Older writing gets easier the more of it your child reads."
+  - id: november
+    q: "Can my child resit GCSE English Language in November?"
+    avoid: ["november", "resit"]
+    a: "Yes. English Language and Maths are the only GCSEs with a November series, and it's open to students who were at least 16 on 31 August that year. The boards' entry deadline is in early October, but schools and colleges set their own cut-off before that, often in mid-September. Results come out in January. November suits a near miss that came down to technique, while a bigger gap usually needs the months until summer."
+  - id: vocabulary
+    q: "Does my child need fancy vocabulary for GCSE English Language?"
+    avoid: ["vocabulary", "fancy words"]
+    a: "No. Precise words do more than impressive ones. AQA's examiners have criticised \"lists of unrelated vocabulary, often in a list of three\", and words learned in advance that didn't suit the writing and made it confusing. OCR's examiners found vocabulary was \"a key discriminator\". In our experience, that means the exact verb or the telling detail, not the rarest word. Reading widely, a little every day, builds it best."
+  - id: nine
+    q: "What does a grade 9 in GCSE English Language look like?"
+    avoid: ["grade 9", "a 9"]
+    a: "In the reading, comments that go past the obvious meaning of an image, and that follow how a writer's view shifts across the whole text. In the writing, AQA's top band asks for work that's \"compelling\" and \"convincing\", with \"varied and inventive use of structural features\", a tone that fits the reader exactly and punctuation chosen for effect. It's control more than flair. We'd never promise a grade, though each of those can be practised."
+  - id: board
+    q: "Which GCSE English Language exam board is my child on?"
+    avoid: ["which exam board", "which board"]
+    a: "The school can tell you, and so can the code on the front of most mock papers: 8700 is AQA, 1EN0 is Edexcel, J351 is OCR and C700 is Eduqas. AQA is the most common. It matters because the boards ask different questions for different marks, so practice papers and timings need to match your child's board. If you're still not sure, we'll work it out with you on the call."
+  - id: spoken
+    q: "How can my child prepare for the GCSE English Language spoken presentation?"
+    avoid: ["spoken", "presentation"]
+    a: "Start with a topic they care about and an argument they can sum up in one sentence, with three points under it. A cue card with bullet points keeps it sounding like speech rather than a script being read out. Two rehearsals out loud, the second one recorded, show where it drags. Then practise answering five likely questions, as the audience asks some at the end. Standard English counts throughout."

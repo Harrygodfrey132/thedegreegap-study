@@ -1,0 +1,145 @@
+# Subject guide: GCSE French. Shown on the national GCSE French page,
+# /study/subjects/gcse-french-tutor/ (content/subjects/gcse-french-tutor/_index.md), by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the pathway, and up to 6 FAQs after the page's own (subject-guide-picks.html).
+# The most useful items come first.
+#
+# Sources. The 2024 specifications, first examined in 2026 (papers, timings, marks, the
+# speaking and writing tasks, the dictation and read-aloud rules, the vocabulary rules, no
+# dictionaries, how translation and writing are marked): the planner's research note
+# (~/degree-gap-planner/docs/research/languages.md, section 1.1, from the DfE subject content
+# 2025, the AQA 8652 specification and sample assessment materials, the Pearson 1FR1
+# specification issue 2, Pearson's Writing exemplars of October 2024 and its July 2025
+# amendment on time frames). Spec codes, AQA's three themes and Edexcel's six, the speaking
+# tasks and one tier for every paper: the planner's verified catalogue
+# (src/data/catalogue/gcse/languages.ts, exam-styles.ts and AUDIT.md, checked 29 Nov 2026).
+# Eduqas's last GCSE French exams in summer 2025: the note, section 1.2 (Eduqas newsletter,
+# January 2025). Higher grammar and the Higher synonyms (ami, copain): the note, section 1.1
+# "Tiers". Where marks go: the note, section 2 (AQA 8658 reports, June 2022 and 2023; Pearson
+# 1FR0 reports, 2023 and 2024; Eduqas GCSE French report, 2024) and the planner's languages
+# list in src/data/catalogue/mark-losers.ts. Those reports are on the course before 2026, so
+# they're given with their board and never as 2026 findings, and the dictation and read-aloud
+# points come from the new mark schemes. Full marks on AQA's Higher translation into French
+# being a grade 8 or 9 expectation, AQA's "higher level of complexity and accuracy" in the
+# 150-word task, and the read-aloud's top level: the note, sections 1.1 and 4. Ten to twelve
+# developed answers per theme, and the weekly routine: the note, sections 3.1, 4 and 5
+# (Nation 2017, Cepeda et al. 2008), given as our advice. The note's weekly total ("about two
+# and a half hours") doesn't add up from its own blocks, so the guide gives the blocks only.
+# A language A-Level almost always needing the GCSE, sixth forms often asking for a 6 (UCAS)
+# and the EBacc: content/blog/ebacc-explained.md and content/gcse-options/_index.md (checked
+# 6 Dec 2026). General knowledge: grades 1 to 5 at Foundation and 4 to 9 at Higher with an
+# allowed 3, some sixth forms asking for a 7, and the French examples (est-ce que, être verbs,
+# silent endings, depuis with the present).
+#
+# Left out because they couldn't be verified: 2026 grade boundaries (third-party blogs only),
+# anything from AQA's or Pearson's 2026 reports (not retrieved), whether the subjunctive is
+# on the Higher grammar list (the note doesn't say), and paper details for Eduqas, which no
+# longer sets GCSE French.
+#
+# The page's own FAQs ask about freezing in the speaking exam, tenses in the writing, how the
+# GCSE is examined, the listening speed, exam boards, cost, changing tutor, online lessons and
+# where we cover. The guide's FAQs ask other things, and none of their "avoid" phrases is in
+# those questions, so the first six show.
+
+boards_heading: "How the GCSE French papers differ between AQA and Edexcel"
+boards_lead: "AQA and Edexcel both set the new GCSE French, first sat in 2026, to the same national rules. The speaking test and the writing tasks still differ from board to board, and so should your child's practice."
+boards:
+  - name: "AQA"
+    spec: "8652"
+    papers: "Listening, speaking, reading and writing, a quarter of the grade each. Listening ends with a dictation. Speaking is a role-play, a short text read aloud with four questions on it, and a photo card that leads into a conversation. Higher writing is a translation into French, a 90-word task and a 150-word task."
+    watch: "the 150-word task on Higher. It carries 25 of the 50 writing marks, and AQA wants \"a higher level of complexity and accuracy\" in it."
+  - name: "Edexcel"
+    spec: "1FR1"
+    papers: "Four papers, worth 25% each. Every listening extract is played three times, and the paper ends with a 10-mark dictation. Speaking is a read-aloud, a role play set somewhere like a café or a station, and a picture task with a conversation. Higher writing includes a formal task of 130 to 150 words."
+    watch: "the conversation at the end of the picture task. It's worth 16 of the 50 speaking marks, and the questions come in the past, present and future."
+boards_note: "On both boards, your child sits all four papers at one tier: Foundation, for grades 1 to 5, or Higher, for grades 4 to 9, with a 3 as a safety net for a near miss. Dictionaries aren't allowed in any paper, or in the preparation time before the speaking test."
+boards_also: "Eduqas set its last GCSE French exams in summer 2025. If your child sits an International GCSE instead, from Edexcel or Cambridge, tell us on the call and we'll match a tutor who knows that course."
+
+marks_heading: "Where GCSE French marks are lost"
+marks_lead: "GCSE French examiners publish a report after every summer, and a handful of slips turn up in them again and again. The new mark schemes, first used in 2026, add some traps of their own."
+marks:
+  - id: bullets
+    title: "Misreading the writing bullets"
+    body: "Bullets often speak to your child with \"votre\" or \"tu\", and examiners at AQA and Edexcel have seen it copied straight into answers, when \"votre collège\" should become \"mon collège\". Tense matters too. Edexcel's marked examples show \"le weekend prochain je suis aller\" doesn't count for a bullet about next weekend, and both boards' top accuracy bands want all three time frames."
+  - id: verbs
+    title: "Verbs that aren't built properly"
+    body: "Badly formed verbs top the examiners' lists: \"je courirai\" and \"si je pourrais\" in AQA's reports, \"j'ai allé\" in Eduqas's. Edexcel's examiners noticed the present tense \"fades a little as the past and future tenses are learnt\". Writing ten everyday verbs from memory in three tenses, every week, keeps them sharp."
+  - id: listening
+    title: "Answering on one familiar word"
+    body: "In listening, the answer option built around a word your child recognises can be a trap. AQA's examiners found students \"singled out individual key items of vocabulary rather than listening to the whole utterance\". Their advice is to \"listen to the whole utterance once before writing down your answer\"."
+  - id: dictation
+    title: "Dictation spelt the way it sounds"
+    body: "French spells one sound several ways: é, -er and -ez sound alike, and many final letters are silent. AQA marks the dictation twice, once for meaning and once for \"transcription and grammatical accuracy\", and zero for meaning means zero for accuracy. Short dictations a few times a week train the ear and the spelling together."
+  - id: roleplay
+    title: "Role-play questions that never get asked"
+    body: "One of the five prompts in AQA's role-play asks your child to ask a question, worth 2 of the 10 marks. AQA's examiners have called questions \"the biggest challenge\" in the role-play, and Edexcel's say \"framing questions continues to be difficult\". Putting \"Est-ce que\" in front of a plain sentence turns it into a question."
+  - id: translation
+    title: "Translation that skips the small words"
+    body: "Into English, AQA gives a mark for each chunk of meaning and rejects a wrong tense, and Eduqas's examiners warned against any attempt to \"summarise or paraphrase\". Into French, AQA's examiners saw little words like \"récemment\", \"toujours\" and \"assez\" trip students up, and \"faire du camping\" turn into \"aller au camping\"."
+  - id: photocard
+    title: "Reading out a script on the photo card"
+    body: "Edexcel's examiners found that students who read out sentences written in the preparation time did less well than those who \"made notes\". On AQA's photo card, examiners flagged colours \"which cannot be substantiated\", and \"il\" or \"elle\" used without saying which person. Short notes, and only what's really in the photo, work better."
+
+topics_heading: "GCSE French topics tutors help with most"
+topics_lead: "Where tutors usually start, depending on which of the four papers is pulling the grade down."
+topics:
+  - id: tenses
+    title: "Tenses and verb endings."
+    body: "Present, perfect, imperfect and future, including which verbs take être and when the past participle agrees."
+  - id: dictation
+    title: "The dictation."
+    body: "Writing down French sentences exactly as heard, where accents, silent endings and agreements are the real test."
+  - id: intofrench
+    title: "Translation into French."
+    body: "A set of sentences or a short passage, where small words like \"depuis\" and \"assez\" count as much as the verbs."
+  - id: photocard
+    title: "The photo card and conversation."
+    body: "AQA's photo card or Edexcel's picture task: describing only what's there, then unprepared questions on the theme, answered from notes."
+  - id: vocab
+    title: "The vocabulary list."
+    body: "Around 1,200 words, or 1,700 at Higher, learned a few a day and tested both ways."
+  - id: higher
+    title: "Higher writing."
+    body: "AQA's 150-word task or Edexcel's formal task of 130 to 150 words, planned bullet by bullet and checked verb by verb."
+  - id: readaloud
+    title: "Reading aloud."
+    body: "Silent letters, nasal sounds and liaisons, practised on unseen passages, because AQA's preparation time is silent."
+
+path_heading: "The GCSE French grade your child needs for A-Level"
+path:
+  - "Taking French on to A-Level almost always needs the GCSE first. Plenty of sixth forms ask for a 6 in it, and some set the bar at a 7. Only Higher can reach those grades, since a 5 is the best Foundation can give. Entry rules belong to each sixth form and can change, so read the latest prospectus for each one on your child's shortlist."
+  - "A language was part of the EBacc, so you may still hear it mentioned at options evening. The EBacc was a way of measuring schools, never a qualification, and schools in England stopped being measured on it from the 2025 to 2026 school year. Some schools still ask every pupil to take a language, so check the options booklet."
+
+faqs:
+  - id: words
+    q: "How many words does my child need to learn for GCSE French?"
+    avoid: ["vocabulary", "how many words", "word list"]
+    a: "About 1,200 for Foundation, and another 500 on top for Higher. Those numbers come from the national rules, but each board publishes its own list, so use the one for your child's board. At least 85% of the words are among the 2,000 most common in French, so it's everyday language rather than topic jargon. Ten minutes a day, testing both ways, is how we'd tackle it."
+  - id: dictation
+    q: "What is the dictation in GCSE French?"
+    avoid: ["dictation"]
+    a: "It's the last section of the listening paper. Your child hears short French sentences and writes them down exactly, for 8 marks at Foundation and 10 at Higher on AQA, or 10 on Edexcel. On AQA, each sentence is read three times, whole, then in short sections, then whole again, and two words come from outside the vocabulary list, so your child has to spell them from the sound alone."
+  - id: topics
+    q: "What topics does GCSE French cover?"
+    avoid: ["topics", "themes", "what does gcse french cover"]
+    a: "Each board groups them differently, and every theme is compulsory. AQA has three themes, People and lifestyle, Popular culture, and Communication and the world around us, each split into three topics such as healthy living or celebrity culture. Edexcel has six: My personal world, Lifestyle and wellbeing, My neighbourhood, Media and technology, Studying and my future, and Travel and tourism. Grammar runs through all of them."
+  - id: readaloud
+    q: "How is the read-aloud task marked in GCSE French?"
+    avoid: ["read aloud", "reading aloud", "read-aloud"]
+    a: "On AQA, your child reads out a short text, at least 35 words at Foundation or 50 at Higher, then answers four questions on its topic. Pronunciation earns 5 marks and the answers 10, so developed answers matter more than a perfect accent. Edexcel gives 8 marks for pronunciation and 4 for communication. AQA's preparation time is silent, so practise reading unseen French out loud at home."
+  - id: top
+    q: "What does it take to get a 9 in GCSE French?"
+    avoid: ["grade 9", "a 9", "8 or 9"]
+    a: "Accuracy as well as range, on all four papers. AQA's sample materials say only grade 8 or 9 students are expected to score full marks on the Higher translation into French, and its top read-aloud level at Higher allows just \"an occasional minor error\". For speaking, we'd prepare 10 to 12 developed answers per theme rather than a script. We'd never promise a grade, though all three can be practised."
+  - id: routine
+    q: "How often should my child practise French at home?"
+    avoid: ["revise", "revision", "practise at home"]
+    a: "Little and often. Research on vocabulary puts a useful target at around ten to twelve spaced meetings with each word, and one long session a week can't give it that. We'd suggest ten minutes of words every day, half an hour on listening, speaking or writing three times a week, and a longer session at the weekend for a past paper or a speaking run-through."
+  - id: offlist
+    q: "Can my child use French words that aren't on the vocabulary list?"
+    avoid: ["not on the list", "off the list", "dictionary"]
+    a: "Yes, in speaking and writing. Words from outside the list earn the same credit as listed ones, but mistakes in them still count, so a simple word your child knows well is often the safer choice. No dictionary is allowed in any paper. In reading, a few unlisted words may be glossed in English, and some questions test working out a word your child hasn't met."
+  - id: grammar
+    q: "What extra grammar is on Higher GCSE French?"
+    avoid: ["grammar"]
+    a: "Higher includes all the Foundation grammar and adds a few things: the plural forms of irregular verbs, the future and conditional of more irregular verbs, present participles such as \"en sortant\", and \"depuis\" with the present tense, as in \"j'habite ici depuis deux ans\". The extra 500 words include harder synonyms of Foundation ones, so \"copain\" and \"copine\" sit alongside \"ami\"."

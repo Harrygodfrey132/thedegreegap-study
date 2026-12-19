@@ -70,7 +70,7 @@ faq_items:
   - q: "The listening paper goes so fast. Is there anything that helps?"
     a: "There is. The real skill is knowing what to listen for. The tutor works through real listening papers with your child, picking out tense markers and small negatives like ne...jamais that change a whole answer, and predicting the likely vocabulary from the question before the recording starts."
   - q: "Do the tutors know my child's exam board?"
-    a: "Yes. We cover AQA, Edexcel and Eduqas, plus iGCSE. They all test the same four skills but word the writing tasks and set up the speaking differently, so we pick tutors who know your child's board. Not sure which it is? It's usually on the front of a mock paper, or we can work it out on the call."
+    a: "Yes. We cover AQA and Edexcel, plus iGCSE. They all test the same four skills but word the writing tasks and set up the speaking differently, so we pick tutors who know your child's board. Not sure which it is? It's usually on the front of a mock paper, or we can work it out on the call."
   - q: "How much does it cost?"
     a: "Lessons start from £37 an hour. The exact price depends on the tutor, and we'll always agree it with you before anything is booked. There's no contract, no joining fee and nothing to pay upfront. You just pay for the lessons you have, and the first chat with us and the video meeting with your tutor are free."
   - q: "What if we don't click with the tutor?"

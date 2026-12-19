@@ -1,0 +1,151 @@
+# Subject guide: GCSE History. Shown on the national subject page
+# /study/subjects/gcse-history-tutor/ (content/subjects/gcse-history-tutor/_index.md) by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6 topics,
+# the pathway, and up to 6 FAQs after the page's own (subject-guide-picks.html skips a guide FAQ
+# when one of its "avoid" phrases is in the page's FAQ questions). Written 19 Dec 2026 against
+# that page's hero, steps and FAQs: nothing here asks what the page already asks (knowing the
+# content but not moving, source and interpretation help, the long essays, boards, cost, online
+# lessons, dyslexia).
+#
+# Sources. Assessment objective weightings (35/35/15/15 on every board), paper lengths, marks,
+# weightings and spelling, punctuation and grammar marks: the planner's research note
+# (~/degree-gap-planner/docs/research/humanities.md, section 1.1: AQA 8145 specification 2.2 and
+# 4, Pearson 1HI0 specification Issue 6, OCR J411 specification 3a and 3b, Eduqas C100 board
+# summary). Paper and component names, every option, the era rules and the historic environment
+# arrangements on each board: the planner's verified catalogue
+# (src/data/catalogue/gcse/history.ts and AUDIT.md, checked 29 Nov 2026). Question types
+# (AQA's "write an account", Edexcel's narrative account and follow-up question, Eduqas's
+# spelling marks on long answers): src/data/catalogue/exam-styles.ts. Where marks go: the
+# note's section 1.2 (OCR J411/11 and J411/21 June 2024, AQA 8145/1B June 2023, 8145/1A June
+# 2025, 8145/2A June 2023, 8145/2B June 2022, Edexcel 1HI0 P2 and 1HI0/11 June 2024, Eduqas C100
+# summer 2024) and the planner's mark-losers list (src/data/catalogue/mark-losers.ts, "history").
+# What a 4 to 5, a 7 and an 8 to 9 answer looks like: the note's section 1.4 and
+# src/data/catalogue/grade-guidance.ts. Timing (a minute and a half a mark on Edexcel, AQA
+# Paper 1 at 50 and 55 minutes) and the revision method (timelines, specific-detail cards, the
+# board's question types, a timed long answer a week in the last six weeks): the note's sections
+# 1.3 and 1.5.
+#
+# Site pages: no tiers, content/blog/foundation-or-higher-tier-gcse-year-11.md; the grade 6
+# sixth forms often ask for, content/blog/how-to-choose-a-level-subjects.md (UCAS); essay
+# subjects like History sometimes asking for an English grade, data/subject_guides/
+# gcse-english.yaml; law needing no particular subject, content/blog/a-levels-for-law.md;
+# Year 10 as the underused year, content/blog/year-10-or-year-11-when-tutoring-makes-the-most-
+# difference.md.
+#
+# General knowledge, certain: GCSE History has no coursework; OCR's second GCSE History
+# (History A); the 1923 hyperinflation, the Enabling Act, the Domesday Book, the Armada, and the
+# Berlin and Cuba crises as content in the options named.
+# Left out: Edexcel's question-by-question marks (its formats changed from June 2025), AQA's
+# historic environment site for 2027 (the note's summary was unconfirmed), OCR History A and
+# International GCSE papers, and grade boundaries.
+
+boards_heading: "GCSE History on each exam board: the papers and what to watch"
+boards_lead: "Every board weights the skills the same way: knowledge and explanation carry 70% of the weighting, sources 15% and interpretations of the past 15%. What differs is the number of papers, the topics on offer and the questions themselves."
+boards:
+  - name: "AQA"
+    spec: "8145"
+    papers: "Two 2-hour papers, each worth 50%. Paper 1, understanding the modern world, has a period study and a wider world depth study. Paper 2, shaping the nation, has a thematic study and a British depth study with a historic environment. Each section is worth 40 marks, and 4 more for spelling, punctuation and grammar go on each of two essays."
+    watch: "the historic environment question on Paper 2. AQA sets a different site each year, and examiners say a learned, general answer earns 'level 2 at best'."
+  - name: "Edexcel"
+    spec: "1HI0"
+    papers: "Paper 1, a thematic study with a historic environment, is 1 hour 20 minutes, 52 marks and 30%. Paper 2, a period study and a British depth study, is 1 hour 50 minutes, 64 marks and 40%. Paper 3, a modern depth study, is 1 hour 30 minutes, 52 marks and 30%. Papers 1 and 3 each add 4 marks for spelling, punctuation and grammar."
+    watch: "the follow-up question in Paper 1's historic environment section, where your child picks a detail in a source and plans how to research it. Examiners say the question they'd ask 'should not be a question they would ask the author'."
+  - name: "OCR History B"
+    spec: "J411"
+    papers: "Paper 1, a British thematic and depth study, is 1 hour 45 minutes, 80 marks and 40%. Paper 2, History Around Us, is a 1-hour study of a local site chosen by the school, worth 40 marks plus 10 for spelling, punctuation and grammar, and 20%. Paper 3, a world period and depth study, is 1 hour 45 minutes, 80 marks and 40%."
+    watch: "History Around Us, which carries all the marks for using sources. Examiners have said writing about the wrong period 'was the single biggest reason for low marks'."
+  - name: "Eduqas"
+    spec: "C100"
+    papers: "Two components, each worth 50%. Component 1, studies in depth, is two 1-hour papers, one on British history and one on another country, from different eras. Component 2, studies in breadth, is a 45-minute period study and a 1 hour 15 minute thematic study with a historic site."
+    watch: "the difference between how useful a source is and how reliable it is. In 2024, Eduqas's examiners reported 'still some confusion about the difference between utility and reliability'."
+boards_note: "GCSE History isn't tiered, so everyone sits the same papers with every grade from 9 to 1 open. There's no coursework either: every mark comes from the exams. Spelling, punctuation and grammar earn extra marks on some long answers on every board."
+boards_also: "OCR runs a second GCSE History, History A, and some independent schools teach International GCSEs from Cambridge or Edexcel instead. If your child takes one of those, tell us on the call and we'll find a tutor who knows it."
+
+marks_heading: "Where GCSE History marks are lost"
+marks_lead: "These come from AQA, Edexcel, OCR and Eduqas examiners' reports from 2022 to 2025, and the same habits turn up year after year."
+marks:
+  - id: detail
+    title: "Vague detail"
+    body: "OCR's examiners have marked down answers with 'a lack of precise examples', where words like 'cars' or 'factories' stood in for real evidence. A named person, a date, a law or a number turns a general point into one that proves something. A handful learned for each topic pays off in almost every answer."
+  - id: factor
+    title: "Causes that stop halfway"
+    body: "On causation questions, AQA's examiners have read answers where 'the cause created tension or humiliation without going on to say how it caused war'. Each paragraph has to finish the link: not just what a factor did, but how it led to the outcome the question names. 'This meant that' is a useful habit."
+  - id: bolted
+    title: "A judgement bolted on at the end"
+    body: "AQA's examiners describe judgements that are 'bolted on' at the end and 'characterised by assertion rather than considered explanation'. The strongest answers give their view in the first line and weigh each factor as they go, so the conclusion confirms an argument the essay has already made."
+  - id: provenance
+    title: "Sources judged without their origins"
+    body: "On AQA's source questions, examiners found that weak use of provenance 'made it impossible for students to reach Level 4'. Your child needs to explain how a source's author, date and purpose make it more or less useful for the enquiry, not just list those details at the end."
+  - id: account
+    title: "Accounts written as lists"
+    body: "AQA's 'write an account' questions and Edexcel's narrative account want a chain of events, each leading to the next. Edexcel's examiners saw some students write PEEL paragraphs, 'which meant their answers did not have a clear outcome'. Linking phrases like 'this led to' keep the chain moving towards its end point."
+  - id: interpretations
+    title: "Describing interpretations instead of explaining them"
+    body: "AQA's examiners see answers 'describing differences ... rather than explaining why these differences existed'. Two interpretations can differ because their authors focus on different things, had different experiences or wrote for different purposes. Spotting the difference is only the start. The marks come from explaining it."
+  - id: dismiss
+    title: "Dismissing a source for what it leaves out"
+    body: "AQA's examiners see students 'dismiss out of hand sources which do not mention something they know about'. No source covers everything. What it does show, and how its origin shapes that, decides how useful it is, and a biased source can still be very useful."
+
+topics_heading: "GCSE History topics your child might be studying"
+topics_lead: "Every board has its own list and schools choose from it, so check which topics your child is doing. Here's what makes each of these tricky."
+topics:
+  - id: medicine
+    title: "Health and medicine through time."
+    body: "An option on every board, running from the Middle Ages to today. The skill is explaining why change sped up or stalled, not listing discoveries."
+  - id: germany
+    title: "Weimar and Nazi Germany."
+    body: "An option on every board in some form. Answers need precise detail, such as the 1923 hyperinflation or the Enabling Act, not a general story."
+  - id: elizabeth
+    title: "Elizabethan England."
+    body: "Religion, plots, the Armada and daily life. On AQA it comes with a historic environment question on a site that changes every year."
+  - id: coldwar
+    title: "The Cold War."
+    body: "On AQA and Edexcel. Crises such as Berlin and Cuba need linking into a chain of cause and consequence, not learning as separate stories."
+  - id: normans
+    title: "Norman England."
+    body: "1066 and how William kept control, through castles, the Domesday Book and the Church. Lots of specialist terms, and the detail has to be exact."
+  - id: america
+    title: "America."
+    body: "Different periods on different boards, from the American West to civil rights and Vietnam, each with its own names, dates and turning points."
+  - id: site
+    title: "The historic environment."
+    body: "Every board studies one real site. Answers have to be about that place and its period, not a general essay learned in advance."
+
+path_heading: "GCSE History and the step up to A-Level"
+path:
+  - "Sixth forms set their own entry rules, but many ask for a 6 in GCSE History to take it at A-Level, and some look at the English grade too, because the A-Level is mostly essays. Requirements change from year to year, so check the current guide for each sixth form your child is considering."
+  - "GCSE History builds habits that carry well beyond it: reading evidence carefully, weighing different views and writing a clear argument against the clock. Those suit A-Level History, English and Politics, and later degrees such as history, law and politics. Law doesn't ask for any particular subject, but it rewards exactly those skills."
+
+faqs:
+  - id: topics
+    q: "Which topics will my child study for GCSE History?"
+    avoid: ["which topics", "what topics"]
+    a: "It depends on the board and the school. Every board includes a thematic study across centuries, such as health and medicine, a British depth study, studies of other countries, and a historic site. Schools pick from each board's list, so one child studies Medicine, Germany and the Elizabethans, and the next Crime and Punishment, the Cold War and the Normans. We match tutors on the topics as well as the board."
+  - id: historic
+    q: "What is the historic environment in GCSE History?"
+    avoid: ["historic environment", "local site"]
+    a: "It's a study of one real place, such as a castle, a battlefield or part of a town, and what it shows about its period. On AQA the site changes every year and sits with the British depth study. Edexcel ties it to the thematic study, with sites like Whitechapel or the Western Front, and OCR gives it a paper of its own, History Around Us. Answers have to be about that exact site."
+  - id: spag
+    q: "Do spelling and grammar count in GCSE History?"
+    avoid: ["spelling", "spag", "grammar"]
+    a: "Yes, on every board, as extra marks on some long answers. AQA gives 4 on each of two essays, 8 in all, and Edexcel 4 on each of two papers. OCR puts 10 on its History Around Us paper, and Eduqas adds them to several long answers too. They reward accurate spelling, punctuation and grammar and the right historical terms, so learning the key words for each topic goes a long way."
+  - id: timing
+    q: "How should my child split their time in GCSE History exams?"
+    avoid: ["timing", "split their time", "run out of time"]
+    a: "By the marks. On Edexcel, about a minute and a half per mark works, so a 4-mark question gets around 5 minutes and a 16-mark essay 22 to 28. On AQA's Paper 1, roughly 50 minutes for the first section and 55 for the second leaves time to check. Edexcel's examiners have seen students write at length early on, then run out of time on the final, high-mark question."
+  - id: grade9
+    q: "What does a grade 9 GCSE History answer do differently?"
+    avoid: ["grade 9", "a 9"]
+    a: "It argues from the first line and keeps going. Answers around a 4 or 5 tend to be accurate but descriptive, and a 7 uses precise evidence and the sources' origins but often leaves its judgement to the end. At 8 and 9, the judgement comes first, every paragraph carries specific detail, and factors are weighed by clear criteria, such as how many people were affected. We'd never promise a grade, but each step can be taught."
+  - id: revise
+    q: "How should my child revise for GCSE History?"
+    avoid: ["revise", "revision"]
+    a: "Start with a timeline for each topic, tested from memory, since knowing the order of events is what lets your child explain causes and consequences. Add flashcards for the names, dates and numbers that make answers specific. Then practise the board's own question types against the mark scheme, a few each week, with one timed long answer a week in the last six weeks."
+  - id: start
+    q: "When should my child start GCSE History tutoring?"
+    avoid: ["start", "when should"]
+    a: "Year 10 is a good time, while each topic is fresh and there's room to build the question types properly. A common time to get in touch is after the Year 10 or Year 11 mocks, when the marks show which questions are slipping. Even a few months before the exams, timed practice and marked answers can move things, because the question types reward practice."
+  - id: home
+    q: "How can I help my child with GCSE History at home?"
+    avoid: ["at home", "parents"]
+    a: "Ask them to talk you through a topic in order, then ask 'why did that happen?' and 'which mattered most?'. Explaining out loud shows quickly where the gaps are. Quizzing them on a few dates and names a day helps too. And if a documentary or a visit touches one of their topics, it can make the period feel real, though it doesn't replace practising the exam questions."

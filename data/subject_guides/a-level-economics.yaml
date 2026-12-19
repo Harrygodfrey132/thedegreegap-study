@@ -1,0 +1,140 @@
+# Subject guide: A-Level Economics. Shown on /study/subjects/a-level-economics-tutor/ by
+# layouts/partials/subject-guide.html.
+#
+# Sources. Paper structures, marks, choices of question, assessment objective weightings
+# and the 20% quantitative minimum: the planner's research note
+# (~/degree-gap-planner/docs/research/social.md, Part C "A-level Economics", sources S52 to
+# S56: the AQA 7136 scheme of assessment, specification at a glance and quantitative skills
+# annex, the AQA 7136/1 June 2024 mark scheme, and the Pearson 9EC0 specification). Where
+# marks go: the same section's "Where marks go" list (S57 to S59, AQA 7136 examiners' reports,
+# June 2023) and Part H item 7, with the minute-and-a-half-a-mark and 25-marker timings from
+# Part F. Levels marking across the assessment objectives: Part A. Boards, spec codes, paper
+# names, and which papers carry micro and macro topics: the planner's verified catalogue
+# (src/data/catalogue/alevel/social.ts). The research note did not retrieve OCR H460's
+# paper lengths or marks, so the OCR card gives only the catalogue's paper names.
+# Degree entry: the site's own pages (content/blog/how-to-choose-a-level-subjects.md,
+# content/blog/how-many-a-levels-should-my-child-take.md, content/blog/tmua-esat-2027.md,
+# content/personal-statement-tutor/economics.md) plus general knowledge, hedged. Harry at
+# the LSE: content/subjects/a-level-economics-tutor/_index.md. The 2026 results figure:
+# content/blog/hardest-a-levels.md (JCQ, summer 2026).
+#
+# The subject page shows the first 6 marks, the first 6 topics and up to 6 FAQs, in this
+# order (layouts/partials/subject-guide-picks.html), so the most useful come first. An FAQ
+# is skipped when one of its "avoid" phrases is already in the page's own FAQs. Every item
+# has to stand on its own and be true for every board unless it names one.
+
+boards_heading: "A-Level Economics exam boards, and what each one asks of your child"
+boards_lead: "The theory is much the same on every board. The papers aren't: the mix of multiple choice, data response and essays changes, and so does the best way to practise."
+boards:
+  - name: "AQA"
+    spec: "7136"
+    papers: "Three 2-hour papers of 80 marks each. Paper 1 covers markets and market failure and Paper 2 the national and international economy, each with a data response from a choice of two and an essay from a choice of three. Paper 3 is 30 multiple-choice questions and a 50-mark case study."
+    watch: "the 25-mark questions. There are two on each of Papers 1 and 2, and between them they carry 50 of that paper's 80 marks."
+  - name: "Edexcel A"
+    spec: "9EC0"
+    papers: "Papers 1 (markets and business behaviour) and 2 (the national and global economy) are 2 hours and 100 marks each, with multiple choice and short answers, a data response, and one extended question from a choice of two. Paper 3 is two data response questions."
+    watch: "evaluation. It carries 26 to 28% of the marks, a little more than on AQA, so the longer answers need a clear judgement, not just more analysis."
+  - name: "OCR"
+    spec: "H460"
+    papers: "Three papers: Microeconomics, Macroeconomics, and Themes in economics."
+    watch: "Themes in economics, which draws on micro and macro together, so revising each half of the course on its own isn't enough."
+boards_note: "Whichever the board, the longer answers are marked in levels, judged on four skills: knowledge, applying it to the context, analysis and evaluation. So knowing the theory only gets your child so far. On AQA and Edexcel, at least 20% of the marks also test quantitative skills, such as percentage changes and index numbers."
+boards_also: "Edexcel B and Eduqas offer A-Level Economics too. If your child sits one of those, mention it on the call and we'll look for a tutor who knows its papers."
+
+marks_heading: "Where A-Level Economics students drop marks"
+marks_lead: "Most of these come from AQA's examiners' reports and mark schemes, but the same habits cost marks whichever board your child sits."
+marks:
+  - id: weigh
+    title: "Evaluation that lists instead of weighing"
+    body: "A run of \"however\" paragraphs isn't evaluation. Your child needs to say which argument is stronger and what it depends on. On AQA's 25-mark questions, the top level wants supported evaluation throughout and in a final conclusion, and in 2023 examiners found the weakest answers had no conclusion at all."
+  - id: diagram
+    title: "Diagrams drawn but never used"
+    body: "AQA's examiners say a diagram that's drawn and then ignored only counts as application. It becomes part of the analysis once your child explains it and uses it in the argument. So every diagram needs a few lines saying what it shows and why it matters to the question."
+  - id: extract
+    title: "Quoting the data without using it"
+    body: "In data response questions, AQA's examiners have seen extracts copied out, or quoted and then left there. A figure earns marks when it backs up a point or your child calculates something from it. In 2023 they said a 4-mark data answer should end by saying how the evidence answers what was asked."
+  - id: index
+    title: "Dropping easy calculation marks"
+    body: "On AQA's Paper 1 in 2023, over half of students scored 0 on an index number question, and one slip the examiners flagged was forgetting to multiply by 100. On Paper 2, answers lost marks by not rounding to one decimal place as asked, or by leaving out \"percentage points\". Both are quick fixes once your child knows to check."
+  - id: chains
+    title: "Points that stop after one step"
+    body: "In the long answers, analysis is marked on how far each point is developed, not on how many points there are. A good chain goes step by step: what changes, what that leads to, and what it means for the market or economy in the question. A list of half-made points shows knowledge but little analysis."
+  - id: context
+    title: "Essays that could be about any market"
+    body: "AQA's examiners have flagged essays that wrote about \"efficiency\" in general terms instead of the market in the question. The best answers used their own examples and contexts. A good test for your child: if a paragraph could go into a different essay unchanged, it isn't applied enough."
+  - id: time
+    title: "Running short of time for the 25-markers"
+    body: "On AQA's papers, 80 marks in 2 hours works out at about a minute and a half a mark, so a 25-mark answer needs around 35 minutes. The 9-mark data question has no marks for evaluation, so weighing things up there spends minutes the 25-markers need. Practising to time is how your child learns where to stop."
+  - id: misread
+    title: "Answering a slightly different question"
+    body: "In 2023, AQA's examiners saw students answer on competition when the question asked about competition policy, and on poverty when it asked about in-work poverty. Underlining the exact term before planning helps. On AQA's Paper 3, a one-line definition of the key term also helps your child pick the right data from the case study."
+
+topics_heading: "The A-Level Economics topics families ask us about most"
+topics_lead: "A lot of our first calls about Economics start with one of these, so here's what makes each one tricky."
+topics:
+  - id: failure
+    title: "Market failure and government intervention."
+    body: "Spotting the externality is the easy part. Judging whether a tax, subsidy or regulation would fix it, or make things worse, is harder."
+  - id: elasticity
+    title: "Elasticities."
+    body: "Four kinds to calculate, and the number is only the start. Your child has to say what it means for revenue, tax or policy."
+  - id: structures
+    title: "Market structures and game theory."
+    body: "Perfect competition and monopoly diagrams stack several cost and revenue curves. Oligopoly adds game theory, where the reasoning matters more than the payoff table."
+  - id: adas
+    title: "Aggregate demand and supply."
+    body: "The AD/AS diagram sits behind most macro answers. Shifting the wrong curve, or mixing up the short and long run, changes the conclusion."
+  - id: policy
+    title: "Monetary and fiscal policy."
+    body: "Following a rate rise or a tax cut through the economy step by step, then judging why it might fall short, takes practice."
+  - id: trade
+    title: "Exchange rates and international trade."
+    body: "A weaker pound makes exports cheaper and imports dearer, and tracing both effects through to growth, jobs and inflation trips up plenty of students."
+  - id: labour
+    title: "Labour markets."
+    body: "Wage diagrams, trade unions and the minimum wage, where the textbook diagram and the evidence don't always agree, which is good material for evaluation."
+  - id: development
+    title: "Development economics."
+    body: "Aid, trade and investment each have a case for and against, and essays need real countries as evidence, not a list of strategies."
+  - id: calculations
+    title: "Index numbers and other calculations."
+    body: "Percentage changes and adjusting for inflation come up too, and a missed step or a wrong unit loses marks that should be easy."
+
+path_heading: "A-Level Economics for economics, PPE, finance and business degrees"
+path:
+  - "Economics, PPE, finance and business degrees are the usual next step from A-Level Economics. Few universities insist on it, though, even for economics. What the most competitive economics courses usually ask for is A-Level Maths, and many of the most selective recommend Further Maths too. Entry requirements differ from one university to the next, so it's worth checking course pages early."
+  - "Some of those courses, including Economics at Cambridge, LSE and UCL, also use the TMUA, a maths admissions test sat in Year 13. Harry read Economics at the LSE, so we know how mathematical those degrees are. If your child is aiming that high, it's worth giving Maths as much attention as Economics in the sixth form."
+
+faqs:
+  - id: board
+    q: "How different are the A-Level Economics exam boards?"
+    avoid: ["exam board"]
+    a: "The theory overlaps a lot. The papers don't. AQA sets three 80-mark papers and Edexcel A's first two are 100 marks each. On AQA's first two papers, your child picks one essay from three, while Edexcel A gives a choice of two extended questions. OCR splits its papers into micro, macro and a third that mixes both. Those differences change how timed practice should look, so we match on the board as well as the subject."
+  - id: maths
+    q: "How much maths is there in A-Level Economics?"
+    avoid: ["maths"]
+    a: "More than some families expect, though your child doesn't need to take A-Level Maths to cope with it. On AQA and Edexcel, at least 20% of the marks test quantitative skills: percentage changes, index numbers, elasticities, adjusting for inflation, and reading graphs and tables. They're quick marks once they're secure, and easy to drop under time pressure. A tutor spots which ones your child keeps slipping on and works them into past-paper questions."
+  - id: essays
+    q: "How can my child write better A-Level Economics essays?"
+    avoid: ["essay", "evaluation"]
+    a: "Plan first, then go deep rather than wide. Two or three points, each followed all the way through with a diagram where it helps, usually beat a long list. Each point should be weighed up as it's made, and the conclusion has to answer the exact question. AQA's examiners noted that the best conclusions picked up on a word like \"always\" in the title. A tutor marks your child's essays against the levels, so practice goes where the marks are being lost."
+  - id: astar
+    q: "How hard is it to get an A* in A-Level Economics?"
+    avoid: ["a*"]
+    a: "It's demanding. In summer 2026, about three in ten UK entries got an A or A*, according to JCQ figures. What separates the top grades is rarely more theory. It's applying the theory to the context in the question, using the data, not just quoting it, and weighing arguments all the way through each long answer, under time pressure. We'd never promise a grade, though this is the part tutoring works on most."
+  - id: diagrams
+    q: "How much do diagrams matter in A-Level Economics?"
+    avoid: ["diagram"]
+    a: "A lot. Many long answers are built around one, from supply and demand to externalities, cost curves and AD/AS. Each has to be accurate: labelled axes, the correct curve shifted the right way, and the welfare loss shaded in the right place. Small slips can undo a good argument. A tutor drills the core diagrams until your child can draw them from memory in a minute or two and talk through every shift."
+  - id: data
+    q: "What is a data response question in A-Level Economics?"
+    avoid: ["data response"]
+    a: "It's a set of extracts, usually a mix of text, tables and charts about a real issue, followed by questions that build up in marks. On AQA, your child picks one of two contexts and answers questions worth 2, 4, 9 and 25 marks. Edexcel A has one on each of Papers 1 and 2, and two on Paper 3. The skill is using the figures as evidence rather than copying them out, which takes practice on real past papers."
+  - id: mcq
+    q: "How should my child practise for the A-Level Economics multiple choice?"
+    avoid: ["multiple choice", "multiple-choice"]
+    a: "Little and often. AQA's Paper 3 has 30 multiple-choice questions from across the whole course, and Edexcel A's first two papers include multiple choice and short answers. The questions are quick, but they test precise understanding, and some need a small calculation or a diagram sketched in the margin. A handful each week, checking why every wrong option is wrong, usually works better than one big batch before the exam."
+  - id: start
+    q: "When should my child start A-Level Economics tutoring?"
+    avoid: ["start"]
+    a: "Ideally in Year 12, while gaps are small. All the exams come at the end of Year 13 and cover both years, and the third paper on AQA, Edexcel A and OCR draws on the whole course, so shaky first-year theory keeps costing marks. A common time to get in touch is when the first marked essays come back. In Year 13, tutoring still helps a lot with essay technique and timing, though there's less room to go back over the basics."

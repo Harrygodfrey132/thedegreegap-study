@@ -1,0 +1,136 @@
+# Subject guide: A-Level Business. Shown on the A-Level Business subject page
+# (content/subjects/a-level-business-tutor/_index.md) by layouts/partials/subject-guide.html:
+# every board card, the first 6 marks, the first 6 topics, the path and up to 6 FAQs, in
+# this order. subject-guide-picks.html leaves out any FAQ whose "avoid" phrases appear in the
+# page's own FAQ questions. None of these FAQs repeats a question the page already asks.
+#
+# Sources. Paper structures and marks (AQA's three 2-hour, 100-mark papers; OCR's 15 multiple
+# choice and 65 marks on a resource booklet, then 20 short-answer and 60 extended marks;
+# Edexcel's 100-mark Paper 3 on a context pre-released in November), the assessment objective
+# weightings for all three boards, AQA's 9-mark and 25-mark tariffs, and OCR's 10% minimum
+# for quantitative skills: the planner's research note
+# (~/degree-gap-planner/docs/research/social.md, Part C "A-level Business", S39 to S43 and
+# S51). Where marks go: the same section's list from AQA 7132/3 (June 2023), AQA 7132/1 and
+# 7132/2 (June 2024) and OCR H431/01 (2024) examiners' reports, S44 to S47. Revision rhythm:
+# Part F. Boards, spec codes, paper names, which themes each Edexcel paper covers, and AQA and
+# OCR papers drawing on the whole course: the planner's verified catalogue
+# (src/data/catalogue/alevel/more-social.ts and AUDIT.md). Eduqas offering A-Level Business:
+# the subject page's own front matter. The summer 2026 results figure:
+# content/blog/hardest-a-levels.md (JCQ). Business management against accounting and
+# finance degrees: content/personal-statement-tutor/accounting-and-finance.md. Joe's degree:
+# content/our-founders/joe-clark.md. Topic names: the catalogue, plus general knowledge of
+# content shared by the AQA, Edexcel and OCR specifications.
+#
+# Left out because the sources don't confirm them: Edexcel's paper lengths and its Paper 1 and
+# 2 tariffs, OCR's paper lengths and Paper 3 format, Eduqas's papers, AQA and Edexcel
+# quantitative minimums, and how individual universities rate A-Level Business. The catalogue
+# notes 2027 as the final sitting of AQA 7132, but nothing else confirms a replacement, so the
+# guide doesn't mention it. Every item has to stand on its own and be true for every board
+# unless it names one.
+
+boards_heading: "How the A-Level Business exam boards build their papers"
+boards_lead: "Every board covers the same ground, from marketing and people to finance, operations and strategy. The papers are built very differently, though, from multiple choice and data response to a single long case study."
+boards:
+  - name: "AQA"
+    spec: "7132"
+    papers: "Three 2-hour papers of 100 marks, each drawing on the whole course. Paper 1 has 15 multiple-choice questions, 35 marks of short answers and two 25-mark essays, with a choice of questions. Paper 2 is three data response questions of about 33 marks each, and Paper 3 is a single case study."
+    watch: "the 25-mark essays, where evaluation alone is worth 10 marks. A conclusion that repeats the arguments doesn't earn them. It has to weigh them and come down on one side."
+  - name: "Edexcel"
+    spec: "9BS0"
+    papers: "Paper 1 covers marketing, people and global business, and Paper 2 finance, operations, decisions and strategy. Paper 3, worth 100 marks, draws on all four themes and is set in a context Pearson releases in the November before the exam."
+    watch: "the pre-released context for Paper 3. Getting to know it in the months before the exam is part of the revision, alongside the four themes."
+  - name: "OCR"
+    spec: "H431"
+    papers: "Three papers, each drawing on the whole course. Paper 1 opens with 15 multiple-choice questions, then 65 marks of questions on a resource booklet. Paper 2 has 20 marks of short answers and 60 marks of extended ones, and Paper 3 covers the global business environment."
+    watch: "the even split. Knowledge, application, analysis and evaluation are worth 25% of the marks each, so knowing the content covers only a quarter of what's on offer."
+boards_note: "On every board, evaluation carries about a quarter of the marks, roughly as much as knowing the content. That means weighing up options and reaching a decision the case supports. OCR also sets aside at least 10% of its marks for quantitative skills, such as ratios, percentage changes and break-even."
+boards_also: "Eduqas has its own A-Level Business course as well. If that's the one your child sits, say so when we talk and we'll match a tutor who knows its papers."
+
+marks_heading: "Where A-Level Business answers lose marks"
+marks_lead: "Nearly all of these are drawn from AQA's examiners' reports for 2023 and 2024, with a couple from OCR's. They come down to a few habits, and each one can be practised."
+marks:
+  - id: develop
+    title: "Good points that stop too soon"
+    body: "In 2024, AQA's examiners described answers that \"identified accurate points, evidenced with context but then did not develop their ideas\". Each point needs following through, link by link, until it reaches what it means for this business and this question. Two points taken that far usually beat five left after a sentence."
+  - id: summary
+    title: "Conclusions that only sum up"
+    body: "AQA's examiners in 2024 saw conclusions that \"summarise and repeat their arguments ... rather than actually evaluating\". A judgement has to add something: which factor matters most, and what the decision depends on. In 2023 they said it should \"tie in with that stronger argument\", so it grows out of the answer before it."
+  - id: twooptions
+    title: "Arguing for both options at once"
+    body: "When a question asks which of two options a business should choose, your child has to pick one. AQA's examiners said in 2024 that arguing for both sides of a two-option question was \"not rewarded\". The answer should make the case for one, weigh it against the other, and say what the choice depends on."
+  - id: data
+    title: "Leaving the numbers in the case unused"
+    body: "Figures in the case are ready-made evidence. In recent AQA and OCR reports, examiners noted that weaving data into an argument moves it \"from developed to well-developed\", and that fewer than half of students calculated the ratios. A quick calculation, used inside the argument, adds weight."
+  - id: formulae
+    title: "Slips in formulae that should be secure"
+    body: "On AQA's Paper 1 in 2024, some students subtracted the wrong way round when working out net present value. On Paper 2, examiners flagged basics that some answers lacked, such as Bowman's strategic clock and the formula for labour productivity. These are quick marks once your child has learned and practised them."
+  - id: time
+    title: "Running out of time on the last essay"
+    body: "On AQA's Paper 1 in 2024, marks on the final essay section fell, and examiners said students \"tended to be running out of time\". The 25-mark essays come last, so time spent over the short answers is taken from them. Practising whole papers to time shows your child where the minutes go."
+  - id: examples
+    title: "Real-world examples in place of the case"
+    body: "It's easy to think application means bringing in a company your child knows. AQA's examiners put it plainly in 2023: \"Application means context, not necessarily a specific example.\" The marks come from the business in front of your child, and OCR's examiners in 2024 saw a generic Gantt chart lose its application marks."
+
+topics_heading: "A-Level Business topics that trip students up"
+topics_lead: "Some of these are calculations and some are models, but each one has to be applied to the business in the case to earn its marks."
+topics:
+  - id: appraisal
+    title: "Investment appraisal."
+    body: "Payback, average rate of return and net present value each have a method to learn. Judging what the figures leave out is harder."
+  - id: ratios
+    title: "Ratio analysis."
+    body: "Profitability, liquidity and gearing ratios mean little on their own. Comparing them over time, or with a rival, turns a number into an argument."
+  - id: strategy
+    title: "Choosing a strategy."
+    body: "Models like Ansoff's matrix are quick to learn. Using one to decide what the business in the case should do next takes practice."
+  - id: motivation
+    title: "Motivation and leadership."
+    body: "Naming Maslow, Herzberg or a leadership style earns little by itself. The marks come from what it means for the staff in the case."
+  - id: cash
+    title: "Cash flow and break-even."
+    body: "Cash and profit aren't the same thing, and answers that treat them as one go wrong fast. Break-even charts need reading as well as drawing."
+  - id: global
+    title: "Expanding abroad."
+    body: "Whether to sell or produce overseas, and how, means weighing risks such as exchange rates and culture against what the case says about the business."
+  - id: change
+    title: "Managing change."
+    body: "Why staff resist change, and how a business can bring them with it. A learned model helps, but the case details carry the argument."
+
+path_heading: "A-Level Business for business, management and finance degrees"
+path:
+  - "The obvious next step from A-Level Business is a business or management degree, and it suits marketing, accounting and finance too. Very few of those courses ask for it. Business management leans on case studies and strategy, much like the A-Level, while accounting and finance is more mathematical, and some of those courses look for A-Level Maths or a strong GCSE grade in it. Entry requirements vary, so look at course pages early."
+  - "Our co-founder Joe went that way himself, with a degree in Business Management and Marketing at Pearson College London. Degree apprenticeships are worth knowing about too. In business and management, they combine a paid job with study for a degree."
+
+faqs:
+  - id: astar
+    q: "How hard is it to get an A* in A-Level Business?"
+    avoid: ["a*", "top grade"]
+    a: "Fewer students manage it than in many subjects. JCQ's figures show about one in six UK entries got an A or A* in summer 2026, though that partly reflects how many different students take Business. The top answers use the case's figures inside the argument and end with a judgement that follows from the stronger side. We'd never promise a grade, but those are the skills tutoring works on."
+  - id: case
+    q: "How do the case studies work in A-Level Business?"
+    avoid: ["case stud"]
+    a: "It depends on the board. AQA's Paper 3 is one long case study, with questions that draw on the whole course, and its Paper 2 has three shorter data response contexts. OCR's Paper 1 is built around a resource booklet, and Edexcel releases the context for its Paper 3 the November before. Whatever the format, your child has to read the case for the facts that support a decision."
+  - id: analysis
+    q: "What counts as analysis in A-Level Business?"
+    avoid: ["analys", "chain"]
+    a: "A chain of reasoning about the business in the case, where each step follows from the last. AQA's 9-mark analyse questions split their marks evenly between knowledge, application and analysis, so the chain has to be accurate, in context and developed. AQA's examiners in 2024 saw arguments built on \"assumption or assertion\". Linking phrases like \"this means that\" and \"as a result\" help keep each step honest."
+  - id: economics
+    q: "Should my child take A-Level Business or Economics?"
+    avoid: ["economics"]
+    a: "It depends on what they enjoy. Economics looks at whole markets and economies, with more theory and diagrams. Business looks at decisions inside a firm, from marketing and staffing to finance and strategy, judged against a case. They overlap on topics like demand and elasticity, and some students take both. For an economics degree, A-Level Maths matters more than either, so check course pages before deciding."
+  - id: prerelease
+    q: "How should my child prepare for Edexcel's pre-released context?"
+    avoid: ["pre-release"]
+    a: "Start when it comes out in November. Paper 3 is worth 100 marks, draws on all four themes and is set in that context. It helps to read around the context, follow it in the news, and practise past Paper 3 questions with it in mind. The questions themselves are unseen, so the aim is to know the context well, not to learn a prepared answer."
+  - id: start
+    q: "When should my child start A-Level Business tutoring?"
+    avoid: ["start", "when should"]
+    a: "Any time in Year 12 works, and earlier is easier, while the habits of a good answer are still forming. The exams all fall at the end of Year 13, and on AQA and OCR every paper draws on the whole course, so first-year topics keep coming back. If marked essays or case study answers are coming in below target, that's a sensible time to call. Year 13 tutoring still helps with timing and evaluation."
+  - id: revise
+    q: "How should my child revise A-Level Business?"
+    avoid: ["revise", "revision"]
+    a: "Little and often, with a case or data question at least twice a week, because the skill of applying knowledge fades faster than the knowledge itself. Definitions and formulae work best as a few minutes a day. In the last six weeks, one timed long answer per paper each week, marked against the levels the same day, shows which skill is costing marks."
+  - id: mcq
+    q: "How should my child practise the A-Level Business multiple choice?"
+    avoid: ["multiple choice", "multiple-choice"]
+    a: "On AQA and OCR, Paper 1 opens with 15 multiple-choice questions, so they're marks worth banking. Each one is quick, but between them they can cover the whole course and reward exact knowledge of terms and formulae. Ten or so a week, with your child explaining why each wrong option fails, beats a big batch in May. There's no penalty for a wrong answer, so none should be left blank."

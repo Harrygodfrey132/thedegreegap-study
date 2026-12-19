@@ -1,0 +1,145 @@
+# Subject guide: GCSE Biology (separate Biology). Shown on /study/subjects/gcse-biology-tutor/
+# by layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the path, and up to 6 FAQs after the page's own (subject-guide-picks.html skips a
+# guide FAQ when one of its avoid phrases is in the page's own FAQ questions). Every item has
+# to stand on its own and be true for every board unless it names one.
+#
+# Sources. Papers, marks, timings, which topics sit on which paper, AQA's ten required
+# practicals (six on Paper 1's topics), Edexcel's ten questions per paper and eight core
+# practicals, OCR's B1 to B6 split, Section A and eight PAGs: the site's board pages
+# (content/subjects/gcse-biology-tutor/aqa, edexcel and ocr) and the planner's verified
+# catalogue (~/degree-gap-planner/src/data/catalogue/gcse/sciences.ts, checked against the
+# specifications and the final 2027 timetables in AUDIT.md, 29 Nov 2026), which agree.
+# Separate-only and Higher-only content (the brain and eye, kidneys and plant hormones on all
+# three boards; cloning and culturing microorganisms on AQA; adrenaline and thyroxine on
+# Higher): the catalogue's T and H flags. The 2027 exam dates: the catalogue's shared slots,
+# matching content/blog/gcse-exam-dates-2027.md. The 15% practical and 10% maths minimums, the
+# 40/40/20 split of assessment objectives, Higher maths no lower than Foundation GCSE Maths and
+# no equation sheet in Biology: the planner's research note
+# (~/degree-gap-planner/docs/research/sciences.md, section 1: S1, S8, S9, S11, S12) and the
+# board pages. June 2024 AQA boundaries (7 = 112/200, 9 = 141/200, Foundation 4 = 113/200):
+# section 4 (S15). Where marks go: section 2 and the planner's mark-losers list
+# (src/data/catalogue/mark-losers.ts, biology): depth and breadth, repeating the question,
+# no figures from the graph, "the same living conditions", meiosis and the kidneys (AQA
+# 8461/2H 2023, S22); practicals not done, osmosis without water concentration, memory cells
+# (62% scored nothing), which cell is cloned for monoclonal antibodies (AQA 8461/1H 2023, S22b);
+# antigen for antibody, "electronic microscope", 45 µm written as 45 nm, a scale read as 0.1
+# mol/dm³ per square, the cell cycle, how cancer spreads, application questions found harder
+# (AQA 8464/B/1H 2024, S18); a description given one mark (Edexcel 1BI0/1H 2024, S29); control
+# and controlled variables, random sampling (Edexcel 1SC0/2BH 2024, S27); a method held at
+# Level 2 with no control variables, a curved line of best fit (OCR J247/01 2023, S32). The
+# allowed grade 3 on Higher: the OCR board page. What sixth forms ask for, hedged:
+# gcse-science.yaml and content/blog/triple-vs-combined-science-gcse.md. General knowledge:
+# the biology itself (magnification, unit sizes, antibiotics and viruses, what a control
+# variable is).
+#
+# The page's own FAQs already cover six-mark questions, the required practicals, the exam
+# board and making it stick, so the guide FAQs ask other things. UPDATE the dates FAQ after
+# the summer 2027 exams.
+
+boards_heading: "How AQA, Edexcel and OCR examine GCSE Biology"
+boards_lead: "With all three main boards, separate GCSE Biology is two written papers at Foundation or Higher tier, with no coursework. What changes is which topics go on which paper, and how the questions are built."
+boards:
+  - name: "AQA"
+    spec: "8461"
+    papers: "Two papers, each 1 hour 45 minutes long and worth 100 marks. Paper 1 runs from cells and microscopy through organ systems and disease to photosynthesis and respiration. Paper 2 is homeostasis, inheritance and ecology. The ten required practicals are split six and four between the two papers' topics."
+    watch: "the practical questions. In 2023, AQA's Biology examiners reported that students who hadn't carried out the practicals themselves were noticeably less able to answer questions on the methods."
+  - name: "Edexcel"
+    spec: "1BI0"
+    papers: "Two papers, each 1 hour 45 minutes long with ten questions and 100 marks. Questions on Topic 1 (cells, enzymes and transport) can appear on both. Photosynthesis is a Paper 2 topic and genetics a Paper 1 topic, the reverse of AQA, and there are eight core practicals."
+    watch: "explain questions. Edexcel's examiners gave a 2024 Higher answer just one mark: it said the number of cases went down but never explained why."
+  - name: "OCR Gateway"
+    spec: "J247"
+    papers: "Biology A is two papers, each 1 hour 45 minutes long and worth 90 marks. Foundation sits Papers 1 and 2 and Higher sits Papers 3 and 4, each starting with a 15-mark multiple-choice section. The first paper covers B1 to B3, from cells up to whole organisms. The second covers B4 to B6 and assumes the first."
+    watch: "planned methods. One method in OCR's 2023 Biology report couldn't get past Level 2, as it didn't mention a single control variable."
+boards_note: "Practical skills earn at least 15% of the marks with every board, and maths at least 10%. There's no lab exam, so both are tested through written questions."
+boards_also: "Taking OCR's Twenty First Century Biology B, Eduqas or an International GCSE instead? Say so when we speak, and we'll find a tutor who teaches that course."
+
+marks_heading: "Where GCSE Biology marks slip away"
+marks_lead: "Every summer the exam boards publish reports on how students answered each paper. In Biology the same habits turn up every year, and most are about technique rather than missing knowledge."
+marks:
+  - id: sixmark
+    title: "Six-mark answers that try to say everything"
+    body: "Examiners mark six-mark answers by level, so cramming in extra facts doesn't lift one. In 2023, AQA's Biology examiners warned about answers that went too deep on one point or skimmed across too many. What scores well is three or four points in a sensible order, each one leading on to the next."
+  - id: data
+    title: "Repeating the question back"
+    body: "A graph or table in a question is there to be used, not described in general terms. AQA's 2023 Biology report picked out answers that simply repeated what the question said, and others with no figures from the graph at all. Quoting two values with units, and the change between them, fixes both."
+  - id: controls
+    title: "Control variables that are too vague"
+    body: "A control variable has to be something your child could measure or set, like temperature or the volume of a solution. Vague ones such as 'the same living conditions' were picked out in AQA's 2023 Biology report. Edexcel's 2024 report also told students to know the difference between a control and controlled variables."
+  - id: magnification
+    title: "Magnification and its units"
+    body: "Magnification is image size divided by real size, with both in the same unit first. Millimetres, micrometres and nanometres are each a thousand apart, so one slip puts the answer out by a factor of a thousand. On a 2024 AQA biology paper, students wrote 45 µm as 45 nm."
+  - id: words
+    title: "Near-miss words"
+    body: "In Biology, a nearly right word can score nothing. AQA's 2024 examiners saw 'antigen' where 'antibody' was meant and 'electronic microscope' for electron microscope, and their 2023 report found osmosis defined with no mention of water concentration. Testing the key terms little and often is how a tutor makes the right word come first."
+  - id: graphs
+    title: "Graphs with the wrong scale or the wrong line"
+    body: "Plot neat crosses in pencil, then draw a smooth line or curve of best fit, never dot to dot. On a 2024 AQA biology paper, students misread a scale, taking each small square as 0.1 mol/dm³. OCR's 2023 Biology examiners saw students come unstuck when their best-fit line had to be a curve."
+  - id: evaluate
+    title: "Evaluating without a verdict"
+    body: "An evaluate question, such as weighing up a treatment or a way of protecting a species, isn't done until it ends in a judgement backed by a reason. Good points with no conclusion can't reach the top level. Finishing with a clear 'overall' sentence is a small habit, and it's worth practising."
+
+topics_heading: "GCSE Biology topics worth extra time"
+topics_lead: "The main areas of the course, and what your child needs to be secure on in each."
+topics:
+  - id: cells
+    title: "Cells and transport."
+    body: "Cell structure and microscopes, stem cells and mitosis, then diffusion, active transport and osmosis, the base that most later topics build on."
+  - id: genetics
+    title: "Genetics and inheritance."
+    body: "DNA, meiosis, genetic crosses and evolution. Crosses go best set out the same way every time: parents, gametes, Punnett square, then the probability."
+  - id: homeostasis
+    title: "Homeostasis and hormones."
+    body: "Nerves and reflexes, hormones, blood glucose and diabetes, plus the kidneys and the brain and eye, which only separate Biology covers."
+  - id: immunity
+    title: "Infection and immunity."
+    body: "Pathogens, white blood cells, vaccination and medicines. Antibiotics treat bacterial infections, but they don't work against viruses."
+  - id: ecology
+    title: "Ecology."
+    body: "Food webs, the water and carbon cycles, biodiversity and sampling with quadrats, where Edexcel's 2024 examiners flagged random sampling."
+  - id: bioenergetics
+    title: "Photosynthesis and respiration."
+    body: "Limiting factors like light, carbon dioxide and temperature, aerobic and anaerobic respiration, and a photosynthesis practical with every board."
+  - id: heart
+    title: "The heart and blood."
+    body: "The heart, blood vessels and blood, then heart disease, the risk factors that make it more likely and how it's treated."
+
+path_heading: "From GCSE Biology to A-Level Biology"
+path:
+  - "Both separate Biology and Combined Science can lead to A-Level Biology. Separate Biology goes into more depth and gets its own grade, which can make the first weeks of Year 12 a little easier, but most sixth forms are happy with either. A strong grade matters more than which route it came from."
+  - "Sixth forms commonly want a 6 or 7 in GCSE Biology before taking it at A-Level, or a double grade of 6-6 or 7-7 from Combined Science. Foundation papers stop at a 5, so that usually means sitting Higher. Requirements differ from place to place and change over time, so look at each sixth form's latest entry criteria."
+
+faqs:
+  - id: hardest
+    q: "Which GCSE Biology topics do students find hardest?"
+    avoid: ["hardest", "difficult", "trickiest"]
+    a: "The examiners' reports keep naming the same few. In AQA's 2023 Higher Paper 1, 62% of students scored nothing on a question about memory cells, and which cell is cloned to make monoclonal antibodies caused trouble too. AQA's Paper 2 report that year named meiosis and the kidneys, and in 2024 its examiners flagged the cell cycle and how cancer spreads. They're worth checking early, even if your child feels sure of them."
+  - id: formulas
+    q: "Which formulas does GCSE Biology expect my child to know?"
+    avoid: ["formula", "equation sheet", "maths"]
+    a: "All of them, because Biology papers come with no equation sheet. The sheets Ofqual requires are for Physics, Combined Science and Maths, not separate Biology. The big one is magnification: image size divided by real size. Your child also needs percentage change, means and rates, and with AQA, πr² for the clear area round an antibiotic disc. Higher papers expect maths at Foundation GCSE Maths level or above."
+  - id: boundaries
+    q: "How many marks is a 7 in GCSE Biology?"
+    avoid: ["boundar", "how many marks", "percentage"]
+    a: "Boundaries move every summer, since they're only fixed once marking is finished. For a rough idea, AQA's June 2024 figures put a 7 in Biology at 112 out of 200, or 56%, and a 9 at 141, about 70%. A 4 on the Foundation papers took 113. Edexcel's two papers also total 200 marks and OCR's total 180, and each board sets its own boundaries."
+  - id: memorise
+    q: "Is GCSE Biology mostly memorising facts?"
+    avoid: ["memoris", "learning facts", "just facts"]
+    a: "No, though knowing the facts is where it starts. On every board, about 40% of the marks reward knowing the biology, 40% applying it and 20% analysing data and evaluating methods. Reporting on a 2024 paper, AQA's examiners said students found the applying questions more challenging. So once the facts are in, practising questions that make your child use them is where the rest of the marks come from."
+  - id: tier
+    q: "Should my child sit Foundation or Higher Biology?"
+    avoid: ["foundation or higher", "tier"]
+    a: "It depends on where your child is working now, and the school makes the final decision on entries. Foundation covers grades 1 to 5, and Higher covers 4 to 9. A Higher student who falls just short of a 4 can still be awarded a 3. Higher also brings extra content, such as how adrenaline and thyroxine work, and harder questions. Both papers are sat at the same tier."
+  - id: dates
+    q: "When are the GCSE Biology exams in 2027?"
+    avoid: ["exam dates", "when are", "timetable"]
+    a: "Paper 1 is on Tuesday 11 May 2027 and Paper 2 on Thursday 10 June, on the same days whether your child sits AQA, Edexcel or OCR. Combined Science students sit their biology papers on those days too. Biology Paper 1 comes in the first week of the exam season, so its topics need to be revised before the season starts, not squeezed in once it's under way."
+  - id: separate
+    q: "What does separate Biology cover that Combined Science doesn't?"
+    avoid: ["combined science", "triple", "separate"]
+    a: "Everything in the Combined Science biology, then more on top. On all three main boards, separate Biology adds the brain and the eye, the kidneys and plant hormones, and each board adds more of its own, such as cloning and culturing bacteria with AQA. The papers are longer, at 1 hour 45 minutes each, and Biology gets its own grade instead of sharing a double grade."
+  - id: papers
+    q: "How many papers does GCSE Biology have?"
+    avoid: ["how many exams", "how many papers", "how is gcse biology examined"]
+    a: "Two, sat in May and June of Year 11. With AQA and Edexcel each one lasts 1 hour 45 minutes and is out of 100, and with OCR Gateway it's 1 hour 45 minutes and 90 marks. There's no coursework and no practical exam. The practicals your child does in class are tested through questions in those two papers, and those questions are worth at least 15% of the marks."

@@ -1,0 +1,32 @@
+{{/* The subject guide for a /study/subjects/ page (layouts/partials/ads-subject-body.html),
+     from data/subject_guides/<level>-<subject>.yaml, e.g. a-level-biology.
+
+     A subject page shows the first 6 "where marks are lost" points, the first 6 topics and
+     up to 6 FAQs, in the guide's own order (the most useful come first). A guide FAQ is left
+     out when one of its "avoid" phrases appears in the page's own FAQs (faq_items), so no
+     page asks the same question twice. Board pages (layout "board") and pages outside GCSE
+     and A-Level get no guide. A page can name its guide with subject_guide; GCSE Combined
+     Science uses the GCSE Science guide.
+
+     Returns a dict, empty when there's no guide: guide, marks, topics, faqs. */}}
+{{ $out := dict }}
+{{ $p := . }}
+{{ $level := $p.Params.level | default "" }}
+{{ if and (in (slice "GCSE" "A-Level") $level) (ne $p.Params.layout "board") }}
+  {{ $short := $p.Params.subject_short | default (strings.TrimPrefix (printf "%s " $level) ($p.Params.subject | default "")) }}
+  {{ $key := $p.Params.subject_guide | default (printf "%s-%s" ($level | urlize) ($short | urlize)) }}
+  {{ $key = index (dict "gcse-combined-science" "gcse-science") $key | default $key }}
+  {{ with index site.Data.subject_guides $key }}
+    {{ $g := . }}
+    {{ $own := "" }}
+    {{ range $p.Params.faq_items }}{{ $own = printf "%s | %s" $own (lower (.q | default "")) }}{{ end }}
+    {{ $faqs := slice }}
+    {{ range $g.faqs }}
+      {{ $clash := false }}
+      {{ range .avoid }}{{ if in $own (lower .) }}{{ $clash = true }}{{ end }}{{ end }}
+      {{ if and (not $clash) (lt (len $faqs) 6) }}{{ $faqs = $faqs | append . }}{{ end }}
+    {{ end }}
+    {{ $out = dict "guide" $g "key" $key "marks" (first 6 ($g.marks | default (slice))) "topics" (first 6 ($g.topics | default (slice))) "faqs" $faqs }}
+  {{ end }}
+{{ end }}
+{{ return $out }}

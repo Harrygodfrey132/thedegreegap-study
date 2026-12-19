@@ -1,0 +1,139 @@
+# Subject guide: A-Level Computer Science. Shown on the national subject page
+# (content/subjects/a-level-computer-science-tutor/_index.md) by
+# layouts/partials/subject-guide.html: every board card, the first 6 marks, the first 6
+# topics, the path and up to 6 FAQs (subject-guide-picks.html leaves out a guide FAQ when
+# one of its "avoid" phrases is in the page's own FAQ questions).
+#
+# Sources. Papers, durations, marks and weightings: the planner's research note
+# (~/degree-gap-planner/docs/research/applied-and-arts.md, section 1, "A-Level": OCR H446
+# specification v3.0 and the AQA 7517 scheme of assessment), and the planner's verified
+# catalogue (src/data/catalogue/alevel/more-social.ts and AUDIT.md, checked 29 Nov 2026):
+# AQA Paper 1 on screen in C#, Java, Python or VB.Net with the preliminary material and
+# skeleton released on 1 September; Paper 1 also covering data structures, algorithms, OOP,
+# abstraction and theory of computation (finite state machines, Turing machines); Paper 2
+# written theory; OCR's "thinking abstractly, ahead, procedurally, logically and
+# concurrently" on Paper 2; both boards' NEA. Where marks go: the same note, section 1,
+# "Where students lose marks", the A-Level extras and top answers (OCR H446/01 2024,
+# H446/02 2022, 2023, 2024 and 2025; AQA 7517/1 2022 and 2024; AQA 7517/2 2023). Writing
+# code: the note's "Method ladders" (PRIMM; Parsons problems, Ericson, Denny and others,
+# 2023). NEA deadlines set by schools well before May: content/blog/a-level-exam-dates-2027.md.
+# The TMUA for Computer Science at Cambridge and Oxford and for Computing at Imperial, 2027
+# entry: content/blog/tmua-esat-2027.md. A* in Maths and Further Maths preferred:
+# content/personal-statement-tutor/computer-science.md (hedged here).
+#
+# General knowledge, not in those files: the NEA is marked by teachers and moderated by the
+# board; AQA writes a new skeleton each year; the computing ideas themselves (recursion and
+# base cases, Big O, inheritance and instantiation, floating point, De Morgan's laws);
+# Karnaugh maps on OCR H446 (1.4.3); degree requirements and degree apprenticeships, hedged.
+#
+# Left out because they couldn't be verified: Eduqas A-Level paper details (the note marks
+# Eduqas unverified), AQA paper marks, and a per-board list of named algorithms.
+#
+# scripts/check-subject-guides.py reads "program" as American spelling, so the guide says
+# "code" and "coding" throughout. The page's own FAQs already ask where marks are lost,
+# whether a tutor can help with the NEA, which boards and languages, and about starting
+# without the GCSE, so the guide's FAQs ask other questions. Every item has to stand on its
+# own and be true for both boards unless it names one.
+
+boards_heading: "How AQA and OCR set A-Level Computer Science"
+boards_lead: "AQA and OCR both split A-Level Computer Science into two exams worth 40% each and a programming project worth 20%. The big difference is that AQA sets one exam on screen, around code your child has seen in advance, while both of OCR's exams are on paper."
+boards:
+  - name: "AQA"
+    spec: "7517"
+    papers: "Paper 1 is taken on screen, lasts 2 hours 30 minutes and is worth 40%. It's built around skeleton code and preliminary material that AQA releases on 1 September before the exam, in the language the school chooses: C#, Java, Python or VB.NET. Paper 2 is a written theory paper of 2 hours 30 minutes, also 40%. The project is 75 marks and 20%."
+    watch: "the theory on Paper 1. Alongside the skeleton code it tests data structures, algorithms and the theory of computation, so it isn't only a programming paper."
+  - name: "OCR"
+    spec: "H446"
+    papers: "Two written papers of 2 hours 30 minutes and 140 marks, each worth 40%. The first covers computer systems and the second algorithms and programming. The programming project, where your child designs, builds and evaluates their own software, is 70 marks and 20%."
+    watch: "the pace. 140 marks in 2 hours 30 minutes is just over a minute a mark, long answers included, so there's little time to rethink an answer."
+boards_note: "On both boards the grade combines the two exams and the project, so a strong project takes some pressure off the summer, and a rushed one adds to it."
+boards_also: "If your child sits Eduqas, WJEC in Wales or an international A-Level instead, let us know on the call and we'll look for a tutor who knows that course."
+
+marks_heading: "Where A-Level Computer Science answers lose marks"
+marks_lead: "The examiners write up every summer's papers, and these points come from AQA's and OCR's recent reports. Each one is a habit your child can change before the exams."
+marks:
+  - id: scenario
+    title: "Answers that ignore the scenario"
+    body: "Long questions often describe a business, a game or a system, and the marks follow how well the answer fits it. OCR's 2024 Paper 1 report said applying knowledge to the scenario is needed to reach Level 2 or Level 3 of the mark scheme. A correct but general answer stays in Level 1, however accurate it is."
+  - id: terms
+    title: "Loose words where an exact term is needed"
+    body: "AQA's 2023 Paper 2 report picked out answers that said \"it\" where they needed to name \"the key\". OCR's examiners have found students mixing up inheritance, where one class takes on another's attributes and methods, with instantiation, which is creating an object from a class. Theory marks go to the exact term, used correctly."
+  - id: mixed
+    title: "Mixing Python with pseudocode"
+    body: "OCR's 2025 Paper 2 report picked out code answers written in a mix of Python and pseudocode. Switching style halfway through makes the logic hard to follow and easy to get wrong. Your child should choose one way of writing code for the exam, practise it until it's automatic, and stick to it."
+  - id: captures
+    title: "Screen captures that don't show the code running"
+    body: "On AQA's on-screen Paper 1, answers include screen captures of your child's code being tested. AQA's 2022 and 2024 reports flagged captures that hadn't been produced by running the student's code. The evidence has to be the real output, so your child should practise running, testing and capturing under time, not just writing the code."
+  - id: basecase
+    title: "Recursion with no way to stop"
+    body: "A recursive function has to reach a base case, the point where it stops calling itself and returns a value. OCR's examiners flagged recursive answers with no base case in 2022. Without one the function never finishes. Tracing a short recursive call by hand, one call at a time, makes the base case hard to forget."
+  - id: dijkstra
+    title: "Working out the shortest path by eye"
+    body: "Questions on Dijkstra's algorithm want the method, not just the route. OCR's 2023 report noted students finding the answer \"by inspection\", reading the shortest path straight off the graph. Your child should practise writing out each node's working distance, in the order the algorithm visits them, until the steps are automatic."
+  - id: space
+    title: "Space complexity"
+    body: "Big O questions can ask how much memory an algorithm needs as well as how long it takes. OCR's examiners saw students give O(n) for space \"because there are n elements\", when the answer was O(1). Space complexity counts the extra memory the algorithm uses, not the data it's given."
+
+topics_heading: "The A-Level Computer Science topics that take the most practice"
+topics_lead: "These are the ideas that are newest at A-Level, and what makes each one tricky."
+topics:
+  - id: recursion
+    title: "Recursion."
+    body: "A function that calls itself is short to write and hard to trace. Following each call and return by hand takes practice."
+  - id: oop
+    title: "Object-oriented design."
+    body: "Classes, inheritance, polymorphism and encapsulation have to be explained in exact words, as well as used in code."
+  - id: structures
+    title: "Data structures."
+    body: "Stacks, queues, trees, graphs and hash tables, and knowing which one suits a problem and why."
+  - id: bigo
+    title: "Big O and complexity."
+    body: "Saying how an algorithm's time and memory grow as the input grows, then using that to compare two algorithms."
+  - id: floating
+    title: "Floating point binary."
+    body: "Normalising numbers, converting them by hand and explaining the trade-off between range and precision, where one slipped bit changes the answer."
+  - id: boolean
+    title: "Boolean algebra."
+    body: "Simplifying expressions with De Morgan's laws on both boards, and with Karnaugh maps on OCR, without dropping a NOT along the way."
+  - id: theory
+    title: "Theory of computation."
+    body: "On AQA, finite state machines and Turing machines, which feel closer to maths than to programming."
+
+path_heading: "A-Level Computer Science for computing, software and engineering degrees"
+path:
+  - "Most computer science degrees want A-Level Maths, and the most selective often look for an A* in it and like to see Further Maths too. Fewer insist on A-Level Computer Science, but it means your child starts the degree already used to designing, testing and explaining code. Requirements change, so check each course page."
+  - "A few of the most competitive courses also set an admissions test. For 2027 entry, Cambridge and Oxford use the TMUA for computer science, and Imperial uses it for computing. Degree apprenticeships in software development are another route after the sixth form, with paid work alongside study for a degree."
+
+faqs:
+  - id: project
+    q: "What does the A-Level Computer Science project involve?"
+    avoid: ["project involve", "nea involve", "what is the nea"]
+    a: "Your child picks a real problem, then analyses it, designs a solution, codes it, tests it and evaluates how well it works, writing it all up as they go. It's 20% of the A-Level, worth 75 marks on AQA and 70 on OCR. Teachers mark it and the board then checks the marking. Deadlines are set by the school, usually well before May of Year 13, so the project and exam revision overlap."
+  - id: stepup
+    q: "How big a step up is A-Level Computer Science from the GCSE?"
+    avoid: ["step up", "jump from gcse", "harder than gcse"]
+    a: "A noticeable one. The code gets longer and more structured, with recursion and object-oriented design. The theory adds data structures like stacks, queues and trees, Big O, floating point binary and Boolean algebra, and AQA also covers finite state machines and Turing machines. On top of the exams there's the project. Because each idea builds on the last, a gap in the first term is worth fixing early."
+  - id: aqapaper1
+    q: "How should my child prepare for AQA's on-screen Paper 1?"
+    avoid: ["skeleton", "on-screen", "paper 1"]
+    a: "By getting to know the skeleton code inside out. AQA releases it with some preliminary material on 1 September before the exam, and on the day your child answers questions on it, then changes and extends it on screen. Knowing what every subroutine does saves a lot of time. Practising changes against the clock, then testing them and capturing the results, matters as much as revising the theory questions on the paper."
+  - id: longanswers
+    q: "How should my child write the long answers in A-Level Computer Science?"
+    avoid: ["long answer", "written answer", "essay"]
+    a: "With a plan, and with the scenario at the centre. OCR's examiners have described the strongest answers as starting with a definition, weighing up benefits and drawbacks, then evaluating within the limits of the scenario. So your child should define the key idea, give points on both sides that fit the situation described, and finish with a clear judgement. Writing one a week, timed and then marked against the levels, builds the habit."
+  - id: maths
+    q: "Does A-Level Computer Science involve much maths?"
+    avoid: ["maths"]
+    a: "More than many students expect, though it's a different kind from A-Level Maths. Your child will convert between binary, denary and hexadecimal, do binary arithmetic, use two's complement and floating point, simplify Boolean algebra and compare algorithms with Big O notation. Each follows set rules, so it's very learnable with practice. If maths isn't your child's strongest subject, these are the topics to start early rather than leave until Year 13."
+  - id: pastpapers
+    q: "Are past papers useful for A-Level Computer Science?"
+    avoid: ["past paper"]
+    a: "Mostly for the written questions. On AQA, old Paper 1s help with the theory and coding sections, but each year's skeleton code is new, so this year's matters most. For everything else, past questions grouped by topic and marked with the mark scheme show what the examiners want. The examiners' reports, published next to the papers, say where students lost marks and what the best answers did."
+  - id: computational
+    q: "What is computational thinking in A-Level Computer Science?"
+    avoid: ["computational thinking", "abstraction"]
+    a: "It's the problem-solving side of the course. On OCR, a whole section of Paper 2 covers thinking abstractly, ahead, procedurally, logically and concurrently. AQA covers abstraction and decomposition on Paper 1. Questions ask your child to apply these ideas to a described problem, such as deciding what a simulation can safely leave out, so a learnt definition on its own won't get far."
+  - id: degree
+    q: "Does A-Level Computer Science help with a computing degree?"
+    avoid: ["computing degree", "computer science degree", "universit"]
+    a: "Yes, though it's rarely a must. Most computing degrees ask for A-Level Maths, often at a high grade, and few insist on Computer Science. What the A-Level gives your child is a head start: they'll arrive used to designing, testing and explaining code, and the first year will revisit topics they know, like data structures, algorithms and complexity. The project also gives them something real to talk about in a personal statement."

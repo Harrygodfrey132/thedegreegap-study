@@ -1,0 +1,149 @@
+# Subject guide: GCSE Chemistry (separate Chemistry). Shown on
+# /study/subjects/gcse-chemistry-tutor/ by layouts/partials/subject-guide.html: every board
+# card, the first 6 marks, the first 6 topics, the path, and up to 6 FAQs after the page's own
+# (subject-guide-picks.html skips a guide FAQ when one of its avoid phrases is in the page's
+# own FAQ questions). Every item has to stand on its own and be true for every board unless
+# it names one.
+#
+# Sources. Papers, marks, timings, which topics sit on which paper, Paper 2 reaching back to
+# topics 1 to 3 (AQA), Topic 1 on both papers and ten questions per paper (Edexcel), OCR's C1
+# to C6 split and Section A, the periodic table with every paper, calculators, Edexcel giving
+# 24 dm³ in the question, eight required or core practicals per board (AQA 8462 has 8, not 10)
+# and OCR's eight PAGs: the site's board pages (content/subjects/gcse-chemistry-tutor/aqa,
+# edexcel and ocr), gcse-science.yaml and the planner's verified catalogue
+# (~/degree-gap-planner/src/data/catalogue/gcse/sciences.ts, checked against the
+# specifications and the final 2027 timetables in AUDIT.md, 29 Nov 2026), which agree.
+# Higher-only content on all three boards (the mole, bond energy calculations, half
+# equations, strong and weak acids, equilibrium position) and separate-only content
+# (transition metals, alcohols, carboxylic acids and polymers, titration and gas volumes,
+# the Haber process and fertilisers): the catalogue's H and T flags and AUDIT.md. The 2027
+# exam dates: the catalogue's shared slots, matching content/blog/gcse-exam-dates-2027.md. The
+# 20% maths and 15% practical minimums, no equation sheet in Chemistry and the levels-marked
+# method questions: the planner's research note (~/degree-gap-planner/docs/research/sciences.md,
+# section 1: S1, S9, S11, S12, S16, S20) and the board pages. June 2024 AQA boundaries
+# (7 = 112/200, 9 = 149/200): section 4 (S15); the note has no Foundation figure for
+# Chemistry, so the guide gives none. Where marks go: section 2 and the planner's mark-losers
+# list (src/data/catalogue/mark-losers.ts, chemistry): cm³ to dm³ and mole and concentration
+# conversions, point-to-point lines and most points on one side, bonds muddled with
+# intermolecular forces, polymers as giant structures, at least one judgement for Level 3,
+# variables named for a salt preparation (AQA 8462/1H 2023, S23); no reasoned judgement,
+# "more exact, reliable" too vague, mole ratio is volume ratio for gases (AQA 8462/2H 2024,
+# S19); moles of water taken as moles of hydrogen atoms, chlorine for chloride, atoms for
+# diatomic molecules, bond energy direction (Edexcel 1CH0/2H 2024, S29b); tangents for rate
+# unfamiliar, "zinc rusting", what a catalyst changes, answer lines as a guide (OCR J248/04
+# 2024, S30); redox and half equations (S30, OCR J248/03 2023, S30c). The allowed grade 3:
+# the OCR board pages. What sixth forms ask for, hedged: gcse-science.yaml and
+# content/blog/triple-vs-combined-science-gcse.md; A-Level Chemistry at least 20% maths:
+# section 1 "A-level" (S42, S49). General knowledge: the chemistry itself (1,000 cm³ in a
+# dm³, simple molecules and intermolecular forces, only iron and steel rust, the formulas).
+#
+# The page's own FAQs already cover how much of it is maths, the exam board, what a lesson
+# looks like and why class understanding doesn't turn into marks, so the guide FAQs ask
+# other things. UPDATE the dates FAQ after the summer 2027 exams.
+
+boards_heading: "GCSE Chemistry exam boards and what each one sets"
+boards_lead: "Every board gives your child a periodic table in the exam, so relative atomic masses never need learning by heart. What differs is how the topics are shared between the two papers, and how those papers are laid out."
+boards:
+  - name: "AQA"
+    spec: "8462"
+    papers: "Paper 1 and Paper 2 last 1 hour 45 minutes and carry 100 marks apiece. The first takes atomic structure, bonding, quantitative chemistry, chemical changes and energy changes. The second takes rates, organic chemistry, analysis, the atmosphere and using resources, and can reach back to the first three topics. The eight required practicals split evenly between them."
+    watch: "practical questions that aren't about an investigation. AQA's 2023 examiners saw students naming variables for making a salt, which is a preparation, not an investigation."
+  - name: "Edexcel"
+    spec: "1CH0"
+    papers: "Two papers of ten questions, each lasting 1 hour 45 minutes and worth 100 marks. Topic 1's basics, such as bonding, formulae and the mole, are examined on both. On top of that, Paper 1 covers acids, electrolysis, metals and equilibrium, and Paper 2 the groups, rates, energy changes, fuels and organic chemistry. Edexcel sets eight core practicals."
+    watch: "mole ratios. Edexcel's 2024 Higher examiners saw students treat the moles of water as the moles of hydrogen atoms, so the answer comes out half or double what it should be."
+  - name: "OCR Gateway"
+    spec: "J248"
+    papers: "Chemistry A has a 90-mark paper on C1 to C3, from particles to chemical reactions, and another on C4 to C6, including rates, equilibrium and organic chemistry, which assumes the first. Each lasts 1 hour 45 minutes and opens with a multiple-choice section worth 15 marks. Papers 1 and 2 are the Foundation pair, 3 and 4 the Higher pair."
+    watch: "rate graphs on Higher. OCR's 2024 examiners found that drawing a tangent to work out a rate was unfamiliar to students."
+boards_note: "Maths makes up at least 20% of the marks on all three boards, and practical skills at least 15%, all assessed in the written papers. A calculator is allowed on every paper."
+boards_also: "If your child is on an International GCSE, Eduqas or OCR Twenty First Century Chemistry B, let us know and we'll pick tutors who teach that specification."
+
+marks_heading: "Where marks go missing in GCSE Chemistry"
+marks_lead: "The exam boards report on every paper they set, and in Chemistry the same slips turn up summer after summer, from a missed conversion to one wrong word."
+marks:
+  - id: units
+    title: "Skipping the cm³ to dm³ step"
+    body: "Volumes in concentration questions are usually given in cm³, but concentrations are measured per dm³, and there are 1,000 cm³ in every dm³. AQA's 2023 examiners flagged that conversion, along with mole and concentration conversions more generally. Writing the converted volume on its own line shows the examiner the step was done."
+  - id: ratio
+    title: "Ignoring the ratio in the equation"
+    body: "Most moles questions turn on the ratio in the balanced equation, and a wrong ratio throws out every step after it. For gases there's a shortcut, which AQA's 2024 examiners pointed out: the mole ratio is the volume ratio. Your child should write the ratio down before calculating anything."
+  - id: evaluate
+    title: "Evaluate answers with no verdict"
+    body: "An evaluate question isn't finished until it gives a judgement with a reason. AQA's 2023 Chemistry report said at least one judgement was needed for Level 3, and in 2024 a significant number of well-reasoned answers still fell short of the top level because the verdict was missing."
+  - id: bonding
+    title: "Saying the bonds break when a substance boils"
+    body: "When a simple molecular substance melts or boils, its covalent bonds stay intact. Only the weak forces between molecules are overcome. AQA's 2023 examiners warned that answers blurring the two often end up contradicting themselves, and lose marks for it. Bonds hold atoms together; intermolecular forces act between molecules."
+  - id: words
+    title: "Chlorine, chloride and other near misses"
+    body: "Chemistry marks need the exact word. Edexcel's 2024 examiners saw chlorine written for chloride and atoms where diatomic molecules were meant, and OCR's saw zinc described as rusting, when only iron and steel rust. Learning the pairs side by side, like chlorine and chloride, helps keep them apart."
+  - id: vague
+    title: "'More reliable' and other vague words"
+    body: "Saying a change makes results 'more reliable' or 'more exact' earns nothing on its own. AQA's 2024 Chemistry examiners called words like those too vague. Each tested word has a meaning: accurate is close to the true value, and precise means the readings are close together. Your child should name the right one, and say why."
+  - id: graphs
+    title: "Dot-to-dot lines on rate graphs"
+    body: "On a rate graph, the line of best fit is often a smooth curve. AQA's 2023 Chemistry examiners saw point-to-point lines, and lines with the majority of points on one side. Your child needs one smooth line through the middle of the points, drawn in a single stroke."
+
+topics_heading: "GCSE Chemistry topics that need the most practice"
+topics_lead: "The core of the course, topic by topic, with the skill each one tests."
+topics:
+  - id: moles
+    title: "Moles and calculations."
+    body: "Reacting masses, moles, concentration, percentage yield and atom economy. The mole is Higher-only on every board, and each step leans on the last."
+  - id: bonding
+    title: "Bonding and structure."
+    body: "Ionic, covalent and metallic bonding, and using the structure to explain a property such as melting point or electrical conductivity."
+  - id: energy
+    title: "Energy changes."
+    body: "Exothermic and endothermic reactions, reaction profiles, and on Higher, working out the overall energy change from bond energies."
+  - id: electrolysis
+    title: "Electrolysis."
+    body: "What forms at each electrode, for molten and dissolved compounds, and on Higher, the half equations that show it."
+  - id: rates
+    title: "Rates and equilibrium."
+    body: "Collision theory, the factors that change a rate, reading rate graphs and, on Higher, how changing conditions shifts an equilibrium."
+  - id: organic
+    title: "Organic chemistry."
+    body: "Crude oil, alkanes and alkenes and cracking, then alcohols, carboxylic acids and polymers, which only separate Chemistry covers."
+  - id: practicals
+    title: "The required practicals."
+    body: "Making a salt, titration, electrolysis and rates appear on every board's list, and they come back as written questions on method and results."
+
+path_heading: "GCSE Chemistry and the step up to A-Level"
+path:
+  - "Separate Chemistry and Combined Science can both lead to A-Level Chemistry. Separate Chemistry adds content such as titration calculations, gas volumes and more organic chemistry, and parts of it are picked up again soon after Year 12 starts, which can ease your child into the A-Level course. Even so, most sixth forms take students from either route."
+  - "For A-Level Chemistry, sixth forms often look for a 6 or 7 in the GCSE, or 6-6 or 7-7 in Combined Science, and a good Maths grade alongside, as A-Level Chemistry is at least 20% maths. Higher is usually needed, since Foundation can't go above a 5. Entry rules vary, so check them with each sixth form your child is considering."
+
+faqs:
+  - id: hardest
+    q: "What do students find hardest in GCSE Chemistry?"
+    avoid: ["hardest", "difficult", "trickiest"]
+    a: "Going by the examiners' reports, a few keep cropping up. AQA's 2023 examiners saw polymers described as giant structures, and Edexcel's 2024 examiners saw students muddle whether breaking and making bonds take in or give out energy. OCR's examiners flagged redox and half equations in both 2023 and 2024, and in 2024 what a catalyst actually changes. Half equations and bond energy calculations are Higher-only, so they matter most for the top grades."
+  - id: formulas
+    q: "Which formulas must my child know for GCSE Chemistry?"
+    avoid: ["formula", "equation sheet", "learn by heart"]
+    a: "Ofqual only requires equation sheets in Physics, Maths and Combined Science, so Chemistry has none, and every formula has to be learned. The periodic table is provided, but your child needs concentration (mass or moles divided by volume), percentage yield, atom economy and, on Higher, moles = mass ÷ relative formula mass. Edexcel prints the 24 dm³ volume of a mole of gas in any question that needs it."
+  - id: practicals
+    q: "What are the GCSE Chemistry required practicals?"
+    avoid: ["practical"]
+    a: "With AQA there are eight: making a salt, titration, electrolysis, temperature changes, rates of reaction, chromatography, identifying ions and purifying water. Edexcel has eight core practicals and OCR eight practical activity groups, covering much the same ground. None of it is marked in the lab. Instead, at least 15% of the marks come from written questions on methods, results and improvements."
+  - id: boundaries
+    q: "How high are the grade boundaries in GCSE Chemistry?"
+    avoid: ["boundar", "what mark", "percentage"]
+    a: "They shift every year with how hard the papers turned out. In June 2024, AQA's boundary for a 7 in Chemistry was 112 marks of the 200, so 56%, and a 9 needed 149, nearly 75%. Edexcel's two papers add up to 200 marks too, while OCR's come to 180, and each board publishes fresh boundaries on results day in August."
+  - id: tier
+    q: "Foundation or Higher: which is right for my child in Chemistry?"
+    avoid: ["foundation or higher", "tier"]
+    a: "Foundation papers go up to a 5, and Higher papers cover 4 to 9, where a near miss on a 4 can still earn a 3. In Chemistry, Higher also adds a lot of content: on every board the mole, bond energy calculations, half equations, strong and weak acids and shifting equilibria are Higher-only. The school makes the entry, and both papers are taken at the same tier."
+  - id: dates
+    q: "When are the GCSE Chemistry exams in 2027?"
+    avoid: ["exam dates", "when are", "timetable"]
+    a: "Chemistry Paper 1 is on Monday 17 May 2027, and Paper 2 follows on Tuesday 15 June, with the same dates for AQA, Edexcel and OCR. Combined Science chemistry papers are on those days too. Paper 2 comes late in the season, so its topics, organic chemistry among them, can be revised right up to early June, once Paper 1 is out of the way."
+  - id: separate
+    q: "What does separate Chemistry add to Combined Science?"
+    avoid: ["combined science", "triple", "separate"]
+    a: "Extra topics and longer papers. On every board, separate Chemistry adds transition metals, alcohols, carboxylic acids and polymers, titration and gas volume calculations, and the Haber process and fertilisers. Each paper lasts 1 hour 45 minutes, against 1 hour 10 or 15 minutes for a Combined Science chemistry paper, and Chemistry gets a grade of its own rather than a share of a double grade."
+  - id: sixmark
+    q: "How are the six-mark questions marked in GCSE Chemistry?"
+    avoid: ["six-mark", "6-mark", "six mark"]
+    a: "In levels, so the examiner judges the whole answer rather than ticking off points. On a method question, the top level needs every key step, in an order that would actually work. Edexcel also gives credit for a logical structure on its asterisked questions, and OCR's 2024 Chemistry examiners said the number of answer lines and the marks for the part are a guide to how much to write."
