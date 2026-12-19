@@ -416,7 +416,9 @@
     </svg>
   </div>
   <div class="container">
-    <h2 class="lvls-faq__title">{{ $fullLabel }} tuition FAQs</h2>
+    {{/* GCSE and A-Level pages name the subject ("A-Level Biology tuition FAQs"); pages that
+         aren't a level plus a subject (UCAS, 11+, SEN) keep the plain heading. */}}
+    <h2 class="lvls-faq__title">{{ if in (slice "GCSE" "A-Level") $level }}{{ $fullLabel }} tuition FAQs{{ else }}Read our FAQs{{ end }}</h2>
     <div class="lvls-faq__list">
       {{ range $i, $faq := . }}
       <details class="lvls-faq__item"{{ if eq $i 0 }} open{{ end }}>
