@@ -38,13 +38,28 @@
   {{ $page = .Permalink }}
   {{ $source = .Params.lead_source | default "" }}
 {{ end }}
+{{/* worry_reviews: one real review per worry, from data/reviews.yaml (Google) or
+     reviews-trustpilot.yaml, shown at the top of the screen after the parent picks
+     that worry. A quote must be an exact part of the reviewer's text (no quote: the
+     whole review); anything else stops the build, so no review is ever reworded.
+     Hugo lowercases the worry keys, so the script looks them up in lower case. */}}
+{{ $reviews := dict }}
+{{ range $worry, $pick := .Params.worry_reviews }}
+  {{ $found := false }}
+  {{ range site.Data.reviews }}{{ if eq .name $pick.name }}{{ $found = dict "text" .text "role" .role "src" "Google review" }}{{ end }}{{ end }}
+  {{ range index site.Data "reviews-trustpilot" }}{{ if eq .name $pick.name }}{{ $found = dict "text" .text "role" .role "src" "Trustpilot review" }}{{ end }}{{ end }}
+  {{ if not $found }}{{ errorf "webinar-next: no review by %q in data/reviews*.yaml" $pick.name }}{{ end }}
+  {{ $quote := $pick.quote | default $found.text }}
+  {{ if not (strings.Contains $found.text $quote) }}{{ errorf "webinar-next: the %q quote is not word for word from %s's review" $worry $pick.name }}{{ end }}
+  {{ $reviews = merge $reviews (dict (lower $worry) (dict "quote" $quote "name" $pick.name "role" ($found.role | default "") "src" $found.src)) }}
+{{ end }}
 {{ $cfg := dict
   "event" $event "day" $day "time" $time "start" $start "end" $end "page" $page "source" $source
   "cal" (.Params.cal_url | default "https://cal.com/thedegreegap/15min")
   "timetable" ("revision-timetable/" | absURL)
   "endpoint" site.Params.formspreeEndpoint
   "reviews" (printf "%v" site.Params.googleReviewCount) "rating" (printf "%v" site.Params.googleReviewRating)
-  "dry" hugo.IsServer }}
+  "dry" hugo.IsServer "reviews" $reviews }}
 
 <style>
   html, body { height: 100%; overflow: hidden; }
@@ -148,6 +163,14 @@
   .wn-help__proof { margin: 10px 0 0; font-size: .84rem; color: var(--wn-muted); }
   .wn-stars { color: var(--wn-gold); letter-spacing: 1px; }
 
+  .wn-review { position: relative; margin: 0 0 24px; padding: 18px 20px 16px; max-width: 600px; background: #fff; border: 1px solid var(--wn-line); border-radius: 16px; box-shadow: 0 14px 34px rgba(31, 27, 24, .06); }
+  .wn-review__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
+  .wn-review__eyebrow { margin: 0; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--wn-burgundy); }
+  .wn .wn-review blockquote { margin: 0; padding: 0; border: 0; font-size: clamp(.98rem, .94rem + .2vw, 1.06rem); line-height: 1.6; color: var(--wn-body); font-style: normal; }
+  .wn-review blockquote::before { content: "\201C"; }
+  .wn-review blockquote::after { content: "\201D"; }
+  .wn-review figcaption { margin: 10px 0 0; font-size: .86rem; color: var(--wn-muted); }
+  .wn-review figcaption b { color: var(--wn-ink); font-weight: 600; }
   .wn-done { display: block; width: 66px; height: 66px; margin: 0 0 18px; }
   .wn-done circle { fill: none; stroke: var(--wn-burgundy); stroke-width: 3; stroke-dasharray: 176; stroke-dashoffset: 176; animation: wn-draw .75s var(--wn-ease) forwards; }
   .wn-done path { fill: none; stroke: var(--wn-burgundy); stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 42; stroke-dashoffset: 42; animation: wn-draw .42s .5s var(--wn-ease) forwards; }
@@ -365,6 +388,17 @@
     return '<details class="wn-saved"><summary>Preview: what this would send</summary><dl>' + rows.join('') + '</dl></details>' +
       '<p><button type="button" class="wn-skip" data-again>Try another route</button></p>';
   }
+  // The real review matched to the worry the parent picked, word for word from the data files.
+  function reviewCard(worry) {
+    var r = (CFG.reviews || {})[String(worry).toLowerCase()];
+    if (!r) return '';
+    return '<figure class="wn-review"><div class="wn-review__top"><p class="wn-review__eyebrow">From a parent we\'ve helped</p><span class="wn-stars" aria-label="5 stars">★★★★★</span></div>' +
+      '<blockquote>' + esc(r.quote).replace(/\s*\n\s*/g, ' ') + '</blockquote>' +
+      '<figcaption><b>' + esc(r.name) + '</b>' + (r.role ? ', ' + esc(r.role) : '') + ' · ' + esc(r.src) + '</figcaption></figure>';
+  }
+  function coversNote() {
+    return A.worry && COVERS[A.worry] ? '<p class="wn-note">' + I.spark + '<span>' + esc(COVERS[A.worry]) + '</span></p>' : '';
+  }
   function timetableCard() {
     return '<a class="wn-card" href="' + CFG.timetable + '" target="_blank" rel="noopener"><span class="wn-card__icon">' + I.list + '</span><span><b>While you wait: a free revision timetable</b><span>Takes two minutes, built around school and mocks.</span></span></a>';
   }
@@ -387,7 +421,7 @@
         '<div class="wn-bridge"><p>While you\'re here, a few quick taps help Harry and Joe make ' + esc(DAYNAME) + ' useful for your child.</p>' + ok('Continue ' + I.arrow, true) + '</div></section>';
     }
     if (st.kind === 'choice') {
-      var note = st.note && A.worry && COVERS[A.worry] ? '<p class="wn-note">' + I.spark + '<span>' + esc(COVERS[A.worry]) + '</span></p>' : '';
+      var note = st.note && A.worry ? reviewCard(A.worry) : '';
       return '<section class="wn-q" aria-labelledby="wn-t">' + (st.pre ? helpCard() : '') + note +
         '<h1 class="wn-title" id="wn-t" tabindex="-1">' + esc(st.q) + '</h1>' + (st.desc ? '<p class="wn-desc">' + esc(st.desc) + '</p>' : '') +
         '<div class="wn-opts" role="radiogroup" aria-labelledby="wn-t">' + st.opts.map(function (o, i) { return opt(o, i, st.key); }).join('') + '</div>' +
@@ -418,7 +452,7 @@
         body = esc(CFG.event) + (CFG.time ? ' starts at ' + esc(CFG.time) : '') + (CFG.day ? ' on ' + esc(CFG.day) : '') + '. Your joining link will be in your inbox before the evening.';
         extra = timetableCard();
       }
-      return '<section class="wn-q" aria-labelledby="wn-t">' + I.done + '<h1 class="wn-title" id="wn-t" tabindex="-1">' + title + '</h1><p class="wn-desc">' + body + '</p>' + extra + calLinks() + savedBox() + '</section>';
+      return '<section class="wn-q" aria-labelledby="wn-t">' + I.done + '<h1 class="wn-title" id="wn-t" tabindex="-1">' + title + '</h1><p class="wn-desc">' + body + '</p>' + coversNote() + extra + calLinks() + savedBox() + '</section>';
     }
     return '';
   }
