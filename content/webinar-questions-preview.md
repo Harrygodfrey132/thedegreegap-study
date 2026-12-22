@@ -1,10 +1,10 @@
 ---
-title: "Webinar questions, version 2 (preview) | The Degree Gap"
+title: "Webinar questions (preview) | The Degree Gap"
 description: "A preview of the questions parents answer after registering for a webinar."
-layout: "webinar-next-v2"
+layout: "webinar-next"
 url: "/previews/webinar-questions/"
-# Version 2 of the questions after the January webinar form, for Harry to try
-# before it replaces /webinar-next-summit/. Always sample details, never sends.
+# The questions after the January webinar form, always with sample details and
+# never sending: a page to try the flow or show it to someone.
 preview: true
 webinar_ref: "/webinars/january-2027"
 cal_url: "https://cal.com/thedegreegap/15min"

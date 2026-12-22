@@ -27,6 +27,21 @@ worry_reviews:
   "Something else":
     name: "Ellen Logan"
     quote: "After lots of recommendations we booked a chat with Harry who listened to my daughters needs and gave a selection of tutors to choose from. He made it clear that if it didn’t feel like a good match we could try other tutors."
+# Where a review fits the subject as well as the worry, it wins. Same rules:
+# copied by script from data/reviews*.yaml, checked word for word at build.
+subject_reviews:
+  "Confidence|Maths":
+    name: "Ellen Logan"
+    quote: "We opted for Avery and she was a complete star, listened, made it simple, set good homework and gave my daughter her confidence back in her abilities and gave her the confidence to face Maths GCSE exams."
+  "Grades|Maths":
+    name: "Chris Smith"
+    quote: "My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects."
+  "Grades|More than one":
+    name: "Chris Smith"
+    quote: "My daughter passed both English and Maths GCSE (4 and 5's). We are extremely grateful to your team especially Avery for the support she gave her in both subjects."
+  "Grades|English":
+    name: "Omo"
+    quote: "My son, who is in Year 10, really struggled with English and was completely disengaged from the subject. However, after six months of working with Malvina, he has improved from a grade 5 to a 6/7."
 bare: true
 hide_whatsapp: true
 robots: "noindex, follow"

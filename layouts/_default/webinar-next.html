@@ -5,30 +5,36 @@
 
 {{ define "main" }}
 {{/* The one-tap questions a parent answers straight after registering for a
-     webinar, one at a time, Typeform style (Harry, 22 Dec 2026). The webinar
-     form sends every parent here (redirect_parent in the webinar's front
-     matter) and leaves who they are in sessionStorage (tdg_webinar_reg, set in
-     layouts/webinars/single.html), so nothing is asked twice and no details go
-     in the URL. School staff never come here.
+     webinar, one at a time, Typeform style (Harry, 22 and 23 Dec 2026). The webinar
+     form sends every parent here (redirect_parent in the webinar's front matter)
+     and leaves who they are in sessionStorage (tdg_webinar_reg, set in
+     layouts/webinars/single.html), so nothing is asked twice and no details go in
+     the URL. School staff never come here.
 
-     1. "You're in": the place is already saved in Zoho by the form.
-     2. Biggest worry, whether support would help, when to start, then "How we
-        help" with the line that tutoring is paid for privately, and whether
-        they'd invest. "Not right now" and "Not at the moment" end it politely.
-     3. Parents starting in the next few weeks are offered the free 15-minute
-        learning plan call: Pick a time (Cal.com, details filled in), Call me
-        now, or After the webinar (then afternoon, evening or Saturday morning).
-        Everyone else gets the revision timetable.
-     4. The answers go to Formspree once, at the end, or when the parent leaves
-        part way through, with the email from the form, a hot, warm or cold tag
-        and the lead source. "Call me now" says CALL NOW in the subject.
+     1. "You're in" shares a screen with the first question: how did the mocks go?
+     2. Which subject worries them most, so every later screen can name it.
+     3. The worry, then a real review matched to the worry (worry_reviews) and,
+        where one fits better, the subject too (subject_reviews). Word for word
+        from data/reviews*.yaml; the build stops if a quote isn't.
+     4. Would support help, when to start, then "How we help" (tutoring is paid for
+        privately) and whether they'd invest. "Not right now" and "Not at the
+        moment" end it politely, with the revision timetable.
+     5. "Possibly, it depends on the cost" brings up the site's pricing words (from
+        £37, price agreed first, no contract, pay after each lesson) just before
+        the call offer.
+     6. The free 15-minute call goes to every parent who says support would help
+        and they'd invest: Pick a time (Cal.com, details filled in), Call me now
+        or After the webinar for those starting in the next few weeks; "plan
+        ahead" wording without Call me now for later starters.
+     7. A parent who asks for a call but gave no mobile on the form is asked for one.
+     8. Answers go to Formspree once at the end, or when the parent leaves part way
+        (at most twice), with the form's email, a hot, warm or cold tag and the
+        lead source. "Call me now" puts CALL NOW in the subject.
 
-     On `hugo server` (a local preview) nothing is sent, and opening the page
-     directly shows sample details; ?preview does the same on any build. With
-     no details handed over (an old tab, a refresh hours later) it shows a
-     plain thank-you instead. Facts: "How we help" uses the town pages' "a free
-     call with Harry or Joe" and "two or three tutor profiles" within 24 hours,
-     and the subject pages' "lessons from £37, no contract". */}}
+     On hugo server nothing is sent and opening the page shows sample details;
+     ?preview does the same on any build, ?preview&nophone without a mobile, and
+     preview: true in front matter always does (/previews/webinar-questions/). With
+     no details handed over it shows a plain thank-you. */}}
 {{ $w := site.GetPage (.Params.webinar_ref | default "/webinars/january-2027") }}
 {{ $event := "the webinar" }}{{ $day := "" }}{{ $time := "" }}{{ $start := "" }}{{ $end := "" }}{{ $page := "" }}{{ $source := "" }}
 {{ with $w }}
@@ -53,13 +59,25 @@
   {{ if not (strings.Contains $found.text $quote) }}{{ errorf "webinar-next: the %q quote is not word for word from %s's review" $worry $pick.name }}{{ end }}
   {{ $reviews = merge $reviews (dict (lower $worry) (dict "quote" $quote "name" $pick.name "role" ($found.role | default "") "src" $found.src)) }}
 {{ end }}
+{{/* subject_reviews: "worry|subject" keys (lowercased by Hugo), each overriding the
+     worry's review when the parent picked that subject. Same word-for-word check. */}}
+{{ $subjectReviews := dict }}
+{{ range $key, $pick := .Params.subject_reviews }}
+  {{ $found := false }}
+  {{ range site.Data.reviews }}{{ if eq .name $pick.name }}{{ $found = dict "text" .text "role" .role "src" "Google review" }}{{ end }}{{ end }}
+  {{ range index site.Data "reviews-trustpilot" }}{{ if eq .name $pick.name }}{{ $found = dict "text" .text "role" .role "src" "Trustpilot review" }}{{ end }}{{ end }}
+  {{ if not $found }}{{ errorf "webinar-next: no review by %q in data/reviews*.yaml" $pick.name }}{{ end }}
+  {{ $quote := $pick.quote | default $found.text }}
+  {{ if not (strings.Contains $found.text $quote) }}{{ errorf "webinar-next: the %q quote is not word for word from %s's review" $key $pick.name }}{{ end }}
+  {{ $subjectReviews = merge $subjectReviews (dict (lower $key) (dict "quote" $quote "name" $pick.name "role" ($found.role | default "") "src" $found.src)) }}
+{{ end }}
 {{ $cfg := dict
   "event" $event "day" $day "time" $time "start" $start "end" $end "page" $page "source" $source
   "cal" (.Params.cal_url | default "https://cal.com/thedegreegap/15min")
   "timetable" ("revision-timetable/" | absURL)
   "endpoint" site.Params.formspreeEndpoint
   "reviewCount" (printf "%v" site.Params.googleReviewCount) "rating" (printf "%v" site.Params.googleReviewRating)
-  "dry" hugo.IsServer "matched" $reviews }}
+  "dry" hugo.IsServer "matched" $reviews "subjectMatched" $subjectReviews "forcePreview" (.Params.preview | default false) }}
 
 <style>
   html, body { height: 100%; overflow: hidden; }
@@ -83,7 +101,7 @@
   .wn-bar span { display: block; height: 100%; width: 0; background: var(--wn-burgundy); border-radius: 0 4px 4px 0; transition: width .6s var(--wn-ease); }
   .wn-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px clamp(16px, 4vw, 40px) 6px; }
   .wn-logo img { display: block; height: 30px; width: auto; }
-  .wn-chip { font-size: .72rem; color: var(--wn-muted); background: rgba(255, 255, 255, .65); border: 1px solid var(--wn-line); border-radius: 999px; padding: 5px 11px; white-space: nowrap; }
+  .wn-chip { max-width: 62vw; overflow: hidden; text-overflow: ellipsis; font-size: .72rem; color: var(--wn-muted); background: rgba(255, 255, 255, .65); border: 1px solid var(--wn-line); border-radius: 999px; padding: 5px 11px; white-space: nowrap; }
   .wn-nav { position: absolute; right: clamp(12px, 3vw, 28px); bottom: calc(clamp(12px, 3vw, 24px) + env(safe-area-inset-bottom)); display: flex; gap: 1px; border-radius: 9px; overflow: hidden; box-shadow: 0 8px 22px rgba(31, 27, 24, .14); z-index: 3; }
   .wn-nav button { width: 42px; height: 38px; border: 0; background: var(--wn-burgundy); color: #fff; display: grid; place-items: center; cursor: pointer; transition: background .2s; }
   .wn-nav button:hover:not(:disabled) { background: var(--wn-burgundy-dark); }
@@ -193,6 +211,13 @@
   .wn-saved dt { color: var(--wn-muted); }
   .wn-saved dd { margin: 0; color: var(--wn-ink); font-weight: 500; word-break: break-word; }
   .wn-tag { display: inline-block; padding: 1px 9px; border-radius: 999px; font-weight: 700; font-size: .78rem; background: var(--wn-tint); color: var(--wn-burgundy); }
+  .wn .wn-title--done { font-size: clamp(1.3rem, .98rem + 1.4vw, 1.85rem); margin-bottom: 6px; }
+  .wn-bridge-line { margin: 18px 0; padding-top: 16px; border-top: 1px solid var(--wn-line); font-size: 1rem; color: var(--wn-body); max-width: 560px; }
+  .wn-err { display: flex; align-items: center; gap: 7px; min-height: 1.5em; margin: 12px 0 0; color: var(--wn-burgundy-dark); font-size: .92rem; font-weight: 600; }
+  .wn-err:empty { visibility: hidden; }
+  .wn-err svg { width: 17px; height: 17px; flex: none; }
+  .wn-shake { animation: wn-shake .42s var(--wn-ease); }
+  @keyframes wn-shake { 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(2px); } }
   .wn-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   @media (max-width: 600px) {
@@ -238,32 +263,36 @@
   'use strict';
   var CFG = {{ $cfg }};
   var MAX_AGE = 6 * 60 * 60 * 1000;
+  var qs = new URLSearchParams(location.search);
 
   // Who they are, handed over by the webinar form in this tab. Never the URL.
   var REG = null, SAMPLE = false;
-  try {
-    var d = JSON.parse(sessionStorage.getItem('tdg_webinar_reg') || 'null');
-    if (d && /^[^@\s]+@[^@\s]+$/.test(d.email || '') && Date.now() - (d.ts || 0) < MAX_AGE) REG = d;
-  } catch (e) { /* no details: the plain thank-you */ }
-  var qs = new URLSearchParams(location.search);
-  if (!REG && (CFG.dry || qs.has('preview'))) {
-    SAMPLE = true;
-    REG = { name: 'Sarah Jones', email: 'sarah@example.com', phone: '07700 900123', registrant: 'Parent or guardian', year: 'GCSE - Year 11', tutoring: 'Yes', source: CFG.source, ts: Date.now() };
+  if (!CFG.forcePreview) {
+    try {
+      var d = JSON.parse(sessionStorage.getItem('tdg_webinar_reg') || 'null');
+      if (d && /^[^@\s]+@[^@\s]+$/.test(d.email || '') && Date.now() - (d.ts || 0) < MAX_AGE) REG = d;
+    } catch (e) { /* no details: the plain thank-you */ }
   }
-  var QUIET = CFG.dry || SAMPLE; // nothing is sent; the "what this would save" panel shows
+  if (!REG && (CFG.forcePreview || CFG.dry || qs.has('preview'))) {
+    SAMPLE = true;
+    REG = { name: 'Sarah Jones', email: 'sarah@example.com', phone: qs.has('nophone') ? '' : '07700 900123', registrant: 'Parent or guardian', year: 'GCSE - Year 11', tutoring: 'Yes', source: CFG.source, ts: Date.now() };
+  }
+  var QUIET = CFG.dry || SAMPLE; // nothing is sent; the "what this would send" panel shows
   var chip = document.getElementById('wn-chip');
-  if (SAMPLE) { chip.textContent = 'Preview · sample details, nothing is sent'; chip.hidden = false; }
+  if (SAMPLE) { chip.textContent = 'Preview · nothing is sent'; chip.hidden = false; }
   else if (CFG.dry) { chip.textContent = 'Local test · nothing is sent'; chip.hidden = false; }
 
+  var DAYNAME = CFG.day.split(' ')[0] || 'the night';
   // What the evening covers, matched to each worry (the school email on the webinar page).
   var COVERS = {
-    'Grades': 'On ' + (CFG.day.split(' ')[0] || 'the night') + ', Harry and Joe cover how to read the mock results and turn them into a plan for the spring term.',
-    'Confidence': 'On ' + (CFG.day.split(' ')[0] || 'the night') + ', Harry and Joe cover how to talk about grades without adding pressure.',
-    'Exam technique': 'On ' + (CFG.day.split(' ')[0] || 'the night') + ', Harry and Joe cover what good revision looks like at home.',
-    'Motivation': 'On ' + (CFG.day.split(' ')[0] || 'the night') + ', Harry and Joe cover keeping your child going, and the early signs of burnout.',
+    'Grades': 'On ' + DAYNAME + ', Harry and Joe cover how to read the mock results and turn them into a plan for the spring term.',
+    'Confidence': 'On ' + DAYNAME + ', Harry and Joe cover how to talk about grades without adding pressure.',
+    'Exam technique': 'On ' + DAYNAME + ', Harry and Joe cover what good revision looks like at home.',
+    'Motivation': 'On ' + DAYNAME + ', Harry and Joe cover keeping your child going, and the early signs of burnout.',
     'Something else': "There's a live Q&A at the end, so bring your question with you."
   };
-  var DAYNAME = CFG.day.split(' ')[0] || 'the night';
+  // The site's own words on cost (the subject pages' "How much does it cost?" answer).
+  var PRICE = "Tuition starts at £37 an hour, and we agree the price with you first. There's no contract and no joining fee, and you only pay for lessons once they've taken place.";
 
   var I = {
     arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
@@ -273,39 +302,66 @@
     info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.01"/></svg>',
     spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9-1.9 5.1-1.9-5.1-5.1-1.9 5.1-1.9z"/></svg>',
     list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M8 8.5h8M8 12.5h8M8 16.5h5"/></svg>',
+    pound: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 6.5A3.8 3.8 0 0 0 9.8 8.6V19M7 13h7M6.5 19h11"/></svg>',
+    alert: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>',
     done: '<svg class="wn-done" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33.5l8 8 16.5-17"/></svg>'
   };
 
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); };
   var first = REG ? esc((String(REG.name || '').trim().split(/\s+/)[0] || '').replace(/^\p{L}/u, function (c) { return c.toUpperCase(); })) : '';
-  // The form stores UK mobiles as +44 for Zoho; show them the way people write them.
-  var phoneShown = REG ? String(REG.phone || '').replace(/[\s()-]+/g, '').replace(/^(?:\+44|0044)(7\d{9})$/, '0$1').replace(/^(07\d{3})(\d{6})$/, '$1 $2') : '';
+  var A = {};
+  // The form stores UK mobiles as +44 for Zoho; show numbers the way people write them.
+  function phoneOf() { return A.phone || (REG && REG.phone) || ''; }
+  function shown(p) { return String(p || '').replace(/[\s()-]+/g, '').replace(/^(?:\+44|0044)(\d{10})$/, '0$1').replace(/^(07\d{3})(\d{6})$/, '$1 $2'); }
+  function hasPhone() { return !!String(phoneOf()).replace(/\D/g, ''); }
+  // How the subject reads inside a sentence.
+  function about() { return ({ 'Maths': 'their Maths', 'English': 'their English', 'Science': 'their science', 'Another subject': 'that subject', 'More than one': 'their subjects' })[A.subject] || 'school'; }
+  function named() { return ({ 'Maths': 'Maths', 'English': 'English', 'Science': 'science' })[A.subject] || ''; }
 
   // ── The questions ───────────────────────────────────────────────────────
-  var A = {};
   var STEPS = {
     plain: { kind: 'plain' },
-    registered: { kind: 'registered' },
-    worry: { kind: 'choice', key: 'worry', q: "What's your biggest worry for your child right now?", opts: ['Grades', 'Confidence', 'Exam technique', 'Motivation', 'Something else'] },
-    worry_more: { kind: 'text', key: 'worry_more', q: "What's on your mind? A line is plenty.", ph: 'Type here, or skip' },
-    help: { kind: 'choice', key: 'help', note: true, q: 'Do you think extra support would help your child?', opts: ['Yes, definitely', 'Possibly', 'Not right now'] },
-    when: { kind: 'choice', key: 'when', q: 'When would you ideally want support to start?', opts: ['In the next few weeks', 'Later this school year', 'Just looking for now'] },
-    invest: { kind: 'choice', key: 'invest', pre: true, q: "Would you be willing to invest in your child's education with private tutoring?", opts: ['Yes, definitely', 'Possibly, it depends on the cost', 'Not at the moment'] },
-    call: { kind: 'choice', key: 'call', q: 'Would you like a free 15-minute learning plan call?', desc: "Harry or Joe will help you work out what would make the biggest difference for your child. There's no obligation.", opts: ['Pick a time', 'Call me now', 'After the webinar'], skip: 'No thanks, just the webinar' },
-    best: { kind: 'choice', key: 'best', q: "When's best for a call after the webinar?", opts: ['Afternoon', 'Evening', 'Saturday morning'] },
+    registered: { kind: 'choice', key: 'mocks', intro: true, q: function () { return 'First, how did the mocks go?'; },
+      opts: ['Better than we expected', 'About what we expected', 'Worse than we hoped', 'Still waiting for results'] },
+    subject: { kind: 'choice', key: 'subject', q: function () { return 'Which subject worries you most?'; },
+      opts: ['Maths', 'English', 'Science', 'Another subject', 'More than one'] },
+    worry: { kind: 'choice', key: 'worry', q: function () { return 'What worries you most about ' + about() + '?'; },
+      opts: ['Grades', 'Confidence', 'Exam technique', 'Motivation', 'Something else'] },
+    worry_more: { kind: 'text', key: 'worry_more', optional: true, q: function () { return "What's on your mind? A line is plenty."; }, ph: 'Type here, or skip' },
+    help: { kind: 'choice', key: 'help', review: true, q: function () { return 'Do you think extra support' + (named() ? ' in ' + named() : '') + ' would help your child?'; },
+      opts: ['Yes, definitely', 'Possibly', 'Not right now'] },
+    when: { kind: 'choice', key: 'when', q: function () { return 'When would you ideally want support to start?'; },
+      opts: ['In the next few weeks', 'Later this school year', 'Just looking for now'] },
+    invest: { kind: 'choice', key: 'invest', pre: true, q: function () { return "Would you be willing to invest in your child's education with private tutoring?"; },
+      opts: ['Yes, definitely', 'Possibly, it depends on the cost', 'Not at the moment'] },
+    call: { kind: 'choice', key: 'call', price: true, skip: 'No thanks, just the webinar',
+      q: function () { return soon() ? 'Would you like a free 15-minute learning plan call?' : 'Would a free 15-minute call help you plan ahead?'; },
+      desc: function () {
+        var what = named() ? "your child's " + named() : 'how your child is getting on';
+        return soon() ? 'Harry or Joe will talk through ' + what + " and what would make the biggest difference. There's no obligation."
+                      : 'No rush and no obligation. Harry or Joe can talk you through the options for ' + (named() ? "your child's " + named() : 'your child') + '.';
+      },
+      opts: function () { return soon() ? ['Pick a time', 'Call me now', 'After the webinar'] : ['Pick a time', 'After the webinar']; } },
+    best: { kind: 'choice', key: 'best', q: function () { return "When's best for a call after the webinar?"; }, opts: ['Afternoon', 'Evening', 'Saturday morning'] },
+    phone: { kind: 'text', key: 'phone', tel: true, optional: true, skipLabel: 'Email me instead', q: function () { return "What's the best number to call you on?"; },
+      desc: function () { return "We'll only use it for this call."; }, ph: '07700 900123' },
     end: { kind: 'end' }
   };
+  function soon() { return A.when === 'In the next few weeks'; }
+  function optsOf(st) { return typeof st.opts === 'function' ? st.opts() : st.opts; }
   function next(id, a) {
     a = a || A;
     switch (id) {
-      case 'registered': return 'worry';
+      case 'registered': return 'subject';
+      case 'subject': return 'worry';
       case 'worry': return a.worry === 'Something else' ? 'worry_more' : 'help';
       case 'worry_more': return 'help';
       case 'help': return a.help === 'Not right now' ? 'end' : 'when';
       case 'when': return 'invest';
-      case 'invest': return a.invest === 'Not at the moment' ? 'end' : (a.when === 'In the next few weeks' ? 'call' : 'end');
-      case 'call': return a.call === 'After the webinar' ? 'best' : 'end';
-      case 'best': return 'end';
+      case 'invest': return a.invest === 'Not at the moment' ? 'end' : 'call';
+      case 'call': return a.call === 'After the webinar' ? 'best' : (a.call === 'Call me now' && !hasPhone() ? 'phone' : 'end');
+      case 'best': return hasPhone() ? 'end' : 'phone';
+      case 'phone': return 'end';
       default: return null;
     }
   }
@@ -319,12 +375,13 @@
   // ── Scoring and saving ──────────────────────────────────────────────────
   function score() {
     var p = 0;
+    p += ({ 'Worse than we hoped': 2, 'About what we expected': 1, 'Still waiting for results': 1 })[A.mocks] || 0;
     if (/Year 11|resit/i.test(REG.year || '')) p += 2; else if (/Year 10/i.test(REG.year || '')) p += 1;
     p += ({ 'Yes, definitely': 3, 'Possibly': 1 })[A.help] || 0;
     p += ({ 'In the next few weeks': 3, 'Later this school year': 1 })[A.when] || 0;
     p += ({ 'Yes, definitely': 3, 'Possibly, it depends on the cost': 2 })[A.invest] || 0;
     if (A.call && A.call !== 'No thanks') p += 3;
-    return { points: p, tag: p >= 9 ? 'Hot' : p >= 5 ? 'Warm' : 'Cold' };
+    return { points: p, tag: p >= 10 ? 'Hot' : p >= 6 ? 'Warm' : 'Cold' };
   }
   // At most two sends per parent: one if they leave part way, and the full set at the end.
   var sends = 0, lastSent = '';
@@ -332,10 +389,10 @@
     var s = score();
     return {
       _subject: (A.call === 'Call me now' ? 'CALL NOW: ' : '') + 'Webinar answers: ' + (REG.name || '') + ' (' + s.tag + ') | ' + CFG.event,
-      email: REG.email, name: REG.name, phone: REG.phone, registrant: REG.registrant, year_of_study: REG.year,
-      tutoring_ticked: REG.tutoring || 'Not asked',
-      biggest_worry: A.worry || '', worry_detail: A.worry_more || '', support_would_help: A.help || '', start: A.when || '',
-      would_invest: A.invest || '', call: A.call || '', best_time: A.best || '',
+      email: REG.email, name: REG.name, phone: phoneOf(), phone_given_here: A.phone ? 'Yes' : '',
+      registrant: REG.registrant, year_of_study: REG.year, tutoring_ticked: REG.tutoring || 'Not asked',
+      how_the_mocks_went: A.mocks || '', subject: A.subject || '', biggest_worry: A.worry || '', worry_detail: A.worry_more || '',
+      support_would_help: A.help || '', start: A.when || '', would_invest: A.invest || '', call: A.call || '', best_time: A.best || '',
       lead: s.tag + ' (' + s.points + ' points)', answered: how, webinar: CFG.event, source: REG.source || CFG.source, page_url: location.pathname, _gotcha: ''
     };
   }
@@ -352,17 +409,13 @@
       fetch(CFG.endpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' }, keepalive: true });
     } catch (e) { /* the registration itself is already in Zoho */ }
   }
-  // Leaving part way through still sends what they did answer.
   window.addEventListener('pagehide', function () { send('part way'); });
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && cur() !== 'registered') send('part way'); });
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && Object.keys(A).length) send('part way'); });
 
   // ── Screens ─────────────────────────────────────────────────────────────
   function opt(o, i, key) {
     return '<button type="button" class="wn-opt" role="radio" aria-checked="' + (A[key] === o) + '" data-v="' + esc(o) + '">' +
       '<span class="wn-key" aria-hidden="true">' + String.fromCharCode(65 + i) + '</span><span class="wn-label">' + esc(o) + '</span>' + I.tick + '</button>';
-  }
-  function ok(label, big) {
-    return '<div class="wn-actions"><button type="button" class="wn-btn' + (big ? ' wn-btn--lg' : '') + '" data-ok>' + label + '</button><span class="wn-hint">press <b>Enter ↵</b></span></div>';
   }
   function calLinks() {
     if (!CFG.start) return '';
@@ -371,39 +424,42 @@
     return '<p class="wn-cal">' + I.cal + 'Add it to your calendar: <a href="' + g + '" target="_blank" rel="noopener">Google</a><a href="#" data-ics>Apple or Outlook</a></p>';
   }
   function helpCard() {
+    var who = named() ? "your child's " + named() : 'your child';
     return '<div class="wn-help"><p class="wn-help__eyebrow">How we help</p><ol>' +
-      '<li><span class="wn-help__n">1</span><span><b>A free call</b> with Harry or Joe about your child.</span></li>' +
+      '<li><span class="wn-help__n">1</span><span><b>A free call</b> with Harry or Joe about ' + esc(who) + '.</span></li>' +
       '<li><span class="wn-help__n">2</span><span><b>Two or three tutor profiles</b> to choose from, within 24 hours of that call.</span></li>' +
       '<li><span class="wn-help__n">3</span><span><b>One-to-one lessons online</b>, from £37, with no contract.</span></li></ol>' +
       '<p class="wn-help__note">' + I.info + "<span>Tutoring is paid for privately by families. It isn't funded by your child's school.</span></p>" +
       '<p class="wn-help__proof"><span class="wn-stars" aria-hidden="true">★★★★★</span> ' + esc(CFG.rating) + ' from ' + esc(CFG.reviewCount) + ' Google reviews</p></div>';
   }
-  function savedBox() {
-    if (!QUIET) return '';
-    var d = payload('preview'), rows = [];
-    [['Name', 'name'], ['Email', 'email'], ['Mobile', 'phone'], ['Year', 'year_of_study'], ['Ticked the tutoring box', 'tutoring_ticked'],
-     ['Biggest worry', 'biggest_worry'], ['In their words', 'worry_detail'], ['Support would help', 'support_would_help'], ['Start', 'start'],
-     ['Would invest', 'would_invest'], ['Call', 'call'], ['Best time', 'best_time'], ['Lead', 'lead'], ['Came from', 'source'], ['Email subject', '_subject']]
-      .forEach(function (r) { if (d[r[1]]) rows.push('<dt>' + r[0] + '</dt><dd>' + esc(d[r[1]]) + '</dd>'); });
-    return '<details class="wn-saved"><summary>Preview: what this would send</summary><dl>' + rows.join('') + '</dl></details>' +
-      '<p><button type="button" class="wn-skip" data-again>Try another route</button></p>';
-  }
-  // The real review matched to the worry the parent picked, word for word from the data files.
-  function reviewCard(worry) {
-    var r = (CFG.matched || {})[String(worry).toLowerCase()];
+  // A real review matched to the worry, and to the subject where one fits better. Word for word.
+  function reviewCard() {
+    if (!A.worry) return '';
+    var r = (CFG.subjectMatched || {})[(A.worry + '|' + (A.subject || '')).toLowerCase()] || (CFG.matched || {})[A.worry.toLowerCase()];
     if (!r) return '';
     return '<figure class="wn-review"><div class="wn-review__top"><p class="wn-review__eyebrow">From a parent we\'ve helped</p><span class="wn-stars" aria-label="5 stars">★★★★★</span></div>' +
       '<blockquote>' + esc(r.quote).replace(/\s*\n\s*/g, ' ') + '</blockquote>' +
       '<figcaption><b>' + esc(r.name) + '</b>' + (r.role ? ', ' + esc(r.role) : '') + ' · ' + esc(r.src) + '</figcaption></figure>';
   }
-  function coversNote() {
-    return A.worry && COVERS[A.worry] ? '<p class="wn-note">' + I.spark + '<span>' + esc(COVERS[A.worry]) + '</span></p>' : '';
+  function note(icon, text) { return '<p class="wn-note">' + icon + '<span>' + esc(text) + '</span></p>'; }
+  function savedBox() {
+    if (!QUIET) return '';
+    var d = payload('preview'), rows = [];
+    [['Name', 'name'], ['Email', 'email'], ['Mobile', 'phone'], ['Year', 'year_of_study'], ['Ticked the tutoring box', 'tutoring_ticked'],
+     ['How the mocks went', 'how_the_mocks_went'], ['Subject', 'subject'], ['Biggest worry', 'biggest_worry'], ['In their words', 'worry_detail'],
+     ['Support would help', 'support_would_help'], ['Start', 'start'], ['Would invest', 'would_invest'], ['Call', 'call'], ['Best time', 'best_time'],
+     ['Lead', 'lead'], ['Came from', 'source'], ['Email subject', '_subject']]
+      .forEach(function (r) { if (d[r[1]]) rows.push('<dt>' + r[0] + '</dt><dd>' + esc(d[r[1]]) + '</dd>'); });
+    return '<details class="wn-saved"><summary>Preview: what this would send</summary><dl>' + rows.join('') + '</dl></details>' +
+      '<p><button type="button" class="wn-skip" data-again>Try another route</button>' +
+      (SAMPLE ? ' <a class="wn-skip" href="?' + (qs.has('nophone') ? 'preview' : 'preview&nophone') + '">' + (qs.has('nophone') ? 'Try it with a mobile given' : 'Try it as a parent who gave no mobile') + '</a>' : '') + '</p>';
   }
   function timetableCard() {
     return '<a class="wn-card" href="' + CFG.timetable + '" target="_blank" rel="noopener"><span class="wn-card__icon">' + I.list + '</span><span><b>While you wait: a free revision timetable</b><span>Takes two minutes, built around school and mocks.</span></span></a>';
   }
   function calUrl() {
-    var notes = CFG.event + ' sign-up. ' + (REG.year ? 'Year: ' + REG.year + '. ' : '') + 'Biggest worry: ' + (A.worry || 'not given') + (A.worry_more ? ' (' + A.worry_more + ')' : '') + '.';
+    var notes = CFG.event + ' sign-up. ' + (REG.year ? 'Year: ' + REG.year + '. ' : '') + (A.mocks ? 'Mocks: ' + A.mocks + '. ' : '') +
+      (A.subject ? 'Subject: ' + A.subject + '. ' : '') + 'Biggest worry: ' + (A.worry || 'not given') + (A.worry_more ? ' (' + A.worry_more + ')' : '') + '.';
     return CFG.cal + '?name=' + encodeURIComponent(REG.name || '') + '&email=' + encodeURIComponent(REG.email || '') + '&notes=' + encodeURIComponent(notes);
   }
 
@@ -414,45 +470,52 @@
         '<p class="wn-desc">Your place at ' + esc(CFG.event) + (CFG.day ? ' on ' + esc(CFG.day) : '') + " is saved. Check your inbox for the confirmation. We'll email your joining link before the evening, plus the replay afterwards.</p>" +
         calLinks() + (CFG.page ? '<p class="wn-cal"><a href="' + CFG.page + '">Back to the webinar page</a></p>' : '') + '</section>';
     }
-    if (st.kind === 'registered') {
-      return '<section class="wn-q" aria-labelledby="wn-t">' + I.done +
-        "<h1 class=\"wn-title\" id=\"wn-t\" tabindex=\"-1\">You're in" + (first ? ', <em>' + first + '</em>' : '') + '.</h1>' +
-        '<p class="wn-desc">Your place at ' + esc(CFG.event) + (CFG.day ? ' on ' + esc(CFG.day) : '') + " is saved. We'll email your joining link to <b>" + esc(REG.email) + '</b> before the evening, with a reminder on the day.</p>' +
-        '<div class="wn-bridge"><p>While you\'re here, a few quick taps help Harry and Joe make ' + esc(DAYNAME) + ' useful for your child.</p>' + ok('Continue ' + I.arrow, true) + '</div></section>';
-    }
     if (st.kind === 'choice') {
-      var note = st.note && A.worry ? reviewCard(A.worry) : '';
-      return '<section class="wn-q" aria-labelledby="wn-t">' + (st.pre ? helpCard() : '') + note +
-        '<h1 class="wn-title" id="wn-t" tabindex="-1">' + esc(st.q) + '</h1>' + (st.desc ? '<p class="wn-desc">' + esc(st.desc) + '</p>' : '') +
-        '<div class="wn-opts" role="radiogroup" aria-labelledby="wn-t">' + st.opts.map(function (o, i) { return opt(o, i, st.key); }).join('') + '</div>' +
+      var top = '';
+      if (st.intro) {
+        top = I.done + '<p class="wn-title wn-title--done">You\'re in' + (first ? ', <em>' + first + '</em>' : '') + '.</p>' +
+          '<p class="wn-desc">Your place at ' + esc(CFG.event) + (CFG.day ? ' on ' + esc(CFG.day) : '') + " is saved. We'll email your joining link to <b>" + esc(REG.email) + '</b> before the evening, with a reminder on the day.</p>' +
+          '<p class="wn-bridge-line">While you\'re here, a few quick taps help Harry and Joe make ' + esc(DAYNAME) + ' useful for your child.</p>';
+      }
+      if (st.review) top += reviewCard();
+      if (st.pre) top += helpCard();
+      if (st.price && A.invest === 'Possibly, it depends on the cost') top += note(I.pound, PRICE);
+      return '<section class="wn-q" aria-labelledby="wn-t">' + top +
+        '<h1 class="wn-title" id="wn-t" tabindex="-1">' + esc(st.q()) + '</h1>' + (st.desc ? '<p class="wn-desc">' + esc(st.desc()) + '</p>' : '') +
+        '<div class="wn-opts" role="radiogroup" aria-labelledby="wn-t">' + optsOf(st).map(function (o, i) { return opt(o, i, st.key); }).join('') + '</div>' +
         (st.skip ? '<p><button type="button" class="wn-skip" data-skip>' + esc(st.skip) + '</button></p>' : '') + '</section>';
     }
     if (st.kind === 'text') {
-      return '<section class="wn-q" aria-labelledby="wn-t"><h1 class="wn-title" id="wn-t" tabindex="-1"><label for="wn-in">' + esc(st.q) + '</label></h1>' +
-        '<input class="wn-input" id="wn-in" type="text" autocomplete="off" placeholder="' + esc(st.ph) + '" value="' + esc(A[st.key] || '') + '" maxlength="300" enterkeyhint="next">' +
-        '<div class="wn-actions"><button type="button" class="wn-btn" data-ok>OK ' + I.check + '</button><span class="wn-hint">press <b>Enter ↵</b></span><button type="button" class="wn-skip" data-skipq>Skip</button></div></section>';
+      return '<section class="wn-q" aria-labelledby="wn-t"><h1 class="wn-title" id="wn-t" tabindex="-1"><label for="wn-in">' + esc(st.q()) + '</label></h1>' +
+        (st.desc ? '<p class="wn-desc">' + esc(st.desc()) + '</p>' : '') +
+        '<input class="wn-input" id="wn-in" type="' + (st.tel ? 'tel' : 'text') + '"' + (st.tel ? ' inputmode="tel" autocomplete="tel"' : ' autocomplete="off"') +
+        ' placeholder="' + esc(st.ph) + '" value="' + esc(A[st.key] || '') + '" maxlength="300" enterkeyhint="next">' +
+        '<p class="wn-err" role="alert"></p>' +
+        '<div class="wn-actions"><button type="button" class="wn-btn" data-ok>OK ' + I.check + '</button><span class="wn-hint">press <b>Enter ↵</b></span>' +
+        (st.optional ? '<button type="button" class="wn-skip" data-skipq>' + esc(st.skipLabel || 'Skip') + '</button>' : '') + '</div></section>';
     }
     if (st.kind === 'end') {
-      var title, body, extra = '', mob = '<b>' + esc(phoneShown) + '</b>';
-      var hasPhone = !!phoneShown;
+      var title, body, extra = '', ph = shown(phoneOf()), mob = '<b>' + esc(ph) + '</b>';
+      var topic = named() ? "your child's " + named() : 'how your child is getting on';
       if (A.call === 'Call me now') {
-        title = 'Thanks' + (first ? ', <em>' + first + '</em>' : '') + ". We'll call you shortly.";
-        body = hasPhone ? 'Harry or Joe will ring you on ' + mob + ' to talk through what would help your child most. It takes about 15 minutes.'
-                        : "Harry or Joe will be in touch by email to arrange a time, as we don't have a number for you.";
+        title = 'Thanks' + (first ? ', <em>' + first + '</em>' : '') + (hasPhone() ? ". We'll call you as soon as we can." : ". We'll be in touch to arrange a call.");
+        body = hasPhone() ? 'Harry or Joe will ring you on ' + mob + ' to talk through ' + esc(topic) + '. It takes about 15 minutes.'
+                          : "We'll email you at <b>" + esc(REG.email) + '</b> to arrange a time to talk through ' + esc(topic) + '. It takes about 15 minutes.';
       } else if (A.call === 'After the webinar') {
         var when = ({ 'Afternoon': 'one afternoon', 'Evening': 'one evening', 'Saturday morning': 'on the Saturday morning' })[A.best] || 'soon';
-        title = 'Thanks' + (first ? ', <em>' + first + '</em>' : '') + ". We'll call you after the webinar.";
-        body = (hasPhone ? 'Expect a call on ' + mob + ' ' + when : 'Expect an email to arrange a call ' + when) + ' after ' + esc(DAYNAME) + "'s session. It takes about 15 minutes, and there's no obligation.";
+        title = 'Thanks' + (first ? ', <em>' + first + '</em>' : '') + (hasPhone() ? ". We'll call you after the webinar." : ". We'll be in touch after the webinar.");
+        body = (hasPhone() ? 'Expect a call on ' + mob + ' ' + when : "We'll email you at <b>" + esc(REG.email) + '</b> to arrange a call ' + when) + ' after ' + esc(DAYNAME) + "'s session, about " + esc(topic) + ". It takes about 15 minutes, and there's no obligation.";
       } else if (A.call === 'Pick a time') {
         title = 'Pick a time that suits you.';
-        body = "Choose a free 15-minute slot with Harry or Joe. We've filled in your details to save you typing.";
+        body = "Choose a free 15-minute slot with Harry or Joe. We've filled in your details and what you told us, to save you typing.";
         extra = '<div class="wn-actions"><a class="wn-btn wn-btn--lg" href="' + calUrl() + '" target="_blank" rel="noopener">Choose a time ' + I.arrow + '</a></div>';
       } else {
         title = 'Thanks' + (first ? ', <em>' + first + '</em>' : '') + '. See you on ' + esc(DAYNAME) + '.';
         body = esc(CFG.event) + (CFG.time ? ' starts at ' + esc(CFG.time) : '') + (CFG.day ? ' on ' + esc(CFG.day) : '') + '. Your joining link will be in your inbox before the evening.';
         extra = timetableCard();
       }
-      return '<section class="wn-q" aria-labelledby="wn-t">' + I.done + '<h1 class="wn-title" id="wn-t" tabindex="-1">' + title + '</h1><p class="wn-desc">' + body + '</p>' + coversNote() + extra + calLinks() + savedBox() + '</section>';
+      var covers = A.worry && COVERS[A.worry] ? note(I.spark, COVERS[A.worry]) : '';
+      return '<section class="wn-q" aria-labelledby="wn-t">' + I.done + '<h1 class="wn-title" id="wn-t" tabindex="-1">' + title + '</h1><p class="wn-desc">' + body + '</p>' + covers + extra + calLinks() + savedBox() + '</section>';
     }
     return '';
   }
@@ -480,7 +543,7 @@
     setTimeout(function () {
       if (old) old.remove();
       busy = false;
-      var t = el.querySelector('.wn-input') || el.querySelector('.wn-title');
+      var t = el.querySelector('.wn-input') || el.querySelector('h1.wn-title');
       if (t) t.focus({ preventScroll: true });
     }, reduced ? 160 : 560);
     chrome(id);
@@ -492,33 +555,50 @@
     if (busy) return;
     var id = cur(), st = STEPS[id];
     if (st.kind === 'choice' && A[st.key]) go(next(id));
-    else if (st.kind === 'registered' || st.kind === 'text') primary();
+    else if (st.kind === 'text') primary();
   }
   function chrome(id) {
     var r = route(), i = r.indexOf(id), k = STEPS[id].kind;
     bar.style.width = (k === 'end' || k === 'plain' ? 100 : Math.max(4, Math.round(100 * i / (r.length - 1)))) + '%';
     up.disabled = hist.length < 2 || k === 'plain';
-    down.disabled = !((k === 'choice' && A[STEPS[id].key]) || k === 'text' || k === 'registered');
+    down.disabled = !((k === 'choice' && A[STEPS[id].key]) || k === 'text');
+  }
+  function error(el, msg) {
+    var box = el.querySelector('.wn-err'), input = el.querySelector('.wn-input');
+    if (box) box.innerHTML = msg ? I.alert + '<span>' + esc(msg) + '</span>' : '';
+    if (input && msg) { input.classList.remove('wn-shake'); void input.offsetWidth; input.classList.add('wn-shake'); input.focus(); }
+  }
+  function phoneOk(raw) {
+    var d = String(raw).replace(/[\s().-]/g, '');
+    if (/^(?:\+44|0044)?0?[1-37]\d{8,9}$/.test(d)) return d.replace(/^(?:\+44|0044)0?/, '0').replace(/^(?!0)/, '0');
+    if (/^\+(?!44)\d{8,15}$/.test(d)) return d;
+    return '';
   }
   function primary() {
     if (busy) return;
     var id = cur(), st = STEPS[id], el = stage.querySelector('.wn-slide.is-in') || stage.lastElementChild;
-    if (st.kind === 'registered') return go(next(id));
-    if (st.kind === 'text') {
-      var v = el.querySelector('.wn-input').value.trim();
-      if (v) A[st.key] = v; else delete A[st.key];
+    if (st.kind !== 'text') return;
+    var v = el.querySelector('.wn-input').value.trim();
+    if (st.tel) {
+      var p = phoneOk(v);
+      if (!p) return error(el, 'Please check the number. UK mobiles start 07.');
+      A.phone = p;
       return go(next(id));
     }
+    if (v) A[st.key] = v; else delete A[st.key];
+    return go(next(id));
   }
   function pick(el, id, btn) {
     if (busy) return;
     var st = STEPS[id];
     el.querySelectorAll('.wn-opt').forEach(function (b) { b.setAttribute('aria-checked', b === btn ? 'true' : 'false'); });
     A[st.key] = btn.getAttribute('data-v');
+    // An earlier answer changed: drop the answers that depended on it.
     if (st.key === 'worry' && A.worry !== 'Something else') delete A.worry_more;
     if (st.key === 'call' && A.call !== 'After the webinar') delete A.best;
     if (st.key === 'help' && A.help === 'Not right now') { delete A.when; delete A.invest; delete A.call; delete A.best; }
     if (st.key === 'invest' && A.invest === 'Not at the moment') { delete A.call; delete A.best; }
+    if (st.key === 'when' && A.call === 'Call me now' && A.when !== 'In the next few weeks') delete A.call;
     busy = true;
     if (!reduced) { btn.classList.remove('blink'); void btn.offsetWidth; btn.classList.add('blink'); }
     setTimeout(function () { busy = false; go(next(id)); }, reduced ? 120 : 470);
@@ -534,6 +614,8 @@
       if (t.matches('[data-ics]')) { e.preventDefault(); return ics(); }
       if (t.matches('[data-again]')) { Object.keys(A).forEach(function (k) { delete A[k]; }); sends = 0; lastSent = ''; hist = []; return go('registered'); }
     });
+    var inp = el.querySelector('.wn-input');
+    if (inp) inp.addEventListener('input', function () { error(el, ''); });
   }
   function ics() {
     var body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Degree Gap//Webinar//EN', 'BEGIN:VEVENT',
