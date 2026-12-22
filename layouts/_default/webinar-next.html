@@ -58,8 +58,8 @@
   "cal" (.Params.cal_url | default "https://cal.com/thedegreegap/15min")
   "timetable" ("revision-timetable/" | absURL)
   "endpoint" site.Params.formspreeEndpoint
-  "reviews" (printf "%v" site.Params.googleReviewCount) "rating" (printf "%v" site.Params.googleReviewRating)
-  "dry" hugo.IsServer "reviews" $reviews }}
+  "reviewCount" (printf "%v" site.Params.googleReviewCount) "rating" (printf "%v" site.Params.googleReviewRating)
+  "dry" hugo.IsServer "matched" $reviews }}
 
 <style>
   html, body { height: 100%; overflow: hidden; }
@@ -376,7 +376,7 @@
       '<li><span class="wn-help__n">2</span><span><b>Two or three tutor profiles</b> to choose from, within 24 hours of that call.</span></li>' +
       '<li><span class="wn-help__n">3</span><span><b>One-to-one lessons online</b>, from £37, with no contract.</span></li></ol>' +
       '<p class="wn-help__note">' + I.info + "<span>Tutoring is paid for privately by families. It isn't funded by your child's school.</span></p>" +
-      '<p class="wn-help__proof"><span class="wn-stars" aria-hidden="true">★★★★★</span> ' + esc(CFG.rating) + ' from ' + esc(CFG.reviews) + ' Google reviews</p></div>';
+      '<p class="wn-help__proof"><span class="wn-stars" aria-hidden="true">★★★★★</span> ' + esc(CFG.rating) + ' from ' + esc(CFG.reviewCount) + ' Google reviews</p></div>';
   }
   function savedBox() {
     if (!QUIET) return '';
@@ -390,7 +390,7 @@
   }
   // The real review matched to the worry the parent picked, word for word from the data files.
   function reviewCard(worry) {
-    var r = (CFG.reviews || {})[String(worry).toLowerCase()];
+    var r = (CFG.matched || {})[String(worry).toLowerCase()];
     if (!r) return '';
     return '<figure class="wn-review"><div class="wn-review__top"><p class="wn-review__eyebrow">From a parent we\'ve helped</p><span class="wn-stars" aria-label="5 stars">★★★★★</span></div>' +
       '<blockquote>' + esc(r.quote).replace(/\s*\n\s*/g, ' ') + '</blockquote>' +
