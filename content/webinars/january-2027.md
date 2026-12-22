@@ -64,6 +64,10 @@ year_groups:
   - "Unsure|Other, or not sure"
 terms_url: "webinar-terms/"
 redirect_default: "webinar-thanks-summit/"
+# Every parent, ticked or not, goes on to a few one-tap questions, which offer the
+# free 15-minute call to those starting soon, instead of /book-a-call/. School
+# staff keep the thank-you page above (Harry, 22 Dec 2026).
+redirect_parent: "webinar-next-summit/"
 hide_whatsapp: true
 
 note_eyebrow: "Why January"

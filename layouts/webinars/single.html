@@ -583,6 +583,10 @@
     var routeYes = "{{ (.Params.redirect_interested | default "book-a-call/") | relURL }}";
     var routeElse = "{{ (.Params.redirect_default | default "webinar-thank-you/") | relURL }}";
     var routing = {{ if .Params.ask_tutoring_interest }}true{{ else }}false{{ end }};
+    /* redirect_parent: every parent goes to this page, ticked or not (the one-tap
+       questions after sign-up, layouts/_default/webinar-next.html). School staff
+       still get redirect_default. Unset, parents are routed as above. */
+    var routeParent = "{{ with .Params.redirect_parent }}{{ . | relURL }}{{ end }}";
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -613,7 +617,7 @@
       var isParent = !registrantField || registrantField.value === 'Parent or guardian';
       var interested = tutoring === 'Yes';
       var destination = routing
-        ? ((interested && isParent) ? routeYes : routeElse) + '?source=' + encodeURIComponent({{ $leadSource }})
+        ? ((isParent && routeParent) ? routeParent : (interested && isParent) ? routeYes : routeElse) + '?source=' + encodeURIComponent({{ $leadSource }})
           + ((registrantField && registrantField.value === 'Teacher or school staff') ? '&who=staff' : '')
         : null;
 
@@ -636,6 +640,24 @@
           }));
         } catch (err) { /* the booking form falls back to Formspree, as before */ }
       }
+      /* A parent on the way to the one-tap questions (redirect_parent): leave who
+         they are in this tab, so that page can greet them and file their answers
+         against the same email, without asking again. sessionStorage only, never
+         the URL. School staff never go there. */
+      if (routing && isParent && routeParent) {
+        try {
+          sessionStorage.setItem('tdg_webinar_reg', JSON.stringify({
+            name: (data.get('name') || '').trim(),
+            email: (data.get('email') || '').trim(),
+            phone: (data.get('phone') || '').trim(),
+            registrant: (data.get('registrant') || '').trim(),
+            year: (data.get('year_of_study') || '').trim(),
+            tutoring: tutoring,
+            source: {{ $leadSource }},
+            ts: Date.now()
+          }));
+        } catch (err) { /* the next page shows its plain thank-you instead */ }
+      }
 
       var moved = false;
       function done() {
@@ -655,8 +677,15 @@
       /* Never school staff, and never a student below Year 12. */
       var newsletter = regWho !== 'Teacher or school staff' &&
         !(regWho === 'Student' && !/Yr 1[23]|Year 1[23]|Masters/i.test(regYear));
+      {{ if hugo.IsServer }}
+      /* Local preview (hugo server) only: nothing goes to Zoho or Meta, so a test
+         sign-up on your own computer never makes a lead. The live build sends. */
+      if (window.console) console.info('[local preview] registration not sent:', Object.fromEntries(data));
+      setTimeout(done, 500);
+      {{ else }}
       submitZohoLead(data, {{ $leadSource }}, tutoring, newsletter);
       if (typeof fbq === 'function') { fbq('track', 'Lead'); }
+      {{ end }}
 
       /* Ceiling for a bad connection, so nobody is stranded on a dead button. */
       /* Ceiling, not the normal path. With the listener bound the redirect fires

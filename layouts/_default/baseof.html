@@ -96,11 +96,11 @@
        templates strip HTML comments written directly in a layout. */}}
   {{ "<!--email_off-->" | safeHTML }}
   {{ partial "gtm-body.html" . }}
-  {{ partial "header.html" . }}
+  {{ if not .Params.bare }}{{ partial "header.html" . }}{{ end }}{{/* bare: true drops the header and footer for a page that fills the screen itself (webinar-next.html); tracking and consent still load */}}
   <main>
     {{ block "main" . }}{{ end }}
   </main>
-  {{ partial "footer.html" . }}
+  {{ if not .Params.bare }}{{ partial "footer.html" . }}{{ end }}
   {{/* The floating WhatsApp button and its "Joe here" bubble, both opening a
        WhatsApp chat on 07578 134841 (Harry, 6 Nov 2026: new number, back to
        WhatsApp). A page can switch them off with hide_whatsapp: true, for pages
