@@ -11,22 +11,21 @@
      layouts/webinars/single.html), so nothing is asked twice and no details go in
      the URL. School staff never come here.
 
-     1. "You're in" shares a screen with the first question: how did the mocks go?
-     2. Which subject worries them most, so every later screen can name it.
-     3. The worry, then a real review matched to the worry (worry_reviews) and,
-        where one fits better, the subject too (subject_reviews). Word for word
-        from data/reviews*.yaml; the build stops if a quote isn't.
-     4. Would support help, when to start, then "How we help" (tutoring is paid for
-        privately) and whether they'd invest. "Not right now" and "Not at the
-        moment" end it politely, with the revision timetable.
-     5. "Possibly, it depends on the cost" brings up the site's pricing words (from
-        £37, price agreed first, no contract, pay after each lesson) just before
-        the call offer.
-     6. The free 15-minute call goes to every parent who says support would help
-        and they'd invest: Pick a time (Cal.com, details filled in), Call me now
-        or After the webinar for those starting in the next few weeks; "plan
-        ahead" wording without Call me now for later starters.
-     7. A parent who asks for a call but gave no mobile on the form is asked for one.
+     Version 3 (23 Dec): fewer questions, the useful ones first, so even a parent
+     who stops part way has told us the subject and when they'd start.
+     1. "You're in" shares a screen with the first question: which subject.
+     2. When they'd want support to start.
+     3. The worry, so the next screen opens on a real review from a parent with
+        the same worry (worry_reviews, subject_reviews).
+     4. "How we help" (tutoring is paid for privately) and whether they'd invest.
+        "Not at the moment" ends it politely, with the revision timetable.
+        "Possibly, it depends on the cost" brings up the site's pricing words.
+     5. The free 15-minute call. "Pick a time" opens our free times right there
+        (Cal.com's API, which checks the calendars connected to Cal.com); one tap
+        on a time and "Book my call" books it. Call me now (next few weeks
+        only) or After the webinar otherwise.
+     6. A parent who asks for a call but gave no mobile on the form is asked for one.
+     7. Under every question, real reviews rotate (proof_reviews), word for word.
      8. Answers go to Formspree once at the end, or when the parent leaves part way
         (at most twice), with the form's email, a hot, warm or cold tag and the
         lead source. "Call me now" puts CALL NOW in the subject.
@@ -71,13 +70,25 @@
   {{ if not (strings.Contains $found.text $quote) }}{{ errorf "webinar-next: the %q quote is not word for word from %s's review" $key $pick.name }}{{ end }}
   {{ $subjectReviews = merge $subjectReviews (dict (lower $key) (dict "quote" $quote "name" $pick.name "role" ($found.role | default "") "src" $found.src)) }}
 {{ end }}
+{{/* proof_reviews: the reviews that rotate under each question (Harry, 23 Dec:
+     "loads of them", with a transition). In order, word for word, same check. */}}
+{{ $proof := slice }}
+{{ range .Params.proof_reviews }}
+  {{ $pick := . }}{{ $found := false }}
+  {{ range site.Data.reviews }}{{ if eq .name $pick.name }}{{ $found = dict "text" .text "role" .role "src" "Google review" }}{{ end }}{{ end }}
+  {{ range index site.Data "reviews-trustpilot" }}{{ if eq .name $pick.name }}{{ $found = dict "text" .text "role" .role "src" "Trustpilot review" }}{{ end }}{{ end }}
+  {{ if not $found }}{{ errorf "webinar-next: no review by %q in data/reviews*.yaml" $pick.name }}{{ end }}
+  {{ $quote := $pick.quote | default $found.text }}
+  {{ if not (strings.Contains $found.text $quote) }}{{ errorf "webinar-next: the proof quote is not word for word from %s's review" $pick.name }}{{ end }}
+  {{ $proof = $proof | append (dict "quote" $quote "name" $pick.name "role" ($found.role | default "") "src" $found.src) }}
+{{ end }}
 {{ $cfg := dict
   "event" $event "day" $day "time" $time "start" $start "end" $end "page" $page "source" $source
   "cal" (.Params.cal_url | default "https://cal.com/thedegreegap/15min")
   "timetable" ("revision-timetable/" | absURL)
   "endpoint" site.Params.formspreeEndpoint
   "reviewCount" (printf "%v" site.Params.googleReviewCount) "rating" (printf "%v" site.Params.googleReviewRating)
-  "dry" hugo.IsServer "matched" $reviews "subjectMatched" $subjectReviews "forcePreview" (.Params.preview | default false) }}
+  "dry" hugo.IsServer "matched" $reviews "subjectMatched" $subjectReviews "forcePreview" (.Params.preview | default false) "proof" $proof "hostImg" ("images/harry-and-joe-square.jpg" | relURL) }}
 
 <style>
   html, body { height: 100%; overflow: hidden; }
@@ -178,7 +189,6 @@
   .wn-help__n { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--wn-tint); color: var(--wn-burgundy); font-size: .78rem; font-weight: 700; }
   .wn-help__note { display: flex; gap: 9px; margin: 14px 0 0; padding-top: 12px; border-top: 1px dashed var(--wn-line); font-size: .9rem; color: var(--wn-body); }
   .wn-help__note svg { flex: none; width: 18px; height: 18px; margin-top: 1px; color: var(--wn-burgundy); }
-  .wn-help__proof { margin: 10px 0 0; font-size: .84rem; color: var(--wn-muted); }
   .wn-stars { color: var(--wn-gold); letter-spacing: 1px; }
 
   .wn-review { position: relative; margin: 0 0 24px; padding: 18px 20px 16px; max-width: 600px; background: #fff; border: 1px solid var(--wn-line); border-radius: 16px; box-shadow: 0 14px 34px rgba(31, 27, 24, .06); }
@@ -210,7 +220,6 @@
   .wn-saved dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 12px 0 0; padding: 14px 16px; background: rgba(255, 255, 255, .8); border: 1px solid var(--wn-line); border-radius: 12px; }
   .wn-saved dt { color: var(--wn-muted); }
   .wn-saved dd { margin: 0; color: var(--wn-ink); font-weight: 500; word-break: break-word; }
-  .wn-tag { display: inline-block; padding: 1px 9px; border-radius: 999px; font-weight: 700; font-size: .78rem; background: var(--wn-tint); color: var(--wn-burgundy); }
   .wn .wn-title--done { font-size: clamp(1.3rem, .98rem + 1.4vw, 1.85rem); margin-bottom: 6px; }
   .wn-bridge-line { margin: 18px 0; padding-top: 16px; border-top: 1px solid var(--wn-line); font-size: 1rem; color: var(--wn-body); max-width: 560px; }
   .wn-err { display: flex; align-items: center; gap: 7px; min-height: 1.5em; margin: 12px 0 0; color: var(--wn-burgundy-dark); font-size: .92rem; font-weight: 600; }
@@ -220,7 +229,97 @@
   @keyframes wn-shake { 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(2px); } }
   .wn-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
+  /* Harry and Joe, asking the question */
+  .wn-host { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; }
+  .wn-host img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px #fff, 0 3px 10px rgba(31, 27, 24, .12); }
+  .wn-host span { font-size: .82rem; font-weight: 600; color: var(--wn-muted); }
+  @keyframes wn-pop { from { opacity: 0; transform: translateY(6px) scale(.98); } to { opacity: 1; transform: none; } }
+  .wn-right { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+  .wn-count { font-size: .78rem; font-weight: 600; color: var(--wn-muted); white-space: nowrap; }
+  /* Picture-choice cards */
+  .wn-opts--cards { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 560px; gap: 12px; }
+  .wn .wn-opt--card { position: relative; flex-direction: column; align-items: flex-start; gap: 12px; min-height: 112px; padding: 14px 16px 16px; border-radius: 14px; }
+  .wn-opt--card .wn-ico { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--wn-tint); color: var(--wn-burgundy); transition: background .16s, color .16s, transform .25s var(--wn-ease); }
+  .wn-opt--card .wn-ico svg { width: 24px; height: 24px; }
+  .wn-opt--card .wn-key { position: absolute; top: 12px; right: 12px; width: 24px; height: 24px; font-size: .72rem; }
+  .wn-opt--card .wn-tick { position: absolute; bottom: 14px; right: 14px; }
+  .wn-opt--card .wn-label { font-weight: 600; font-size: clamp(.98rem, .94rem + .2vw, 1.06rem); }
+  .wn-opt--card:hover .wn-ico { transform: translateY(-2px); }
+  .wn-opt--card[aria-checked="true"] .wn-ico { background: var(--wn-burgundy); color: #fff; }
+  .wn-opts--cards .wn-opt--card:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 0; flex-direction: row; align-items: center; }
+  /* "Pick a time": our free times drop down under the options */
+  .wn-drop { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .55s var(--wn-ease), opacity .4s var(--wn-ease), margin .55s var(--wn-ease); max-width: 640px; }
+  .wn-drop > div { min-height: 0; overflow: hidden; }
+  .wn-drop.is-open { grid-template-rows: 1fr; opacity: 1; margin: 14px 0 4px; }
+  .wn-drop__in { padding: 18px clamp(14px, 3vw, 22px) 16px; background: #fff; border: 1px solid var(--wn-line); border-top: 3px solid var(--wn-burgundy); border-radius: 16px; box-shadow: 0 18px 40px rgba(31, 27, 24, .08); }
+  .wn-drop__eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--wn-burgundy); }
+  .wn-drop__eyebrow svg { width: 17px; height: 17px; }
+  .wn-spin { display: inline-block; width: 14px; height: 14px; margin: 0 8px -2px 0; border: 2px solid rgba(128, 0, 32, .2); border-top-color: var(--wn-burgundy); border-radius: 50%; animation: wn-spin .8s linear infinite; }
+  @keyframes wn-spin { to { transform: rotate(360deg); } }
+  .wn-drop .wn-confirm { box-shadow: none; background: var(--wn-tint); border-color: var(--wn-tint-line); }
+
+  /* Reviews rotating under every question */
+  .wn-proof { margin: 30px 0 0; max-width: 600px; padding: 16px 20px 0; background: #fff; border: 1px solid var(--wn-line); border-radius: 16px; box-shadow: 0 14px 34px rgba(31, 27, 24, .06); overflow: hidden; }
+  .wn-proof__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
+  .wn-proof__top p { margin: 0; font-size: .84rem; color: var(--wn-muted); }
+  .wn-proof__top b { color: var(--wn-ink); font-weight: 600; }
+  .wn-proof__nav { display: flex; align-items: center; gap: 2px; flex: none; }
+  .wn .wn-proof__nav button { display: grid; place-items: center; width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: var(--wn-burgundy); cursor: pointer; }
+  .wn .wn-proof__nav button:hover { background: var(--wn-opt-hover); }
+  .wn-proof__nav svg { width: 17px; height: 17px; }
+  .wn-proof__n { min-width: 52px; text-align: center; font-size: .74rem; color: var(--wn-muted); font-variant-numeric: tabular-nums; }
+  .wn-proof__track { display: grid; }
+  .wn-proof__slide { grid-area: 1 / 1; margin: 0; padding: 0 0 16px; opacity: 0; visibility: hidden; transform: translateX(22px);
+    transition: opacity .5s var(--wn-ease), transform .65s var(--wn-ease), visibility 0s .65s; }
+  .wn-proof__slide.is-gone { transform: translateX(-22px); }
+  .wn-proof__slide.is-on { opacity: 1; visibility: visible; transform: none; transition-delay: .12s, .12s, 0s; }
+  .wn .wn-proof blockquote { margin: 0; padding: 0; border: 0; font-size: clamp(.96rem, .93rem + .2vw, 1.04rem); line-height: 1.6; color: var(--wn-body); font-style: normal; }
+  .wn-proof blockquote::before { content: "\201C"; }
+  .wn-proof blockquote::after { content: "\201D"; }
+  .wn-proof figcaption { margin: 10px 0 0; font-size: .84rem; color: var(--wn-muted); }
+  .wn-proof figcaption b { color: var(--wn-ink); font-weight: 600; }
+  .wn-proof__bar { height: 3px; margin: 0 -20px; background: rgba(128, 0, 32, .07); }
+  .wn-proof__bar span { display: block; height: 100%; width: 100%; transform-origin: left; transform: scaleX(0); background: var(--wn-burgundy); opacity: .55; }
+  .wn-proof__bar span.is-run { animation: wn-proof 7s linear forwards; }
+  .wn-proof:hover .wn-proof__bar span, .wn-proof:focus-within .wn-proof__bar span { animation-play-state: paused; }
+  @keyframes wn-proof { to { transform: scaleX(1); } }
+
+  .wn-slots { max-width: 640px; }
+  .wn-slots__wait { margin: 6px 0 0; color: var(--wn-muted); font-size: .98rem; }
+  .wn-days { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 10px; margin: 0 -2px 6px; scrollbar-width: thin; }
+  .wn .wn-day { flex: none; display: grid; gap: 2px; min-width: 92px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--wn-opt-line); background: var(--wn-opt-bg);
+    font: inherit; font-weight: 600; font-size: .95rem; color: var(--wn-ink); text-align: left; cursor: pointer; transition: background .16s, border-color .16s; }
+  .wn .wn-day span { font-weight: 500; font-size: .75rem; color: var(--wn-muted); }
+  .wn .wn-day:hover { background: var(--wn-opt-hover); }
+  .wn .wn-day[aria-selected="true"] { background: var(--wn-burgundy); border-color: var(--wn-burgundy); color: #fff; }
+  .wn .wn-day[aria-selected="true"] span { color: rgba(255, 255, 255, .8); }
+  .wn-times__label { margin: 12px 0 6px; font-size: .78rem; font-weight: 600; color: var(--wn-muted); }
+  .wn-times { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+  .wn .wn-time { padding: 11px 8px; border-radius: 10px; border: 1px solid var(--wn-opt-line); background: #fff; font: inherit; font-weight: 600; font-size: .98rem;
+    color: var(--wn-ink); cursor: pointer; transition: background .16s, border-color .16s, transform .12s; }
+  .wn .wn-time:hover { background: var(--wn-opt-hover); border-color: rgba(128, 0, 32, .5); }
+  .wn .wn-time[aria-checked="true"] { background: var(--wn-burgundy); border-color: var(--wn-burgundy); color: #fff; transform: scale(1.02); }
+  .wn-confirm { margin-top: 18px; padding: 18px 20px; background: #fff; border: 1px solid var(--wn-line); border-left: 4px solid var(--wn-burgundy); border-radius: 14px;
+    box-shadow: 0 14px 34px rgba(31, 27, 24, .06); animation: wn-pop .4s var(--wn-ease) both; }
+  .wn-confirm__when { display: flex; gap: 10px; align-items: center; margin: 0; font-size: 1.02rem; color: var(--wn-body); }
+  .wn-confirm__when svg { width: 20px; height: 20px; flex: none; color: var(--wn-burgundy); }
+  .wn-confirm__label { display: block; margin: 16px 0 2px; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--wn-burgundy); }
+  .wn .wn-input--sm { font-size: 1.25rem; }
+  .wn-book-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 16px 0 0; font-size: .92rem; }
+  .wn-book-links a, .wn-book-links button { color: var(--wn-burgundy); font-weight: 600; }
+  .wn-tag { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--wn-burgundy); color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .04em; vertical-align: 2px; }
+  /* "Your evening, sorted" */
+  .wn-plan { max-width: 560px; margin: 4px 0 6px; padding: 18px 20px 8px; background: #fff; border: 1px solid var(--wn-line); border-radius: 16px; box-shadow: 0 14px 34px rgba(31, 27, 24, .06); }
+  .wn-plan__eyebrow { margin: 0 0 6px; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--wn-burgundy); }
+  .wn-plan dl { margin: 0; }
+  .wn-plan div { display: grid; grid-template-columns: 118px 1fr; gap: 12px; padding: 11px 0; border-top: 1px dashed var(--wn-line); }
+  .wn-plan div:first-child { border-top: 0; }
+  .wn-plan dt { font-size: .8rem; font-weight: 600; color: var(--wn-muted); padding-top: 2px; }
+  .wn-plan dd { margin: 0; font-size: .97rem; line-height: 1.45; color: var(--wn-ink); }
   @media (max-width: 600px) {
+    .wn-count { display: none; }
+    .wn-plan div { grid-template-columns: 1fr; gap: 2px; }
+    .wn .wn-opt--card { min-height: 100px; padding: 12px 14px 14px; }
     .wn-top { padding-top: 16px; }
     .wn-logo img { height: 26px; }
     .wn-slide { padding-top: 5vh; }
@@ -242,15 +341,15 @@
   <div class="wn-bar" aria-hidden="true"><span></span></div>
   <header class="wn-top">
     <a class="wn-logo" href="{{ "" | relURL }}" aria-label="The Degree Gap home"><img src="{{ "images/final-logo.svg" | relURL }}" alt="The Degree Gap" width="160" height="30"></a>
-    <span class="wn-chip" id="wn-chip" hidden></span>
+    <span class="wn-right"><span class="wn-chip" id="wn-chip" hidden></span></span>
   </header>
   <div class="wn-stage" id="wn-stage" aria-live="polite">
     {{/* Without JavaScript, the plain thank-you. */}}
-    <div class="wn-slide is-in"><section class="wn-q">
+    <noscript><div class="wn-slide is-in"><section class="wn-q">
       <svg class="wn-done" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33.5l8 8 16.5-17"/></svg>
       <h1 class="wn-title">Thank you for signing up.</h1>
       <p class="wn-desc">Your place at {{ $event }}{{ with $day }} on {{ . }}{{ end }} is saved. Check your inbox for the confirmation. We'll email your joining link before the evening, plus the replay afterwards.</p>
-    </section></div>
+    </section></div></noscript>
   </div>
   <nav class="wn-nav" aria-label="Move between questions">
     <button type="button" id="wn-up" aria-label="Previous question" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button>
@@ -307,6 +406,14 @@
     done: '<svg class="wn-done" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33.5l8 8 16.5-17"/></svg>'
   };
 
+  var svg = function (d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; };
+  var ICON = {
+    'Maths': svg('<path d="M5 7h5M7.5 4.5v5M14 7h5M5 16.5l4 4M9 16.5l-4 4M14 16h5M14 20h5"/>'),
+    'English': svg('<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>'),
+    'Science': svg('<path d="M9 3h6M10 3v6l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7.5 15h9"/>'),
+    'Another subject': svg('<circle cx="12" cy="12" r="9"/><path d="M8 12h.01M12 12h.01M16 12h.01"/>'),
+    'More than one': svg('<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>')
+  };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); };
   var first = REG ? esc((String(REG.name || '').trim().split(/\s+/)[0] || '').replace(/^\p{L}/u, function (c) { return c.toUpperCase(); })) : '';
   var A = {};
@@ -321,17 +428,13 @@
   // ── The questions ───────────────────────────────────────────────────────
   var STEPS = {
     plain: { kind: 'plain' },
-    registered: { kind: 'choice', key: 'mocks', intro: true, q: function () { return 'First, how did the mocks go?'; },
-      opts: ['Better than we expected', 'About what we expected', 'Worse than we hoped', 'Still waiting for results'] },
-    subject: { kind: 'choice', key: 'subject', q: function () { return 'Which subject worries you most?'; },
+    registered: { kind: 'choice', key: 'subject', intro: true, cards: true, q: function () { return 'First, which subject worries you most?'; },
       opts: ['Maths', 'English', 'Science', 'Another subject', 'More than one'] },
+    when: { kind: 'choice', key: 'when', q: function () { return 'When would you ideally want support to start?'; },
+      opts: ['In the next few weeks', 'Later this school year', 'Just looking for now'] },
     worry: { kind: 'choice', key: 'worry', q: function () { return 'What worries you most about ' + about() + '?'; },
       opts: ['Grades', 'Confidence', 'Exam technique', 'Motivation', 'Something else'] },
     worry_more: { kind: 'text', key: 'worry_more', optional: true, q: function () { return "What's on your mind? A line is plenty."; }, ph: 'Type here, or skip' },
-    help: { kind: 'choice', key: 'help', review: true, q: function () { return 'Do you think extra support' + (named() ? ' in ' + named() : '') + ' would help your child?'; },
-      opts: ['Yes, definitely', 'Possibly', 'Not right now'] },
-    when: { kind: 'choice', key: 'when', q: function () { return 'When would you ideally want support to start?'; },
-      opts: ['In the next few weeks', 'Later this school year', 'Just looking for now'] },
     invest: { kind: 'choice', key: 'invest', pre: true, q: function () { return "Would you be willing to invest in your child's education with private tutoring?"; },
       opts: ['Yes, definitely', 'Possibly, it depends on the cost', 'Not at the moment'] },
     call: { kind: 'choice', key: 'call', price: true, skip: 'No thanks, just the webinar',
@@ -352,21 +455,21 @@
   function next(id, a) {
     a = a || A;
     switch (id) {
-      case 'registered': return 'subject';
-      case 'subject': return 'worry';
-      case 'worry': return a.worry === 'Something else' ? 'worry_more' : 'help';
-      case 'worry_more': return 'help';
-      case 'help': return a.help === 'Not right now' ? 'end' : 'when';
-      case 'when': return 'invest';
+      case 'registered': return 'when';
+      case 'when': return 'worry';
+      case 'worry': return a.worry === 'Something else' ? 'worry_more' : 'invest';
+      case 'worry_more': return 'invest';
       case 'invest': return a.invest === 'Not at the moment' ? 'end' : 'call';
-      case 'call': return a.call === 'After the webinar' ? 'best' : (a.call === 'Call me now' && !hasPhone() ? 'phone' : 'end');
+      // "Pick a time" opens the times on the same screen; it moves on once booked.
+      case 'call': return a.call === 'Pick a time' ? (a.booked ? 'end' : null) : a.call === 'After the webinar' ? 'best' : (a.call === 'Call me now' && !hasPhone() ? 'phone' : 'end');
       case 'best': return hasPhone() ? 'end' : 'phone';
       case 'phone': return 'end';
       default: return null;
     }
   }
   function route() {
-    var guess = Object.assign({ help: 'Yes, definitely', when: 'In the next few weeks', invest: 'Yes, definitely', call: 'After the webinar' }, A);
+    var guess = Object.assign({ when: 'In the next few weeks', invest: 'Yes, definitely' }, A);
+    if (!guess.call || guess.call === 'Pick a time') guess.call = 'After the webinar';
     var out = [], id = 'registered';
     while (id && out.length < 20) { out.push(id); id = next(id, guess); }
     return out;
@@ -375,13 +478,11 @@
   // ── Scoring and saving ──────────────────────────────────────────────────
   function score() {
     var p = 0;
-    p += ({ 'Worse than we hoped': 2, 'About what we expected': 1, 'Still waiting for results': 1 })[A.mocks] || 0;
     if (/Year 11|resit/i.test(REG.year || '')) p += 2; else if (/Year 10/i.test(REG.year || '')) p += 1;
-    p += ({ 'Yes, definitely': 3, 'Possibly': 1 })[A.help] || 0;
     p += ({ 'In the next few weeks': 3, 'Later this school year': 1 })[A.when] || 0;
     p += ({ 'Yes, definitely': 3, 'Possibly, it depends on the cost': 2 })[A.invest] || 0;
     if (A.call && A.call !== 'No thanks') p += 3;
-    return { points: p, tag: p >= 10 ? 'Hot' : p >= 6 ? 'Warm' : 'Cold' };
+    return { points: p, tag: p >= 8 ? 'Hot' : p >= 4 ? 'Warm' : 'Cold' };
   }
   // At most two sends per parent: one if they leave part way, and the full set at the end.
   var sends = 0, lastSent = '';
@@ -391,8 +492,8 @@
       _subject: (A.call === 'Call me now' ? 'CALL NOW: ' : '') + 'Webinar answers: ' + (REG.name || '') + ' (' + s.tag + ') | ' + CFG.event,
       email: REG.email, name: REG.name, phone: phoneOf(), phone_given_here: A.phone ? 'Yes' : '',
       registrant: REG.registrant, year_of_study: REG.year, tutoring_ticked: REG.tutoring || 'Not asked',
-      how_the_mocks_went: A.mocks || '', subject: A.subject || '', biggest_worry: A.worry || '', worry_detail: A.worry_more || '',
-      support_would_help: A.help || '', start: A.when || '', would_invest: A.invest || '', call: A.call || '', best_time: A.best || '',
+      booked_call: A.booked || '', subject: A.subject || '', biggest_worry: A.worry || '', worry_detail: A.worry_more || '',
+      start: A.when || '', would_invest: A.invest || '', call: A.call || '', best_time: A.best || '',
       lead: s.tag + ' (' + s.points + ' points)', answered: how, webinar: CFG.event, source: REG.source || CFG.source, page_url: location.pathname, _gotcha: ''
     };
   }
@@ -413,9 +514,123 @@
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && Object.keys(A).length) send('part way'); });
 
   // ── Screens ─────────────────────────────────────────────────────────────
-  function opt(o, i, key) {
-    return '<button type="button" class="wn-opt" role="radio" aria-checked="' + (A[key] === o) + '" data-v="' + esc(o) + '">' +
-      '<span class="wn-key" aria-hidden="true">' + String.fromCharCode(65 + i) + '</span><span class="wn-label">' + esc(o) + '</span>' + I.tick + '</button>';
+  function opt(o, i, key, card) {
+    return '<button type="button" class="wn-opt' + (card ? ' wn-opt--card' : '') + '" role="radio" aria-checked="' + (A[key] === o) + '" data-v="' + esc(o) + '">' +
+      (card && ICON[o] ? '<span class="wn-ico">' + ICON[o] + '</span>' : '') +
+      '<span class="wn-key" aria-hidden="true">' + String.fromCharCode(65 + i) + '</span><span class="wn-label">' + esc(o) + (o === 'Pick a time' ? ' <span class="wn-tag">Quickest</span>' : '') + '</span>' + I.tick + '</button>';
+  }
+  function host() {
+    return '<div class="wn-host"><img src="' + CFG.hostImg + '" alt="" width="34" height="34"><span>Harry and Joe</span></div>';
+  }
+  // "Your evening, sorted": what they told us, what Friday covers for them, and what happens next.
+  function plan() {
+    var rows = [['When', (CFG.day ? CFG.day + ', ' : '') + (CFG.time || '') + ', online']];
+    if (A.subject || A.worry) rows.push(['Your focus', [named() || (A.subject === 'More than one' ? 'More than one subject' : A.subject), A.worry ? String(A.worry).toLowerCase() : ''].filter(Boolean).join(', ').replace(/^./, function (c) { return c.toUpperCase(); })]);
+    if (A.worry && COVERS[A.worry]) rows.push(['On the night', COVERS[A.worry].replace(/^On \w+, Harry and Joe cover /, '').replace(/^There's /, '').replace(/^./, function (c) { return c.toUpperCase(); })]);
+    var nextStep = A.call === 'Call me now' ? (hasPhone() ? 'A call from Harry or Joe, as soon as we can' : "An email from us to arrange your call")
+      : A.call === 'After the webinar' ? (hasPhone() ? 'A call ' : 'An email to arrange a call ') + (({ 'Afternoon': 'one afternoon', 'Evening': 'one evening', 'Saturday morning': 'on the Saturday morning' })[A.best] || '') + ' after the webinar'
+      : A.call === 'Pick a time' ? (A.booked ? 'Your call with Harry or Joe, ' + A.booked : 'Pick your free 15-minute slot below')
+      : 'Your joining link, in your inbox before the evening';
+    rows.push(['Next', nextStep.replace(/\s+/g, ' ')]);
+    return '<div class="wn-plan"><p class="wn-plan__eyebrow">Your evening, sorted</p><dl>' +
+      rows.map(function (r) { return '<div><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>'; }).join('') + '</dl></div>';
+  }
+  // ── Booking, in our own design, straight into the Cal.com calendar ────────
+  // Free times come from Cal.com's public API (no key needed, open to any site),
+  // and the booking is made there too, so it lands in the calendar like any other.
+  var SLOTS = null, slotDay = '', slotPick = '', booking = false;
+  var CAL = (function () { var m = String(CFG.cal).match(/cal\.com\/([^/?#]+)\/([^/?#]+)/); return m ? { user: m[1], slug: m[2] } : null; })();
+  var TZ = 'Europe/London';
+  function ymd(d) { return d.toLocaleDateString('en-CA', { timeZone: TZ }); }
+  function timeLabel(iso) { return new Date(iso).toLocaleTimeString('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: TZ }).replace(/\s/g, '').replace(':00', ''); }
+  function dayLabel(key, long) {
+    var today = ymd(new Date()), tomorrow = ymd(new Date(Date.now() + 864e5));
+    var d = new Date(key + 'T12:00:00Z');
+    var full = d.toLocaleDateString('en-GB', { weekday: long ? 'long' : 'short', day: 'numeric', month: long ? 'long' : 'short', timeZone: 'UTC' });
+    if (long) return full;
+    return key === today ? 'Today' : key === tomorrow ? 'Tomorrow' : full;
+  }
+  function whenLabel(iso) {
+    var d = new Date(iso);
+    return d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: TZ }) + ' at ' + timeLabel(iso);
+  }
+  function loadSlots() {
+    var box = slotBox();
+    if (!box || !CAL) return fallback(box);
+    var start = ymd(new Date()), end = ymd(new Date(Date.now() + 14 * 864e5));
+    fetch('https://api.cal.com/v2/slots?eventTypeSlug=' + encodeURIComponent(CAL.slug) + '&username=' + encodeURIComponent(CAL.user) +
+      '&start=' + start + '&end=' + end + '&timeZone=' + TZ, { headers: { 'cal-api-version': '2024-09-04' } })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        box = slotBox(); SLOTS = {};
+        Object.keys((j && j.data) || {}).sort().forEach(function (k) {
+          var list = (j.data[k] || []).map(function (x) { return x.start; }).filter(function (t) { return new Date(t) > new Date(Date.now() + 30 * 60e3); });
+          if (list.length) SLOTS[k] = list;
+        });
+        var days = Object.keys(SLOTS);
+        if (!days.length) return fallback(box, 'We have no free times online in the next two weeks.');
+        if (!slotDay || !SLOTS[slotDay]) slotDay = days[0];
+        drawSlots();
+      })
+      .catch(function () { fallback(box); });
+  }
+  function slotBox() { var el = stage.querySelector('.wn-slide.is-in') || stage.lastElementChild; return el && el.querySelector('.wn-slots'); }
+  function fallback(box, why) {
+    if (!box) return;
+    box.innerHTML = '<p class="wn-slots__wait">' + esc(why || "We couldn't load our free times just now.") + ' <a href="' + calUrl() + '" target="_blank" rel="noopener">Open the calendar</a>, or choose a call after the webinar below.</p>';
+  }
+  function drawSlots(msg) {
+    var box = slotBox(); if (!box || !SLOTS) return;
+    var days = Object.keys(SLOTS).slice(0, 7);
+    var html = '<div class="wn-days" role="tablist" aria-label="Day">' + days.map(function (k) {
+      return '<button type="button" class="wn-day" role="tab" aria-selected="' + (k === slotDay) + '" data-day="' + k + '">' + esc(dayLabel(k)) + '<span>' + (SLOTS[k].filter(function (t) { return new Date(t).getUTCMinutes() % 30 === 0; }).length || SLOTS[k].length) + ' free</span></button>';
+    }).join('') + '</div>';
+    // On the hour and half hour only, in morning, afternoon and evening, so a busy day isn't a wall of buttons.
+    var times = SLOTS[slotDay].filter(function (t) { return new Date(t).getUTCMinutes() % 30 === 0; });
+    if (!times.length) times = SLOTS[slotDay];
+    var hour = function (t) { return Number(new Date(t).toLocaleTimeString('en-GB', { hour: '2-digit', hour12: false, timeZone: TZ })); };
+    [['Morning', 0, 12], ['Afternoon', 12, 17], ['Evening', 17, 24]].forEach(function (g) {
+      var these = times.filter(function (t) { var h = hour(t); return h >= g[1] && h < g[2]; });
+      if (!these.length) return;
+      html += '<p class="wn-times__label">' + g[0] + '</p><div class="wn-times" role="radiogroup" aria-label="' + g[0] + ' on ' + esc(dayLabel(slotDay, true)) + '">' + these.map(function (t) {
+        return '<button type="button" class="wn-time" role="radio" aria-checked="' + (t === slotPick) + '" data-slot="' + t + '">' + esc(timeLabel(t)) + '</button>';
+      }).join('') + '</div>';
+    });
+    if (slotPick) {
+      html += '<div class="wn-confirm"><p class="wn-confirm__when">' + I.cal + '<span><b>' + esc(whenLabel(slotPick)) + '</b> (UK time), 15 minutes</span></p>' +
+        (hasPhone() ? '' : '<label class="wn-confirm__label" for="wn-tel">Your mobile, so Harry or Joe can ring you</label><input class="wn-input wn-input--sm" id="wn-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="07700 900123">') +
+        '<p class="wn-err" role="alert">' + (msg ? I.alert + '<span>' + esc(msg) + '</span>' : '') + '</p>' +
+        '<div class="wn-actions"><button type="button" class="wn-btn wn-btn--lg" data-bookit>' + (booking ? 'Booking…' : 'Book my call ' + I.arrow) + '</button><span class="wn-hint">Free, and no obligation</span></div></div>';
+    }
+    var typed = box.querySelector('#wn-tel'); typed = typed ? typed.value : '';
+    box.innerHTML = html;
+    if (typed && box.querySelector('#wn-tel')) box.querySelector('#wn-tel').value = typed;
+    var c = box.querySelector('.wn-confirm'); if (c && !msg) c.scrollIntoView({ block: 'nearest', behavior: reduced ? 'auto' : 'smooth' });
+    var tel = box.querySelector('#wn-tel'); if (tel && !booking) setTimeout(function () { tel.focus({ preventScroll: true }); }, msg ? 0 : 450);
+  }
+  function e164(p) { var d = String(p || '').replace(/[\s()-]/g, ''); return /^07\d{9}$/.test(d) ? '+44' + d.slice(1) : /^0[1-3]\d{8,9}$/.test(d) ? '+44' + d.slice(1) : d; }
+  function bookIt() {
+    if (booking || !slotPick) return;
+    var tel = slotBox() && slotBox().parentNode.querySelector('#wn-tel');
+    if (tel) { var p = phoneOk(tel.value); if (!p) return drawSlots('Please check the number. UK mobiles start 07.'); A.phone = p; }
+    booking = true; drawSlots();
+    var finish = function () { booking = false; A.booked = whenLabel(slotPick); go('end'); };
+    if (QUIET) { if (window.console) console.info('[preview] would book', slotPick); return setTimeout(finish, 700); }
+    var notes = decodeURIComponent((calUrl().split('notes=')[1] || '').replace(/\+/g, ' '));
+    fetch('https://api.cal.com/v2/bookings', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'cal-api-version': '2024-08-13' },
+      body: JSON.stringify({ start: slotPick, eventTypeSlug: CAL.slug, username: CAL.user,
+        attendee: { name: REG.name || 'Parent', email: REG.email, timeZone: TZ, language: 'en', phoneNumber: e164(phoneOf()) },
+        bookingFieldsResponses: { notes: notes },
+        metadata: { source: String(REG.source || CFG.source || 'webinar').slice(0, 100), subject: String(A.subject || ''), worry: String(A.worry || ''), start: String(A.when || '') } })
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok && j && j.status === 'success', j: j }; }); })
+      .then(function (res) {
+        if (res.ok) return finish();
+        booking = false; slotPick = '';
+        SLOTS = null; loadSlots();
+        setTimeout(function () { drawSlots('Sorry, that time has just gone. Please pick another.'); }, 900);
+      })
+      .catch(function () { booking = false; drawSlots("Sorry, we couldn't book that just now. Please try again, or choose a call after the webinar below."); });
   }
   function calLinks() {
     if (!CFG.start) return '';
@@ -429,26 +644,63 @@
       '<li><span class="wn-help__n">1</span><span><b>A free call</b> with Harry or Joe about ' + esc(who) + '.</span></li>' +
       '<li><span class="wn-help__n">2</span><span><b>Two or three tutor profiles</b> to choose from, within 24 hours of that call.</span></li>' +
       '<li><span class="wn-help__n">3</span><span><b>One-to-one lessons online</b>, from £37, with no contract.</span></li></ol>' +
-      '<p class="wn-help__note">' + I.info + "<span>Tutoring is paid for privately by families. It isn't funded by your child's school.</span></p>" +
-      '<p class="wn-help__proof"><span class="wn-stars" aria-hidden="true">★★★★★</span> ' + esc(CFG.rating) + ' from ' + esc(CFG.reviewCount) + ' Google reviews</p></div>';
+      '<p class="wn-help__note">' + I.info + "<span>Tutoring is paid for privately by families. It isn't funded by your child's school.</span></p></div>";
   }
-  // A real review matched to the worry, and to the subject where one fits better. Word for word.
-  function reviewCard() {
-    if (!A.worry) return '';
-    var r = (CFG.subjectMatched || {})[(A.worry + '|' + (A.subject || '')).toLowerCase()] || (CFG.matched || {})[A.worry.toLowerCase()];
-    if (!r) return '';
-    return '<figure class="wn-review"><div class="wn-review__top"><p class="wn-review__eyebrow">From a parent we\'ve helped</p><span class="wn-stars" aria-label="5 stars">★★★★★</span></div>' +
-      '<blockquote>' + esc(r.quote).replace(/\s*\n\s*/g, ' ') + '</blockquote>' +
-      '<figcaption><b>' + esc(r.name) + '</b>' + (r.role ? ', ' + esc(r.role) : '') + ' · ' + esc(r.src) + '</figcaption></figure>';
+  // Real reviews, word for word, rotating under every question. The screen after
+  // the worry opens on the review matched to it (and to the subject where one fits
+  // better); after that the rest take turns, picking up where the last screen left off.
+  var proofAt = 0;
+  function matched() {
+    if (!A.worry) return null;
+    return (CFG.subjectMatched || {})[(A.worry + '|' + (A.subject || '')).toLowerCase()] || (CFG.matched || {})[A.worry.toLowerCase()] || null;
+  }
+  function proof(id) {
+    var pool = (CFG.proof || []).slice(), n = pool.length;
+    if (!n) return '';
+    var list = pool.slice(proofAt % n).concat(pool.slice(0, proofAt % n)), m = id === 'invest' && matched();
+    if (m) list = [m].concat(list.filter(function (r) { return r.name !== m.name; }));
+    else proofAt++;
+    var arrow = function (d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; };
+    return '<section class="wn-proof" aria-roledescription="carousel" aria-label="What parents say" data-proof data-from-pool="' + (m ? 1 : 0) + '">' +
+      '<div class="wn-proof__top"><p><span class="wn-stars" aria-hidden="true">★★★★★</span> <b>' + esc(CFG.rating) + '</b> from ' + esc(CFG.reviewCount) + ' Google reviews</p>' +
+      '<div class="wn-proof__nav"><button type="button" data-proof-go="-1" aria-label="Previous review">' + arrow('M15 18l-6-6 6-6') + '</button>' +
+      '<span class="wn-proof__n" aria-live="polite">1 of ' + list.length + '</span>' +
+      '<button type="button" data-proof-go="1" aria-label="Next review">' + arrow('M9 18l6-6-6-6') + '</button></div></div>' +
+      '<div class="wn-proof__track">' + list.map(function (r, i) {
+        return '<figure class="wn-proof__slide' + (i ? '' : ' is-on') + '" aria-hidden="' + (i ? 'true' : 'false') + '">' +
+          '<blockquote>' + esc(r.quote).replace(/\s*\n\s*/g, ' ') + '</blockquote>' +
+          '<figcaption><b>' + esc(r.name) + '</b>' + (r.role ? ', ' + esc(r.role) : '') + ' · ' + esc(r.src) + '</figcaption></figure>';
+      }).join('') + '</div><div class="wn-proof__bar" aria-hidden="true"><span></span></div></section>';
+  }
+  function proofGo(box, i) {
+    var slides = box.querySelectorAll('.wn-proof__slide'), n = slides.length, was = box._i || 0;
+    i = (i + n) % n;
+    slides.forEach(function (sl, k) {
+      sl.classList.toggle('is-on', k === i); sl.classList.toggle('is-gone', k === was && k !== i);
+      sl.setAttribute('aria-hidden', k === i ? 'false' : 'true');
+    });
+    box._i = i;
+    box.querySelector('.wn-proof__n').textContent = (i + 1) + ' of ' + n;
+    var bar = box.querySelector('.wn-proof__bar span'); bar.classList.remove('is-run'); void bar.offsetWidth; if (!reduced) bar.classList.add('is-run');
+    if (i !== was && (i > 0 || box.getAttribute('data-from-pool') !== '1')) proofAt++;
+  }
+  function proofStart(el) {
+    var box = el.querySelector('[data-proof]');
+    if (!box) return;
+    box._i = 0;
+    var bar = box.querySelector('.wn-proof__bar span');
+    // The thin bar fills, then the next review slides in; hovering or focusing pauses it (CSS).
+    bar.addEventListener('animationend', function () { if (box.isConnected) proofGo(box, box._i + 1); });
+    if (!reduced) bar.classList.add('is-run');
   }
   function note(icon, text) { return '<p class="wn-note">' + icon + '<span>' + esc(text) + '</span></p>'; }
   function savedBox() {
     if (!QUIET) return '';
     var d = payload('preview'), rows = [];
     [['Name', 'name'], ['Email', 'email'], ['Mobile', 'phone'], ['Year', 'year_of_study'], ['Ticked the tutoring box', 'tutoring_ticked'],
-     ['How the mocks went', 'how_the_mocks_went'], ['Subject', 'subject'], ['Biggest worry', 'biggest_worry'], ['In their words', 'worry_detail'],
-     ['Support would help', 'support_would_help'], ['Start', 'start'], ['Would invest', 'would_invest'], ['Call', 'call'], ['Best time', 'best_time'],
-     ['Lead', 'lead'], ['Came from', 'source'], ['Email subject', '_subject']]
+     ['Subject', 'subject'], ['Biggest worry', 'biggest_worry'], ['In their words', 'worry_detail'],
+     ['Start', 'start'], ['Would invest', 'would_invest'], ['Call', 'call'], ['Best time', 'best_time'],
+     ['Booked call', 'booked_call'], ['Lead', 'lead'], ['Came from', 'source'], ['Email subject', '_subject']]
       .forEach(function (r) { if (d[r[1]]) rows.push('<dt>' + r[0] + '</dt><dd>' + esc(d[r[1]]) + '</dd>'); });
     return '<details class="wn-saved"><summary>Preview: what this would send</summary><dl>' + rows.join('') + '</dl></details>' +
       '<p><button type="button" class="wn-skip" data-again>Try another route</button>' +
@@ -458,8 +710,7 @@
     return '<a class="wn-card" href="' + CFG.timetable + '" target="_blank" rel="noopener"><span class="wn-card__icon">' + I.list + '</span><span><b>While you wait: a free revision timetable</b><span>Takes two minutes, built around school and mocks.</span></span></a>';
   }
   function calUrl() {
-    var notes = CFG.event + ' sign-up. ' + (REG.year ? 'Year: ' + REG.year + '. ' : '') + (A.mocks ? 'Mocks: ' + A.mocks + '. ' : '') +
-      (A.subject ? 'Subject: ' + A.subject + '. ' : '') + 'Biggest worry: ' + (A.worry || 'not given') + (A.worry_more ? ' (' + A.worry_more + ')' : '') + '.';
+    var notes = CFG.event + ' sign-up. ' + (REG.year ? 'Year: ' + REG.year + '. ' : '') + (A.subject ? 'Subject: ' + A.subject + '. ' : '') + 'Biggest worry: ' + (A.worry || 'not given') + (A.worry_more ? ' (' + A.worry_more + ')' : '') + '.';
     return CFG.cal + '?name=' + encodeURIComponent(REG.name || '') + '&email=' + encodeURIComponent(REG.email || '') + '&notes=' + encodeURIComponent(notes);
   }
 
@@ -477,16 +728,20 @@
           '<p class="wn-desc">Your place at ' + esc(CFG.event) + (CFG.day ? ' on ' + esc(CFG.day) : '') + " is saved. We'll email your joining link to <b>" + esc(REG.email) + '</b> before the evening, with a reminder on the day.</p>' +
           '<p class="wn-bridge-line">While you\'re here, a few quick taps help Harry and Joe make ' + esc(DAYNAME) + ' useful for your child.</p>';
       }
-      if (st.review) top += reviewCard();
+      if (!st.intro) top += host();
       if (st.pre) top += helpCard();
       if (st.price && A.invest === 'Possibly, it depends on the cost') top += note(I.pound, PRICE);
       return '<section class="wn-q" aria-labelledby="wn-t">' + top +
         '<h1 class="wn-title" id="wn-t" tabindex="-1">' + esc(st.q()) + '</h1>' + (st.desc ? '<p class="wn-desc">' + esc(st.desc()) + '</p>' : '') +
-        '<div class="wn-opts" role="radiogroup" aria-labelledby="wn-t">' + optsOf(st).map(function (o, i) { return opt(o, i, st.key); }).join('') + '</div>' +
-        (st.skip ? '<p><button type="button" class="wn-skip" data-skip>' + esc(st.skip) + '</button></p>' : '') + '</section>';
+        '<div class="wn-opts' + (st.cards ? ' wn-opts--cards' : '') + '" role="radiogroup" aria-labelledby="wn-t">' + optsOf(st).map(function (o, i) { return opt(o, i, st.key, st.cards); }).join('') + '</div>' +
+        (st.key === 'call' ? '<div class="wn-drop" id="wn-drop" hidden><div><div class="wn-drop__in">' +
+          '<p class="wn-drop__eyebrow">' + I.cal + 'Our free times, in UK time</p>' +
+          '<div class="wn-slots" id="wn-slots"><p class="wn-slots__wait"><span class="wn-spin" aria-hidden="true"></span>Finding our free times…</p></div>' +
+          '<p class="wn-book-links"><button type="button" class="wn-skip" data-later>None of these work? Call me after the webinar instead</button></p></div></div></div>' : '') +
+        (st.skip ? '<p><button type="button" class="wn-skip" data-skip>' + esc(st.skip) + '</button></p>' : '') + proof(id) + '</section>';
     }
     if (st.kind === 'text') {
-      return '<section class="wn-q" aria-labelledby="wn-t"><h1 class="wn-title" id="wn-t" tabindex="-1"><label for="wn-in">' + esc(st.q()) + '</label></h1>' +
+      return '<section class="wn-q" aria-labelledby="wn-t">' + host() + '<h1 class="wn-title" id="wn-t" tabindex="-1"><label for="wn-in">' + esc(st.q()) + '</label></h1>' +
         (st.desc ? '<p class="wn-desc">' + esc(st.desc()) + '</p>' : '') +
         '<input class="wn-input" id="wn-in" type="' + (st.tel ? 'tel' : 'text') + '"' + (st.tel ? ' inputmode="tel" autocomplete="tel"' : ' autocomplete="off"') +
         ' placeholder="' + esc(st.ph) + '" value="' + esc(A[st.key] || '') + '" maxlength="300" enterkeyhint="next">' +
@@ -505,6 +760,9 @@
         var when = ({ 'Afternoon': 'one afternoon', 'Evening': 'one evening', 'Saturday morning': 'on the Saturday morning' })[A.best] || 'soon';
         title = 'Thanks' + (first ? ', <em>' + first + '</em>' : '') + (hasPhone() ? ". We'll call you after the webinar." : ". We'll be in touch after the webinar.");
         body = (hasPhone() ? 'Expect a call on ' + mob + ' ' + when : "We'll email you at <b>" + esc(REG.email) + '</b> to arrange a call ' + when) + ' after ' + esc(DAYNAME) + "'s session, about " + esc(topic) + ". It takes about 15 minutes, and there's no obligation.";
+      } else if (A.call === 'Pick a time' && A.booked) {
+        title = "You're booked" + (first ? ', <em>' + first + '</em>' : '') + '.';
+        body = 'Your free 15-minute call with Harry or Joe is on <b>' + esc(A.booked) + "</b>. We've emailed you the details, and Harry or Joe will ring you then.";
       } else if (A.call === 'Pick a time') {
         title = 'Pick a time that suits you.';
         body = "Choose a free 15-minute slot with Harry or Joe. We've filled in your details and what you told us, to save you typing.";
@@ -514,8 +772,7 @@
         body = esc(CFG.event) + (CFG.time ? ' starts at ' + esc(CFG.time) : '') + (CFG.day ? ' on ' + esc(CFG.day) : '') + '. Your joining link will be in your inbox before the evening.';
         extra = timetableCard();
       }
-      var covers = A.worry && COVERS[A.worry] ? note(I.spark, COVERS[A.worry]) : '';
-      return '<section class="wn-q" aria-labelledby="wn-t">' + I.done + '<h1 class="wn-title" id="wn-t" tabindex="-1">' + title + '</h1><p class="wn-desc">' + body + '</p>' + covers + extra + calLinks() + savedBox() + '</section>';
+      return '<section class="wn-q" aria-labelledby="wn-t">' + I.done + '<h1 class="wn-title" id="wn-t" tabindex="-1">' + title + '</h1><p class="wn-desc">' + body + '</p>' + plan() + extra + calLinks() + savedBox() + '</section>';
     }
     return '';
   }
@@ -536,6 +793,8 @@
     el.innerHTML = render(id);
     stage.appendChild(el);
     bind(el, id);
+    proofStart(el);
+    if (id === 'call' && A.call === 'Pick a time' && !A.booked) openDrop(el, true);
     requestAnimationFrame(function () { requestAnimationFrame(function () {
       el.classList.remove('from-top'); el.classList.add('is-in');
       if (old) { old.classList.remove('is-in'); old.classList.add(dir === 'back' ? 'out-down' : 'out-up'); }
@@ -554,14 +813,18 @@
   function forward() {
     if (busy) return;
     var id = cur(), st = STEPS[id];
-    if (st.kind === 'choice' && A[st.key]) go(next(id));
+    if (st.kind === 'choice' && A[st.key]) {
+      if (id === 'call' && A.call === 'Pick a time') return openDrop(stage.querySelector('.wn-slide.is-in'));
+      go(next(id));
+    }
     else if (st.kind === 'text') primary();
   }
   function chrome(id) {
     var r = route(), i = r.indexOf(id), k = STEPS[id].kind;
-    bar.style.width = (k === 'end' || k === 'plain' ? 100 : Math.max(4, Math.round(100 * i / (r.length - 1)))) + '%';
+    // Fast early, slower later: a bar that looks quick at the start keeps more people going.
+    bar.style.width = (k === 'end' || k === 'plain' ? 100 : Math.round(12 + 84 * Math.sqrt(Math.max(0, i) / Math.max(1, r.length - 1)))) + '%';
     up.disabled = hist.length < 2 || k === 'plain';
-    down.disabled = !((k === 'choice' && A[STEPS[id].key]) || k === 'text');
+    down.disabled = !((k === 'choice' && A[STEPS[id].key] && !(id === 'call' && A.call === 'Pick a time')) || k === 'text');
   }
   function error(el, msg) {
     var box = el.querySelector('.wn-err'), input = el.querySelector('.wn-input');
@@ -596,12 +859,31 @@
     // An earlier answer changed: drop the answers that depended on it.
     if (st.key === 'worry' && A.worry !== 'Something else') delete A.worry_more;
     if (st.key === 'call' && A.call !== 'After the webinar') delete A.best;
-    if (st.key === 'help' && A.help === 'Not right now') { delete A.when; delete A.invest; delete A.call; delete A.best; }
+    if (st.key === 'call') delete A.booked;
     if (st.key === 'invest' && A.invest === 'Not at the moment') { delete A.call; delete A.best; }
     if (st.key === 'when' && A.call === 'Call me now' && A.when !== 'In the next few weeks') delete A.call;
+    chrome(id);
+    if (st.key === 'call' && A.call === 'Pick a time') return openDrop(el);
+    closeDrop(el);
     busy = true;
     if (!reduced) { btn.classList.remove('blink'); void btn.offsetWidth; btn.classList.add('blink'); }
     setTimeout(function () { busy = false; go(next(id)); }, reduced ? 120 : 470);
+  }
+  function openDrop(el, instant) {
+    var d = el && el.querySelector('.wn-drop');
+    if (!d) return;
+    if (d.hidden) {
+      d.hidden = false;
+      if (instant || reduced) d.classList.add('is-open');
+      else requestAnimationFrame(function () { requestAnimationFrame(function () { d.classList.add('is-open'); }); });
+      slotPick = '';
+      if (SLOTS) drawSlots(); else loadSlots();
+    }
+    setTimeout(function () { d.scrollIntoView({ block: 'nearest', behavior: reduced ? 'auto' : 'smooth' }); }, instant ? 0 : 380);
+  }
+  function closeDrop(el) {
+    var d = el && el.querySelector('.wn-drop');
+    if (d && !d.hidden) { d.classList.remove('is-open'); d.hidden = true; }
   }
   function bind(el, id) {
     el.addEventListener('click', function (e) {
@@ -609,6 +891,11 @@
       if (!t || busy) return;
       if (t.matches('.wn-opt')) return pick(el, id, t);
       if (t.matches('[data-ok]')) return primary();
+      if (t.matches('[data-day]')) { slotDay = t.getAttribute('data-day'); slotPick = ''; return drawSlots(); }
+      if (t.matches('[data-slot]')) { slotPick = t.getAttribute('data-slot'); return drawSlots(); }
+      if (t.matches('[data-bookit]')) return bookIt();
+      if (t.matches('[data-proof-go]')) { var pb = t.closest('[data-proof]'); return proofGo(pb, (pb._i || 0) + Number(t.getAttribute('data-proof-go'))); }
+      if (t.matches('[data-later]')) { A.call = 'After the webinar'; delete A.booked; return go('best'); }
       if (t.matches('[data-skip]')) { A.call = 'No thanks'; delete A.best; return go('end'); }
       if (t.matches('[data-skipq]')) { delete A[STEPS[id].key]; return go(next(id)); }
       if (t.matches('[data-ics]')) { e.preventDefault(); return ics(); }
@@ -636,6 +923,8 @@
     if (e.key === 'Enter') {
       if (e.target.matches && e.target.matches('a, .wn-skip, summary')) return;
       if (e.target.matches && e.target.matches('.wn-opt')) { e.preventDefault(); e.target.click(); return; }
+      if (e.target.id === 'wn-tel') { e.preventDefault(); return bookIt(); }
+      if (e.target.matches && e.target.matches('button')) return;
       e.preventDefault(); return primary();
     }
     if (typing) return;
