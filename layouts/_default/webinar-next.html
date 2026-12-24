@@ -19,7 +19,9 @@
      2. Would you consider private tutoring for support? "Not at the moment" ends
         it politely, with the revision timetable.
      3. When would you like to start?
-     Then the call to action: a free 15-minute call. "Pick a time" opens our free
+     Then the call to action: a complimentary 15-minute welcome call, with what they
+     get (the call, tutor profiles within a day, a free video call with the tutor
+     before paying). "Pick a time" opens our free
      times on the same screen (Cal.com's API, which checks the calendars connected
      to Cal.com); one tap on a time and "Book my call" books it. Quiet links
      underneath: call me now (next few weeks only), after the webinar, no thanks.
@@ -266,6 +268,11 @@
   .wn-proof:hover .wn-proof__bar span, .wn-proof:focus-within .wn-proof__bar span { animation-play-state: paused; }
   @keyframes wn-proof { to { transform: scaleX(1); } }
 
+  .wn-get { display: grid; gap: 12px; max-width: 600px; margin: 4px 0 10px; padding: 0; list-style: none; }
+  .wn-get li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; font-size: 1rem; line-height: 1.5; color: var(--wn-body); }
+  .wn-get li b { color: var(--wn-ink); font-weight: 600; }
+  .wn-get__n { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--wn-tint); color: var(--wn-burgundy); font-size: .8rem; font-weight: 700; }
+  .wn-get__no { margin: 0 0 22px; font-size: .92rem; color: var(--wn-muted); }
   .wn-alt { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 18px 0 0; font-size: .95rem; }
   .wn-slots { max-width: 640px; }
   .wn-slots__wait { margin: 6px 0 0; color: var(--wn-muted); font-size: .98rem; }
@@ -513,13 +520,13 @@
     var d = new Date(iso);
     return d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: TZ }) + ' at ' + timeLabel(iso);
   }
-  function loadSlots() {
+  function loadSlots(retried) {
     var box = slotBox();
     if (!box || !CAL) return fallback(box);
     var start = ymd(new Date()), end = ymd(new Date(Date.now() + 14 * 864e5));
     fetch('https://api.cal.com/v2/slots?eventTypeSlug=' + encodeURIComponent(CAL.slug) + '&username=' + encodeURIComponent(CAL.user) +
       '&start=' + start + '&end=' + end + '&timeZone=' + TZ, { headers: { 'cal-api-version': '2024-09-04' } })
-      .then(function (r) { return r.json(); })
+      .then(function (r) { if (!r.ok) throw new Error('slots ' + r.status); return r.json(); })
       .then(function (j) {
         box = slotBox(); SLOTS = {};
         Object.keys((j && j.data) || {}).sort().forEach(function (k) {
@@ -531,7 +538,8 @@
         if (!slotDay || !SLOTS[slotDay]) slotDay = days[0];
         drawSlots();
       })
-      .catch(function () { fallback(box); });
+      // One more try after a moment (a blip or a busy API), then the link to the calendar.
+      .catch(function () { if (!retried) return setTimeout(function () { loadSlots(true); }, 1500); fallback(slotBox()); });
   }
   // The newest screen, even while it's still sliding in.
   function slotBox() { var el = stage.lastElementChild; return el && el.querySelector('.wn-slots'); }
@@ -663,7 +671,8 @@
     return '<a class="wn-card" href="' + CFG.timetable + '" target="_blank" rel="noopener"><span class="wn-card__icon">' + I.list + '</span><span><b>While you wait: a free revision timetable</b><span>Takes two minutes, built around school and mocks.</span></span></a>';
   }
   function calUrl() {
-    var notes = CFG.event + ' sign-up. ' + (REG.year ? 'Year: ' + REG.year + '. ' : '') + (A.subject ? 'Subject: ' + A.subject + '. ' : '') + 'Biggest worry: ' + (A.worry || 'not given') + '.';
+    var notes = CFG.event + ' sign-up. ' + (REG.year ? 'Year: ' + REG.year + '. ' : '') + 'Struggling with: ' + (A.struggle || 'not given') + '. ' +
+      (A.invest ? 'Private tutoring: ' + A.invest + '. ' : '') + (A.when ? 'Start: ' + A.when + '.' : '');
     return CFG.cal + '?name=' + encodeURIComponent(REG.name || '') + '&email=' + encodeURIComponent(REG.email || '') + '&notes=' + encodeURIComponent(notes);
   }
 
@@ -690,8 +699,13 @@
     if (st.kind === 'cta') {
       var alt = (soon() ? ['Call me now'] : []).concat(['Call me after the webinar']);
       return '<section class="wn-q" aria-labelledby="wn-t">' + host() +
-        '<h1 class="wn-title" id="wn-t" tabindex="-1">' + (soon() ? 'Book a free 15-minute call' : 'Plan ahead with a free 15-minute call') + '</h1>' +
-        '<p class="wn-desc">Harry or Joe will talk through ' + esc(topic()) + " and what would help most. There's no obligation.</p>" +
+        '<h1 class="wn-title" id="wn-t" tabindex="-1">' + (soon() ? 'Book your complimentary 15-minute welcome call' : 'Plan ahead with a complimentary 15-minute welcome call') + '</h1>' +
+        // What they get, in the site's own words (the How it works steps), so nobody books blind.
+        '<ol class="wn-get">' +
+          '<li><span class="wn-get__n">1</span><span><b>The call.</b> Harry or Joe get to know you and your child, and talk through ' + esc(topic()) + ' and what would help most.</span></li>' +
+          '<li><span class="wn-get__n">2</span><span><b>Within a day.</b> Two or three tutor profiles to choose from.</span></li>' +
+          '<li><span class="wn-get__n">3</span><span><b>Before you pay anything.</b> Your child meets the tutor you like on a free 15-minute video call.</span></li></ol>' +
+        "<p class=\"wn-get__no\">There's no obligation at any point.</p>" +
         (A.invest === 'Possibly, it depends on the cost' ? note(I.pound, PRICE) : '') +
         '<div class="wn-actions" data-pick-row><button type="button" class="wn-btn wn-btn--lg" data-pick aria-controls="wn-drop">Pick a time ' + I.arrow + '</button></div>' +
         '<div class="wn-drop" id="wn-drop" hidden><div><div class="wn-drop__in">' +
@@ -721,7 +735,7 @@
         body = (hasPhone() ? 'Expect a call on ' + mob + ' ' + when : "We'll email you at <b>" + esc(REG.email) + '</b> to arrange a call ' + when) + ' after ' + esc(DAYNAME) + "'s session, about " + esc(topic()) + ". It takes about 15 minutes, and there's no obligation.";
       } else if (A.call === 'Pick a time' && A.booked) {
         title = "You're booked" + (first ? ', <em>' + first + '</em>' : '') + '.';
-        body = 'Your free 15-minute call with Harry or Joe is on <b>' + esc(A.booked) + "</b>. We've emailed you the details, and Harry or Joe will ring you then.";
+        body = 'Your 15-minute welcome call with Harry or Joe is on <b>' + esc(A.booked) + "</b>. We've emailed you the details, and Harry or Joe will ring you then.";
       } else if (A.call === 'Pick a time') {
         title = 'Pick a time that suits you.';
         body = "Choose a free 15-minute slot with Harry or Joe. We've filled in your details and what you told us, to save you typing.";
