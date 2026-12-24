@@ -242,31 +242,17 @@
   @keyframes wn-spin { to { transform: rotate(360deg); } }
   .wn-drop .wn-confirm { box-shadow: none; background: var(--wn-tint); border-color: var(--wn-tint-line); }
 
-  /* Reviews rotating under every question */
-  .wn-proof { margin: 30px 0 0; max-width: 600px; padding: 16px 20px 0; background: #fff; border: 1px solid var(--wn-line); border-radius: 16px; box-shadow: 0 14px 34px rgba(31, 27, 24, .06); overflow: hidden; }
-  .wn-proof__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; }
-  .wn-proof__top p { margin: 0; font-size: .84rem; color: var(--wn-muted); }
+  /* Reviews under every question: quiet, one short quote at a time, fading */
+  .wn-proof { margin: 34px 0 0; max-width: 560px; padding-top: 18px; border-top: 1px solid var(--wn-line); }
+  .wn-proof__top { margin: 0 0 8px; font-size: .8rem; color: var(--wn-muted); }
   .wn-proof__top b { color: var(--wn-ink); font-weight: 600; }
-  .wn-proof__nav { display: flex; align-items: center; gap: 2px; flex: none; }
-  .wn .wn-proof__nav button { display: grid; place-items: center; width: 30px; height: 30px; border: 0; border-radius: 8px; background: transparent; color: var(--wn-burgundy); cursor: pointer; }
-  .wn .wn-proof__nav button:hover { background: var(--wn-opt-hover); }
-  .wn-proof__nav svg { width: 17px; height: 17px; }
-  .wn-proof__n { min-width: 52px; text-align: center; font-size: .74rem; color: var(--wn-muted); font-variant-numeric: tabular-nums; }
   .wn-proof__track { display: grid; }
-  .wn-proof__slide { grid-area: 1 / 1; margin: 0; padding: 0 0 16px; opacity: 0; visibility: hidden; transform: translateX(22px);
-    transition: opacity .5s var(--wn-ease), transform .65s var(--wn-ease), visibility 0s .65s; }
-  .wn-proof__slide.is-gone { transform: translateX(-22px); }
-  .wn-proof__slide.is-on { opacity: 1; visibility: visible; transform: none; transition-delay: .12s, .12s, 0s; }
-  .wn .wn-proof blockquote { margin: 0; padding: 0; border: 0; font-size: clamp(.96rem, .93rem + .2vw, 1.04rem); line-height: 1.6; color: var(--wn-body); font-style: normal; }
+  .wn-proof__slide { grid-area: 1 / 1; margin: 0; opacity: 0; visibility: hidden; transition: opacity .8s ease, visibility 0s .8s; }
+  .wn-proof__slide.is-on { opacity: 1; visibility: visible; transition: opacity .8s ease .2s, visibility 0s; }
+  .wn .wn-proof blockquote { margin: 0; padding: 0; border: 0; font-size: .98rem; line-height: 1.55; color: var(--wn-body); font-style: italic; }
   .wn-proof blockquote::before { content: "\201C"; }
   .wn-proof blockquote::after { content: "\201D"; }
-  .wn-proof figcaption { margin: 10px 0 0; font-size: .84rem; color: var(--wn-muted); }
-  .wn-proof figcaption b { color: var(--wn-ink); font-weight: 600; }
-  .wn-proof__bar { height: 3px; margin: 0 -20px; background: rgba(128, 0, 32, .07); }
-  .wn-proof__bar span { display: block; height: 100%; width: 100%; transform-origin: left; transform: scaleX(0); background: var(--wn-burgundy); opacity: .55; }
-  .wn-proof__bar span.is-run { animation: wn-proof 7s linear forwards; }
-  .wn-proof:hover .wn-proof__bar span, .wn-proof:focus-within .wn-proof__bar span { animation-play-state: paused; }
-  @keyframes wn-proof { to { transform: scaleX(1); } }
+  .wn-proof figcaption { margin: 6px 0 0; font-size: .8rem; color: var(--wn-muted); }
 
   .wn-get { display: grid; gap: 12px; max-width: 600px; margin: 4px 0 10px; padding: 0; list-style: none; }
   .wn-get li { display: grid; grid-template-columns: 26px 1fr; gap: 12px; font-size: 1rem; line-height: 1.5; color: var(--wn-body); }
@@ -621,39 +607,35 @@
     var list = pool.slice(proofAt % n).concat(pool.slice(0, proofAt % n)), m = id === 'invest' && matched();
     if (m) list = [m].concat(list.filter(function (r) { return r.name !== m.name; }));
     else proofAt++;
-    var arrow = function (d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; };
-    return '<section class="wn-proof" aria-roledescription="carousel" aria-label="What parents say" data-proof data-from-pool="' + (m ? 1 : 0) + '">' +
-      '<div class="wn-proof__top"><p><span class="wn-stars" aria-hidden="true">★★★★★</span> <b>' + esc(CFG.rating) + '</b> from ' + esc(CFG.reviewCount) + ' Google reviews</p>' +
-      '<div class="wn-proof__nav"><button type="button" data-proof-go="-1" aria-label="Previous review">' + arrow('M15 18l-6-6 6-6') + '</button>' +
-      '<span class="wn-proof__n" aria-live="polite">1 of ' + list.length + '</span>' +
-      '<button type="button" data-proof-go="1" aria-label="Next review">' + arrow('M9 18l6-6-6-6') + '</button></div></div>' +
+    return '<section class="wn-proof" aria-label="What parents say" data-proof data-from-pool="' + (m ? 1 : 0) + '">' +
+      '<p class="wn-proof__top"><span class="wn-stars" aria-hidden="true">★★★★★</span> <b>' + esc(CFG.rating) + '</b> from ' + esc(CFG.reviewCount) + ' Google reviews</p>' +
       '<div class="wn-proof__track">' + list.map(function (r, i) {
         return '<figure class="wn-proof__slide' + (i ? '' : ' is-on') + '" aria-hidden="' + (i ? 'true' : 'false') + '">' +
           '<blockquote>' + esc(r.quote).replace(/\s*\n\s*/g, ' ') + '</blockquote>' +
-          '<figcaption><b>' + esc(r.name) + '</b>' + (r.role ? ', ' + esc(r.role) : '') + ' · ' + esc(r.src) + '</figcaption></figure>';
-      }).join('') + '</div><div class="wn-proof__bar" aria-hidden="true"><span></span></div></section>';
+          '<figcaption>' + esc(r.name) + (r.role ? ', ' + esc(r.role) : '') + '</figcaption></figure>';
+      }).join('') + '</div></section>';
   }
   function proofGo(box, i) {
     var slides = box.querySelectorAll('.wn-proof__slide'), n = slides.length, was = box._i || 0;
     i = (i + n) % n;
-    slides.forEach(function (sl, k) {
-      sl.classList.toggle('is-on', k === i); sl.classList.toggle('is-gone', k === was && k !== i);
-      sl.setAttribute('aria-hidden', k === i ? 'false' : 'true');
-    });
+    slides.forEach(function (sl, k) { sl.classList.toggle('is-on', k === i); sl.setAttribute('aria-hidden', k === i ? 'false' : 'true'); });
     box._i = i;
-    box.querySelector('.wn-proof__n').textContent = (i + 1) + ' of ' + n;
-    var bar = box.querySelector('.wn-proof__bar span'); bar.classList.remove('is-run'); void bar.offsetWidth; if (!reduced) bar.classList.add('is-run');
     if (i !== was && (i > 0 || box.getAttribute('data-from-pool') !== '1')) proofAt++;
   }
+  // A soft fade to the next review every 6 seconds, held while the pointer is on it.
+  // Still for anyone who prefers less motion.
+  var proofTimer = null;
   function proofStart(el) {
+    clearInterval(proofTimer);
     var box = el.querySelector('[data-proof]');
-    if (!box) return;
+    if (!box || reduced) return;
     box._i = 0;
-    var bar = box.querySelector('.wn-proof__bar span');
-    // The thin bar fills, then the next review slides in; hovering or focusing pauses it (CSS).
-    bar.addEventListener('animationend', function () { if (box.isConnected) proofGo(box, box._i + 1); });
-    if (!reduced) bar.classList.add('is-run');
+    proofTimer = setInterval(function () {
+      if (!box.isConnected) return clearInterval(proofTimer);
+      if (!box.matches(':hover')) proofGo(box, box._i + 1);
+    }, 6000);
   }
+
   function note(icon, text) { return '<p class="wn-note">' + icon + '<span>' + esc(text) + '</span></p>'; }
   function savedBox() {
     if (!QUIET) return '';
@@ -704,7 +686,7 @@
         '<ol class="wn-get">' +
           '<li><span class="wn-get__n">1</span><span><b>The call.</b> Harry or Joe get to know you and your child, and talk through ' + esc(topic()) + ' and what would help most.</span></li>' +
           '<li><span class="wn-get__n">2</span><span><b>Within a day.</b> Two or three tutor profiles to choose from.</span></li>' +
-          '<li><span class="wn-get__n">3</span><span><b>Before you pay anything.</b> Your child meets the tutor you like on a free 15-minute video call.</span></li></ol>' +
+          '<li><span class="wn-get__n">3</span><span><b>The right fit.</b> Unlimited free 15-minute intro calls with tutors, and a first lesson guarantee. If you\'re not happy, we swap straight away.</span></li></ol>' +
         "<p class=\"wn-get__no\">There's no obligation at any point.</p>" +
         (A.invest === 'Possibly, it depends on the cost' ? note(I.pound, PRICE) : '') +
         '<div class="wn-actions" data-pick-row><button type="button" class="wn-btn wn-btn--lg" data-pick aria-controls="wn-drop">Pick a time ' + I.arrow + '</button></div>' +
@@ -859,7 +841,6 @@
       if (t.matches('[data-day]')) { slotDay = t.getAttribute('data-day'); slotPick = ''; return drawSlots(); }
       if (t.matches('[data-slot]')) { slotPick = t.getAttribute('data-slot'); return drawSlots(); }
       if (t.matches('[data-bookit]')) return bookIt();
-      if (t.matches('[data-proof-go]')) { var pb = t.closest('[data-proof]'); return proofGo(pb, (pb._i || 0) + Number(t.getAttribute('data-proof-go'))); }
       if (t.matches('[data-pick]')) { A.call = 'Pick a time'; delete A.booked; return openDrop(el); }
       if (t.matches('[data-call]')) { A.call = t.getAttribute('data-call'); delete A.booked; return go(next('call')); }
       if (t.matches('[data-skip]')) { A.call = 'No thanks'; delete A.booked; return go('end'); }
