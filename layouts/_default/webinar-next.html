@@ -16,7 +16,7 @@
      1. "You're in" shares a screen with: what are you struggling with most? (a
         subject or a worry, one list; the screen after opens on a review from a
         parent with that problem: worry_reviews, subject_reviews).
-     2. Would you consider private tutoring for support? "Not at the moment" ends
+     2. Do you think tutoring could be part of your child's plan? "No, their current revision plan is enough" ends
         it politely, with the revision timetable.
      3. When would you like to start?
      Then the call to action: a complimentary 15-minute welcome call, with what they
@@ -397,9 +397,9 @@
     plain: { kind: 'plain' },
     registered: { kind: 'choice', key: 'struggle', intro: true, q: function () { return 'What are you struggling with most?'; },
       opts: ['Maths', 'English', 'Science', 'Exam technique', 'Confidence', 'Motivation', 'Something else'] },
-    invest: { kind: 'choice', key: 'invest', q: function () { return 'Would you consider private tutoring for support?'; },
+    invest: { kind: 'choice', key: 'invest', q: function () { return "Do you think tutoring could be part of your child's plan?"; },
       desc: function () { return "In the meantime, we'll have a think about which tutor would suit your child best, so we can personalise it to them."; },
-      opts: ['Yes, definitely', 'Possibly, it depends on the cost', 'Not at the moment'] },
+      opts: ['Yes, I think one-to-one tutoring would help', 'Possibly, it depends on the cost', 'No, their current revision plan is enough'] },
     when: { kind: 'choice', key: 'when', q: function () { return 'When would you like to start?'; },
       opts: ['In the next few weeks', 'Later this school year', 'Just looking for now'] },
     call: { kind: 'cta' },
@@ -413,7 +413,7 @@
     a = a || A;
     switch (id) {
       case 'registered': return 'invest';
-      case 'invest': return a.invest === 'Not at the moment' ? 'end' : 'when';
+      case 'invest': return a.invest === 'No, their current revision plan is enough' ? 'end' : 'when';
       case 'when': return 'call';
       // "Pick a time" opens the times on the same screen; it moves on once booked.
       case 'call': return a.call === 'Pick a time' ? (a.booked ? 'end' : null) : /^(Call me now|After the webinar)$/.test(a.call || '') && !hasPhone() ? 'phone' : 'end';
@@ -422,7 +422,7 @@
     }
   }
   function route() {
-    var guess = Object.assign({ when: 'In the next few weeks', invest: 'Yes, definitely' }, A);
+    var guess = Object.assign({ when: 'In the next few weeks', invest: 'Yes, I think one-to-one tutoring would help' }, A);
     if (!guess.call || guess.call === 'Pick a time') guess.call = 'No thanks';
     var out = [], id = 'registered';
     while (id && out.length < 20) { out.push(id); id = next(id, guess); }
@@ -434,7 +434,7 @@
     var p = 0;
     if (/Year 11|resit/i.test(REG.year || '')) p += 2; else if (/Year 10/i.test(REG.year || '')) p += 1;
     p += ({ 'In the next few weeks': 3, 'Later this school year': 1 })[A.when] || 0;
-    p += ({ 'Yes, definitely': 3, 'Possibly, it depends on the cost': 2 })[A.invest] || 0;
+    p += ({ 'Yes, I think one-to-one tutoring would help': 3, 'Possibly, it depends on the cost': 2 })[A.invest] || 0;
     if (A.call && A.call !== 'No thanks') p += 3;
     return { points: p, tag: p >= 8 ? 'Hot' : p >= 4 ? 'Warm' : 'Cold' };
   }
@@ -814,7 +814,7 @@
       if (/^(Maths|English|Science)$/.test(A.struggle)) { A.subject = A.struggle; delete A.worry; } else { A.worry = A.struggle; delete A.subject; }
     }
     // An earlier answer changed: drop the answers that depended on it.
-    if (st.key === 'invest' && A.invest === 'Not at the moment') { delete A.when; delete A.call; delete A.booked; }
+    if (st.key === 'invest' && A.invest === 'No, their current revision plan is enough') { delete A.when; delete A.call; delete A.booked; }
     if (st.key === 'when' && A.call === 'Call me now' && A.when !== 'In the next few weeks') delete A.call;
     busy = true;
     if (!reduced) { btn.classList.remove('blink'); void btn.offsetWidth; btn.classList.add('blink'); }
