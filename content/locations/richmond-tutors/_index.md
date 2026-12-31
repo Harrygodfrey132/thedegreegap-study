@@ -32,6 +32,9 @@ area_links:
   - "Fulham Tutors|/locations/fulham-tutors/"
   - "New Malden Tutors|/locations/new-malden-tutors/"
   - "Putney Tutors|/locations/putney-tutors/"
+  - "Twickenham Tutors|/locations/twickenham-tutors/"
+  - "Teddington Tutors|/locations/teddington-tutors/"
+  - "Kew Tutors|/locations/kew-tutors/"
 gcse_subjects:
   - "GCSE Chemistry Tuition|Moles, bonding and the practicals, worked through until a calculation can be set up without any help.|/book-a-call/"
   - "GCSE English Tuition|Unseen poetry and the Language writing task, practised until each paragraph explains why rather than what.|/book-a-call/"

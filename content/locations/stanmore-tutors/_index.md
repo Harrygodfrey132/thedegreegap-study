@@ -32,6 +32,7 @@ area_links:
   - "Barnet Tutors|/locations/barnet-tutors/"
   - "Watford Tutors|/locations/watford-tutors/"
   - "Rickmansworth Tutors|/locations/rickmansworth-tutors/"
+  - "Mill Hill Tutors|/locations/mill-hill-tutors/"
 gcse_subjects:
   - "GCSE Maths Tuition|The Higher paper's final questions taken apart, for the child who's secure on the basics but loses the last 20 marks.|/book-a-call/"
   - "GCSE English Tuition|Literature essays with a real argument, and Language writing that sounds like your child, not a template.|/book-a-call/"

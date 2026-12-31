@@ -32,6 +32,7 @@ area_links:
   - "Clapham Tutors|/locations/clapham-tutors/"
   - "Kingston upon Thames Tutors|/locations/kingston-upon-thames-tutors/"
   - "Tooting Tutors|/locations/tooting-tutors/"
+  - "Barnes Tutors|/locations/barnes-tutors/"
 gcse_subjects:
   - "GCSE Chemistry Tuition|Moles, bonding and the practical questions, taught by someone who knows exactly which board your child sits.|/book-a-call/"
   - "GCSE French Tuition|Speaking and listening practised aloud every week, with a tutor patient enough for a child who freezes in the oral.|/book-a-call/"

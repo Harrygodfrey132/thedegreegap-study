@@ -32,6 +32,8 @@ area_links:
   - "Fulham Tutors|/locations/fulham-tutors/"
   - "Putney Tutors|/locations/putney-tutors/"
   - "London Tutors|/locations/london-tutors/"
+  - "Kew Tutors|/locations/kew-tutors/"
+  - "Barnes Tutors|/locations/barnes-tutors/"
 gcse_subjects:
   - "GCSE Computer Science Tuition|Trace tables, Boolean logic and the code your child has to write out by hand in the exam.|/book-a-call/"
   - "GCSE Maths Tuition|Angle reasons, algebra and the long final questions, matched to the board and tier your child actually sits.|/book-a-call/"

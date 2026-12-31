@@ -32,6 +32,8 @@ area_links:
   - "Cricklewood Tutors|/locations/cricklewood-tutors/"
   - "Enfield Tutors|/locations/enfield-tutors/"
   - "London Tutors|/locations/london-tutors/"
+  - "Muswell Hill Tutors|/locations/muswell-hill-tutors/"
+  - "Islington Tutors|/locations/islington-tutors/"
 gcse_subjects:
   - "GCSE History Tuition|Source questions that judge how useful a source is, not just what it says, and essays planned before the writing starts.|/book-a-call/"
   - "GCSE Maths Tuition|Fractions, negatives and algebra done safely by hand, so the non-calculator paper stops being the one your child dreads.|/book-a-call/"

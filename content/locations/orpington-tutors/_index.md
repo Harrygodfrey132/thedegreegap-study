@@ -32,6 +32,7 @@ area_links:
   - "Dartford Tutors|/locations/dartford-tutors/"
   - "Croydon Tutors|/locations/croydon-tutors/"
   - "Tonbridge Tutors|/locations/tonbridge-tutors/"
+  - "Chislehurst Tutors|/locations/chislehurst-tutors/"
 gcse_subjects:
   - "GCSE Geography Tuition|Case studies your child can name and number from memory, and the long answers that ask them to weigh one side against another.|/book-a-call/"
   - "GCSE Maths Tuition|Matched to the board and tier your child sits, starting from the first topic where the working stopped making sense.|/book-a-call/"

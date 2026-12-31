@@ -32,6 +32,7 @@ area_links:
   - "Barnet Tutors|/locations/barnet-tutors/"
   - "Highgate Tutors|/locations/highgate-tutors/"
   - "London Tutors|/locations/london-tutors/"
+  - "Muswell Hill Tutors|/locations/muswell-hill-tutors/"
 gcse_subjects:
   - "GCSE English Tuition|Literature essays that explain the writer's choices instead of retelling the plot, with quotations your child can actually remember.|/book-a-call/"
   - "GCSE Chemistry Tuition|Moles, formulae and calculations set out line by line, since at least a fifth of Chemistry marks test maths.|/book-a-call/"
