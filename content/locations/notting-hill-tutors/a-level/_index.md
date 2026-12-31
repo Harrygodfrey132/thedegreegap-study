@@ -30,9 +30,12 @@ reviews:
 pathways_heading: "Year 13 in Notting Hill: What Comes After"
 pathways_lead: "Several universities are a short Tube ride from Notting Hill, which helps on open days."
 pathways:
-- ["Universities", "Imperial College has its White City campus a few stops along the Central line, and LSE, King's College London and UCL are all easy to reach. Offers are made on predicted grades, so Year 12 work counts."]
-- ["Degree Apprenticeships", "Large London employers such as KPMG and PwC run degree apprenticeships that pay a salary while your child studies. Entry requirements vary by scheme, so check the current ones."]
-- ["Career Pathways", "St Mary's Hospital in Paddington and the wider Imperial College Healthcare NHS Trust employ thousands close to home. Imperial's White City campus also houses research labs and young science companies, which take on graduates and interns."]
+  - title: "Universities"
+    body: "Imperial College has its White City campus a few stops along the Central line, and LSE, King's College London and UCL are all easy to reach. Offers are made on predicted grades, so Year 12 work counts."
+  - title: "Degree Apprenticeships"
+    body: "Large London employers such as KPMG and PwC run degree apprenticeships that pay a salary while your child studies. Entry requirements vary by scheme, so check the current ones."
+  - title: "Career Pathways"
+    body: "St Mary's Hospital in Paddington and the wider Imperial College Healthcare NHS Trust employ thousands close to home. Imperial's White City campus also houses research labs and young science companies, which take on graduates and interns."
 faq_1_q: "My son coasted through GCSEs and now his Year 12 marks are low. Should we be worried?"
 faq_1_a: "Not yet, but it's worth acting on. A-Levels ask for more judgement and longer answers, and a few GCSE habits stop working. The tutor usually finds one or two, like listing points without weighing them, and works on those first."
 faq_2_q: "Can a tutor help my daughter's predicted grades for a London university like Imperial or LSE?"

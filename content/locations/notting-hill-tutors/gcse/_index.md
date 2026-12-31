@@ -30,9 +30,12 @@ reviews:
 pathways_heading: "After Year 11: Where Notting Hill Teenagers Go Next"
 pathways_lead: "For some it's staying put, for others a new building at sixteen."
 pathways:
-- ["Sixth Forms", "St Charles Catholic Sixth Form College on St Charles Square takes many students from All Saints and beyond, while Holland Park School and Kensington Aldridge Academy keep their own sixth forms. Each sets its own entry requirements, so check the latest guide."]
-- ["Apprenticeships", "Imperial College Healthcare NHS Trust, which runs St Mary's Hospital in Paddington, is one of the bigger employers nearby offering apprenticeships. Most Level 3 schemes, there and elsewhere in London, ask for grade 4 or above in English and Maths."]
-- ["Further Education", "Kensington and Chelsea College has a centre on Wornington Road with vocational courses for school leavers. City of Westminster College at Paddington Green is close by too."]
+  - title: "Sixth Forms"
+    body: "St Charles Catholic Sixth Form College on St Charles Square takes many students from All Saints and beyond, while Holland Park School and Kensington Aldridge Academy keep their own sixth forms. Each sets its own entry requirements, so check the latest guide."
+  - title: "Apprenticeships"
+    body: "Imperial College Healthcare NHS Trust, which runs St Mary's Hospital in Paddington, is one of the bigger employers nearby offering apprenticeships. Most Level 3 schemes, there and elsewhere in London, ask for grade 4 or above in English and Maths."
+  - title: "Further Education"
+    body: "Kensington and Chelsea College has a centre on Wornington Road with vocational courses for school leavers. City of Westminster College at Paddington Green is close by too."
 faq_1_q: "My daughter needs a particular grade in Maths to take it at A-Level. Can a tutor help her get there?"
 faq_1_a: "Yes, that's one of the most common reasons families call us. Sixth forms such as St Charles and Holland Park publish their own requirements, so check the subject's current entry grade first. The tutor then works through her mocks, finds the topics losing marks, and practises the harder questions A-Level Maths will build on. We can't promise a grade, but we can make the time count."
 faq_2_q: "How early in Year 10 or 11 should we start GCSE tutoring?"
