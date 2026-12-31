@@ -32,6 +32,7 @@ area_links:
   - "Walton-on-Thames Tutors|/locations/walton-on-thames-tutors/"
   - "Woking Tutors|/locations/woking-tutors/"
   - "Slough Tutors|/locations/slough-tutors/"
+  - "Virginia Water Tutors|/locations/virginia-water-tutors/"
 gcse_subjects:
   - "GCSE History Tuition|Source questions and essays, including Magna Carta for anyone on AQA's Power and the People, sealed just up the river at Runnymede.|/book-a-call/"
   - "GCSE Maths Tuition|Edexcel's three papers taken one block of topics at a time, starting wherever your child keeps losing marks.|/book-a-call/"

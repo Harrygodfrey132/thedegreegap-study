@@ -32,6 +32,7 @@ area_links:
   - "Croydon Tutors|/locations/croydon-tutors/"
   - "Dorking Tutors|/locations/dorking-tutors/"
   - "Epsom Tutors|/locations/epsom-tutors/"
+  - "Oxted Tutors|/locations/oxted-tutors/"
 gcse_subjects:
   - "GCSE Physics Tuition|Equations rearranged one line at a time, so your child stops guessing halfway through a long calculation.|/book-a-call/"
   - "GCSE English Tuition|Help with the two writing tasks that make up half the Language marks, and with the set texts for Literature.|/book-a-call/"

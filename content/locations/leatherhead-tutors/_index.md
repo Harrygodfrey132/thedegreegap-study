@@ -32,6 +32,7 @@ area_links:
   - "Esher Tutors|/locations/esher-tutors/"
   - "Ewell Tutors|/locations/ewell-tutors/"
   - "Sutton Tutors|/locations/sutton-tutors/"
+  - "Ashtead Tutors|/locations/ashtead-tutors/"
 gcse_subjects:
   - "GCSE Physics Tuition|Equations rearranged before the numbers go in, so a long electricity question doesn't fall apart on the last line.|/book-a-call/"
   - "GCSE English Tuition|Language Paper 1 practised on extracts your child hasn't seen before, and set texts revised one scene at a time.|/book-a-call/"

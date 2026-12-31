@@ -19,7 +19,7 @@ online_2: "The autumn of Year 11 gets crowded once the college form and the Cour
 online_image: "/images/online-study-workspace-with-coffee.jpg"
 map_url: "https://maps.google.com/maps?q=Godalming,UK&output=embed"
 areas_intro: "Families in Farncombe, Milford, Witley and Bramley have lessons in exactly the same way, from their own kitchen table. For families a little further out, these towns have pages of their own."
-area_links: ["Guildford Tutors|/locations/guildford-tutors/", "Farnham Tutors|/locations/farnham-tutors/", "Woking Tutors|/locations/woking-tutors/", "Cobham Tutors|/locations/cobham-tutors/", "Aldershot Tutors|/locations/aldershot-tutors/", "Reigate Tutors|/locations/reigate-tutors/"]
+area_links: ["Guildford Tutors|/locations/guildford-tutors/", "Farnham Tutors|/locations/farnham-tutors/", "Woking Tutors|/locations/woking-tutors/", "Cobham Tutors|/locations/cobham-tutors/", "Aldershot Tutors|/locations/aldershot-tutors/", "Reigate Tutors|/locations/reigate-tutors/", "Haslemere Tutors|/locations/haslemere-tutors/"]
 gcse_subjects: [
   "GCSE English Tuition|English Language, the grade that keeps the most college courses open, and Literature quotations that hold up under exam pressure.|/book-a-call/",
   "GCSE Chemistry Tuition|Mole and concentration calculations laid out one step per line, which makes it obvious where a wrong number crept in.|/book-a-call/",

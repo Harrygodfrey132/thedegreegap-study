@@ -32,6 +32,7 @@ area_links:
   - "Aylesbury Tutors|/locations/aylesbury-tutors/"
   - "Cambridge Tutors|/locations/cambridge-tutors/"
   - "Oxford Tutors|/locations/oxford-tutors/"
+  - "Radlett Tutors|/locations/radlett-tutors/"
 gcse_subjects:
   - "GCSE Maths Tuition|The topic the class moved on from before it made sense, often algebra or percentages, picked up again and put right.|/book-a-call/"
   - "GCSE Chemistry Tuition|Chemical bonding and moles explained a second or third time if needed, with no class waiting for your child to catch up.|/book-a-call/"
